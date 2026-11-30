@@ -1292,7 +1292,12 @@ def cheat_page():
     known = [c for c in codes if c["code"]]
     verified = [c for c in known if c.get("teste")]
     known_by_cat = ", ".join(f'{c["name"]}' for c in known[:3])
-    body = [f'<p class="lead">Les codes de triche sont bien dans GTA 6 : <strong>{len(codes)} cheats</strong> en mode histoire, sur PS5 et Xbox Series. '
+    body = ['<div class="cheat-alert" role="note"><p class="ca-t">⚠️ Avant de chercher un code : les 3 choses à savoir</p><ol>'
+            '<li><strong>Il faut finir les 91 missions de l\'histoire.</strong> Avant le générique de fin, aucun code ne marche : le menu « Triches » n\'apparaît même pas dans Progression (Eurogamer et PC Gamer l\'ont testé sur des sauvegardes en cours d\'histoire).</li>'
+            '<li><strong>Chaque code se gagne ensuite avec un défi</strong> (stand de tir, survies, cascades…) : finir l\'histoire ne débloque pas tout d\'un coup.</li>'
+            '<li><strong>Méfie-toi des « numéros de téléphone de triche »</strong> qui circulent : ce sont les codes de GTA 5 recyclés, ils ne font rien dans GTA 6. Et un code actif bloque la sauvegarde et les trophées jusqu\'à ce que tu quittes.</li>'
+            '</ol></div>',
+            f'<p class="lead">Les codes de triche sont bien dans GTA 6 : <strong>{len(codes)} cheats</strong> en mode histoire, sur PS5 et Xbox Series. '
             f'Voici la liste des 61 cheats, les <strong>{len(known)} combinaisons rapportées</strong> par les sites spécialisés et comment débloquer les autres.</p>'
             f'<div class="cstat"><p><span class="cs cs-r">{len(known) - len(verified)} rapportés</span> combinaisons relayées par plusieurs sites, pas encore refaites par nous.</p>'
             f'<p><span class="cs cs-v">{len(verified)} vérifiés</span> codes testés par la rédaction en jeu sur PS5.</p></div>',

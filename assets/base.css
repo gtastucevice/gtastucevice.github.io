@@ -266,3 +266,5 @@ header nav.mainnav .nav-search{opacity:.9}
  header nav.mainnav .nav-search::after{display:none}
  header nav.mainnav .btn{display:inline-flex!important;background:#FF3D7F;color:#170A33!important;padding:8px 16px;border-radius:999px;border:2px solid #170A33;box-shadow:3px 3px 0 #FFE45C;font-family:Anton,sans-serif;font-weight:400;letter-spacing:.6px;text-transform:uppercase}
 }
+
+.cheat-alert{background:#FFE45C;color:#170A33;border:3px solid #170A33;box-shadow:6px 6px 0 #FF3D7F;border-radius:14px;padding:16px 20px;margin:0 0 26px}.cheat-alert .ca-t{font:400 22px Anton,sans-serif;text-transform:uppercase;margin:0 0 8px}.cheat-alert ol{margin:0;padding-left:20px}.cheat-alert li{margin:6px 0;line-height:1.45}.cheat-alert strong{color:#170A33}
