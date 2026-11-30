@@ -802,8 +802,7 @@ CARTE_CATS = {"secret": ("Secrets", "#FF3D7F"), "arme": ("Armes gratuites", "#FF
               "peche": ("Pêche", "#7FB2FF"), "activite": ("Activités", "#FF9A3D")}
 
 
-REAL_ZONES = {"kalaga": (720, 455), "ambrosia": (805, 700), "gellhorn": (440, 715), "grassrivers": (655, 1318),
-              "vice-city": (975, 1034), "keys": (825, 1656), "mer": (1150, 1440)}
+REAL_ZONES = {"kalaga": (671, 407), "ambrosia": (756, 652), "gellhorn": (391, 667), "grassrivers": (606, 1270), "vice-city": (926, 986), "keys": (776, 1608), "mer": (1101, 1392)}
 
 
 def carte_html(secrets):
@@ -854,8 +853,8 @@ def carte_html(secrets):
     data = json.dumps([{k: p[k] for k in ("title", "where", "link", "cat", "x", "y")} | {"zone": ZONES[p["zone"]][0]} for p in pts], ensure_ascii=False).replace("</", "<\\/")
     return ('<h2>La carte interactive de Leonida</h2>'
             f'<div class="carte-tools" role="group" aria-label="Afficher sur la carte">{chips}</div>'
-            f'<div class="carte-grid"><figure class="map map-big" data-map>{ctrl}<svg viewBox="0 0 1452 1988" role="img" aria-label="Carte officielle de Leonida (Rockstar Games) avec les secrets et les lieux utiles">'
-            '<image href="assets/carte-leonida-officielle.jpg" x="0" y="0" width="1452" height="1988"/>'
+            f'<div class="carte-grid"><figure class="map map-big" data-map>{ctrl}<svg viewBox="0 0 1354 1891" role="img" aria-label="Carte officielle de Leonida (Rockstar Games) avec les secrets et les lieux utiles">'
+            '<image href="assets/carte-leonida-officielle.jpg" x="0" y="0" width="1354" height="1891"/>'
             f'{spots}</svg>'
             '<figcaption>Carte officielle de Leonida : Rockstar Games (carte imprimable offerte sur rockstargames.com). Repères ajoutés par GTASTUCE VICE, placés dans la bonne région : '
             'l\'emplacement exact est dans la fiche. Zoome avec + ou en pinçant, touche un repère pour voir où et comment.</figcaption></figure>'
