@@ -198,6 +198,7 @@ def footer_html(prefix=""):
     return f"<footer>\n{footer_inner(prefix)}\n</footer>"
 
 EXTRA_CSS = """<style>
+.vingame{display:inline-block;background:#FFD23F;color:#1A0F33;font-weight:700;font-size:12px;padding:2px 9px;border-radius:999px;margin-left:8px}
 .related{margin-top:40px}
 .related h2{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:24px;margin:0 0 14px}
 .c-guide{background:#B9A7FF}
@@ -391,6 +392,9 @@ def page(a, arts, css, secrets_by_id):
             verif = '<p class="verif"><strong>Testé par nous en jeu :</strong> oui, sur PS5 : les captures de cet article viennent de nos parties.</p>'
         else:
             verif = '<p class="verif"><strong>Testé par nous en jeu :</strong> pas encore. Les infos viennent des sources ci-dessus ; on mettra la page à jour après vérification.</p>'
+    badge = ""
+    if a["cat"] in GAMEPLAY and (a.get("teste") or own):
+        badge = '<span class="vingame" title="Captures de nos propres parties sur PS5">📸 Vérifié en jeu</span>'
     sbox = ""
     ids = [i for i in a.get("secrets", []) if i in secrets_by_id]
     if ids:
@@ -455,7 +459,7 @@ def page(a, arts, css, secrets_by_id):
 <main class="page" id="contenu"><div class="wrap">
 <article class="full">
 <a class="back" href="../actus.html">← Toutes les actus</a>
-<div class="meta"><span class="cat c-{e(a['cat'])}">{e(cat)}</span><time datetime="{e(a['date'])}">{fr_date(a['date'])}</time><span class="by">Par <a href="../a-propos.html#romeo">Roméo</a></span></div>
+<div class="meta"><span class="cat c-{e(a['cat'])}">{e(cat)}</span><time datetime="{e(a['date'])}">{fr_date(a['date'])}</time><span class="by">Par <a href="../a-propos.html#romeo">Roméo</a></span>{badge}</div>
 <h1>{e(a['title'])}</h1>
 <p class="chapo">{e(a['chapo'])}</p>
 {upd}
@@ -853,7 +857,16 @@ def carte_html(secrets):
             for f, a in [("carte-gta-6-key-lento-kenton", "Key Lento sur la carte du jeu, avec la fiche de Kenton (plongées au trésor)"),
                          ("carte-gta-6-epave-nuestra-senora", "Le site de plongée Nuestra Señora de la Ética Laxa, au large de Key Lento"),
                          ("carte-gta-6-little-cuba", "Arrivée dans Little Cuba par l'autoroute, avec Vice City au fond"),
-                         ("carte-gta-6-downtown-vice-city", "Entrée dans Downtown, le centre-ville de Vice City et ses tours")]) + '</div>'
+                         ("carte-gta-6-downtown-vice-city", "Entrée dans Downtown, le centre-ville de Vice City et ses tours"),
+                         ("vice-city-gta-6-vue-balcon", "Vice City vue d'un balcon : les tours de Downtown derrière le parc"),
+                         ("superette-gta-6-devanture-nuit", "Une supérette de quartier, de nuit : on peut presque toutes les braquer"),
+                         ("vice-city-gta-6-vc-heights-apts", "L'escalier de VC Heights Apts, un immeuble de Vice City")]) + '</div>'
+            '<section class="aff" aria-labelledby="poster-t"><h2 id="poster-t">Avoir la carte de Leonida en vrai</h2>'
+            '<p>La version standard de GTA 6 n\'a ni disque ni poster dans la boîte. Trois façons d\'avoir la carte chez toi :</p><ol>'
+            '<li><strong>Gratuit :</strong> selon Ayther, Rockstar propose depuis le 19 novembre la carte de Leonida en version imprimable sur le site officiel de GTA 6 (à vérifier sur rockstargames.com).</li>'
+            '<li><strong>Officiel :</strong> le grand poster recto verso (91 x 66 cm environ) avec la carte complète est inclus dans le coffret collector « The Goodtime State – Vice City Collection », vendu sans le jeu.</li>'
+            f'<li><strong>Poster déco :</strong> <a href="{amazon("poster GTA 6 carte Vice City")}" target="_blank" rel="sponsored noopener">voir les posters GTA 6 sur Amazon</a> (lien affilié : on touche une petite commission, sans surcoût pour toi).</li>'
+            '</ol></section>'
             f'<h2>Tous les lieux, région par région</h2><div class="clists">{lists}</div>'
             f'<script>(function(){{var D={data},C={json.dumps({k: v for k, v in CARTE_CATS.items()}, ensure_ascii=False)},box=document.getElementById("spot-info");'
             'function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",\'"\':"&quot;"}[c]})}'

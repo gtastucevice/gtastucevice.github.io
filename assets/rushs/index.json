@@ -1,0 +1,6 @@
+[
+  {"fichier": "assets/rushs/2026-11-26-braquage-superette.mp4", "date": "2026-11-26", "perso": "Lucia", "duree_s": 95,
+   "contenu": "Braquage de supérette en solo, de nuit, puis dépôt du butin à un distributeur BuckMe",
+   "moments": {"0-8": "Lucia marche de nuit vers la supérette", "8-20": "devanture puis entrée dans la boutique", "20-45": "arrière-boutique, le cash passe de 1 889 $ à 3 814 $ (icône caméra rouge = filmée)", "45-62": "distributeur dans la boutique, sortie en courant", "62-80": "fuite de nuit, 1 étoile, icônes tenue + visage", "80-95": "dépôt des 3 814 $ au distributeur BuckMe (compte BuckMe à 3 844 $)"},
+   "utilise_dans": ["guide-braquer-superette-gta-6"]}
+]

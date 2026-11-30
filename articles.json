@@ -1,5 +1,166 @@
 [
   {
+    "slug": "guide-braquer-superette-gta-6",
+    "date": "2026-11-30T10:00:00+01:00",
+    "teste": "2026-11-26",
+    "cat": "guide",
+    "title": "Comment braquer une supérette dans GTA 6 : combien ça rapporte et comment garder le butin (testé en jeu)",
+    "chapo": "Dans GTA 6, presque toutes les supérettes se braquent, même sans icône sur la carte. Dans notre partie, avec Lucia en solo et de nuit, la caisse et l'arrière-boutique ont rapporté environ 1 900 $ en une vingtaine de secondes. Le vrai piège, c'est la caméra : coupe-la ou dépose ton cash à un distributeur BuckMe avant de te faire attraper.",
+    "img": "assets/captures/superette-gta-6-devanture-nuit.jpg",
+    "topics": [
+      "gta-6-argent",
+      "gta-6-police"
+    ],
+    "body": [
+      {
+        "retenir": [
+          [
+            "Où",
+            "Presque toutes les supérettes, stations-service et magasins d'alcool de Leonida, même sans icône sur la carte"
+          ],
+          [
+            "Quand",
+            "Dès le début du jeu, en solo ou à deux"
+          ],
+          [
+            "Butin dans notre partie",
+            "Environ 1 925 $ (de 1 889 $ à 3 814 $ en cash), Lucia en solo, de nuit"
+          ],
+          [
+            "Risque",
+            "Caméras, alarme, 1 étoile à la sortie, description de ta tenue et de ton visage"
+          ],
+          [
+            "Notre conseil",
+            "Déposer le butin à un distributeur BuckMe dans la minute qui suit"
+          ]
+        ]
+      },
+      "On a testé le braquage de supérette le 26 novembre, sur PS5, avec Lucia, de nuit, dans une petite supérette de quartier. Ce guide mélange ce qu'on a vu dans notre partie (chiffres relevés à l'écran, captures) et ce que documentent les guides de référence comme AlcastHQ et GTABase. Quand une info n'a pas été vérifiée par nous, on le dit.",
+      {
+        "h2": "Est-ce qu'on peut braquer n'importe quelle supérette dans GTA 6 ?"
+      },
+      "Oui, presque toutes. Rockstar a confirmé qu'on peut tenter de braquer quasiment tous les magasins dans lesquels on entre, et la plupart des petites boutiques n'apparaissent pas comme icône sur la carte. Supérettes, stations-service, magasins d'alcool, fast-foods : AlcastHQ en recense 91 de ce type, disponibles dès le début. Les gros coups (bijouteries, banques), eux, s'affichent sur la carte avec une estimation du butin.",
+      {
+        "capture": "assets/captures/superette-gta-6-braquage-interieur.jpg",
+        "legende": "Lucia entre dans la supérette, de nuit, avant le braquage. Capture de notre partie."
+      },
+      {
+        "h2": "Comment braquer une supérette, étape par étape"
+      },
+      {
+        "steps": [
+          {
+            "t": "Gare ta voiture près de la sortie. ",
+            "d": "Si tu comptes y aller bruyamment, laisse le véhicule juste devant. Si tu veux rester discret, gare-toi un peu plus loin, par exemple dans un parking voisin."
+          },
+          {
+            "t": "Repère les caméras avant de sortir ton arme. ",
+            "d": "Active le mode Focus (clic sur les deux sticks) : il fait ressortir les caméras et le panneau d'alarme. Dans notre partie, une icône de caméra rouge est apparue en haut à droite dès qu'on était filmés."
+          },
+          {
+            "t": "Vide la caisse. ",
+            "d": "Tu peux pointer ton arme sur l'employé pour qu'il vide la caisse lui-même, ou l'assommer et te servir. Les deux marchent ; la première est plus rapide."
+          },
+          {
+            "t": "Fouille l'arrière-boutique. ",
+            "d": "C'est là que se trouvent souvent la salle de sécurité (avec les enregistrements des caméras), le panneau d'alarme blanc et parfois un coffre. Chez nous, c'est en passant par l'arrière-boutique que le cash a vraiment grimpé."
+          },
+          {
+            "t": "Sors et mets ton cash à l'abri. ",
+            "d": "Une étoile s'allume à la sortie, même si tout s'est bien passé. Éloigne-toi, puis dépose le butin à un distributeur BuckMe (voir plus bas)."
+          }
+        ]
+      },
+      {
+        "h2": "Combien rapporte un braquage de supérette ?"
+      },
+      "Dans notre partie, on a relevé le compteur de cash à l'écran pendant tout le braquage. On avait 1 889 $ en entrant, puis 1 914 $, 2 125 $ et enfin 3 814 $ une vingtaine de secondes plus tard : soit environ 1 925 $ pour une petite supérette, en solo. C'est cohérent avec ce qu'annonçait la presse avant la sortie : les petits commerces rapportent « quelques milliers de dollars » au maximum (TweakTown). Le montant varie forcément d'une boutique à l'autre et selon que tu trouves ou non un coffre : prends notre chiffre comme un ordre de grandeur, pas comme une règle.",
+      {
+        "capture": "assets/captures/superette-gta-6-caisse-butin.jpg",
+        "legende": "Le cash passe à 3 814 $ juste après le braquage (en haut à droite). Capture de notre partie."
+      },
+      {
+        "h2": "Comment ne pas perdre ton butin après le braquage ?"
+      },
+      "C'est la vraie différence avec GTA 5. Dans GTA 6, le cash que tu portes sur toi peut être perdu si tu te fais arrêter ou si tu meurs. Le bon réflexe, c'est de le déposer sur ton compte BuckMe. Dans notre partie, on a couru jusqu'à un distributeur BuckMe dans une autre boutique, une minute après le braquage : les 3 814 $ sont passés du cash au compte BuckMe (qui est monté à 3 844 $). À partir de là, l'argent est à l'abri. On détaille l'application dans notre article sur la banque cachée dans le téléphone et dans le guide « Gagner de l'argent rapidement ».",
+      {
+        "capture": "assets/captures/superette-gta-6-arriere-boutique.jpg",
+        "legende": "Dans la boutique voisine, juste avant de déposer le butin au distributeur BuckMe. Capture de notre partie."
+      },
+      {
+        "h2": "Caméras, alarme et police : ce qui te fait repérer"
+      },
+      "Trois choses te trahissent. D'abord les caméras : elles t'enregistrent, et la vidéo est stockée dans une salle de sécurité, généralement au fond du magasin. Selon AlcastHQ, si tu détruis l'enregistrement, la police n'a plus rien contre toi ; mais si l'icône de la caméra affiche un petit nuage, la vidéo est déjà envoyée et ne peut plus être effacée. Ensuite l'alarme : casser une vitrine ou défoncer une porte peut la déclencher et faire venir la police tout de suite ; un panneau blanc, souvent dans l'arrière-boutique, permet de la couper. Enfin ta description : dans notre partie, deux icônes sont restées affichées sous l'étoile après la fuite, un cintre (ta tenue) et un visage. La police connaît ton apparence.",
+      "Pour casser la piste, change complètement de tenue (garde-en une de rechange dans ton coffre), puis change de voiture ou repeins-la dans un Pay 'N' Spray. Tout est détaillé dans notre guide pour semer la police.",
+      {
+        "h2": "Braquer à deux, ça change quoi ?"
+      },
+      "Tu peux braquer seul avec Jason, seule avec Lucia, ou à deux. À deux, ton partenaire tient les clients pendant que tu t'occupes du butin, ce qui est surtout utile dans les boutiques plus grandes. Il y a aussi un trophée à la clé : Retail Therapy (bronze), en braquant 3 boutiques d'affilée avec ton partenaire sans perdre ton niveau de recherche (selon AlcastHQ, pas encore testé par nous).",
+      {
+        "h2": "Les erreurs à éviter"
+      },
+      {
+        "steps": [
+          {
+            "t": "Garder le cash sur toi. ",
+            "d": "Si tu te fais arrêter avant d'avoir déposé, tu peux tout perdre. Distributeur BuckMe d'abord, le reste après."
+          },
+          {
+            "t": "Ignorer la caméra. ",
+            "d": "Elle filme dès ton entrée. Repère-la avec le mode Focus avant de sortir ton arme."
+          },
+          {
+            "t": "Casser des vitrines pour rien. ",
+            "d": "C'est le meilleur moyen de déclencher l'alarme et d'avoir la police sur le dos immédiatement."
+          },
+          {
+            "t": "Fuir avec la même tenue. ",
+            "d": "La police a ta description : un simple changement de vêtements rend la fuite bien plus facile."
+          }
+        ]
+      },
+      {
+        "h2": "Notre conseil"
+      },
+      "Pour démarrer, la supérette est le meilleur rapport risque / gain du jeu : environ 2 000 $ en moins d'une minute dans notre partie, sans préparation. Vise les boutiques isolées, de nuit, repère la caméra avec le mode Focus, passe par l'arrière-boutique et dépose tout à un distributeur BuckMe avant de faire quoi que ce soit d'autre. Quand tu veux viser plus gros, passe aux bijouteries : on a un guide dédié.",
+      {
+        "h2": "Questions fréquentes"
+      },
+      {
+        "steps": [
+          {
+            "t": "Combien rapporte une supérette dans GTA 6 ? ",
+            "d": "Dans notre partie, environ 1 925 $ pour une petite supérette en solo ; selon les sources, les petits commerces rapportent jusqu'à quelques milliers de dollars."
+          },
+          {
+            "t": "Faut-il une mission pour débloquer les braquages de supérette ? ",
+            "d": "Non, ils sont disponibles dès le début, même s'ils n'apparaissent pas sur la carte."
+          },
+          {
+            "t": "Comment garder l'argent d'un braquage ? ",
+            "d": "Dépose-le vite à un distributeur BuckMe : le cash porté sur toi peut être perdu si tu te fais arrêter."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "t": "AlcastHQ – GTA 6 Robberies Guide",
+        "u": "https://alcasthq.com/gta-6-robberies/"
+      },
+      {
+        "t": "GTABase – How to make money in GTA 6",
+        "u": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+      },
+      {
+        "t": "TweakTown – GTA 6 robberies and money explained",
+        "u": "https://www.tweaktown.com/rss/click/news/113368/?c=news-mf"
+      }
+    ],
+    "credit": "Capture en jeu : GTASTUCE VICE"
+  },
+  {
     "slug": "2026-11-28-mission-secrete-enfer-satan-port-gellhorn-gta-6",
     "date": "2026-11-28T08:50:00+01:00",
     "cat": "secret",
