@@ -41,7 +41,7 @@
 (function () {
   document.querySelectorAll('[data-map]').forEach(function (fig) {
     var svg = fig.querySelector('svg'); if (!svg) return;
-    var B = { x: 0, y: 0, w: 400, h: 500 }, v = { x: 0, y: 0, w: 400, h: 500 }, MIN = 70;
+    var vb = svg.viewBox.baseVal, B = { x: 0, y: 0, w: vb.width || 400, h: vb.height || 500 }, v = { x: 0, y: 0, w: B.w, h: B.h }, MIN = B.w * 0.175;
     var anim = null;
     function apply() {
       svg.setAttribute('viewBox', v.x + ' ' + v.y + ' ' + v.w + ' ' + v.h);
@@ -74,7 +74,7 @@
     function pt(ev) { var r = svg.getBoundingClientRect(); return { x: v.x + (ev.clientX - r.left) / r.width * v.w, y: v.y + (ev.clientY - r.top) / r.height * v.h }; }
     fig.addEventListener('click', function (ev) {
       var b = ev.target.closest('[data-zoom]'); if (!b) return;
-      if (b.dataset.zoom === 'reset') to({ x: 0, y: 0, w: 400 });
+      if (b.dataset.zoom === 'reset') to({ x: 0, y: 0, w: B.w });
       else zoomAt(b.dataset.zoom === 'in' ? 1.6 : 1 / 1.6, v.x + v.w / 2, v.y + v.h / 2, true);
     });
     svg.addEventListener('dblclick', function (ev) { ev.preventDefault(); var p = pt(ev); zoomAt(1.8, p.x, p.y, true); });
@@ -98,7 +98,7 @@
     svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
     svg.addEventListener('click', function (ev) { if (moved > 6) { ev.preventDefault(); ev.stopPropagation(); } }, true);
     fig.gtvZoomTo = function (x, y) { var w = 150; var t = { x: x - w / 2, y: y - w * 1.25 / 2 + 20, w: w }; var s = { x: v.x, y: v.y, w: v.w, h: v.h }; v.x = t.x; v.y = t.y; v.w = w; v.h = w * 1.25; clamp(); t = { x: v.x, y: v.y, w: v.w }; v.x = s.x; v.y = s.y; v.w = s.w; v.h = s.h; to(t); };
-    fig.gtvReset = function () { to({ x: 0, y: 0, w: 400 }); };
+    fig.gtvReset = function () { to({ x: 0, y: 0, w: B.w }); };
     apply();
   });
 })();

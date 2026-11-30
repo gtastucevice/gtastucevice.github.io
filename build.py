@@ -637,7 +637,7 @@ footer{border-top:4px solid var(--teal);background:#12062A;padding:36px 0;margin
 
 FONTS = """<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Yellowtail&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">"""
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Yellowtail&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">"""
 
 
 def topics_html(prefix=""):
@@ -802,6 +802,10 @@ CARTE_CATS = {"secret": ("Secrets", "#FF3D7F"), "arme": ("Armes gratuites", "#FF
               "peche": ("Pêche", "#7FB2FF"), "activite": ("Activités", "#FF9A3D")}
 
 
+REAL_ZONES = {"kalaga": (720, 455), "ambrosia": (805, 700), "gellhorn": (440, 715), "grassrivers": (655, 1318),
+              "vice-city": (975, 1034), "keys": (825, 1656), "mer": (1150, 1440)}
+
+
 def carte_html(secrets):
     """Grande carte interactive de la page Carte : secrets + lieux utiles (lieux.json), filtres par catégorie, fiche au clic, liste sous la carte."""
     lieux = json.load(open(os.path.join(ROOT, "lieux.json"), encoding="utf-8"))
@@ -815,20 +819,24 @@ def carte_html(secrets):
                     "x": zx + [0, 22, -22, 12, -12, 30, -30, 0][k % 8], "y": zy + [18, 30, 30, 44, 44, 14, 14, 58][k % 8],
                     "link": f"index.html#egg-{x['id']}", "st": x.get("status", "")})
     pts += [dict(l) for l in lieux if l.get("zone") in ZONES]
-    for _ in range(60):  # écarte les repères qui se chevauchent (rayon 7, halo 12)
+    # Passage du repère schématique (400x500) à la vraie carte officielle de Rockstar (1452x1988) : ancre de la zone + écart agrandi
+    for q in pts:
+        _, zx, zy = ZONES[q["zone"]]; rx, ry = REAL_ZONES[q["zone"]]
+        q["x"], q["y"] = rx + (q["x"] - zx) * 2.6, ry + (q["y"] - zy) * 2.6
+    for _ in range(80):  # écarte les repères qui se chevauchent
         moved = False
         for i in range(len(pts)):
             for j in range(i + 1, len(pts)):
                 dx, dy = pts[j]["x"] - pts[i]["x"], pts[j]["y"] - pts[i]["y"]; d = (dx * dx + dy * dy) ** .5
-                if d < 15:
+                if d < 40:
                     if d < .01: dx, dy, d = 1.0, 0.0, 1.0
-                    k = (15 - d) / 2 / d; moved = True
+                    k = (40 - d) / 2 / d; moved = True
                     pts[i]["x"] -= dx * k; pts[i]["y"] -= dy * k; pts[j]["x"] += dx * k; pts[j]["y"] += dy * k
         if not moved: break
     for q in pts: q["x"], q["y"] = round(q["x"], 1), round(q["y"], 1)
     spots = "".join(
         f'<a class="spot" href="{e(p["link"])}" data-i="{i}" data-cat="{p["cat"]}" transform="translate({p["x"]} {p["y"]})" aria-label="{e(p["title"])}">'
-        f'<title>{e(p["title"])}</title><circle class="halo" r="12" fill="{CARTE_CATS[p["cat"]][1]}"/><circle class="dot" r="7" fill="{CARTE_CATS[p["cat"]][1]}"/></a>'
+        f'<title>{e(p["title"])}</title><g class="pg"><circle class="halo" r="30" fill="{CARTE_CATS[p["cat"]][1]}"/><circle class="dot" r="17" fill="{CARTE_CATS[p["cat"]][1]}"/></g></a>'
         for i, p in enumerate(pts))
     LBL = {"keys": (150, 488)}
     labels = "".join(f'<text x="{LBL.get(k, (x, y))[0]}" y="{LBL.get(k, (x, y))[1]}" text-anchor="middle">{e(n)}</text>' for k, (n, x, y) in ZONES.items())
@@ -846,11 +854,11 @@ def carte_html(secrets):
     data = json.dumps([{k: p[k] for k in ("title", "where", "link", "cat", "x", "y")} | {"zone": ZONES[p["zone"]][0]} for p in pts], ensure_ascii=False).replace("</", "<\\/")
     return ('<h2>La carte interactive de Leonida</h2>'
             f'<div class="carte-tools" role="group" aria-label="Afficher sur la carte">{chips}</div>'
-            f'<div class="carte-grid"><figure class="map map-big" data-map>{ctrl}<svg viewBox="0 0 400 500" role="img" aria-label="Carte schématique de Leonida avec les secrets et les lieux utiles">'
-            '<defs><linearGradient id="sea2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B0D3C"/><stop offset="1" stop-color="#2A1050"/></linearGradient></defs>'
-            f'<rect x="-400" y="-500" width="1200" height="1500" fill="url(#sea2)"/>{land_svg()}<g class="lbl">{labels}</g>{spots}</svg>'
-            '<figcaption>Carte schématique dessinée par GTASTUCE VICE d\'après les six régions officielles : positions approximatives, à l\'échelle de la région. '
-            'Touche un repère pour voir où et comment.</figcaption></figure>'
+            f'<div class="carte-grid"><figure class="map map-big" data-map>{ctrl}<svg viewBox="0 0 1452 1988" role="img" aria-label="Carte officielle de Leonida (Rockstar Games) avec les secrets et les lieux utiles">'
+            '<image href="assets/carte-leonida-officielle.jpg" x="0" y="0" width="1452" height="1988"/>'
+            f'{spots}</svg>'
+            '<figcaption>Carte officielle de Leonida : Rockstar Games (carte imprimable offerte sur rockstargames.com). Repères ajoutés par GTASTUCE VICE, placés dans la bonne région : '
+            'l\'emplacement exact est dans la fiche. Zoome avec + ou en pinçant, touche un repère pour voir où et comment.</figcaption></figure>'
             '<aside class="spot-info" id="spot-info" aria-live="polite"><p class="si-hint">Touche un repère sur la carte pour voir ce qu\'il cache.</p></aside></div>'
             '<h2>Zoom sur Key Lento, sur la vraie carte du jeu</h2><p>Nos captures de la carte en jeu (PS5), autour de Key Lento, là où démarre l\'aventure (la boutique de Kenton et l\'épave Nuestra Señora de la Ética Laxa), puis l\'arrivée à Vice City par Little Cuba et Downtown.</p>'
             '<div class="cmaps">' + "".join(f'<figure><img src="assets/captures/{f}.jpg" alt="{e(a)}" loading="lazy" width="1280" height="715"><figcaption>{e(a)} · Capture en jeu : GTASTUCE VICE</figcaption></figure>'
@@ -920,7 +928,7 @@ MAP_CSS = """
 .map .pin:focus-visible .dot{stroke:#FFE45C;stroke-width:4}
 @keyframes pinpulse{50%{transform:scale(1.5);opacity:0}}
 .map figcaption{margin-top:10px;font-size:13px;color:var(--mute);text-align:center}
-.map .land .isle{fill:#3A1D6B}.map .bridge{fill:none;stroke:#FF5FA2;stroke-width:1;stroke-dasharray:2 3;opacity:.7}.map .relief path{fill:#4C2A85;stroke:#7B5BB8;stroke-width:1}.map .lake{fill:#1F0E45;stroke:#7FB2FF;stroke-width:1.5;opacity:.9}.map .marsh path{fill:none;stroke:#2EE6D6;stroke-width:1.2;opacity:.45}.map .river{fill:none;stroke:#7FB2FF;stroke-width:1.5;opacity:.5}.map .city rect{fill:#FFE45C;opacity:.35}.map-big svg{max-width:640px}.carte-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.cchip i,.clist h3 i,.si-cat i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}.cchip{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--night2);border:1px solid var(--line);color:var(--white);font:700 14px Inter,sans-serif;cursor:pointer}.cchip[aria-pressed=false]{opacity:.45}.cchip b{margin-left:4px;color:var(--mute)}.spot{cursor:pointer}.spot .dot{stroke:#fff;stroke-width:2}.spot .halo{opacity:.22}.spot.on .dot{stroke:#FFE45C;stroke-width:4}.spot:focus-visible .dot{stroke:#FFE45C;stroke-width:4}.spot-info{background:var(--night2);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 20px}.spot-info h3{margin:6px 0 8px}.si-cat{font-size:13px;color:var(--mute);margin:0}.si-hint{color:var(--soft);margin:0}.si-pick{display:grid;gap:8px}.si-pick button{display:flex;align-items:center;text-align:left;min-height:44px;padding:8px 14px;border-radius:12px;background:var(--night);border:1px solid var(--line);color:var(--white);font:700 15px Inter,sans-serif;cursor:pointer}.si-pick i{flex:none;width:12px;height:12px;border-radius:50%;margin-right:10px}.cmaps{display:grid;gap:16px;margin:0 0 10px}.cmaps img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}.cmaps figcaption{font-size:13px;color:var(--mute);margin-top:6px}@media (min-width:900px){.cmaps{grid-template-columns:1fr 1fr}}.clists{display:grid;gap:16px}.clist ul{margin:0;padding-left:18px}.clist li{margin:0 0 10px;color:var(--soft)}.cz{font-size:12px;color:var(--mute)}@media (min-width:900px){.carte-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}.spot-info{position:sticky;top:90px}.clists{grid-template-columns:1fr 1fr}}.map-loose{margin:10px 0 0;font-size:14px;color:var(--soft);text-align:center}
+.map .land .isle{fill:#3A1D6B}.map .bridge{fill:none;stroke:#FF5FA2;stroke-width:1;stroke-dasharray:2 3;opacity:.7}.map .relief path{fill:#4C2A85;stroke:#7B5BB8;stroke-width:1}.map .lake{fill:#1F0E45;stroke:#7FB2FF;stroke-width:1.5;opacity:.9}.map .marsh path{fill:none;stroke:#2EE6D6;stroke-width:1.2;opacity:.45}.map .river{fill:none;stroke:#7FB2FF;stroke-width:1.5;opacity:.5}.map .city rect{fill:#FFE45C;opacity:.35}.map-big svg{max-width:760px;background:#08B0CC;border-radius:14px}.carte-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.cchip i,.clist h3 i,.si-cat i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}.cchip{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--night2);border:1px solid var(--line);color:var(--white);font:700 14px Inter,sans-serif;cursor:pointer}.cchip[aria-pressed=false]{opacity:.45}.cchip b{margin-left:4px;color:var(--mute)}.spot{cursor:pointer}.spot .dot{stroke:#fff;stroke-width:2}.spot .halo{opacity:.22}.spot.on .dot{stroke:#FFE45C;stroke-width:4}.spot:focus-visible .dot{stroke:#FFE45C;stroke-width:4}.spot-info{background:var(--night2);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 20px}.spot-info h3{margin:6px 0 8px}.si-cat{font-size:13px;color:var(--mute);margin:0}.si-hint{color:var(--soft);margin:0}.si-pick{display:grid;gap:8px}.si-pick button{display:flex;align-items:center;text-align:left;min-height:44px;padding:8px 14px;border-radius:12px;background:var(--night);border:1px solid var(--line);color:var(--white);font:700 15px Inter,sans-serif;cursor:pointer}.si-pick i{flex:none;width:12px;height:12px;border-radius:50%;margin-right:10px}.cmaps{display:grid;gap:16px;margin:0 0 10px}.cmaps img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}.cmaps figcaption{font-size:13px;color:var(--mute);margin-top:6px}@media (min-width:900px){.cmaps{grid-template-columns:1fr 1fr}}.clists{display:grid;gap:16px}.clist ul{margin:0;padding-left:18px}.clist li{margin:0 0 10px;color:var(--soft)}.cz{font-size:12px;color:var(--mute)}@media (min-width:900px){.carte-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}.spot-info{position:sticky;top:90px}.clists{grid-template-columns:1fr 1fr}}.map-loose{margin:10px 0 0;font-size:14px;color:var(--soft);text-align:center}
 .egg.flash{border-color:var(--yel);box-shadow:0 0 0 3px var(--yel)}
 @media (min-width:900px){.hunt-grid{display:grid;grid-template-columns:380px minmax(0,1fr);gap:22px;align-items:start}.hunt-grid .map{position:sticky;top:90px}}
 """

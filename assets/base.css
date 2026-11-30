@@ -226,3 +226,27 @@ html,body{overflow-x:clip}
 .hunt2 .egg .check{min-height:36px;padding:0 14px;font-size:14px;margin-right:8px}
 .tomap{min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--teal);font:700 14px Inter,sans-serif;cursor:pointer;margin-top:6px}
 .hide-found{display:flex;align-items:center;gap:8px;color:var(--soft);font-size:14px;margin:0 0 10px}
+
+/* ---------- Look GTA VI (30/11) : bandeau coucher de soleil, une façon jaquette, titres condensés à ombre dure ---------- */
+header{border-top:6px solid transparent;border-image:linear-gradient(90deg,#5EE7F2,#B48CF2 30%,#FF3D7F 62%,#FF9A3D) 1}
+h1,.page h1,h1.page{font-family:Anton,'Archivo Black',sans-serif;font-weight:400;letter-spacing:.5px;text-transform:uppercase;text-shadow:3px 3px 0 #FF3D7F}
+article.full h1{line-height:1.08}
+.gta-hero{position:relative;min-height:520px;display:flex;align-items:flex-end;background:#170A33 url(/assets/hero-vice-city.jpg) center 35%/cover no-repeat;overflow:hidden}
+.gta-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,10,51,.05) 0%,rgba(23,10,51,.35) 45%,#170A33 100%),linear-gradient(90deg,rgba(23,10,51,.75),rgba(23,10,51,0) 65%)}
+.gh-inner{position:relative;padding:60px 20px 34px}
+.gh-kick{display:inline-block;margin:0 0 12px;background:#FFE45C;color:#170A33;font:700 13px Inter,sans-serif;letter-spacing:1px;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+.gh-title{margin:0;font:400 clamp(52px,9vw,112px)/.92 Anton,'Archivo Black',sans-serif;text-transform:uppercase;color:#fff;text-shadow:4px 4px 0 #170A33,7px 7px 0 #FF3D7F}
+.gh-title span{background:linear-gradient(90deg,#FFB36B,#FF3D7F 55%,#B48CF2);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(4px 4px 0 #170A33)}
+.gh-sub{max-width:560px;margin:16px 0 22px;color:#F3EEFF;font-size:18px;line-height:1.5;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.gh-cta{display:flex;flex-wrap:wrap;gap:12px}
+.gh-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:10px;font:700 16px Inter,sans-serif;text-decoration:none;border:2px solid #170A33;box-shadow:4px 4px 0 #170A33;transition:transform .12s,box-shadow .12s}
+.gh-btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #170A33}
+.gh-yel{background:#FFE45C;color:#170A33}.gh-dark{background:#170A33;color:#fff;border-color:#FF3D7F;box-shadow:4px 4px 0 #FF3D7F}.gh-dark:hover{box-shadow:6px 6px 0 #FF3D7F}
+.gh-stats{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;margin:24px 0 0;padding:0;color:#C9BFE8;font-size:14px}.gh-stats b{font:400 26px Anton,sans-serif;color:#FFE45C;margin-right:6px;vertical-align:-3px}
+.gh-credit{position:absolute;right:12px;bottom:6px;margin:0;font-size:11px;color:rgba(255,255,255,.6)}
+.gh-band{display:flex;gap:34px;overflow:hidden;white-space:nowrap;background:#FF3D7F;color:#170A33;font:400 18px Anton,sans-serif;letter-spacing:1px;padding:9px 0;border-top:3px solid #170A33;border-bottom:3px solid #170A33}
+.gh-band span{flex:none;animation:ghband 28s linear infinite}
+@keyframes ghband{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.gh-band span{animation:none}}
+.html-no-motion .gh-band span{animation:none}
+@media (max-width:700px){.gta-hero{min-height:460px}.gh-inner{padding-top:40px}.gh-sub{font-size:16px}}
