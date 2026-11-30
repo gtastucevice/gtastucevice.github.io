@@ -773,30 +773,38 @@ def zone_of(s):
 
 
 def map_svg(secrets, link_prefix=""):
-    """Carte schématique de Leonida, zoomable (boutons, double-clic, pincement, Ctrl + molette), un repère par secret localisé."""
-    pins, per = [], {}
+    """Chasse aux secrets sur la vraie carte officielle de Leonida (Rockstar), zoomable, un repère par secret localisé."""
+    pts, per = [], {}
     for s in secrets:
         z = s.get("zone")
         if z not in ZONES:
             continue
         k = per.get(z, 0); per[z] = k + 1
-        _, x, y = ZONES[z]
-        x += [0, 22, -22, 12, -12, 30, -30, 0][k % 8]; y += [18, 30, 30, 44, 44, 14, 14, 58][k % 8]
-        pins.append(f'<a class="pin" data-id="{e(s["id"])}" data-zone="{e(z)}" href="{link_prefix}#egg-{e(s["id"])}" aria-label="{e(s["title"])}" transform="translate({x} {y})">'
-                    f'<title>{e(s["title"])}</title><g class="pg"><circle class="halo" r="14"/><circle class="dot" r="8"/></g></a>')
-    LBL = {"keys": (150, 488)}
-    labels = "".join(f'<text x="{LBL.get(k, (x, y))[0]}" y="{LBL.get(k, (x, y))[1]}" text-anchor="middle">{e(n)}</text>' for k, (n, x, y) in ZONES.items())
+        rx, ry = REAL_ZONES[z]
+        pts.append([s, rx + [0, 22, -22, 12, -12, 30, -30, 0][k % 8] * 2.6, ry + [18, 30, 30, 44, 44, 14, 14, 58][k % 8] * 2.6 - 40])
+    for _ in range(80):
+        moved = False
+        for a in range(len(pts)):
+            for b in range(a + 1, len(pts)):
+                dx, dy = pts[b][1] - pts[a][1], pts[b][2] - pts[a][2]; d = (dx * dx + dy * dy) ** .5
+                if d < 44:
+                    if d < .01: dx, dy, d = 1.0, 0.0, 1.0
+                    f = (44 - d) / 2 / d; moved = True
+                    pts[a][1] -= dx * f; pts[a][2] -= dy * f; pts[b][1] += dx * f; pts[b][2] += dy * f
+        if not moved: break
+    pins = [f'<a class="pin" data-id="{e(s["id"])}" data-zone="{e(s["zone"])}" href="{link_prefix}#egg-{e(s["id"])}" aria-label="{e(s["title"])}" transform="translate({x:.1f} {y:.1f})">'
+            f'<title>{e(s["title"])}</title><g class="pg"><circle class="halo" r="32"/><circle class="dot" r="18"/></g></a>' for s, x, y in pts]
     ctrl = ('<div class="map-ctrl" role="group" aria-label="Zoom de la carte">'
             '<button type="button" data-zoom="in" aria-label="Zoomer">+</button>'
             '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button>'
             '<button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button></div>')
-    return (f'<figure class="map" data-map>{ctrl}<svg viewBox="0 0 400 500" role="img" aria-label="Carte simplifiée de Leonida avec les secrets">'
-            f'<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B0D3C"/><stop offset="1" stop-color="#2A1050"/></linearGradient></defs>'
-            f'<rect x="-400" y="-500" width="1200" height="1500" fill="url(#sea)"/>'
-            f'{land_svg()}'
-            f'<g class="lbl">{labels}</g>{"".join(pins)}</svg>'
-            f'<figcaption>Positions approximatives. Zoome avec + et −, un double-clic ou deux doigts ; fais glisser pour te déplacer. Rose = à trouver, turquoise = trouvé.</figcaption></figure>')
+    return (f'<figure class="map map-real" data-map>{ctrl}<svg viewBox="0 0 {MAP_W} {MAP_H}" role="img" aria-label="Carte officielle de Leonida avec les secrets à trouver">'
+            f'<image href="/assets/carte-leonida-officielle.jpg" x="0" y="0" width="{MAP_W}" height="{MAP_H}"/>{"".join(pins)}</svg>'
+            f'<figcaption>Carte officielle de Leonida : Rockstar Games. Repères placés dans la bonne région (le lieu exact est dans la fiche). Zoome avec + et −, un double-clic ou deux doigts ; '
+            f'fais glisser pour te déplacer. Rose = à trouver, turquoise = trouvé.</figcaption></figure>')
 
+
+MAP_W, MAP_H = 1354, 1891
 
 CARTE_CATS = {"secret": ("Secrets", "#FF3D7F"), "arme": ("Armes gratuites", "#FFE45C"), "plongee": ("Plongée et épaves", "#2EE6D6"),
               "peche": ("Pêche", "#7FB2FF"), "activite": ("Activités", "#FF9A3D")}
@@ -927,7 +935,7 @@ MAP_CSS = """
 .map .pin:focus-visible .dot{stroke:#FFE45C;stroke-width:4}
 @keyframes pinpulse{50%{transform:scale(1.5);opacity:0}}
 .map figcaption{margin-top:10px;font-size:13px;color:var(--mute);text-align:center}
-.map .land .isle{fill:#3A1D6B}.map .bridge{fill:none;stroke:#FF5FA2;stroke-width:1;stroke-dasharray:2 3;opacity:.7}.map .relief path{fill:#4C2A85;stroke:#7B5BB8;stroke-width:1}.map .lake{fill:#1F0E45;stroke:#7FB2FF;stroke-width:1.5;opacity:.9}.map .marsh path{fill:none;stroke:#2EE6D6;stroke-width:1.2;opacity:.45}.map .river{fill:none;stroke:#7FB2FF;stroke-width:1.5;opacity:.5}.map .city rect{fill:#FFE45C;opacity:.35}.map-big svg{max-width:760px;background:#08B0CC;border-radius:14px}.carte-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.cchip i,.clist h3 i,.si-cat i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}.cchip{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--night2);border:1px solid var(--line);color:var(--white);font:700 14px Inter,sans-serif;cursor:pointer}.cchip[aria-pressed=false]{opacity:.45}.cchip b{margin-left:4px;color:var(--mute)}.spot{cursor:pointer}.spot .dot{stroke:#fff;stroke-width:2}.spot .halo{opacity:.22}.spot.on .dot{stroke:#FFE45C;stroke-width:4}.spot:focus-visible .dot{stroke:#FFE45C;stroke-width:4}.spot-info{background:var(--night2);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 20px}.spot-info h3{margin:6px 0 8px}.si-cat{font-size:13px;color:var(--mute);margin:0}.si-hint{color:var(--soft);margin:0}.si-pick{display:grid;gap:8px}.si-pick button{display:flex;align-items:center;text-align:left;min-height:44px;padding:8px 14px;border-radius:12px;background:var(--night);border:1px solid var(--line);color:var(--white);font:700 15px Inter,sans-serif;cursor:pointer}.si-pick i{flex:none;width:12px;height:12px;border-radius:50%;margin-right:10px}.cmaps{display:grid;gap:16px;margin:0 0 10px}.cmaps img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}.cmaps figcaption{font-size:13px;color:var(--mute);margin-top:6px}@media (min-width:900px){.cmaps{grid-template-columns:1fr 1fr}}.clists{display:grid;gap:16px}.clist ul{margin:0;padding-left:18px}.clist li{margin:0 0 10px;color:var(--soft)}.cz{font-size:12px;color:var(--mute)}@media (min-width:900px){.carte-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}.spot-info{position:sticky;top:90px}.clists{grid-template-columns:1fr 1fr}}.map-loose{margin:10px 0 0;font-size:14px;color:var(--soft);text-align:center}
+.map .land .isle{fill:#3A1D6B}.map .bridge{fill:none;stroke:#FF5FA2;stroke-width:1;stroke-dasharray:2 3;opacity:.7}.map .relief path{fill:#4C2A85;stroke:#7B5BB8;stroke-width:1}.map .lake{fill:#1F0E45;stroke:#7FB2FF;stroke-width:1.5;opacity:.9}.map .marsh path{fill:none;stroke:#2EE6D6;stroke-width:1.2;opacity:.45}.map .river{fill:none;stroke:#7FB2FF;stroke-width:1.5;opacity:.5}.map .city rect{fill:#FFE45C;opacity:.35}.map-big svg{max-width:760px;background:#08B0CC;border-radius:14px}.map-real svg{background:#08B0CC;border-radius:14px}.carte-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.cchip i,.clist h3 i,.si-cat i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}.cchip{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--night2);border:1px solid var(--line);color:var(--white);font:700 14px Inter,sans-serif;cursor:pointer}.cchip[aria-pressed=false]{opacity:.45}.cchip b{margin-left:4px;color:var(--mute)}.spot{cursor:pointer}.spot .dot{stroke:#fff;stroke-width:2}.spot .halo{opacity:.22}.spot.on .dot{stroke:#FFE45C;stroke-width:4}.spot:focus-visible .dot{stroke:#FFE45C;stroke-width:4}.spot-info{background:var(--night2);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 20px}.spot-info h3{margin:6px 0 8px}.si-cat{font-size:13px;color:var(--mute);margin:0}.si-hint{color:var(--soft);margin:0}.si-pick{display:grid;gap:8px}.si-pick button{display:flex;align-items:center;text-align:left;min-height:44px;padding:8px 14px;border-radius:12px;background:var(--night);border:1px solid var(--line);color:var(--white);font:700 15px Inter,sans-serif;cursor:pointer}.si-pick i{flex:none;width:12px;height:12px;border-radius:50%;margin-right:10px}.cmaps{display:grid;gap:16px;margin:0 0 10px}.cmaps img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}.cmaps figcaption{font-size:13px;color:var(--mute);margin-top:6px}@media (min-width:900px){.cmaps{grid-template-columns:1fr 1fr}}.clists{display:grid;gap:16px}.clist ul{margin:0;padding-left:18px}.clist li{margin:0 0 10px;color:var(--soft)}.cz{font-size:12px;color:var(--mute)}@media (min-width:900px){.carte-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}.spot-info{position:sticky;top:90px}.clists{grid-template-columns:1fr 1fr}}.map-loose{margin:10px 0 0;font-size:14px;color:var(--soft);text-align:center}
 .egg.flash{border-color:var(--yel);box-shadow:0 0 0 3px var(--yel)}
 @media (min-width:900px){.hunt-grid{display:grid;grid-template-columns:380px minmax(0,1fr);gap:22px;align-items:start}.hunt-grid .map{position:sticky;top:90px}}
 """

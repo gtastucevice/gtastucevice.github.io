@@ -250,3 +250,4 @@ article.full h1{line-height:1.08}
 @media (prefers-reduced-motion:reduce){.gh-band span{animation:none}}
 .html-no-motion .gh-band span{animation:none}
 @media (max-width:700px){.gta-hero{min-height:460px}.gh-inner{padding-top:40px}.gh-sub{font-size:16px}}
+.map-real .pin .dot{stroke-width:5}.map-real .pin.found .dot,.map-real .pin.trouve .dot{stroke-width:5}
