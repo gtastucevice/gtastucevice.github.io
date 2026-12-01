@@ -117,8 +117,28 @@ def trim(s, n=155):
     return cut + "…"
 
 
+def short_title(t, n=62):
+    """Titre court pour Google (~60 caractères) quand l'article n'a pas de champ "seo"."""
+    if len(t) <= n:
+        return t
+    head = t.split(" : ")[0]
+    if 25 <= len(head) <= n:
+        return head
+    cut = t[:n].rsplit(" ", 1)[0].rstrip(" ,;:(–-")
+    for w in (" et", " ou", " de", " du", " des", " la", " le", " les", " à", " en", " :"):
+        if cut.endswith(w):
+            cut = cut[: -len(w)].rstrip(" ,;:(")
+    if cut.count("«") > cut.count("»"):
+        cut = cut[: cut.rfind("«")].rstrip(" ,;:(")
+        for w in (" sur les", " une loi", " et", " de", " des", " la", " le", " les"):
+            if cut.endswith(w):
+                cut = cut[: -len(w)].rstrip(" ,;:(")
+    return cut
+
+
 def title_tag(t):
     """Ajoute « – GTASTUCE VICE » seulement si le titre reste lisible en entier dans Google (~65 caractères)."""
+    t = short_title(t)
     full = f"{t} – GTASTUCE VICE"
     return full if len(full) <= 65 else t
 
