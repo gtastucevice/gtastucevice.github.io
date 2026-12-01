@@ -434,7 +434,7 @@ def page(a, arts, css, secrets_by_id):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title_tag(a['title']))}</title>
+<title>{e(title_tag(a.get('seo') or a['title']))}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
@@ -1107,6 +1107,7 @@ def matos_html(m):
 def build_static_pages(arts, secrets):
     home = [a for a in arts if a["cat"] != "guide"]
     guides = [a for a in arts if a["cat"] in ("guide", "astuce")]
+    guides.sort(key=lambda a: 0 if a.get("teste") else 1)  # guides testés en jeu en tête
     # ---------- Accueil (rendu complet au build : plus de second rendu en JavaScript) ----------
     p = os.path.join(ROOT, "index.html"); t = open(p, encoding="utf-8").read()
     t = fill(t, "head", head_block("", "GTAstuce Vice – Astuces, actus et secrets GTA 6 en français",
