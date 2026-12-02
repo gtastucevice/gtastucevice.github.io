@@ -45,7 +45,8 @@
     var anim = null;
     function apply() {
       svg.setAttribute('viewBox', v.x + ' ' + v.y + ' ' + v.w + ' ' + v.h);
-      var k = B.w / v.w, s = Math.pow(1 / k, 0.65);
+      var k = B.w / v.w, R = svg.getBoundingClientRect(), ppu = Math.min(R.width / v.w, R.height / v.h) || 1;
+      var s = Math.max(0.25, Math.min(3, (fig.classList.contains('map-full') ? 13 : 11) / (17 * ppu))); // repères d'environ 11-13 px à l'écran, quel que soit le zoom
       svg.querySelectorAll('.pg').forEach(function (g) { g.setAttribute('transform', 'scale(' + s + ')'); });
       svg.querySelectorAll('.lbl text').forEach(function (t) { t.style.fontSize = (13 * Math.pow(1 / k, 0.75)) + 'px'; });
       fig.classList.toggle('zoomed', k > 1.05);
@@ -74,11 +75,13 @@
     function pt(ev) { var r = svg.getBoundingClientRect(); return { x: v.x + (ev.clientX - r.left) / r.width * v.w, y: v.y + (ev.clientY - r.top) / r.height * v.h }; }
     fig.addEventListener('click', function (ev) {
       var b = ev.target.closest('[data-zoom]'); if (!b) return;
+      if (b.dataset.zoom === 'full') { var on = !fig.classList.contains('map-full'); fig.classList.toggle('map-full', on); document.documentElement.classList.toggle('map-open', on);
+        b.textContent = on ? '✕' : '⛶'; b.setAttribute('aria-label', on ? 'Quitter le plein écran' : 'Plein écran'); if (on) svg.setAttribute('preserveAspectRatio', 'xMidYMid meet'); requestAnimationFrame(apply); return; }
       if (b.dataset.zoom === 'reset') to({ x: 0, y: 0, w: B.w });
       else zoomAt(b.dataset.zoom === 'in' ? 1.6 : 1 / 1.6, v.x + v.w / 2, v.y + v.h / 2, true);
     });
     svg.addEventListener('dblclick', function (ev) { ev.preventDefault(); var p = pt(ev); zoomAt(1.8, p.x, p.y, true); });
-    svg.addEventListener('wheel', function (ev) { if (!ev.ctrlKey && !ev.metaKey) return; ev.preventDefault(); var p = pt(ev); zoomAt(ev.deltaY < 0 ? 1.25 : 0.8, p.x, p.y, false); }, { passive: false });
+    svg.addEventListener('wheel', function (ev) { if (!ev.ctrlKey && !ev.metaKey && !fig.classList.contains('map-full')) return; ev.preventDefault(); var p = pt(ev); zoomAt(ev.deltaY < 0 ? 1.25 : 0.8, p.x, p.y, false); }, { passive: false });
     var ptrs = {}, last = null, pinch = null, moved = 0;
     svg.addEventListener('pointerdown', function (ev) { ptrs[ev.pointerId] = { x: ev.clientX, y: ev.clientY }; moved = 0; last = { x: ev.clientX, y: ev.clientY }; });
     svg.addEventListener('pointermove', function (ev) {
@@ -99,6 +102,8 @@
     svg.addEventListener('click', function (ev) { if (moved > 6) { ev.preventDefault(); ev.stopPropagation(); } }, true);
     fig.gtvZoomTo = function (x, y) { var w = 150; var t = { x: x - w / 2, y: y - w * 1.25 / 2 + 20, w: w }; var s = { x: v.x, y: v.y, w: v.w, h: v.h }; v.x = t.x; v.y = t.y; v.w = w; v.h = w * 1.25; clamp(); t = { x: v.x, y: v.y, w: v.w }; v.x = s.x; v.y = s.y; v.w = s.w; v.h = s.h; to(t); };
     fig.gtvReset = function () { to({ x: 0, y: 0, w: B.w }); };
+    addEventListener('resize', apply);
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && fig.classList.contains('map-full')) { var b = fig.querySelector('[data-zoom="full"]'); if (b) b.click(); } });
     apply();
   });
 })();

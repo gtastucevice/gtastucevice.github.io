@@ -813,11 +813,11 @@ def map_svg(secrets, link_prefix=""):
                     pts[a][1] -= dx * f; pts[a][2] -= dy * f; pts[b][1] += dx * f; pts[b][2] += dy * f
         if not moved: break
     pins = [f'<a class="pin" data-id="{e(s["id"])}" data-zone="{e(s["zone"])}" href="{link_prefix}#egg-{e(s["id"])}" aria-label="{e(s["title"])}" transform="translate({x:.1f} {y:.1f})">'
-            f'<title>{e(s["title"])}</title><g class="pg"><circle class="halo" r="32"/><circle class="dot" r="18"/></g></a>' for s, x, y in pts]
+            f'<title>{e(s["title"])}</title><g class="pg"><circle class="halo" r="32"/><circle class="dot" r="18"/><text class="ico" y="6.5" text-anchor="middle">🔍</text></g></a>' for s, x, y in pts]
     ctrl = ('<div class="map-ctrl" role="group" aria-label="Zoom de la carte">'
             '<button type="button" data-zoom="in" aria-label="Zoomer">+</button>'
             '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button>'
-            '<button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button></div>')
+            '<button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button><button type="button" data-zoom="full" aria-label="Plein écran" title="Plein écran">⛶</button></div>')
     return (f'<figure class="map map-real" data-map>{ctrl}<svg viewBox="0 0 {MAP_W} {MAP_H}" role="img" aria-label="Carte officielle de Leonida avec les secrets à trouver">'
             f'<image href="/assets/carte-leonida-officielle.jpg" x="0" y="0" width="{MAP_W}" height="{MAP_H}"/>{"".join(pins)}</svg>'
             f'<figcaption>Carte officielle de Leonida : Rockstar Games. Repères placés dans la bonne région (le lieu exact est dans la fiche). Zoome avec + et −, un double-clic ou deux doigts ; '
@@ -826,6 +826,7 @@ def map_svg(secrets, link_prefix=""):
 
 MAP_W, MAP_H = 1354, 1891
 
+CARTE_ICO = {"secret": "🔍", "arme": "🎯", "plongee": "🤿", "peche": "🎣", "activite": "⭐"}
 CARTE_CATS = {"secret": ("Secrets", "#FF3D7F"), "arme": ("Armes gratuites", "#FFE45C"), "plongee": ("Plongée et épaves", "#2EE6D6"),
               "peche": ("Pêche", "#7FB2FF"), "activite": ("Activités", "#FF9A3D")}
 
@@ -863,13 +864,13 @@ def carte_html(secrets):
     for q in pts: q["x"], q["y"] = round(q["x"], 1), round(q["y"], 1)
     spots = "".join(
         f'<a class="spot" href="{e(p["link"])}" data-i="{i}" data-cat="{p["cat"]}" transform="translate({p["x"]} {p["y"]})" aria-label="{e(p["title"])}">'
-        f'<title>{e(p["title"])}</title><g class="pg"><circle class="halo" r="30" fill="{CARTE_CATS[p["cat"]][1]}"/><circle class="dot" r="17" fill="{CARTE_CATS[p["cat"]][1]}"/></g></a>'
+        f'<title>{e(p["title"])}</title><g class="pg"><circle class="halo" r="30" fill="{CARTE_CATS[p["cat"]][1]}"/><circle class="dot" r="17" fill="{CARTE_CATS[p["cat"]][1]}"/><text class="ico" y="6.5" text-anchor="middle">{CARTE_ICO[p["cat"]]}</text></g></a>'
         for i, p in enumerate(pts))
     LBL = {"keys": (150, 488)}
     labels = "".join(f'<text x="{LBL.get(k, (x, y))[0]}" y="{LBL.get(k, (x, y))[1]}" text-anchor="middle">{e(n)}</text>' for k, (n, x, y) in ZONES.items())
     ctrl = ('<div class="map-ctrl" role="group" aria-label="Zoom de la carte"><button type="button" data-zoom="in" aria-label="Zoomer">+</button>'
-            '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button><button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button></div>')
-    chips = "".join(f'<button type="button" class="chip cchip" data-cat="{k}" aria-pressed="true"><i style="background:{c}"></i>{e(n)} '
+            '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button><button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button><button type="button" data-zoom="full" aria-label="Plein écran" title="Plein écran">⛶</button></div>')
+    chips = "".join(f'<button type="button" class="chip cchip" data-cat="{k}" aria-pressed="true"><i style="background:{c}"></i>{CARTE_ICO[k]} {e(n)} '
                     f'<b>{sum(p["cat"] == k for p in pts)}</b></button>' for k, (n, c) in CARTE_CATS.items())
     lists = ""
     for k, (n, c) in CARTE_CATS.items():
@@ -1248,6 +1249,8 @@ def build_static_pages(arts, secrets):
 CHEAT_SLUG = "gta-6-codes-triche"
 CHEAT_TITLE = "Codes de triche GTA 6 : les 61 cheats PS5 et Xbox, codes rapportés et vérifiés"
 CHEAT_DESC = "Tous les codes de triche de GTA 6 sur PS5 et Xbox Series : les 61 cheats, les combinaisons rapportées et vérifiées, comment les taper sur le téléphone et comment les débloquer."
+CHEAT_ICO = {'argent': '💵', 'ivre': '🍺', 'chaleur': '🌡️', 'recherche': '⭐', 'concentration': '🎯', 'chute': '🦘', 'parachute': '🪂', 'armure': '🛡️', 'reparer': '🔧', 'nitro': '⚡', 'munitions-max': '📦', 'munitions-infinies': '♾️', 'sans-recharge': '🔁', 'explosifs': '💥', 'incendiaire': '🔥', 'bouteilles': '🍾', 'fusil-explosif': '💣', 'lance-roquettes': '🚀', 'force-attaque': '💪', 'ballons': '🎈', 'force-vehicule': '💨', 'ambulance': '🚑', 'hydroglisseur': '🚤', 'banshee': '🏎️', 'bmx': '🚲', 'boomazoom': '🚗', 'carbon-rs': '🏍️', 'dominator': '🏎️', 'emerus': '🏎️', 'flamant': '🦩', 'pompiers': '🚒', 'taxi': '🚕', 'lazer': '✈️', 'bulldozer': '🚜', 'mallard': '🛩️', 'golfette': '⛳', 'tank': '🪖', 'sanchez': '🏍️', 'sea-sparrow': '🚁', 'speeder': '🚤', 'thrax': '🏎️', 'zombie-bobber': '🧟', 'avancer-heure': '⏩', 'figer-heure': '⏸️', 'meteo': '🌦️', 'golden-hour': '🌅', 'powdered-sugar': '❄️', 'pinhole': '📷', 'neon-jungle': '🌴', 'yesteryear': '🎞️', 'cataclysm': '🌋', 'videotape': '📼', 'dark-mirror': '🪞', 'migraine': '🌀', 'dollhouse': '🏠', 'bubblegum': '🍬', 'fast-forward': '⏭️', 'fisheye': '🐟', 'faded-glory': '🖼️', 'pixel-art': '👾', 'hellscape': '😈'}
+CHEAT_CAT_ICO = {"joueur": ("🧍", "#FF3D7F"), "combat": ("💥", "#FF9A3D"), "vehicule": ("🚗", "#2EE6D6"), "monde": ("🌦️", "#FFE45C"), "filtre": ("🎨", "#B98CFF")}
 CHEAT_CATS = {"joueur": "Joueur", "combat": "Armes et combat", "vehicule": "Véhicules", "monde": "Heure et météo", "filtre": "Filtres d'écran"}
 ARROW = {"haut": "↑", "bas": "↓", "gauche": "←", "droite": "→"}
 CHEAT_CSS = """.cstat{display:grid;gap:6px;margin:0 0 18px;font-size:15px;color:var(--soft)}.cstat p{margin:0}.cs{display:inline-block;font:800 12px Inter,sans-serif;letter-spacing:.03em;padding:3px 9px;border-radius:99px;margin:6px 6px 6px 0;vertical-align:1px}.cs-r{background:#3A2A10;color:#FFE45C;border:1px solid #FFE45C}.cs-v{background:#0F3A35;color:#2EE6D6;border:1px solid #2EE6D6}
@@ -1269,6 +1272,11 @@ CHEAT_CSS = """.cstat{display:grid;gap:6px;margin:0 0 18px;font-size:15px;color:
 .codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .code{background:var(--night2);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
 .code.known{border-color:var(--teal)}
+.code{border-left:5px solid var(--cc,#FF3D7F)}.code.known{border-left-color:var(--cc,#2EE6D6)}
+.chead{display:flex;gap:12px;align-items:center}.cico{flex:0 0 52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:30px;background:color-mix(in srgb,var(--cc) 22%,#1A0B3A);border:1px solid color-mix(in srgb,var(--cc) 60%,transparent)}
+.chead div{min-width:0}.cgroup h2 .gico{display:inline-flex;width:46px;height:46px;border-radius:12px;align-items:center;justify-content:center;font-size:26px;margin-right:10px;vertical-align:-8px;background:var(--cc)}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0 22px}.cats a{display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:16px;text-decoration:none;color:#fff;background:color-mix(in srgb,var(--cc) 18%,#1A0B3A);border:1px solid color-mix(in srgb,var(--cc) 55%,transparent);font-weight:800}
+.cats a span{font-size:32px;line-height:1}.cats a small{color:var(--soft);font-weight:600}.cats a:hover{transform:translateY(-2px)}
 .code h3{margin:0;font-size:18px;line-height:1.25}.code .en{color:var(--mute);font-size:12px}
 .code p{margin:0;font-size:14px;color:var(--soft)}.code .unl strong{color:var(--white)}
 .seq{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0}
@@ -1331,6 +1339,7 @@ def cheat_page():
             '<li><strong>Maintiens les deux gâchettes hautes</strong> et tape la suite de flèches du code.</li></ol>'
             '<div class="pads"><div><strong>PS5</strong>Flèche haut, puis maintiens L1 + R1 et tape les flèches</div><div><strong>Xbox Series X|S</strong>Flèche haut, puis maintiens LB + RB et tape les flèches</div></div>'
             '<p>Pour annuler un code, tape-le une deuxième fois. Pas de numéro de téléphone à composer comme dans GTA 5 : tout se fait avec les flèches.</p>',
+            '<div class="cats" aria-label="Aller à une catégorie">' + "".join(f'<a href="#cat-{k}" style="--cc:{CHEAT_CAT_ICO[k][1]}"><span aria-hidden="true">{CHEAT_CAT_ICO[k][0]}</span>{e(v)}<small>{sum(c["cat"] == k for c in codes)} codes</small></a>' for k, v in CHEAT_CATS.items()) + '</div>',
             '<h2 id="liste">La liste des 61 codes</h2>'
             '<p>Les codes avec des flèches sont ceux déjà relayés par plusieurs sites spécialisés (mêmes combinaisons partout). Ils restent <strong>à tester en jeu</strong> : si l\'un ne marche pas chez toi, dis-le-nous. Les autres n\'ont pas encore été trouvés : on complète la liste dès qu\'ils sortent.</p>'
             '<div class="ctools"><label class="sr" for="cq">Chercher un code</label><input id="cq" type="search" placeholder="Cherche : argent, tank, munitions, parachute…" autocomplete="off">'
@@ -1341,7 +1350,7 @@ def cheat_page():
             + '</div><p class="ccount" id="ccount" role="status" aria-live="polite"></p></div>']
     for k, label in CHEAT_CATS.items():
         grp = [c for c in codes if c["cat"] == k]
-        body.append(f'<section class="cgroup"><h2 id="cat-{k}">{e(label)} ({len(grp)})</h2><div class="codes">')
+        body.append(f'<section class="cgroup" style="--cc:{CHEAT_CAT_ICO[k][1]}"><h2 id="cat-{k}"><span class="gico" aria-hidden="true">{CHEAT_CAT_ICO[k][0]}</span>{e(label)} ({len(grp)})</h2><div class="codes">')
         for c in grp:
             words = " ".join(c["code"] or [])
             t = (c["name"] + " " + c["en"] + " " + c["effect"] + " " + c["unlock"] + " " + label).lower()
@@ -1354,7 +1363,7 @@ def cheat_page():
             else:
                 seq = '<span class="nocode">Combinaison pas encore trouvée</span>'
             body.append(f'<article class="code{" known" if c["code"] else ""}" id="code-{e(c["id"])}" data-cat="{k}" data-t="{e(t)}">'
-                        f'<h3>{e(c["name"])}</h3><span class="en">En anglais : {e(c["en"])}</span>'
+                        f'<div class="chead"><span class="cico" aria-hidden="true">{CHEAT_ICO.get(c["id"], CHEAT_CAT_ICO[k][0])}</span><div><h3>{e(c["name"])}</h3><span class="en">En anglais : {e(c["en"])}</span></div></div>'
                         + (f'<span class="cs cs-v">Vérifié par nous le {fr_date(c["teste"])}</span>' if c.get("teste") else ('<span class="cs cs-r">Rapporté, à tester</span>' if c["code"] else ""))
                         + f'{seq}'
                         f'<p>{e(c["effect"])}</p><p class="unl"><strong>Déblocage :</strong> {e(c["unlock"])}</p></article>')

@@ -268,3 +268,13 @@ header nav.mainnav .nav-search{opacity:.9}
 }
 
 .cheat-alert{background:#FFE45C;color:#170A33;border:3px solid #170A33;box-shadow:6px 6px 0 #FF3D7F;border-radius:14px;padding:16px 20px;margin:0 0 26px}.cheat-alert .ca-t{font:400 22px Anton,sans-serif;text-transform:uppercase;margin:0 0 8px}.cheat-alert ol{margin:0;padding-left:20px}.cheat-alert li{margin:6px 0;line-height:1.45}.cheat-alert strong{color:#170A33}
+/* Repères avec icône + carte en plein écran (02/12) */
+.pg .ico{font-size:19px;pointer-events:none;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.map.map-full{position:fixed!important;inset:0;z-index:1000;margin:0!important;max-width:none!important;width:100vw;height:100vh;height:100dvh;border-radius:0!important;padding:0!important;background:#0E0624;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.map.map-full svg{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;touch-action:none}
+.map.map-full figcaption,.map.map-full .h2loose{display:none}
+.map.map-full .map-ctrl{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;z-index:1001}
+.map.map-full .h2sheet,.map.map-full .spot-info{z-index:1002}
+html.map-open,html.map-open body{overflow:hidden}
+.map-ctrl button[data-zoom="full"]{font-size:18px}
+html.map-open .spot-info{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:1002;max-height:42vh;overflow:auto;margin:0}html.map-open .spot-info .si-hint{display:none}html.map-open .spot-info:not(:has(*:not(.si-hint))){display:none}
