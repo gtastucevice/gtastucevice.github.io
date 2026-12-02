@@ -79,7 +79,12 @@
     }
    ],
    "ill": "assets/matos_jeu.svg",
-   "ill_alt": "Illustration : un boîtier de jeu et son disque"
+   "ill_alt": "Illustration : un boîtier de jeu et son disque",
+   "key": [
+    "PS5 ou Xbox Series",
+    "Pas de PS4 / Xbox One",
+    "Jusqu'à 212 Go"
+   ]
   },
   {
    "id": "ssd",
@@ -112,6 +117,12 @@
      "label": "La page officielle de Sony",
      "url": "https://www.playstation.com/fr-fr/support/hardware/ps5-install-m2-ssd/"
     }
+   ],
+   "key": [
+    "M.2 NVMe PCIe 4.0",
+    "5 500 Mo/s mini",
+    "Avec dissipateur",
+    "1 To conseillé"
    ]
   },
   {
@@ -138,6 +149,11 @@
      "label": "Cartes d'extension 2 To",
      "q": "carte extension stockage xbox series 2to"
     }
+   ],
+   "key": [
+    "Compatible Series X|S",
+    "1 To conseillé",
+    "Se branche à l'arrière"
    ]
   },
   {
@@ -166,7 +182,12 @@
     }
    ],
    "ill": "assets/matos_usb.svg",
-   "ill_alt": "Illustration : un disque dur externe et son câble USB"
+   "ill_alt": "Illustration : un disque dur externe et son câble USB",
+   "key": [
+    "USB 3",
+    "2 To",
+    "Pour stocker, pas jouer"
+   ]
   },
   {
    "id": "casque-ps5",
@@ -193,6 +214,11 @@
      "label": "Casques filaires",
      "q": "casque gaming filaire jack 3.5 mm micro"
     }
+   ],
+   "key": [
+    "Audio 3D",
+    "Filaire ou sans fil",
+    "20 h de batterie"
    ]
   },
   {
@@ -220,7 +246,12 @@
     }
    ],
    "ill": "assets/matos_casque-xbox.svg",
-   "ill_alt": "Illustration : un casque audio avec micro"
+   "ill_alt": "Illustration : un casque audio avec micro",
+   "key": [
+    "Compatible Xbox",
+    "Filaire = universel",
+    "20 h de batterie"
+   ]
   },
   {
    "id": "dualsense-gta",
@@ -250,6 +281,11 @@
      "label": "La noire sur PlayStation Direct",
      "url": "https://direct.playstation.com/fr-fr/buy-accessories/dualsense-wireless-controller-grand-theft-auto-vi-black-limited-edition-for-ps5-pc-mac-mobile"
     }
+   ],
+   "key": [
+    "Édition Vice City",
+    "84,99 €",
+    "Noire ou blanche"
    ]
   },
   {
@@ -277,6 +313,10 @@
      "label": "Stations de charge",
      "q": "station de charge dualsense"
     }
+   ],
+   "key": [
+    "2e manette",
+    "Station de charge"
    ]
   },
   {
@@ -309,7 +349,11 @@
     }
    ],
    "ill": "assets/matos_manette-xbox.svg",
-   "ill_alt": "Illustration : une manette et des piles rechargeables"
+   "ill_alt": "Illustration : une manette et des piles rechargeables",
+   "key": [
+    "Piles AA rechargeables",
+    "ou kit batterie"
+   ]
   },
   {
    "id": "manette-pro",
@@ -337,7 +381,12 @@
     }
    ],
    "ill": "assets/matos_manette-pro.svg",
-   "ill_alt": "Illustration : une manette vue de dos avec des palettes"
+   "ill_alt": "Illustration : une manette vue de dos avec des palettes",
+   "key": [
+    "Palettes arrière",
+    "Pour gros joueurs",
+    "Cher"
+   ]
   },
   {
    "id": "ecran",
@@ -365,7 +414,12 @@
     }
    ],
    "ill": "assets/matos_ecran.svg",
-   "ill_alt": "Illustration : un téléviseur qui affiche un coucher de soleil"
+   "ill_alt": "Illustration : un téléviseur qui affiche un coucher de soleil",
+   "key": [
+    "HDR",
+    "Mode Jeu (ALLM)",
+    "120 Hz inutile ici"
+   ]
   },
   {
    "id": "reseau",
@@ -394,7 +448,12 @@
     }
    ],
    "ill": "assets/matos_reseau.svg",
-   "ill_alt": "Illustration : une box internet reliée par un câble réseau"
+   "ill_alt": "Illustration : une box internet reliée par un câble réseau",
+   "key": [
+    "Ethernet Cat 6",
+    "ou kit CPL",
+    "Téléchargement stable"
+   ]
   },
   {
    "id": "capture",
@@ -420,7 +479,12 @@
     }
    ],
    "ill": "assets/matos_capture.svg",
-   "ill_alt": "Illustration : un boîtier d'acquisition vidéo relié par deux câbles HDMI"
+   "ill_alt": "Illustration : un boîtier d'acquisition vidéo relié par deux câbles HDMI",
+   "key": [
+    "Passthrough 4K HDR",
+    "1080p 60 i/s",
+    "HDCP désactivé sur PS5"
+   ]
   },
   {
    "id": "micro",
@@ -448,7 +512,12 @@
     }
    ],
    "ill": "assets/matos_micro.svg",
-   "ill_alt": "Illustration : un micro sur un bras articulé"
+   "ill_alt": "Illustration : un micro sur un bras articulé",
+   "key": [
+    "USB",
+    "Cardioïde",
+    "Bras articulé"
+   ]
   },
   {
    "id": "pc-attente",
@@ -471,7 +540,31 @@
    },
    "links": [],
    "ill": "assets/matos_pc-attente.svg",
-   "ill_alt": "Illustration : un ordinateur avec un sablier"
+   "ill_alt": "Illustration : un ordinateur avec un sablier",
+   "key": [
+    "Pas annoncé",
+    "2027 ? (rumeur)"
+   ]
+  }
+ ],
+ "kit": [
+  {
+   "id": "ssd",
+   "alt": "xbox-carte",
+   "t": "De la place",
+   "s": "SSD M.2 (PS5) ou carte d'extension (Xbox)"
+  },
+  {
+   "id": "casque-ps5",
+   "alt": "casque-xbox",
+   "t": "Un casque",
+   "s": "Pour entendre d'où viennent les sirènes"
+  },
+  {
+   "id": "manette-ps5",
+   "alt": "manette-xbox",
+   "t": "Une 2e manette",
+   "s": "Zéro pause batterie"
   }
  ]
 }

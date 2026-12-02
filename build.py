@@ -1080,6 +1080,15 @@ MATOS_CSS = """
 .item .plats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
 .item .plat{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;border:1px solid var(--line);color:var(--soft)}
 .item .msrc{font-size:13px;color:var(--mute);margin:0 0 12px}
+.kit{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 8px}.kit a{display:flex;flex-direction:column;background:var(--night2);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--white)}
+.kit a:hover{border-color:var(--yellow,#FFE45C);transform:translateY(-2px)}.kit img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.kit b{display:block;padding:12px 14px 2px;font:400 18px 'Archivo Black',sans-serif}.kit small{display:block;padding:0 14px 14px;color:var(--soft);font-size:13px}
+.kit-t{font:400 20px 'Archivo Black',sans-serif;margin:26px 0 0}.kit-n{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--pink);color:var(--night);align-items:center;justify-content:center;font:400 14px 'Archivo Black',sans-serif;margin:12px 0 0 14px}
+.mnav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin:8px 0 0;scrollbar-width:none}.mnav a{flex:0 0 auto;padding:8px 14px;border-radius:999px;background:var(--night2);border:1px solid var(--line);color:var(--white);text-decoration:none;font:700 14px Inter,sans-serif}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.keys span{background:#2B1257;border:1px solid #5B3A9A;color:#fff;font:700 13px Inter,sans-serif;padding:6px 10px;border-radius:10px}
+.keys span:first-child{background:#FFE45C;color:#170A33;border-color:#FFE45C}
+.item details{margin:0 0 12px}.item summary{cursor:pointer;color:var(--teal);font-weight:700;font-size:14px;padding:6px 0}.item details ul{margin-top:6px}
+.item .links .btn.aff{font-size:16px;padding:12px 18px}
+@media (max-width:640px){.kit{grid-template-columns:1fr}.kit a{flex-direction:row;align-items:center}.kit img{width:120px;flex:0 0 120px;aspect-ratio:4/3}.kit-n{display:none}}
 .item .why a,.item li a{color:var(--teal)}
 @media (max-width:640px){.item h3{font-size:20px}}
 """
@@ -1095,10 +1104,15 @@ def amazon(q):
 
 def matos_html(m):
     labels = {p["id"]: p["label"] for p in m["platforms"]}
+    IT = {x["id"]: x for x in m["items"]}
     out = ['<div class="mfilters"><div class="chips" role="group" aria-label="Filtrer par plateforme">'
            + "".join(f'<button class="chip" type="button" data-p="{p["id"]}" aria-pressed="{str(p["id"] == "all").lower()}">{e(p["label"])}</button>' for p in m["platforms"])
            + '</div><p class="scount" id="mcount" role="status" aria-live="polite"></p></div>',
            f'<section class="quick" aria-labelledby="mq-t"><h2 id="mq-t">L\'essentiel</h2><p>{e(m["intro_quick"])}</p></section>',
+           '<p class="kit-t">Le kit en 3 achats</p><div class="kit">' + "".join(
+               f'<a href="#{e(k["id"])}"><span class="kit-n">{n}</span><img src="{e(IT[k["id"]]["ill"])}" alt="" width="640" height="360" loading="lazy"><span><b>{e(k["t"])}</b><small>{e(k["s"])}</small></span></a>'
+               for n, k in enumerate(m.get("kit", []), 1)) + '</div>',
+           '<nav class="mnav" aria-label="Rubriques">' + "".join(f'<a href="#sec-{e(sc["id"])}">{e(sc["title"])}</a>' for sc in m["sections"]) + '</nav>',
            MATOS_DISC]
     for sec in m["sections"]:
         items = [x for x in m["items"] if x["section"] == sec["id"]]
@@ -1120,7 +1134,9 @@ def matos_html(m):
                     links.append(f'<a class="{cls}" href="{amazon(l["q"])}" target="_blank" rel="sponsored noopener" data-goatcounter-click="matos-{e(x["id"])}-{i + 1}" data-goatcounter-title="{e(l["label"])}">{e(l["label"])}<span class="sr-only"> (Amazon, lien affilié)</span></a>')
             lk = f'<div class="links">{"".join(links)}</div>' if links else ""
             out.append(f'<section class="item{"" if ill else " noill"}" id="{e(x["id"])}" data-plats="{" ".join(x["plats"])}">{ill}<div class="itxt">'
-                       f'{tag}<h3>{e(x["title"])}</h3><div class="plats">{plats}</div><p class="why">{x["why"]}</p>{src}<ul>{lis}</ul>{lk}</div></section>')
+                       f'{tag}<h3>{e(x["title"])}</h3><div class="plats">{plats}</div>'
+                       + ('<div class="keys">' + "".join(f"<span>{e(k)}</span>" for k in x.get("key", [])) + '</div>' if x.get("key") else "")
+                       + f'<p class="why">{x["why"]}</p>{src}{lk}<details><summary>Ce qu\'il faut vérifier avant d\'acheter ({len(x["list"])} points)</summary><ul>{lis}</ul></details></div></section>')
         out.append("</div>")
     return "\n".join(out)
 
