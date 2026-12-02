@@ -148,7 +148,15 @@
   "theme": "vrai ou faux : 3 secrets absurdes (chien à lunettes en jet-ski VRAI, Wade de GTA 5 jouable FAUX/podcast, crabe géant via code sur ordi = réponse demain) – voix",
   "format": "vrai-ou-faux",
   "music": "crab_audio-comedy-351810.mp3",
-  "essai": "format Vrai ou faux (plan anti-stagnation) ; veille 01/12 : les faux leaks IA GTA 6 font des millions de vues, d'où l'angle « démêler le vrai du faux » avec des secrets réels",
-  "vote_en_attente": "Vrai ou faux : un crabe géant t'attaque si tu tapes un code (CLEAVES) sur l'ordi de l'avant-poste abandonné au sud-ouest de Pelican Valley → réponse : VRAI (secrets.json crabe-geant)"
+  "essai": "format Vrai ou faux (plan anti-stagnation) ; veille 01/12 : les faux leaks IA GTA 6 font des millions de vues, d'où l'angle « démêler le vrai du faux » avec des secrets réels"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "2026-12-02-duel-vote-plan-cash-gta6",
+  "theme": "duel voté : meilleur plan cash (coffre de banque ~200 000 $ / 4 étoiles, supercars de Randy 30 000 $+, trésors de Kenton 8 épaves) ; accroche = réponse d'hier (crabe géant VRAI) – captures et extrait de Roméo + 1 image Rockstar – voix",
+  "format": "duel-vote",
+  "music": "the_mountain-sport-football-496555.mp3",
+  "essai": "format Duel voté (nouveaux formats 30/11) ; veille 02/12 : les faux leaks IA GTA 6 dominent les Shorts, d'où l'accroche « réponse vraie » qui montre qu'on vérifie",
+  "vote_en_attente": "Duel voté : meilleur plan cash GTA 6 → 1 coffre de banque, 2 supercars de Randy, 3 trésors de Kenton (annoncer le choix majoritaire des commentaires, ou dire honnêtement s'il n'y en a pas)"
  }
 ]
