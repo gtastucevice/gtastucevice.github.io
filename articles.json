@@ -5268,98 +5268,162 @@
   "slug": "guide-edition-ultimate-bonus-gta-6",
   "date": "2026-11-22T08:40:00+01:00",
   "cat": "guide",
-  "title": "Édition Ultimate GTA 6 : comment récupérer tous les bonus (et à quel chapitre)",
-  "chapo": "Les bonus de l'Édition Ultimate de GTA 6 ne sont pas tous dispo dès le début : ils se débloquent chapitre par chapitre, dans des garages, des Ammu-Nation et des boutiques précises. Voici où aller pour chacun, d'après Dexerto.",
+  "title": "Édition Ultimate GTA 6 : où et quand récupérer chaque bonus (chapitre par chapitre)",
+  "chapo": "Tes bonus Ultimate ne sont pas dans ton inventaire : il faut aller les chercher sur place, chapitre après chapitre (maison de Jason, Ammu-Nation, garages, salons). Voici la liste complète, l'ordre conseillé et ce qui vaut vraiment le coup.",
   "img": "assets/rs_vicecity_meeting_voitures.jpg",
   "topics": [
    "gta-6-debuter",
    "gta-6-carte"
   ],
   "body": [
-   "Tu as pris l'Édition Ultimate et tu ne vois rien dans ton inventaire ? C'est normal : selon Dexerto, les bonus sont répartis par chapitre et certains n'arrivent que plusieurs heures après le début de la partie. Il faut ensuite aller les chercher sur place, chez le garagiste, l'armurier ou le coiffeur concerné. Ce guide ne dévoile rien de l'histoire : on ne donne que les numéros de chapitre.",
    {
-    "h2": "Où récupérer les bonus de l'Édition Ultimate dès le chapitre 1 ?"
+    "retenir": [
+     [
+      "Prix",
+      "Ultimate : 99,99 $/€ (édition numérique) contre 79,99 $/€ pour la Standard"
+     ],
+     [
+      "Principe",
+      "Rien n'arrive automatiquement : chaque bonus se récupère sur place"
+     ],
+     [
+      "Urgent",
+      "Moto Dinka Enduro et kayak Crest : utilisables au chapitre 1 seulement, à prendre avant le chapitre 2"
+     ],
+     [
+      "Dernier bonus",
+      "Grotti Cheetah '95, chapitre 5, parking des Pegassi Residences"
+     ],
+     [
+      "Argent offert",
+      "Aucun : ni argent ni monnaie en jeu dans l'Ultimate"
+     ],
+     [
+      "Vérifié en jeu",
+      "Non : emplacements recoupés entre deux sources, pas testés par nous"
+     ]
+    ]
+   },
+   "Tu as pris l'Édition Ultimate et ton inventaire a l'air aussi vide que celui d'un joueur Standard ? C'est normal : Rockstar a réparti les bonus sur l'histoire, et chacun a son lieu. On a recoupé deux guides sérieux (Dexerto et GTABase) et on les compare ici. Ils concordent sur le contenu ; on signale les rares points où ils sont flous. Aucun spoiler : on ne donne que des numéros de chapitre.",
+   {
+    "h2": "Qu'est-ce que l'Édition Ultimate de GTA 6 contient exactement ?"
+   },
+   "Selon GTABase, l'Ultimate coûte 99,99 $ (et 99,99 € chez nous) et n'existe qu'en numérique, contre 79,99 pour la Standard, qui existe aussi en boîte avec un code de téléchargement. Dexerto, qui écrivait avant l'annonce des prix, parlait de 100 $ : même chose arrondie. L'Ultimate ajoute des véhicules (Cheetah '95, moto Enduro, kayak Crest, pick-up Ganado rétro, hors-bord Squalo, buggy Dominator '67 et une collection de voitures classiques), des variantes d'armes (Girardi ES9, Klose K17, revolvers Morgan), des looks Vice City et un accès à plusieurs boutiques et ateliers. Le pack « Vintage Vice City » (berline Stanier 1955, garage Shore Court, tenues années 60, motif d'arme Kingpin) est un bonus de précommande, offert aussi à la Standard si elle a été prise avant le 20 novembre : ce n'est donc pas un avantage Ultimate.",
+   {
+    "h2": "Où récupérer chaque bonus dès le chapitre 1 ?"
    },
    {
     "steps": [
      {
-      "t": "Véhicules de Jason : ",
-      "d": "à la maison de Jason, uniquement là."
+      "t": "Moto Dinka Enduro et kayak Crest : ",
+      "d": "à la planque de Jason. La moto est dans l'allée en contrebas de la maison, le kayak derrière, près de la rampe de mise à l'eau. Prends-les avant le chapitre 2, ils ne servent qu'au chapitre 1."
      },
      {
-      "t": "Kit de personnalisation Ganado Retro : ",
-      "d": "au garage Coastal Auto Care, à Key Lento."
+      "t": "Ganado rétro de Jason : ",
+      "d": "chez Coastal Auto Care, à Key Lento, après la mission « Juste une égratignure ». Va dans le menu de personnalisation, rubrique des kits complets."
      },
      {
-      "t": "Pistolets personnalisés de Jason : ",
-      "d": "dans un Ammu-Nation (ceux de Lucia arrivent au chapitre 2)."
+      "t": "Variante du Girardi ES9 : ",
+      "d": "dans n'importe quel Ammu-Nation, section « Variantes »."
      },
      {
-      "t": "Garages One-Eyed Willie's et Rideout Customs : ",
-      "d": "accessibles dès le chapitre 1."
+      "t": "Rideout Customs (Crosstown) et One-Eyed Willie's (nord du lac Leonida) : ",
+      "d": "ateliers de personnalisation ouverts dès le chapitre 1, entre avec un véhicule compatible."
      },
      {
-      "t": "Complexe PTT Youngin$ : ",
-      "d": "dès le chapitre 1, après avoir exploré Southside."
+      "t": "Stock 305 (Stockyard), Goodtime Gear (Wonder Whale, Key Lento), Sara's Unisex Salon (Hamlet) et tatouages Electric Fang : ",
+      "d": "tenues, coiffures et plus de 50 motifs exclusifs, dès le chapitre 1. Les styles complets du salon demandent d'avancer."
      },
      {
-      "t": "Boutique Stock 305, salon Sara's Unisex et tatouages Electric Fang : ",
-      "d": "disponibles dès le chapitre 1 (les styles exclusifs du salon arrivent à partir du chapitre 2)."
-     },
-     {
-      "t": "Produits dérivés Vice City : ",
-      "d": "sur les mannequins du Wonder Whale, à Key Lento."
+      "t": "PTT Youngin$ (Southside) : ",
+      "d": "complexe de gang repéré sur la carte dans la section Braquages quand tu es à proximité. Zone tenue par des gangs : arrive armé."
      }
     ]
    },
    {
-    "h2": "Qu'est-ce qui se débloque à partir du chapitre 2 ?"
+    "h2": "Qu'est-ce qui se débloque au chapitre 2 ?"
    },
-   "Les pistolets personnalisés de Lucia apparaissent dans les Ammu-Nation, et les revolvers Morgan arrivent dans les casiers à armes des mêmes magasins. Le Dominator Buggy et le Gaga se débloquent après ta visite du Mud Club. Une fois le Dominator Buggy récupéré, la collection de voitures classiques devient disponible.",
+   "Lucia entre en jeu : sa variante de Klose K17 et les revolvers Morgan Hawk & Little (versions pour lui et pour elle) apparaissent chez Ammu-Nation. Au motel, Wyman invite Lucia au Thrillbilly Mud Club : termine une course sur piste de terre pour récupérer le buggy Vapid Dominator '67 et le garage Paradis, à Watson Bay (casier à armes et espace pour planquer des objets volés). Un message de Wyman lance ensuite la collection de voitures classiques. Aucune des deux sources ne donne le chapitre exact de cette collection, ni la liste des voitures : on ne l'invente pas.",
    {
-    "h2": "Et pour les bonus plus tardifs (chapitres 4 et 5) ?"
+    "h2": "Et les bonus des chapitres 4 et 5 ?"
    },
    {
     "steps": [
      {
-      "t": "Tenues Vice City (chapitre 4) : ",
-      "d": "dans la catégorie « Spécial » de ta garde-robe et dans les magasins de vêtements."
+      "t": "Chapitre 4 : ",
+      "d": "le hors-bord Shitzu Squalo t'attend à un quai du canal de Washington Beach (repère dans l'index de la carte, section « Personnel »). Les tenues Vice City sont dans la catégorie « Spécial » de la garde-robe."
      },
      {
-      "t": "Bateau Shitzu Squalo (chapitre 4) : ",
-      "d": "amarré à un quai de Washington Beach."
-     },
-     {
-      "t": "Grotti Cheetah 1995 (chapitre 5) : ",
-      "d": "aux Pegassi Residences."
+      "t": "Chapitre 5 : ",
+      "d": "la Grotti Cheetah '95 est dans le parking souterrain des Pegassi Residences (index « Exploration » de la carte)."
      }
     ]
    },
-   "Précision : ces emplacements viennent d'un seul guide, celui de Dexerto, sans confirmation officielle de Rockstar. Si un bonus manque chez toi, vérifie d'abord ton chapitre en cours.",
+   "Les emplacements concordent entre nos deux sources, sauf deux détails : le chapitre du style Vice City (« jusqu'au chapitre 4 » chez GTABase) et celui de la collection Wyman. Si un bonus manque, vérifie d'abord ton chapitre, puis le menu de la carte.",
+   {
+    "h2": "Tableau récapitulatif : quoi, où, quand"
+   },
+   {
+    "steps": [
+     {
+      "t": "Chapitre 1 : ",
+      "d": "Enduro, Crest, Ganado rétro, ES9, ateliers Rideout et One-Eyed Willie's, boutiques, tatouages, PTT Youngin$."
+     },
+     {
+      "t": "Chapitre 2 : ",
+      "d": "K17 de Lucia, revolvers Morgan, Dominator '67 et garage Paradis, collection de classiques (chapitre précis inconnu)."
+     },
+     {
+      "t": "Chapitre 4 : ",
+      "d": "Squalo et tenues Vice City."
+     },
+     {
+      "t": "Chapitre 5 : ",
+      "d": "Cheetah '95."
+     }
+    ]
+   },
+   {
+    "h2": "Notre conseil"
+   },
+   "Dès que tu as la main, fais le tour de la planque de Jason avant de lancer la mission suivante : la moto et le kayak sont les seuls bonus qui s'éteignent. Passe ensuite chez Coastal Auto Care pour le Ganado, puis Ammu-Nation. Pour le reste, laisse faire l'histoire : les bonus arrivent à ton rythme, inutile de se presser. Soyons honnêtes : l'Ultimate donne surtout de l'apparence et de la variété. Les garages avec casier à armes sont pratiques, mais rien n'est annoncé comme un coup de pouce financier. Si tu hésites, la Standard suffit pour finir le jeu ; tu peux d'ailleurs passer à l'Ultimate plus tard en l'achetant séparément. Pour aller plus loin, lis notre guide Personnalisation (tenues, coiffeur, tatouages, tuning), notre page sur les armes uniques et celle sur les garages et propriétés. Pour de l'argent sans acheter d'édition, c'est notre guide « gagner de l'argent rapidement ».",
    {
     "h2": "Questions fréquentes"
    },
    {
     "h2": "Pourquoi je ne vois pas mes bonus Ultimate ?"
    },
-   "Parce qu'ils sont débloqués progressivement par chapitre : avance dans l'histoire, puis va sur le lieu indiqué.",
+   "Parce qu'ils sont débloqués par chapitre et qu'il faut aller sur le lieu indiqué : ni inventaire ni message ne les livre.",
    {
-    "h2": "Les bonus Ultimate sont-ils dans l'inventaire dès le départ ?"
+    "h2": "Quels bonus de l'Ultimate sont perdus si je les rate ?"
    },
-   "Non, il faut aller les récupérer sur place (garage, Ammu-Nation, boutique ou maison de Jason).",
+   "D'après nos sources, seuls la moto Dinka Enduro et le kayak Crest ne sont utilisables qu'au chapitre 1 ; les autres bonus ne sont pas annoncés comme limités.",
    {
-    "h2": "Peut-on tout avoir au chapitre 1 ?"
+    "h2": "L'Édition Ultimate donne-t-elle de l'argent ou un avantage en jeu ?"
    },
-   "Non : les revolvers Morgan, le Dominator Buggy et les classiques arrivent au chapitre 2, les tenues Vice City et le bateau au chapitre 4, la Cheetah 1995 au chapitre 5."
+   "Non, aucune des sources n'évoque d'argent ou de monnaie : ce sont des véhicules, armes, boutiques et looks, avec quelques garages utiles."
   ],
   "sources": [
    {
-    "t": "Dexerto",
+    "t": "Dexerto – récupérer les bonus Ultimate",
     "u": "https://www.dexerto.fr/gta/comment-recuperer-bonus-edition-ultimate-gta-6-1664392/"
+   },
+   {
+    "t": "GTABase – avantages de l'édition Ultime",
+    "u": "https://www.gtabase.com/fr/gta-6/articles/how-to-claim-ultimate-edition-benefits-in-gta-6"
+   },
+   {
+    "t": "GTABase – guide des éditions",
+    "u": "https://www.gtabase.com/fr/articles/gta-6/guide-des-editions-de-gta-6-bonus-de-precommande-et-contenu-des-editions-speciales"
+   },
+   {
+    "t": "Dexerto – Édition ultime",
+    "u": "https://www.dexerto.fr/gta/edition-ultime-gta-6-1651822/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Édition Ultimate GTA 6 : récupérer tous les bonus"
+  "seo": "Édition Ultimate GTA 6 : récupérer tous les bonus",
+  "updated": "2026-12-03T08:40:00+01:00"
  },
  {
   "slug": "2026-11-22-emplacements-vehicules-gta-6",
@@ -6421,6 +6485,7 @@
    "Le 8 avril 2026, le leaker TheGhostOfHope a affirmé, d'après un « écho » d'une source anonyme, que Rockstar prévoyait de lancer le mode en ligne environ un mois après le jeu solo, et il écartait l'idée d'un lancement simultané en rappelant les débuts chaotiques de GTA Online. Gameblog en tire un « dès décembre 2026 », alors que Dexerto reste plus prudent (« à peu près un mois après ») et précise que ce leaker n'a pas la même crédibilité sur GTA que sur d'autres licences. Aucune des deux pages ne décrit des lobbies, du matchmaking ou du contenu : tout ce qu'on lit sur ces sujets est de la supposition. Une autre rumeur, relayée par Dexerto, parle d'outils de création de contenu qui permettraient aux joueurs de gagner beaucoup d'argent : à prendre comme une rumeur.",
    "Notre lecture : un mois après le 19 novembre, ça tomberait autour du 19 décembre, mais rien n'est annoncé. Pour l'instant, on ne sait rien de fiable sur les lobbies. Dès que Rockstar donne une date, ce sera notre priorité. En attendant, notre page Bien débuter et nos guides pour gagner de l'argent te préparent côté solo.",
    "Il y a aussi des indices techniques. Selon Vice, un compte spécialisé dans les données PlayStation a repéré dans les fichiers PS5 une fonction liée au lancement d'activités multijoueur. Ça montre que la console est prête à accueillir du jeu en ligne, rien de plus. Considère ça comme une rumeur.",
+   "Point de situation au 3 décembre : aucune annonce de Rockstar n'est tombée depuis la sortie. Côté officiel, Take-Two a seulement répété lors de son assemblée d'actionnaires du 17 septembre que GTA Online continuerait d'être soutenu, et selon TechRadar le vocabulaire employé laisse penser qu'un nouveau mode en ligne n'est pas pour tout de suite. Le Journal du Geek parlait de son côté d'un « GTA Online V2 » (nom provisoire, rumeur) pour 2027 sans préciser le semestre. Une autre rumeur de fans, issue d'un forum et non vérifiée, évoque un mode en ligne vendu séparément, vers 70 $ : à prendre avec de très grosses pincettes. Si la fuite de décembre est juste, il resterait trois semaines : on verra vite. Dès qu'il y a une date, on la publie ici.",
    "Et GTA Online, celui de GTA 5 ? Il continue. Strauss Zelnick, le patron de Take-Two, avait dit début 2026 avoir toutes les raisons de penser que le support de GTA Online allait continuer, et l'éditeur a répété en septembre que le jeu serait toujours suivi après la sortie de GTA 6. Donc si tu veux jouer entre potes en attendant, ton ancien perso t'attend toujours.",
    "Notre conseil : profite du mode histoire tranquillement, il y a largement de quoi t'occuper des dizaines d'heures. Méfie-toi des vidéos qui promettent une « date de sortie de GTA 6 Online » ou des « accès anticipés » : sans annonce de Rockstar, c'est du vent, voire une arnaque. On mettra cet article à jour dès que Rockstar parle."
   ],
@@ -6440,10 +6505,18 @@
    {
     "t": "Dexerto – fenêtre de sortie de GTA 6 Online",
     "u": "https://www.dexerto.fr/gta/fenetre-sortie-gta-6-online-fuite-1645224/"
+   },
+   {
+    "t": "TechRadar FR – Take-Two et GTA Online",
+    "u": "https://global.techradar.com/fr-fr/gaming/take-two-compte-encore-soutenir-gta-online-apres-gta-6-le-nouveau-mode-en-ligne-semble-loin"
+   },
+   {
+    "t": "Journal du Geek – Online en 2027",
+    "u": "https://www.journaldugeek.com/2026/09/18/gta-6-la-sortie-du-online-tres-attendu-se-precise-pour-2027/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "updated": "2026-12-01T18:50:00+01:00",
+  "updated": "2026-12-03T08:50:00+01:00",
   "topics": [
    "gta-6-debuter"
   ]
