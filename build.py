@@ -1041,7 +1041,7 @@ function run(){
 }
 q.addEventListener('input',run);
 document.querySelectorAll('.sugg button').forEach(b=>b.onclick=()=>{q.value=b.textContent;run();q.focus()});
-Promise.all([fetch('articles.json').then(r=>r.json()),fetch('secrets.json').then(r=>r.json())]).then(([a,e])=>{ARTS=a.sort((x,y)=>y.date.localeCompare(x.date));EGGS=e;const p=new URLSearchParams(location.search).get('q');if(p){q.value=p}run()});
+Promise.all([fetch('articles.json').then(r=>r.json()),fetch('secrets.json').then(r=>r.json())]).then(([a,e])=>{ARTS=a.filter(x=>!x.merged_into).sort((x,y)=>y.date.localeCompare(x.date));EGGS=e;const p=new URLSearchParams(location.search).get('q');if(p){q.value=p}run()});
 </script>"""
 
 SEARCH_BODY = """<form class="homesearch" role="search" onsubmit="return false"><label class="sr" for="q">Rechercher</label>__ICON__<input id="q" type="search" placeholder="Une astuce, un secret, un lieu…" autocomplete="off" autofocus></form>
@@ -1488,6 +1488,13 @@ def lastmods(paths, fixed):
 def main():
     arts = json.load(open(os.path.join(ROOT, "articles.json"), encoding="utf-8"))
     arts.sort(key=lambda a: a["date"], reverse=True)
+    # Pages fusionnées (champ "merged_into") : elles deviennent une redirection vers la page qui les remplace,
+    # sortent du sitemap, des listes et des pages sujets (consolidation pour Google).
+    merged = [a for a in arts if a.get("merged_into")]
+    arts = [a for a in arts if not a.get("merged_into")]
+    live = {a["slug"] for a in arts}
+    for a in merged:
+        assert a["merged_into"] in live, (a["slug"], a["merged_into"])
     secrets = json.load(open(os.path.join(ROOT, "secrets.json"), encoding="utf-8"))
     sec_ids = {s["id"] for s in secrets}
     hub_slugs = {h["slug"] for h in HUBS}
@@ -1517,6 +1524,15 @@ def main():
         name = a["slug"] + ".html"
         keep.add(name)
         open(os.path.join(out, name), "w", encoding="utf-8").write(page(a, arts, css, by_id))
+    for a in merged:
+        name = a["slug"] + ".html"
+        keep.add(name)
+        to = a["merged_into"] + ".html"
+        open(os.path.join(out, name), "w", encoding="utf-8").write(
+            f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Page déplacée – GTASTUCE VICE</title>'
+            f'<link rel="canonical" href="{BASE}/actus/{to}"><meta name="robots" content="noindex,follow">'
+            f'<meta http-equiv="refresh" content="0; url={to}"></head><body><p>Cette page a été regroupée : '
+            f'<a href="{to}">lire la version complète</a>.</p></body></html>')
     for f in os.listdir(out):
         if f.endswith(".html") and f not in keep:
             os.remove(os.path.join(out, f))
