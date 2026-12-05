@@ -1,177 +1,185 @@
 [
-  {
-    "date": "2026-11-20",
-    "slug": "annonce-site",
-    "theme": "annonce du site"
-  },
-  {
-    "date": "2026-11-20",
-    "slug": "2026-11-20-top4-reglages-caches-gta6",
-    "theme": "top 4 réglages cachés",
-    "music": "the_mountain-sport-football-496555.mp3"
-  },
-  {
-    "date": "2026-11-21",
-    "slug": "2026-11-21-tuto-argent-perroquet-gta6",
-    "theme": "tuto argent caché du perroquet",
-    "music": "crab_audio-comedy-351810.mp3"
-  },
-  {
-    "date": "2026-11-22",
-    "slug": "2026-11-22-tuto-semer-police-gta6",
-    "theme": "tuto semer la police",
-    "music": "jonasblakewood-background-music-618629.mp3"
-  },
-  {
-    "date": "2026-11-23",
-    "slug": "2026-11-23-top3-commandes-cachees-gta6",
-    "theme": "top 3 commandes cachées",
-    "music": "the_mountain-sport-football-496555.mp3"
-  },
-  {
-    "date": "2026-11-20",
-    "slug": "2026-11-20-matos-gta6",
-    "theme": "page Le matos (SSD PS5, casque, manette)",
-    "music": "jonasblakewood-background-music-618629.mp3"
-  },
-  {
-    "date": "2026-11-22",
-    "slug": "2026-11-22-jeux-caches-gta6",
-    "theme": "jeux vidéo jouables dans GTA 6 (gameplay)",
-    "music": "the_mountain-sport-football-496555.mp3"
-  },
-  {
-    "date": "2026-11-23",
-    "slug": "2026-11-23-top5-trucs-a-tester-gta6",
-    "theme": "top 5 trucs à tester (gameplay)",
-    "music": "jonasblakewood-background-music-618629.mp3"
-  },
-  {
-    "date": "2026-11-24",
-    "slug": "2026-11-24-hydravion-coucher-soleil-gta6",
-    "theme": "ambiance hydravion coucher de soleil (gameplay, sans voix)",
-    "music": "jonasblakewood-background-music-618629.mp3"
-  },
-  {
-    "date": "2026-11-21",
-    "slug": "2026-11-21-secret-crabe-geant-gta6",
-    "theme": "secret du crabe géant (Grassrivers)",
-    "music": "the_mountain-sport-football-496555.mp3"
-  },
-  {
-    "date": "2026-11-22",
-    "slug": "2026-11-22-top5-a-faire-week-end-gta6",
-    "theme": "top 5 à faire ce week-end (pêche, oiseaux, radio The Vault, chien jet-ski, œuf antenne)",
-    "music": "jonasblakewood-background-music-618629.mp3"
-  },
-  {
-    "date": "2026-11-23",
-    "slug": "2026-11-23-top4-peche-gta6",
-    "theme": "top 4 pêche (gameplay rush 22/11, voix)",
-    "music": "jonasblakewood-background-music-618629.mp3"
-  },
-  {
-    "date": "2026-11-24",
-    "slug": "2026-11-24-top3-secrets-sous-eau-gta6",
-    "theme": "top 3 secrets sous l'eau / plongée (gameplay, voix)",
-    "music": "tunetank-emotional-classical-484234.mp3"
-  },
-  {
-    "date": "2026-11-26",
-    "slug": "2026-11-26-journee-en-mer-gta6-v2",
-    "theme": "ambiance journée en mer (gameplay rush 22/11, sans voix)",
-    "music": "tunetank-emotional-classical-484234.mp3"
-  },
-  {
-    "date": "2026-11-23",
-    "slug": "2026-11-23-top5-reflexes-survie-gta6",
-    "theme": "top 5 réflexes de survie (Zombix, BuckMe, station-service, manger en conduisant, caresser chiens)",
-    "music": "the_mountain-sport-football-496555.mp3"
-  },
-  {
-    "date": "2026-11-24",
-    "slug": "2026-11-24-top4-secrets-absurdes-bigfoot-gta6",
-    "theme": "top 4 secrets absurdes (chat qui attaque, Hulk fraises, OVNI, Bigfoot)",
-    "music": "crab_audio-comedy-351810.mp3"
-  },
-  {
-    "date": "2026-11-25",
-    "slug": "2026-11-25-cambriolage-villa-supercar-gta6",
-    "theme": "gameplay Roméo : cambriolage de villa, vol de supercar, mort (rush du 24/11)",
-    "music": "the_mountain-sport-football-496555.mp3"
-  },
-  {
-    "date": "2026-11-27",
-    "slug": "2026-11-27-top3-telephone-banque-gta6",
-    "theme": "gameplay Roméo : top 3 téléphone / appli BuckMe (compte, épargne, virement)",
-    "music": "the_mountain-sport-football-496555.mp3"
-  },
-  {
-    "date": "2026-11-25",
-    "slug": "2026-11-25-top4-ce-qui-fait-parler-gta6",
-    "theme": "top 4 ce qui fait parler (patch 01.002.002, bug Lucia, options faciles, 45 millions) – voix",
-    "music": "jonasblakewood-background-music-618629.mp3"
-  },
-  {
-    "date": "2026-11-26",
-    "slug": "2026-11-26-top4-police-cachee-gta6",
-    "theme": "ce que Rockstar a caché dans la police (6 étoiles, mémoire, séparer Jason/Lucia, Coil Raiden à tester) – voix",
-    "music": "the_mountain-sport-football-496555.mp3"
-  },
-  {
-    "date": "2026-11-27",
-    "slug": "2026-11-27-top4-cadeaux-fan-gta6",
-    "theme": "top 4 cadeaux fan GTA 6 (pas de disque dans la boîte, station de charge, SSD, carte cadeau, DualSense Vice City) – voix",
-    "music": "crab_audio-comedy-351810.mp3"
-  },
-  {
-    "date": "2026-11-28",
-    "slug": "2026-11-28-top3-secrets-keys-anciens-gta-gta6",
-    "theme": "top 3 secrets des Keys / clins d'œil aux anciens GTA (RX-Men, livre 2008 GTA 4, portail Vice City 2002 à tester) – voix",
-    "music": "the_mountain-sport-football-496555.mp3"
-  },
-  {
-    "date": "2026-11-29",
-    "slug": "2026-11-29-top4-trucs-absurdes-satan-gta6",
-    "theme": "top 4 trucs absurdes à faire ce week-end (œuf de l'antenne, char Rhino Mile Zero, Hyde Island chasseur à tester, mission de l'Enfer Satan à tester) – voix",
-    "music": "crab_audio-comedy-351810.mp3"
-  },
-  {
-    "date": "2026-11-30",
-    "slug": "2026-11-30-top4-braquage-superette-gta6",
-    "theme": "top 4 trucs appris en braquant une supérette (1 900 $ en 20 s, presque toutes braquables, caméra/salle de sécurité, 1 étoile + tenue/visage, dépôt BuckMe 3 814 $) – extrait de Roméo – voix",
-    "music": "jonasblakewood-background-music-618629.mp3"
-  },
-  {
-    "date": "2026-12-01",
-    "slug": "2026-12-01-vrai-ou-faux-secrets-absurdes-gta6",
-    "theme": "vrai ou faux : 3 secrets absurdes (chien à lunettes en jet-ski VRAI, Wade de GTA 5 jouable FAUX/podcast, crabe géant via code sur ordi = réponse demain) – voix",
-    "format": "vrai-ou-faux",
-    "music": "crab_audio-comedy-351810.mp3",
-    "essai": "format Vrai ou faux (plan anti-stagnation) ; veille 01/12 : les faux leaks IA GTA 6 font des millions de vues, d'où l'angle « démêler le vrai du faux » avec des secrets réels"
-  },
-  {
-    "date": "2026-12-02",
-    "slug": "2026-12-02-duel-vote-plan-cash-gta6",
-    "theme": "duel voté : meilleur plan cash (coffre de banque ~200 000 $ / 4 étoiles, supercars de Randy 30 000 $+, trésors de Kenton 8 épaves) ; accroche = réponse d'hier (crabe géant VRAI) – captures et extrait de Roméo + 1 image Rockstar – voix",
-    "format": "duel-vote",
-    "music": "the_mountain-sport-football-496555.mp3",
-    "essai": "format Duel voté (nouveaux formats 30/11) ; veille 02/12 : les faux leaks IA GTA 6 dominent les Shorts, d'où l'accroche « réponse vraie » qui montre qu'on vérifie"
-  },
-  {
-    "date": "2026-12-03",
-    "slug": "2026-12-03-vice-city-vs-miami-3-lieux-gta6",
-    "theme": "Vice City vs vrai Miami : 3 lieux copiés (Little Cuba = Little Havana, Downtown = centre de Miami/Brickell, Ocean Beach = South Beach Art déco) ; accroche = duel d'hier sans vote (0 commentaire, dit honnêtement) – captures de Roméo + 1 image Rockstar – voix",
-    "format": "vice-city-vs-miami",
-    "music": "jonasblakewood-background-music-618629.mp3",
-    "essai": "format Vice City vs vrai Miami (nouveaux formats 30/11) ; veille 03/12 : les clips GTA 6 « confondus avec le vrai Miami » font le buzz, d'où l'angle comparaison réelle (sources : GTA Intel, PC Gamer)"
-  },
-  {
-    "date": "2026-12-04",
-    "slug": "2026-12-04-top3-gestes-volant-caches-gta6",
-    "theme": "top 3 gestes au volant que le jeu ne t'explique pas (moteur qui tourne en sortant double Triangle, se baisser au volant Rond, insulter les passants en roulant R3) – suite de « 3 commandes cachées » (meilleur score) – captures de Roméo animées – voix",
-    "format": "top3",
-    "music": "the_mountain-sport-football-496555.mp3",
-    "essai": "« partie 2 » de la vidéo la plus vue (3 commandes cachées, 1 029 vues) + question « 1, 2, 3 ou aucun ? » ; veille 04/12 : les faux gameplays IA GTA 6 et le mème « Can I play GTA 6 on my… » dominent, rien d'adaptable sans copier, on reste sur du vrai et vérifiable"
-  }
+ {
+  "date": "2026-11-20",
+  "slug": "annonce-site",
+  "theme": "annonce du site"
+ },
+ {
+  "date": "2026-11-20",
+  "slug": "2026-11-20-top4-reglages-caches-gta6",
+  "theme": "top 4 réglages cachés",
+  "music": "the_mountain-sport-football-496555.mp3"
+ },
+ {
+  "date": "2026-11-21",
+  "slug": "2026-11-21-tuto-argent-perroquet-gta6",
+  "theme": "tuto argent caché du perroquet",
+  "music": "crab_audio-comedy-351810.mp3"
+ },
+ {
+  "date": "2026-11-22",
+  "slug": "2026-11-22-tuto-semer-police-gta6",
+  "theme": "tuto semer la police",
+  "music": "jonasblakewood-background-music-618629.mp3"
+ },
+ {
+  "date": "2026-11-23",
+  "slug": "2026-11-23-top3-commandes-cachees-gta6",
+  "theme": "top 3 commandes cachées",
+  "music": "the_mountain-sport-football-496555.mp3"
+ },
+ {
+  "date": "2026-11-20",
+  "slug": "2026-11-20-matos-gta6",
+  "theme": "page Le matos (SSD PS5, casque, manette)",
+  "music": "jonasblakewood-background-music-618629.mp3"
+ },
+ {
+  "date": "2026-11-22",
+  "slug": "2026-11-22-jeux-caches-gta6",
+  "theme": "jeux vidéo jouables dans GTA 6 (gameplay)",
+  "music": "the_mountain-sport-football-496555.mp3"
+ },
+ {
+  "date": "2026-11-23",
+  "slug": "2026-11-23-top5-trucs-a-tester-gta6",
+  "theme": "top 5 trucs à tester (gameplay)",
+  "music": "jonasblakewood-background-music-618629.mp3"
+ },
+ {
+  "date": "2026-11-24",
+  "slug": "2026-11-24-hydravion-coucher-soleil-gta6",
+  "theme": "ambiance hydravion coucher de soleil (gameplay, sans voix)",
+  "music": "jonasblakewood-background-music-618629.mp3"
+ },
+ {
+  "date": "2026-11-21",
+  "slug": "2026-11-21-secret-crabe-geant-gta6",
+  "theme": "secret du crabe géant (Grassrivers)",
+  "music": "the_mountain-sport-football-496555.mp3"
+ },
+ {
+  "date": "2026-11-22",
+  "slug": "2026-11-22-top5-a-faire-week-end-gta6",
+  "theme": "top 5 à faire ce week-end (pêche, oiseaux, radio The Vault, chien jet-ski, œuf antenne)",
+  "music": "jonasblakewood-background-music-618629.mp3"
+ },
+ {
+  "date": "2026-11-23",
+  "slug": "2026-11-23-top4-peche-gta6",
+  "theme": "top 4 pêche (gameplay rush 22/11, voix)",
+  "music": "jonasblakewood-background-music-618629.mp3"
+ },
+ {
+  "date": "2026-11-24",
+  "slug": "2026-11-24-top3-secrets-sous-eau-gta6",
+  "theme": "top 3 secrets sous l'eau / plongée (gameplay, voix)",
+  "music": "tunetank-emotional-classical-484234.mp3"
+ },
+ {
+  "date": "2026-11-26",
+  "slug": "2026-11-26-journee-en-mer-gta6-v2",
+  "theme": "ambiance journée en mer (gameplay rush 22/11, sans voix)",
+  "music": "tunetank-emotional-classical-484234.mp3"
+ },
+ {
+  "date": "2026-11-23",
+  "slug": "2026-11-23-top5-reflexes-survie-gta6",
+  "theme": "top 5 réflexes de survie (Zombix, BuckMe, station-service, manger en conduisant, caresser chiens)",
+  "music": "the_mountain-sport-football-496555.mp3"
+ },
+ {
+  "date": "2026-11-24",
+  "slug": "2026-11-24-top4-secrets-absurdes-bigfoot-gta6",
+  "theme": "top 4 secrets absurdes (chat qui attaque, Hulk fraises, OVNI, Bigfoot)",
+  "music": "crab_audio-comedy-351810.mp3"
+ },
+ {
+  "date": "2026-11-25",
+  "slug": "2026-11-25-cambriolage-villa-supercar-gta6",
+  "theme": "gameplay Roméo : cambriolage de villa, vol de supercar, mort (rush du 24/11)",
+  "music": "the_mountain-sport-football-496555.mp3"
+ },
+ {
+  "date": "2026-11-27",
+  "slug": "2026-11-27-top3-telephone-banque-gta6",
+  "theme": "gameplay Roméo : top 3 téléphone / appli BuckMe (compte, épargne, virement)",
+  "music": "the_mountain-sport-football-496555.mp3"
+ },
+ {
+  "date": "2026-11-25",
+  "slug": "2026-11-25-top4-ce-qui-fait-parler-gta6",
+  "theme": "top 4 ce qui fait parler (patch 01.002.002, bug Lucia, options faciles, 45 millions) – voix",
+  "music": "jonasblakewood-background-music-618629.mp3"
+ },
+ {
+  "date": "2026-11-26",
+  "slug": "2026-11-26-top4-police-cachee-gta6",
+  "theme": "ce que Rockstar a caché dans la police (6 étoiles, mémoire, séparer Jason/Lucia, Coil Raiden à tester) – voix",
+  "music": "the_mountain-sport-football-496555.mp3"
+ },
+ {
+  "date": "2026-11-27",
+  "slug": "2026-11-27-top4-cadeaux-fan-gta6",
+  "theme": "top 4 cadeaux fan GTA 6 (pas de disque dans la boîte, station de charge, SSD, carte cadeau, DualSense Vice City) – voix",
+  "music": "crab_audio-comedy-351810.mp3"
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "2026-11-28-top3-secrets-keys-anciens-gta-gta6",
+  "theme": "top 3 secrets des Keys / clins d'œil aux anciens GTA (RX-Men, livre 2008 GTA 4, portail Vice City 2002 à tester) – voix",
+  "music": "the_mountain-sport-football-496555.mp3"
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "2026-11-29-top4-trucs-absurdes-satan-gta6",
+  "theme": "top 4 trucs absurdes à faire ce week-end (œuf de l'antenne, char Rhino Mile Zero, Hyde Island chasseur à tester, mission de l'Enfer Satan à tester) – voix",
+  "music": "crab_audio-comedy-351810.mp3"
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "2026-11-30-top4-braquage-superette-gta6",
+  "theme": "top 4 trucs appris en braquant une supérette (1 900 $ en 20 s, presque toutes braquables, caméra/salle de sécurité, 1 étoile + tenue/visage, dépôt BuckMe 3 814 $) – extrait de Roméo – voix",
+  "music": "jonasblakewood-background-music-618629.mp3"
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "2026-12-01-vrai-ou-faux-secrets-absurdes-gta6",
+  "theme": "vrai ou faux : 3 secrets absurdes (chien à lunettes en jet-ski VRAI, Wade de GTA 5 jouable FAUX/podcast, crabe géant via code sur ordi = réponse demain) – voix",
+  "format": "vrai-ou-faux",
+  "music": "crab_audio-comedy-351810.mp3",
+  "essai": "format Vrai ou faux (plan anti-stagnation) ; veille 01/12 : les faux leaks IA GTA 6 font des millions de vues, d'où l'angle « démêler le vrai du faux » avec des secrets réels"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "2026-12-02-duel-vote-plan-cash-gta6",
+  "theme": "duel voté : meilleur plan cash (coffre de banque ~200 000 $ / 4 étoiles, supercars de Randy 30 000 $+, trésors de Kenton 8 épaves) ; accroche = réponse d'hier (crabe géant VRAI) – captures et extrait de Roméo + 1 image Rockstar – voix",
+  "format": "duel-vote",
+  "music": "the_mountain-sport-football-496555.mp3",
+  "essai": "format Duel voté (nouveaux formats 30/11) ; veille 02/12 : les faux leaks IA GTA 6 dominent les Shorts, d'où l'accroche « réponse vraie » qui montre qu'on vérifie"
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "2026-12-03-vice-city-vs-miami-3-lieux-gta6",
+  "theme": "Vice City vs vrai Miami : 3 lieux copiés (Little Cuba = Little Havana, Downtown = centre de Miami/Brickell, Ocean Beach = South Beach Art déco) ; accroche = duel d'hier sans vote (0 commentaire, dit honnêtement) – captures de Roméo + 1 image Rockstar – voix",
+  "format": "vice-city-vs-miami",
+  "music": "jonasblakewood-background-music-618629.mp3",
+  "essai": "format Vice City vs vrai Miami (nouveaux formats 30/11) ; veille 03/12 : les clips GTA 6 « confondus avec le vrai Miami » font le buzz, d'où l'angle comparaison réelle (sources : GTA Intel, PC Gamer)"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "2026-12-04-top3-gestes-volant-caches-gta6",
+  "theme": "top 3 gestes au volant que le jeu ne t'explique pas (moteur qui tourne en sortant double Triangle, se baisser au volant Rond, insulter les passants en roulant R3) – suite de « 3 commandes cachées » (meilleur score) – captures de Roméo animées – voix",
+  "format": "top3",
+  "music": "the_mountain-sport-football-496555.mp3",
+  "essai": "« partie 2 » de la vidéo la plus vue (3 commandes cachées, 1 029 vues) + question « 1, 2, 3 ou aucun ? » ; veille 04/12 : les faux gameplays IA GTA 6 et le mème « Can I play GTA 6 on my… » dominent, rien d'adaptable sans copier, on reste sur du vrai et vérifiable"
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "2026-12-05-top3-secrets-vice-city-dexter-gta6",
+  "theme": "top 3 secrets cachés en plein Vice City (radio The Vault via Waink, playlist Kodak Black à La Perle, appart de Dexter sur Washington Island) – captures de Roméo animées – voix",
+  "format": "top3",
+  "music": "jonasblakewood-background-music-618629.mp3",
+  "essai": "question « Tu en connaissais combien : 0, 1, 2 ou 3 ? » (réponse en 1 chiffre) ; veille 05/12 : les faux leaks IA GTA 6 dominent toujours, on mise sur des secrets confirmés et vérifiables"
+ }
 ]
