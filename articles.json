@@ -3035,8 +3035,8 @@
   "date": "2026-11-26T08:50:00+01:00",
   "cat": "guide",
   "title": "Trésors de Kenton et épaves GTA 6 : où plonger, quel bateau et le code du coffre BURG",
-  "chapo": "Kenton rachète les trésors sous-marins de GTA 6 : 8 sites d'épaves autour de Key Lento, dont 6 comptent pour les découvertes. Il te faut un scaphandre, acheté à Island Dreams, et un bateau.",
-  "img": "assets/rs_leonida_keys_04.jpg",
+  "chapo": "Pour plonger au trésor dans GTA 6, finis la mission Island Dreams, enfile le scaphandre, monte sur un bateau et suis le signal du détecteur de métaux autour de Key Lento : Kenton rachète chaque trouvaille à sa boutique de plongée.",
+  "img": "assets/captures/plongee-epave-detecteur-gta-6.jpg",
   "topics": [
    "gta-6-argent",
    "gta-6-carte"
@@ -3046,89 +3046,159 @@
     "retenir": [
      [
       "Où",
-      "autour de Key Lento et Bobcat Key (Keys)"
+      "autour de Key Lento (Keys) : 5 à 6 épaves au sud et au sud-est selon les guides"
      ],
      [
       "Équipement",
-      "scaphandre, à acheter à Island Dreams ou prendre sur les bateaux"
+      "scaphandre, bouteille et détecteur de métaux ; on les récupère pendant la mission Island Dreams (Jason), et la boutique de plongée Island Dreams propose la « Chasse au trésor » (nos captures)"
      ],
      [
       "Bateau",
-      "Kenton's Huntress (Island Dreams) ou Rugger Fortune (après « Maritime Disputes »)"
+      "un petit bateau à moteur suffit (notre partie : un Bombora S23 CCS), ou le chalutier Reaper's Fortune pour partir de la mer"
+     ],
+     [
+      "Détecteur",
+      "menu rapide L1 / LB ; voyant vert = bonne direction, son plus intense = trésor plus proche"
+     ],
+     [
+      "Qui paie",
+      "Kenton, à sa boutique ; « plusieurs milliers de dollars » au total selon ActuGaming, aucun barème officiel connu"
      ],
      [
       "Menu",
-      "Pavé tactile > Progression > Collections"
+      "Progression > Collections > Exploration (Découvertes sous-marines) et Collections > Trésors de Kenton"
      ],
      [
-      "Statut",
-      "guide Push Square en cours : 33 découvertes annoncées, 11 listées"
+      "Total",
+      "33 découvertes selon FinalBoss et Push Square ; 5 ensembles sur 7 suffisent pour le trésor de Kenton"
      ]
     ]
    },
-   "Tu veux de l'argent propre et sans glitch en plongeant ? Selon Push Square, 8 ensembles de trésors t'attendent autour de Key Lento. Voir aussi notre guide de l'argent et la carte interactive.",
+   "Tu veux de l'argent propre en plongeant, sans glitch ? C'est faisable : les épaves de Kenton se revendent et comptent pour le 100 %. Nous avons croisé Push Square, FinalBoss et ActuGaming, et nous avons fait la plongée nous-mêmes avec le détecteur. Ce qui diverge entre les guides (le nombre d'épaves, quelques emplacements) est signalé plus bas. Pour le reste de tes revenus, voir notre guide pour gagner de l'argent et la carte de Vice City et des Keys.",
    {
     "h2": "Comment commencer la plongée au trésor ?"
    },
-   "Il faut un scaphandre, à l'Island Dreams ou sur certains bateaux, et un bateau : le Kenton's Huntress amarré à Island Dreams, ou le Rugger Fortune après la mission « Maritime Disputes ». Pilote automatique : double appui sur Triangle. Suis ta progression dans Pavé tactile > Progression > Collections.",
+   "Avance dans l'histoire jusqu'à la mission Island Dreams : FinalBoss indique que le scaphandre jaune se trouve à l'arrière du bateau pendant cette mission. Termine-la, réponds à l'appel de suivi de Kenton, puis rends-toi au marqueur de Key Lento : Kenton te donne ses destinations de plongée. Chez Island Dreams, la boutique de plongée affiche un menu « Chasse au trésor / Vendre / Kenton » : c'est là que tu lances la chasse et que tu revends ce que tu remontes.",
    {
-    "h2": "Où sont les 8 épaves et trésors de Kenton ?"
+    "capture": "assets/captures/boutique-plongee-chasse-tresor-kenton-gta-6.jpg",
+    "legende": "À la boutique Island Dreams : les options « Chasse au trésor », « Vendre » et « Kenton » apparaissent en bas à droite. Capture de notre partie."
+   },
+   "Ce que disent les sources du matériel diffère un peu. ActuGaming parle d'une tenue de plongée avec bouteille d'oxygène, fusil-harpon et détecteur de métaux ; FinalBoss ne cite que le scaphandre et le détecteur. Aucun des trois guides ne donne de prix : nous n'en inventons pas.",
+   {
+    "h2": "Quel bateau prendre pour aller aux épaves ?"
+   },
+   "Pas besoin d'un yacht. Notre partie s'est faite avec un petit bateau à moteur, un Bombora S23 CCS, amarré près du chalutier Reaper's Fortune. Push Square cite aussi le Kenton's Huntress (à Island Dreams) et le Rugger Fortune (après « Maritime Disputes ») : nous n'avons vu que le Reaper's Fortune et le Bombora, donc le nom exact du second bateau reste à vérifier. Le pilote automatique se lance par un double appui sur Triangle (PS5), selon Push Square ; sur la mini-carte de notre capture, la distance restante s'affiche (0,23 mi) pendant le trajet.",
+   {
+    "capture": "assets/captures/plongee-bateau-reapers-fortune-gta-6.jpg",
+    "legende": "Le Bombora S23 CCS devant le chalutier Reaper's Fortune, avant la plongée. Capture de notre partie."
+   },
+   {
+    "capture": "assets/captures/bateau-en-mer-keys-gta-6.jpg",
+    "legende": "En route vers un site de plongée, entre les bouées des Keys. Capture de notre partie."
+   },
+   {
+    "h2": "Comment fonctionne le détecteur de métaux sous l'eau ?"
    },
    {
     "steps": [
      {
-      "t": "Nuestra Señora del Ocio : ",
-      "d": "Key Lento, vue pendant la mission « Island Dreams » (compte)."
+      "t": "Plonge près de l'icône. ",
+      "d": "Arrête le bateau au-dessus d'une icône de plongée, puis appuie sur R1 (« Plonger »). Pour remonter : Croix (« Refaire surface »)."
      },
      {
-      "t": "Nuestra Señora de la Noche : ",
-      "d": "au sud de Key Lento, 7 trésors (compte)."
+      "t": "Sors le détecteur. ",
+      "d": "Il s'active dans le menu rapide (L1 / LB). Un voyant vert indique la bonne direction."
      },
      {
-      "t": "Nuestra Señora de la Ética Laxa : ",
-      "d": "au sud de Key Lento et Abismo Key, 5 trésors (compte)."
+      "t": "Balaie par sections. ",
+      "d": "Avance lentement autour des débris : plus le son est intense, plus tu es près. FinalBoss conseille de reprendre une zone jusqu'à ce que le signal se resserre."
      },
      {
-      "t": "Urca de Cinco Torres : ",
-      "d": "côte sud-est de Key Lento, 6 trésors (compte)."
-     },
-     {
-      "t": "Nuestra Señora Lujuriosa : ",
-      "d": "côte sud-est de Key Lento, 6 trésors (compte)."
-     },
-     {
-      "t": "Urca de Santa Sierra : ",
-      "d": "à l'est de Key Lento, 6 trésors (compte)."
-     },
-     {
-      "t": "Belpoint Strait : ",
-      "d": "au sud de Belpoint, 5 trésors (ne compte pas)."
-     },
-     {
-      "t": "Bobcat Dive Site : ",
-      "d": "à l'ouest de Bobcat Key, 6 trésors (ne compte pas)."
+      "t": "Ramasse et recommence. ",
+      "d": "Chaque trésor compte dans ton ensemble. Remonte, puis revends tout à Kenton."
      }
     ]
    },
    {
+    "capture": "assets/captures/plongee-epave-detecteur-gta-6.jpg",
+    "legende": "Le détecteur en main (lumière rouge et verte) au-dessus de débris d'épave. Capture de notre partie."
+   },
+   "Attention aux dangers : ActuGaming signale des requins (le fusil-harpon sert à les écarter) et des méduses qui font baisser la vie. Nous n'avons pas chronométré l'oxygène : c'est à tester.",
+   {
+    "h2": "Où sont les épaves et combien de trésors y trouver ?"
+   },
+   "Les guides ne comptent pas pareil. Dexerto liste 5 épaves, FinalBoss en cite 5 aussi et précise que 5 ensembles suffisent pour le trésor de Kenton, ActuGaming parle de 7 ensembles dont 5 suffisent, et Push Square recense 8 sites dont 6 comptent. Notre lecture : les 6 épaves de Key Lento sont sûres, les deux sites supplémentaires de Push Square (Belpoint Strait et Bobcat Dive Site) ne comptent pas pour les découvertes.",
+   {
+    "steps": [
+     {
+      "t": "Nuestra Señora del Ocio : ",
+      "d": "au large de Key Lento, vue pendant Island Dreams ; 4 doublons d'or selon ActuGaming."
+     },
+     {
+      "t": "Nuestra Señora de la Noche : ",
+      "d": "au sud (ou sud-est) de Key Lento, 7 trésors."
+     },
+     {
+      "t": "Nuestra Señora de la Ética Laxa : ",
+      "d": "au sud de Key Lento et d'Abismo Key, 5 trésors."
+     },
+     {
+      "t": "Urca de Cinco Torres : ",
+      "d": "côte sud-est de Key Lento, 6 trésors (un seul guide la détaille, à vérifier)."
+     },
+     {
+      "t": "Nuestra Señora Lujuriosa : ",
+      "d": "côte sud-est, entre deux petites îles, 6 trésors."
+     },
+     {
+      "t": "Urca de Santa Sierra : ",
+      "d": "à l'est de Key Lento, 6 trésors."
+     },
+     {
+      "t": "Belpoint Strait et Bobcat Dive Site : ",
+      "d": "5 et 6 trésors, d'après Push Square ; ils ne comptent pas pour les découvertes."
+     }
+    ]
+   },
+   "En additionnant 4 + 5 + 7 + 6 + 6 + 6, on obtient 34 trésors, alors que FinalBoss et Push Square annoncent 33 : un comptage de guide est probablement faux d'une unité. Nous mettrons la page à jour dès que nous aurons fini les sites un par un.",
+   {
     "h2": "Où est le coffre BURG et quel est son code ?"
    },
-   "Sous la plateforme jaune BURG #1, à l'ouest de Mile Zero Air Station : entre par la trappe près du panneau « Do Not Enter ». Un e-mail sur un terminal donne le code du coffre, 80085, selon Push Square. La météorite se revend à Kenton. À tester en jeu pour la récompense exacte.",
+   "Un seul guide en parle : Push Square situe un coffre sous la plateforme jaune BURG #1, à l'ouest de Mile Zero Air Station, avec un code 80085 donné par un e-mail sur un terminal. FinalBoss, ActuGaming et Dexerto ne le mentionnent pas, et nous ne l'avons pas ouvert : traite-le comme une info à tester.",
+   {
+    "h2": "Quel ordre suivre pour tout faire ?"
+   },
+   "Notre conseil : commence par Ocio, déjà vue pendant la mission, puis Noche et Ética Laxa, qui se suivent au sud de Key Lento. Enchaîne avec les trois épaves du sud-est (Cinco Torres, Lujuriosa, Santa Sierra) en une seule sortie de bateau. Évite de revendre en cours de route si tu vises l'ensemble complet : un ensemble entier rapporte plus que des objets isolés, d'après Push Square, sans chiffre précis. Pour le 100 %, regarde aussi notre guide 100 % de GTA 6.",
    {
     "h2": "Questions fréquentes"
    },
-   "Où acheter le scaphandre ? À Island Dreams.",
-   "Combien paie Kenton ? Peu par objet ; un ensemble complet rapporte plus (chiffres non précisés).",
-   "Tous les sites comptent-ils ? Non, Belpoint Strait et Bobcat Dive Site ne comptent pas."
+   "Où trouver le détecteur de métaux ? Il fait partie du matériel de plongée remis pendant la mission Island Dreams ; tu l'ouvres avec L1 ou LB sous l'eau.",
+   "Combien paie Kenton ? ActuGaming parle de plusieurs milliers de dollars au total ; aucun guide ne donne de prix par objet, donc nous ne chiffrons pas.",
+   "Faut-il toutes les épaves pour le 100 % ? Selon FinalBoss, 5 ensembles suffisent pour le trésor de Kenton, mais la ligne « 33 découvertes sous-marines » demande tout."
   ],
   "sources": [
    {
     "t": "Push Square",
     "u": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures"
+   },
+   {
+    "t": "FinalBoss",
+    "u": "https://finalboss.io/gta-6-kenton-underwater-discoveries"
+   },
+   {
+    "t": "ActuGaming",
+    "u": "https://www.actugaming.net/?p=835178"
+   },
+   {
+    "t": "Dexerto",
+    "u": "https://www.dexerto.com/wikis/gta-6/underwater-discovery-locations/"
    }
   ],
-  "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Trésors de Kenton et épaves GTA 6 : où plonger"
+  "credit": "Capture en jeu : GTASTUCE VICE",
+  "seo": "Trésors de Kenton GTA 6 : épaves, plongée, détecteur",
+  "img_alt": "Notre plongeur avec le détecteur de métaux au-dessus des débris d'une épave, au large de Key Lento",
+  "teste": "2026-11-24",
+  "updated": "2026-12-06T09:00:00+01:00"
  },
  {
   "slug": "2026-11-25-jeux-de-cartes-a-collectionner-gta-6",
