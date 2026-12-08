@@ -547,8 +547,11 @@ def fill(src, key, html_):
 
 
 def meta_html(a):
-    return (f'<div class="meta"><span class="cat c-{e(a["cat"])}">{e(CATS.get(a["cat"], a["cat"]))}</span>'
-            f'<time datetime="{e(a["date"])}">{fr_date(a["date"])}</time></div>')
+    if a.get("updated") and a["updated"][:10] > a["date"][:10]:
+        d = f'<time datetime="{e(a["updated"])}">Mis à jour le {fr_date(a["updated"])}</time>'
+    else:
+        d = f'<time datetime="{e(a["date"])}">{fr_date(a["date"])}</time>'
+    return f'<div class="meta"><span class="cat c-{e(a["cat"])}">{e(CATS.get(a["cat"], a["cat"]))}</span>{d}</div>'
 
 
 def post_card(a, prefix="", h="h3", attrs=""):
@@ -1142,7 +1145,9 @@ def matos_html(m):
 
 
 def build_static_pages(arts, secrets):
-    home = [a for a in arts if a["cat"] != "guide"]
+    # Le plus récent d'abord, en comptant les mises à jour : une page refaite remonte en tête.
+    arts = sorted(arts, key=lambda a: a.get("updated", a["date"]), reverse=True)
+    home = arts
     guides = [a for a in arts if a["cat"] in ("guide", "astuce")]
     guides.sort(key=lambda a: 0 if a.get("teste") else 1)  # guides testés en jeu en tête
     # ---------- Accueil (rendu complet au build : plus de second rendu en JavaScript) ----------
@@ -1163,7 +1168,7 @@ def build_static_pages(arts, secrets):
             vis = 5 <= i < 14
             cards.append(post_card(a, attrs=f' data-cat="{e(a["cat"])}"' + (' data-top="1"' if i < 5 else "") + ("" if vis else " hidden")))
         t = fill(t, "feed", "".join(cards))
-        cats = ["all"] + [c for c in CATS if c != "guide" and any(a["cat"] == c for a in home)]
+        cats = ["all"] + [c for c in CATS if any(a["cat"] == c for a in home)]
         t = fill(t, "chips", chips_html(cats, "Filtrer les actus"))
     t = fill(t, "guides", "".join(post_card(a) for a in guides[:6]))
     t = fill(t, "topics", topics_html())
