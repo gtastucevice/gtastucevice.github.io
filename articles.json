@@ -1736,8 +1736,8 @@
   "slug": "guide-defis-gta-6",
   "date": "2026-11-26T16:30:00+01:00",
   "cat": "guide",
-  "title": "Défis GTA 6 : la liste des 80 défis, comment les voir et lesquels faire en premier",
-  "chapo": "GTA 6 compte 80 défis répartis en 8 catégories de 10, consultables dans le menu Progression > Défis dès le début de la partie. Selon Dexerto, il en faut 70 pour le 100 % : voici les plus utiles, avec leurs conditions exactes.",
+  "title": "Défis GTA 6 : la liste des 80, héliports, golf, basket et billard expliqués",
+  "chapo": "GTA 6 compte 80 défis (8 catégories de 10) dans Progression > Défis : 50 débloquent le trophée « One Last Thing », 70 sont demandés pour le 100 %. Voici les conditions, les pièges et l'ordre que je te conseille.",
   "img": "assets/rs_vice_city_27.jpg",
   "topics": [
    "gta-6-debuter",
@@ -1748,35 +1748,43 @@
     "retenir": [
      [
       "Où",
-      "Menu Progression > section Défis"
+      "Menu Progression > Défis (8 catégories de 10)"
      ],
      [
-      "Combien",
-      "80 défis, 8 catégories de 10 (selon Dexerto)"
-     ],
-     [
-      "Quand",
-      "dès le début, dans n'importe quel ordre"
+      "Pour le trophée",
+      "50 défis sur 80 : « One Last Thing » (PowerPyx)"
      ],
      [
       "Pour le 100 %",
-      "70 défis sur 80 (à confirmer en jeu)"
+      "70 défis sur 80 (PowerPyx, FinalBoss)"
      ],
      [
       "Récompenses",
-      "non précisées par la source : à tester"
+      "aucune autre que le trophée, à notre connaissance : à tester"
+     ],
+     [
+      "Défis longs",
+      "héliports, 85 trésors, 100 paniers, Train Landing"
+     ],
+     [
+      "Notre conseil",
+      "cumule les défis qui se recoupent, garde les 10 plus durs pour la fin"
      ]
     ]
    },
-   "Les défis sont les objectifs que le jeu ne te met pas sous le nez : tuer 5 ennemis au corps à corps, flâner sur 41 héliports, trouver 11 épaves… Selon Dexerto, ils sont tous accessibles dès le départ. Je n'ai pas encore tout vérifié en jeu : les conditions viennent de leur liste, et les récompenses ne sont pas détaillées. Pour avancer en même temps sur les trophées, regarde aussi notre guide des trophées et succès.",
+   "Les défis sont les objectifs que le jeu ne te met pas sous le nez : tuer 5 ennemis au corps à corps, survoler 41 héliports, marquer dans 100 paniers… Cette page croise la liste de Dexerto, le guide de PowerPyx et les guides sport de FinalBoss, puis y ajoute notre ordre conseillé. Je n'ai pas encore validé chaque défi en jeu : tout ce qui n'est pas marqué comme vu par nous est à tester. Pour avancer en même temps sur les trophées, ouvre aussi notre guide des trophées et succès.",
    {
     "h2": "Où voir les défis dans GTA 6 ?"
    },
-   "Ouvre le menu Progression puis la section Défis. Tu y vois les objectifs de chaque catégorie et ceux déjà validés. Aucun ordre n'est imposé.",
+   "Ouvre le menu Progression puis la section Défis. Tu y lis l'objectif en cours et si le jeu a compté ta tentative. Aucun ordre n'est imposé et ils sont disponibles dès le début, d'après Dexerto.",
+   {
+    "h2": "Combien de défis faut-il faire (50, 70 ou 80) ?"
+   },
+   "Les 80 défis forment 8 catégories de 10. PowerPyx indique que 50 défis débloquent le trophée « One Last Thing » et que 70 sur 80 sont requis pour la liste du 100 %. FinalBoss donne les mêmes seuils. Tu peux donc laisser 10 défis de côté, et c'est utile : voir plus bas lesquels.",
    {
     "h2": "Quelles sont les 8 catégories de défis ?"
    },
-   "Combat, Crime, Exploration, Fitness, Commerces, Sports, Survie et Véhicules, avec 10 défis chacune. Les sections Sports, Survie et Véhicules sont décrites d'après un résumé de la source : vérifie les chiffres en jeu.",
+   "Combat, Crime, Exploration, Fitness, Commerces, Sports, Survie et Véhicules, avec 10 défis chacune.",
    {
     "h2": "Quels défis de combat et de crime faire en premier ?"
    },
@@ -1796,54 +1804,186 @@
      },
      {
       "t": "Braquages : ",
-      "d": "3 boutiques en une journée, sans mourir ni être arrêté (voir notre guide du braquage de bijouterie et celui de la police)."
+      "d": "3 boutiques en une journée sans mourir ni être arrêté (voir notre guide du braquage de bijouterie et celui de la police)."
      },
      {
       "t": "Vols de voiture : ",
-      "d": "3 car-jackings puis les livrer à un Pay 'n' Spray dans la même journée."
+      "d": "3 car-jackings livrés à un Pay 'n' Spray dans la même journée."
      },
      {
       "t": "Pro du vol de voiture : ",
-      "d": "gagner 100 000 $ en revendant des véhicules volés à un receleur ou à un Pay 'n' Spray."
+      "d": "100 000 $ de véhicules volés revendus dans la journée."
      }
     ]
    },
    {
-    "h2": "Quels sont les défis d'exploration (et les plus longs) ?"
+    "h2": "Quels sont les défis d'exploration et comment les réussir ?"
    },
-   "Les plus longs : trouver les 85 trésors sous-marins, les 11 épaves « trou noir » de l'océan, découvrir 100 animaux, 100 véhicules et 100 armes pour l'Encyclopédie, et survoler les 41 héliports de Vice City et Vice Beach en moins de 10 minutes à 30,5 m ou moins. Pour les épaves, commence par notre guide des trésors de Kenton et de la plongée.",
+   "C'est la catégorie la plus longue. Le tableau résume ce que demandent les dix défis d'après nos sources.",
    {
-    "h2": "Quels sont les défis de fitness et de commerces ?"
+    "retenir": [
+     [
+      "Héliports",
+      "41 héliports de Vice City et Vice Beach à 30,5 m (100 pieds) ou moins, en moins de 10 min"
+     ],
+     [
+      "Gratte-ciels",
+      "sommet des 5 plus hauts buildings"
+     ],
+     [
+      "Trésors sous-marins",
+      "85 à ramasser"
+     ],
+     [
+      "Épaves « trou noir »",
+      "les 11 de l'océan"
+     ],
+     [
+      "Découvertes sous-marines",
+      "25 sites sur 33 (PowerPyx)"
+     ],
+     [
+      "WAiNK",
+      "scanner 4 points d'intérêt"
+     ],
+     [
+      "Cartes",
+      "3 cartes dans chacun des 5 comtés"
+     ],
+     [
+      "Encyclopédie",
+      "100 animaux, véhicules et armes découverts"
+     ],
+     [
+      "Train",
+      "1,6 km (1 mile) en train dans chacun des 5 comtés, dans la journée"
+     ],
+     [
+      "Road trip",
+      "rejoindre toutes les villes sans quitter le véhicule, sauf pour le plein"
+     ]
+    ]
    },
-   "Fitness : t'inscrire dans une salle, marcher 8 km, pédaler 24 km, nager 4,9 km en une journée, et atteindre le niveau 4 de muscu puis de cardio avec Jason et Lucia, 5 jours d'affilée. Commerces : 5 modifications dans un atelier de tuning, plus de 5 000 $ de vêtements, plus de 20 000 $ en une visite chez le tuner ou plus de 50 000 $ chez Ammu-Nation (voir notre guide de la personnalisation).",
+   "Héliports : PowerPyx précise qu'il en existe 43 mais que 41 suffisent, sans dire lesquels sont facultatifs. La répartition qu'il donne (par exemple 12 à Tequesta et 12 à Downtown) aide à préparer un trajet en boucle. Tout hélicoptère convient ; la précision compte plus que la vitesse, donc survole chaque pad en douceur. Lance le chrono seulement quand ton itinéraire est dessiné sur la carte. Pour trouver un appareil, lis notre guide des avions et hélicoptères.",
+   "Gratte-ciels : nos sources ne sont pas d'accord sur la zone. Dexerto FR parle de Vice-Dale County, PowerPyx cite cinq tours de Vice City et Vice Beach (Tequesta Retreat, Tequesta, Downtown, Bayside et Washington Beach), dont certaines ne s'atteignent qu'en volant. Dans le doute, prépare un hélicoptère. Je n'ai pas fait ce défi : à tester.",
+   "Épaves et trésors : commence par notre guide des trésors de Kenton et de la plongée, qui s'appuie sur nos propres captures. Les cartes à collectionner ont leur guide et WAiNK aussi.",
    {
-    "h2": "Combien de défis faut-il pour le 100 % ?"
+    "h2": "Comment réussir les défis de golf ?"
    },
-   "D'après la source, 70 sur 80, et le trophée « Une dernière chose » demanderait 50 défis. Ces deux chiffres sont à confirmer dans ta liste de trophées.",
+   "Selon FinalBoss, le jeu compte cinq parcours : trois mini-golfs (King Gator Adventure Golf à Buckskin Swamp, Frontier Adventure Golf à Waning Sands, Dino Golf Challenge à Frogswater) et deux golfs (Leaf Links à Vice Beach, Mount Hailes à Waning Sands). Les défis, eux, ne parlent que de King Gator et Frontier.",
+   {
+    "steps": [
+     {
+      "t": "Golf Rookie : ",
+      "d": "18 trous à King Gator ou Frontier en moins de 30 minutes, à -3 ou mieux (une faute de frappe de PowerPyx écrit « 3 minutes » : c'est bien 30)."
+     },
+     {
+      "t": "Golf Pro : ",
+      "d": "18 trous sur chacun des deux parcours dans la journée, au par ou mieux."
+     },
+     {
+      "t": "Double Hole In One : ",
+      "d": "deux trous en un d'affilée sur une partie ; aucun conseil fiable trouvé, c'est surtout de la chance."
+     }
+    ]
+   },
+   {
+    "h2": "Comment réussir les défis de basket ?"
+   },
+   "Il y a 100 paniers à Leonida. Pour le 100 %, FinalBoss indique qu'il suffit d'en réussir 90 différents ; le défi « Basketball Pro » demande les 100. Un seul tir réussi par panier suffit et un panier ne compte qu'une fois. Suis ta progression dans Progression > Activités > Basket.",
+   {
+    "steps": [
+     {
+      "t": "Rookie : ",
+      "d": "marquer dans 3 paniers différents en une journée. PowerPyx signale deux terrains avec 4 paniers sous l'autoroute entre Salton et Tequesta."
+     },
+     {
+      "t": "Série : ",
+      "d": "10 tirs réussis d'affilée en moins de 2 minutes."
+     },
+     {
+      "t": "Tournée : ",
+      "d": "au moins un panier dans chacun des 5 comtés."
+     },
+     {
+      "t": "Pro : ",
+      "d": "les 100 paniers (inutile pour le 100 %, voir plus bas)."
+     }
+    ]
+   },
+   {
+    "h2": "Comment réussir les défis de billard ?"
+   },
+   "Pool Streak : gagner dans 3 salles différentes dans la journée sans perdre ni abandonner. Triple Bank : la blanche touche 3 bandes avant de rentrer une bille. 8-Ball Break : empocher la bille 8 dès la casse, ce qui relève surtout du hasard ; PowerPyx conseille de remettre la partie à zéro pour retenter. FinalBoss liste six lieux (Skeeter's à Hamlet, Zotico's à Balsero, The Thirsty Wolf à Belville, Jacob's Tavern à Millport, Delights Cabaret à Port Gellhorn, Kowaachobee Cafe & Bar à Buckskin Swamp) et rappelle de jouer chaque partie en entier.",
+   {
+    "h2": "Quels défis de fitness et de commerces ?"
+   },
+   "Fitness : t'inscrire dans une salle, marcher 8 km, pédaler 24 km et nager 4,9 km dans la journée, puis le niveau 4 en muscu et en cardio avec Jason et Lucia cinq jours d'affilée (voir notre guide de la salle de sport). Commerces : 5 modifications en atelier, plus de 5 000 $ de vêtements, plus de 20 000 $ en une visite chez le tuner et 50 000 $ cumulés chez Ammu-Nation (voir notre guide de la personnalisation).",
+   {
+    "h2": "Dans quel ordre faire les défis ?"
+   },
+   {
+    "steps": [
+     {
+      "t": "1. Les défis du quotidien : ",
+      "d": "marche, vélo, natation, achats, salle. Ils se cumulent avec le reste de l'histoire."
+     },
+     {
+      "t": "2. Les défis qui se recoupent : ",
+      "d": "scanner WAiNK, cartes et collectionnables dans la même sortie ; les deux stands de tir le même jour pour Marksman."
+     },
+     {
+      "t": "3. Les défis « une journée » : ",
+      "d": "lance-les depuis une sauvegarde propre et finis toutes les étapes dans la même session."
+     },
+     {
+      "t": "4. En dernier : ",
+      "d": "héliports, Train Landing et Basketball Pro. FinalBoss conseille de laisser jusqu'à 10 défis durs pour après le 100 %."
+     }
+    ]
+   },
+   "Notre conseil : vise d'abord les 50 du trophée, puis choisis tes 20 suivants parmi ceux que tu peux faire avec ton matériel actuel. Erreur à éviter : lancer un défi chronométré (héliports, road trip) sans avoir préparé le trajet.",
    {
     "h2": "Questions fréquentes"
    },
    {
     "h2": "Y a-t-il une récompense pour chaque défi ?"
    },
-   "La source n'en cite aucune : à tester en jeu.",
+   "Aucune source consultée n'en liste, à part le trophée à 50 défis. Si tu en vois une en jeu, dis-le nous.",
    {
     "h2": "Faut-il finir l'histoire pour les défis ?"
    },
-   "Non, ils sont disponibles dès le début d'après Dexerto.",
+   "Non, la plupart sont disponibles dès le début. PowerPyx signale une exception : l'entraînement équilibré en salle (Balanced Workout) serait limité à la fin de l'histoire (chapitre 5), à confirmer.",
    {
     "h2": "Peut-on rater un défi ?"
    },
-   "Ceux à durée limitée (« en une journée », « en moins de 20 min ») se retentent : à confirmer."
+   "Ceux à durée limitée (« en une journée », « en moins de 20 min ») se retentent d'après nos sources, mais ce point reste à tester."
   ],
   "sources": [
    {
     "t": "Dexerto FR – défis de GTA 6",
     "u": "https://www.dexerto.fr/gta/defis-gta-6-1664403/"
+   },
+   {
+    "t": "Dexerto – GTA 6 challenges",
+    "u": "https://www.dexerto.com/wikis/gta-6/challenges/"
+   },
+   {
+    "t": "PowerPyx – GTA 6 all challenges guide",
+    "u": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+   },
+   {
+    "t": "FinalBoss – challenges, 50 et 70 défis",
+    "u": "https://finalboss.io/gta-6-all-challenges"
+   },
+   {
+    "t": "FinalBoss – golf, mini-golf et billard",
+    "u": "https://finalboss.io/gta-6-golf-mini-golf-locations"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Défis GTA 6 : la liste des 80 et lesquels faire d'abord"
+  "seo": "Défis GTA 6 : liste des 80, héliports, golf, basket",
+  "updated": "2026-12-08T09:00:00+01:00"
  },
  {
   "slug": "2026-11-26-defis-exploration-heliports-epaves-gratte-ciels-gta-6",
@@ -1940,7 +2080,9 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Défis d'exploration GTA 6 : héliports, épaves, tours"
+  "seo": "Défis d'exploration GTA 6 : héliports, épaves, tours",
+  "merged_into": "guide-defis-gta-6",
+  "updated": "2026-12-08T09:00:00+01:00"
  },
  {
   "slug": "2026-11-26-defis-sports-golf-basket-billard-gta-6",
@@ -2033,7 +2175,9 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Défis golf, basket et billard dans GTA 6"
+  "seo": "Défis golf, basket et billard dans GTA 6",
+  "merged_into": "guide-defis-gta-6",
+  "updated": "2026-12-08T09:00:00+01:00"
  },
  {
   "slug": "guide-activites-secondaires-gta-6",
