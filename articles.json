@@ -8007,29 +8007,132 @@
  {
   "slug": "2026-11-19-streamer-fini-gta-6-en-7-heures",
   "date": "2026-11-19T10:30:00+01:00",
-  "cat": "drama",
-  "title": "Un streamer dit avoir fini GTA 6 en 7 heures : les joueurs n'y croient pas",
-  "chapo": "Le streamer N3on affirme avoir bouclé l'histoire en direct en une nuit. Rockstar, lui, parlait plutôt de 80 heures.",
+  "cat": "guide",
+  "title": "Durée de vie de GTA 6 : combien d'heures pour le finir (histoire, 100 %, speedrun)",
+  "chapo": "Il faut compter entre 60 et 80 heures pour l'histoire de GTA 6, plus de 120 heures avec les secondaires et environ 200 heures pour le 100 % (estimation). Un streamer dit l'avoir bouclée en 7 heures : voici pourquoi ça ne veut pas dire la même chose.",
   "img": "assets/rs_jason_lucia_voiture.jpg",
   "body": [
-   "À peine le jeu sorti, le streamer N3on affirme avoir terminé l'histoire de GTA 6 en direct, en environ sept heures. L'info est relayée par TalkEsport et reprise dans le direct de Selectra.",
-   "Problème : Rob Nelson, de Rockstar, évoquait environ 80 heures pour sa propre partie. Sur X, beaucoup de joueurs doutent du chrono : rusher les missions principales sans rien explorer, ce n'est pas vraiment « finir » le jeu.",
-   "Notre avis : prends ton temps. Avec une carte environ deux fois plus grande que celle de GTA 5, le vrai jeu, c'est tout ce qu'il y a autour de l'histoire.",
-   "Attention aux spoilers : les vidéos de ces runs circulent déjà. Si tu ne veux rien savoir, coupe les mots-clés « GTA 6 fin » sur X, TikTok et YouTube."
+   {
+    "retenir": [
+     [
+      "Histoire seule",
+      "60 h (compteur du Journal du Geek) à 80 h (partie de Rob Nelson, Rockstar), avec des objectifs optionnels dans ce dernier chiffre"
+     ],
+     [
+      "Fourchette de joueurs",
+      "42 à 115 h pour 4 joueurs sondés par IGN, sur 91 missions d'histoire"
+     ],
+     [
+      "Histoire + secondaires",
+      "Plus de 120 h (estimation Journal du Geek, non mesurée)"
+     ],
+     [
+      "100 % / platine",
+      "Environ 200 h (estimation Mashable, rien d'officiel)"
+     ],
+     [
+      "Speedrun",
+      "Un streamer annonce 7 h pour l'histoire ; un premier record du monde est revendiqué après 50 h sans dormir"
+     ],
+     [
+      "Notre conseil",
+      "Prévois 70 h pour une histoire tranquille, 120 h si tu fais les activités, 200 h si tu vises le platine"
+     ]
+    ]
+   },
+   "Tu te demandes combien de temps il faut pour finir GTA 6 ? Pour l'histoire seule, compte 60 à 80 heures. Avec les activités annexes, on passe largement au-dessus de 120 heures, et le 100 % tourne autour de 200 heures selon les estimations. Rockstar n'a publié aucune durée officielle, donc tout ce qui suit vient de testeurs, de joueurs et de médias : on t'indique à chaque fois d'où vient le chiffre.",
+   {
+    "h2": "Combien d'heures pour finir l'histoire de GTA 6 ?"
+   },
+   "Deux repères reviennent partout. D'abord les 80 heures de Rob Nelson, de Rockstar North : c'est la durée de sa propre partie, jouée en février 2026, selon GamesRadar et Dexerto. Attention, Dexerto précise que ce chiffre inclut « quelques objectifs optionnels à conséquences narratives » : ce n'est donc pas le temps des seules missions principales, même si un tableau de la même page l'affiche en « histoire principale ». Ensuite, le compteur du Journal du Geek, qui a terminé l'histoire avant la sortie en suivant globalement la trame principale : environ 60 heures.",
+   "Les deux chiffres ne se contredisent pas, ils mesurent des choses différentes. Pour repère, Dexerto donne GTA 5 à 32 heures d'histoire et Red Dead Redemption 2 à 51 heures. GTA 6 s'installe donc nettement au-dessus de ses prédécesseurs. Avant la sortie, Insider Gaming parlait d'environ 50 heures : l'estimation était trop basse.",
+   {
+    "h2": "Quelle est la vraie fourchette selon les joueurs ?"
+   },
+   "Selon IGN, relayé par IBTimes, quatre joueurs ont mis entre 42 et 115 heures pour finir la campagne, qui compte 91 missions d'histoire. Les deux autres joueurs se situent à 65 et 72 heures. L'écart est énorme : 42 heures pour quelqu'un qui enchaîne les missions, 115 heures pour un testeur qui explore tout en route. Ces chiffres sont des temps déclarés, sans précision sur ce que chacun a fait à côté.",
+   "Notre lecture : la médiane tourne autour de 65 à 70 heures. Si tu joues à ton rythme, sans te forcer à explorer mais sans courir non plus, c'est le chiffre à garder en tête.",
+   {
+    "h2": "Combien de temps avec les missions secondaires et les activités ?"
+   },
+   "C'est là que l'estimation devient floue. Le Journal du Geek écrit qu'il faudra « au moins plus du double » de son temps d'histoire pour platiner, soit plus de 120 heures, sans l'avoir mesuré. Mashable parle d'au moins 200 heures en comptant les quêtes annexes et les succès, hors temps libre à Vice City. Dexerto, de son côté, laisse la case « histoire + extras » à « à déterminer ». Autrement dit : personne n'a encore de mesure fiable, seulement des projections.",
+   {
+    "h2": "Combien de temps pour le 100 % et le platine ?"
+   },
+   "Le platine de GTA 6 réclame le 100 % du jeu. Dexerto le rappelle : Rockstar n'a communiqué aucune durée officielle pour le 100 %. L'estimation de 200 heures (Mashable) est cohérente avec ce qu'on voit chez Red Dead Redemption 2 (196 heures pour le 100 % selon Dexerto) mais reste une estimation. Dans notre guide des trophées, nous découpons ça en 60 à 80 heures d'histoire, une centaine d'heures pour les objectifs du 100 % et 10 à 20 heures de ménage : c'est aussi une estimation, pas un chrono.",
+   "Pour savoir ce qui t'attend exactement, regarde notre liste chiffrée du 100 % (39 opérations de gangs, 22 braquages de banque, 300 cascades…) et le guide des trophées avec l'ordre conseillé pour le platine.",
+   {
+    "h2": "Un streamer a-t-il vraiment fini GTA 6 en 7 heures ?"
+   },
+   "Le streamer N3on affirme avoir bouclé l'histoire en direct en environ sept heures, selon TalkEsport et le direct de Selectra. Les joueurs doutent : rusher les missions principales, c'est autre chose que « finir » le jeu comme l'a joué Rockstar. Le Journal du Geek rappelle d'ailleurs que les voyages rapides font gagner du temps à ceux qui foncent. Prends ce chiffre pour un run de vitesse revendiqué, pas pour une durée de vie : nous n'avons pas pu le vérifier et il ne concerne pas ta première partie.",
+   "Côté speedrun, un premier record du monde est revendiqué deux jours après la sortie par un streamer qui aurait tenu plus de 50 heures sans dormir (Gamewave, voir notre page dédiée). Là aussi, c'est une revendication, pas un classement officiel.",
+   {
+    "h2": "Combien de temps prévoir selon ta façon de jouer ?"
+   },
+   "Voici notre synthèse, à partir des sources ci-dessus. Les trois premières lignes sont des estimations, la dernière est une revendication de streamer :",
+   {
+    "retenir": [
+     [
+      "Run pressé, missions principales",
+      "environ 40 à 50 h (le plus bas des 4 joueurs IGN : 42 h)"
+     ],
+     [
+      "Histoire tranquille",
+      "60 à 80 h (JDG 60 h, Nelson 80 h)"
+     ],
+     [
+      "Histoire + activités importantes",
+      "plus de 120 h (estimation)"
+     ],
+     [
+      "100 % et platine",
+      "environ 200 h (estimation Mashable)"
+     ],
+     [
+      "Speedrun annoncé",
+      "7 h pour N3on, non vérifié"
+     ]
+    ]
+   },
+   "Ce tableau sert à planifier, pas à te mettre la pression. Ton temps réel dépendra surtout de ce que tu fais entre deux missions : conduire, pêcher, plonger, explorer.",
+   {
+    "h2": "Notre conseil et les erreurs à éviter"
+   },
+   "Ne te fie pas à un seul chiffre. Un « 80 heures » peut vouloir dire histoire seule ou histoire plus options, et un « 200 heures » est une projection. Évite de rusher l'histoire si tu veux profiter du jeu : la carte est environ deux fois plus grande que celle de GTA 5, et une bonne partie du plaisir est autour des missions. Si tu vises le platine, commence par notre guide des trophées pour ne rater aucun trophée ratable, puis lance les objectifs longs un par un. Enfin, ne regarde pas les vidéos de runs terminés si tu veux garder la surprise : on y croise des spoilers de fin.",
+   {
+    "h2": "Questions fréquentes"
+   },
+   "Rockstar a-t-il donné une durée officielle pour GTA 6 ? Non. Le seul repère de Rockstar est la partie de Rob Nelson, environ 80 heures, rapportée par la presse.",
+   "Combien de missions d'histoire compte GTA 6 ? 91 missions d'histoire, selon IGN et Mashable repris par IBTimes.",
+   "Le 100 % est-il obligatoire pour le platine ? Oui : le platine demande tous les trophées, dont l'or « A Long Road » (100 % du jeu), selon les guides de trophées. La durée du 100 % reste estimée à environ 200 heures."
   ],
   "sources": [
    {
-    "t": "Selectra – direct du lancement",
-    "u": "https://selectra.info/telecom/actualites/marche/gta-6-direct-sortie-19-novembre-psn"
+    "t": "Journal du Geek – durée de vie de GTA 6, notre compteur (18/11)",
+    "u": "https://www.journaldugeek.com/2026/11/18/quelle-est-la-duree-de-vie-de-gta-6-on-a-termine-lhistoire-voici-notre-compteur/"
    },
    {
-    "t": "Clubic – premiers retours de joueurs",
-    "u": "https://www.clubic.com/actualite-639871-ca-y-est-ils-ont-joue-a-gta-6-et-le-jeu-a-tout-d-un-opus-juste-exceptionnel.html"
+    "t": "Dexerto – combien de temps pour terminer GTA 6",
+    "u": "https://www.dexerto.fr/gta/combien-temps-pour-terminer-gta-6-duree-vie-1664031/"
+   },
+   {
+    "t": "IBTimes UK – durée de la campagne, 4 joueurs et 200 h",
+    "u": "https://www.ibtimes.co.uk/gta-6-main-campaign-playtime-four-player-runs-1833767"
+   },
+   {
+    "t": "GamesRadar – la partie de 80 h d'un développeur Rockstar",
+    "u": "https://www.gamesradar.com/games/grand-theft-auto/how-long-is-gta-6-about-80-hours-according-to-one-rockstar-devs-playthrough/"
+   },
+   {
+    "t": "Selectra – direct du lancement",
+    "u": "https://selectra.info/telecom/actualites/marche/gta-6-direct-sortie-19-novembre-psn"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "topics": [],
-  "seo": "GTA 6 fini en 7 heures par un streamer ?"
+  "topics": [
+   "gta-6-debuter"
+  ],
+  "seo": "Durée de vie GTA 6 : 60 à 80 h l'histoire, 200 h le 100 %",
+  "updated": "2026-12-09T08:40:00+01:00"
  },
  {
   "slug": "2026-11-19-bigfoot-chien-jet-ski-secrets-gta-6",
