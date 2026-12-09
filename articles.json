@@ -4612,8 +4612,8 @@
   "slug": "2026-11-24-mise-a-jour-01-002-002-gta-6-correctifs",
   "date": "2026-11-24T08:45:00+01:00",
   "cat": "actu",
-  "title": "GTA 6 : la mise à jour 01.002.002 corrige les plantages, la météo bloquée et le niveau de recherche",
-  "chapo": "Rockstar a publié le 23 novembre la première mise à jour de GTA 6 depuis la sortie : la 01.002.002 (environ 604 Mo sur PS5, 1,6 Go sur Xbox). Elle corrige des plantages, la météo qui ne changeait plus, une sauvegarde automatique défectueuse, des appels qui ne se lançaient pas et un bug qui empêchait de faire baisser les étoiles.",
+  "title": "Mises à jour GTA 6 : le patch du 8 décembre et tout l'historique des correctifs",
+  "chapo": "Rockstar a publié le 8 décembre un nouveau patch de GTA 6 pour PS5 et Xbox Series X|S : trois missions réparées, des sauvegardes automatiques ajustées et des bugs d'affichage corrigés. C'est le troisième gros correctif depuis la sortie, après celui du 23 novembre et celui du 30 novembre (plus de 100 corrections).",
   "img": "assets/rs_vicecity_sign.jpg",
   "topics": [
    "gta-6-debuter",
@@ -4623,24 +4623,105 @@
    {
     "retenir": [
      [
-      "Version",
-      "01.002.002"
+      "Dernier patch",
+      "8 décembre 2026 (mardi), PS5 et Xbox Series X|S"
      ],
      [
-      "Date",
-      "23 novembre 2026"
+      "Ce qu'il répare",
+      "3 missions (Fully Catered, Power Play, The Cartel Heist), sauvegardes automatiques, effet de chaleur, modèles de personnages"
      ],
      [
       "Taille",
-      "environ 604 Mo (PS5), 1,6 Go (Xbox Series X|S), selon Beebom"
+      "environ 1,8 Go selon TechJuice ; 1,77 Go (Xbox) et environ 612 Mo (PS5) selon Digg : les sources divergent"
      ],
      [
-      "À faire",
-      "lancer la mise à jour depuis la console, sans attendre"
+      "Numéro de version",
+      "non tranché : 930.087.001 d'un côté, 1.0.3.1 de l'autre"
+     ],
+     [
+      "Prochain patch",
+      "rien d'annoncé par Rockstar"
+     ],
+     [
+      "Notre conseil",
+      "installe-le avant de reprendre une mission, et fais une sauvegarde manuelle"
      ]
     ]
    },
-   "Voici ce que change le premier patch post-lancement de GTA 6, d'après le suivi de Beebom qui reprend les notes de Rockstar. Si tu as eu des plantages ou des missions bloquées, c'est probablement pour toi.",
+   "Si tu as été bloqué dans une mission ces derniers jours, ce patch est sans doute pour toi. Nous n'avons pas lu les notes officielles de Rockstar : tout ce qui suit vient de la presse spécialisée, et nous n'avons pas encore pu tester ces correctifs dans notre partie.",
+   {
+    "h2": "Que corrige le patch du 8 décembre de GTA 6 ?"
+   },
+   "D'après TechJuice et la fiche relayée par Digg, Rockstar liste trois missions réparées et des ajustements de sauvegarde automatique :",
+   {
+    "steps": [
+     {
+      "t": "Fully Catered : ",
+      "d": "la mission s'affichait en double et plantait à la fin."
+     },
+     {
+      "t": "Power Play : ",
+      "d": "les photos et le tableau blanc restaient bloqués, ce qui empêchait d'avancer."
+     },
+     {
+      "t": "The Cartel Heist : ",
+      "d": "les sacs d'explosifs disparaissaient de la camionnette après une mort."
+     },
+     {
+      "t": "Sauvegardes automatiques : ",
+      "d": "plusieurs cas sont ajustés. Pour comprendre le système, lis notre guide pour sauvegarder dans GTA 6."
+     },
+     {
+      "t": "Affichage : ",
+      "d": "un effet de chaleur et des modèles de personnages qui fusionnaient ou devenaient invisibles sont corrigés."
+     }
+    ]
+   },
+   {
+    "h2": "Pourquoi les sources ne donnent-elles pas la même version ni la même taille ?"
+   },
+   "TechJuice parle d'une mise à jour « 930.087.001 » d'environ 1,8 Go sur les deux consoles. Or ce numéro est celui du patch du 30 novembre, selon Shacknews. Les titres de presse cités par Digg évoquent plutôt 1.003.001 ou 1.0.3.1, avec 1,77 Go sur Xbox et environ 612 Mo sur PS5. Notre lecture : le numéro dépend sans doute de la plateforme et de la région, et TechJuice a pu reprendre celui du patch précédent. Regarde simplement la taille que ta console affiche, et ne te fie pas à un numéro isolé.",
+   {
+    "h2": "Où en est-on : tous les patchs depuis la sortie ?"
+   },
+   {
+    "steps": [
+     {
+      "t": "13 et 16 novembre : ",
+      "d": "01.002.000 et 01.002.001, sans notes détaillées."
+     },
+     {
+      "t": "23 novembre : ",
+      "d": "01.002.002, plantages, météo figée, appels, niveau de recherche."
+     },
+     {
+      "t": "30 novembre : ",
+      "d": "930.087.001 (1.0.3.0 sur Xbox), plus de 100 corrections : missions bloquées, météo, police, armes, graphismes."
+     },
+     {
+      "t": "8 décembre : ",
+      "d": "numéro à confirmer, 3 missions, sauvegardes automatiques, affichage."
+     }
+    ]
+   },
+   "Le rythme est clair : un patch par semaine depuis le 23 novembre, d'abord un lundi, puis un mardi. TechJuice avait prédit un patch le 7 décembre, et il est finalement arrivé un jour plus tard. Rockstar n'a pas annoncé de calendrier : c'est une habitude constatée, pas une promesse.",
+   {
+    "h2": "Que faire si tu es bloqué dans une mission ?"
+   },
+   "Notre conseil : 1) installe le patch avant de relancer la mission ; 2) fais une sauvegarde manuelle ; 3) recharge ta dernière sauvegarde si la mission se comporte bizarrement. L'erreur à éviter est d'écraser ta seule sauvegarde en plein bug. Si tu avais décroché à cause d'un bug de police, notre page Police explique le système de recherche. Pour un plantage précis sur PS5, voir notre page sur l'erreur CE-108255-1.",
+   {
+    "h2": "Le patch ajoute-t-il du contenu ?"
+   },
+   "Non, rien dans les sources lues n'indique du nouveau contenu : ce sont des corrections. Pour GTA 6 Online, aucune date n'est annoncée ; lis notre point sur la date de sortie du multijoueur.",
+   {
+    "h2": "Questions fréquentes"
+   },
+   "Quelle est la dernière mise à jour de GTA 6 ? Celle du 8 décembre 2026, d'après TechJuice et Digg. Son numéro exact reste à confirmer.",
+   "Le patch efface-t-il ma sauvegarde ? Rien ne l'indique, mais une sauvegarde manuelle avant installation reste une bonne précaution.",
+   "Y aura-t-il un patch la semaine prochaine ? Rockstar n'a rien annoncé ; le rythme des trois dernières semaines laisse penser que oui, mais c'est une supposition.",
+   {
+    "h2": "Ce qu'a changé la mise à jour 01.002.002 du 23 novembre"
+   },
    {
     "h2": "Que corrige la mise à jour 01.002.002 de GTA 6 ?"
    },
@@ -4694,12 +4775,29 @@
   ],
   "sources": [
    {
-    "t": "Beebom",
+    "t": "TechJuice, patch du 8 décembre",
+    "u": "https://www.techjuice.pk/gta-6-december-8-update-fixes-bugs-that-were-disrupting-story-missions/"
+   },
+   {
+    "t": "Digg, fiche du patch du 8 décembre",
+    "u": "https://digg.com/gaming/p1649yn9"
+   },
+   {
+    "t": "Shacknews, patch du 30 novembre",
+    "u": "https://www.shacknews.com/article/151506"
+   },
+   {
+    "t": "PCGames.de, patch du 30 novembre",
+    "u": "https://www.pcgames.de/GTA-6-Spiel-55239/News/New-update-with-over-100-bug-fixes-1561524/"
+   },
+   {
+    "t": "Beebom, suivi des patchs",
     "u": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Mise à jour 01.002.002 de GTA 6 : ce qui change"
+  "seo": "Mise à jour GTA 6 du 8 décembre : ce qui change",
+  "updated": "2026-12-09T18:40:00+01:00"
  },
  {
   "slug": "guide-animaux-caresser-chiens-chats-gta-6",
