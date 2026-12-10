@@ -3650,9 +3650,9 @@
   "slug": "guide-voler-voiture-cloner-cle-gta-6",
   "date": "2026-11-25T16:40:00+01:00",
   "cat": "guide",
-  "title": "Comment voler une voiture dans GTA 6 : casser la vitre ou cloner la clé (et scanner avant)",
-  "chapo": "Dans GTA 6, certaines voitures proposent deux invites : casser la vitre ou cloner la clé. Selon NoobFeed, l'option de clonage, grisée en bas à droite de l'écran, est la plus discrète, et le scan WAiNK te dit si le véhicule est piégé.",
-  "img": "assets/rs_vicecity_gas_nuit.jpg",
+  "title": "Comment voler une voiture dans GTA 6 : vitre, Slim Jim ou clé clonée, et que faire des traceurs",
+  "chapo": "Pour voler une voiture dans GTA 6, scanne-la d'abord avec WAiNK : casse la vitre pour aller vite (alarme possible), crochète la portière au Slim Jim pour rester discret, ou clone la clé si elle est « sans clé ». Attention aux traceurs.",
+  "img": "assets/captures/vol-supercar-cloner-cle-gta-6.jpg",
   "topics": [
    "gta-6-police",
    "gta-6-debuter"
@@ -3661,71 +3661,119 @@
    {
     "retenir": [
      [
-      "Où",
-      "n'importe quelle voiture garée de Leonida (exemples cités : Grotti Carbonizzare, Pfister Comet S2)"
-     ],
-     [
-      "Invites",
-      "casser la vitre ou cloner la clé (option grisée en bas à droite)"
+      "Trois façons d'entrer",
+      "casser la vitre (rapide, bruyant), Slim Jim (lent, discret), clé clonée (voitures « sans clé »)"
      ],
      [
       "Avant de voler",
-      "scanner avec WAiNK : alarme, traceur, verrouillage"
+      "scanner avec WAiNK : verrouillage, alarme, clé, traceur, prix de revente"
      ],
      [
-      "Voiture de police",
-      "Bravado Buffalo State Trooper, si la policière te voit contrôler quelqu'un (à tester)"
+      "Outils",
+      "Slim Jim donné par le mécanicien Moses, cloneur de clé par Randy : tous deux en cours d'histoire (les sources divergent sur le moment exact)"
      ],
      [
-      "À savoir",
-      "guide basé sur NoobFeed : à vérifier en jeu"
+      "Traceur jaune / rouge",
+      "jaune : repéré seulement à l'arrêt ; rouge : la police est prévenue si tu ralentis trop (selon Playnews)"
+     ],
+     [
+      "Notre partie",
+      "l'invite « Cloner la clé » sur une supercar dans un garage de villa, 3 étoiles (capture ci-dessous)"
+     ],
+     [
+      "Notre conseil",
+      "scanne, choisis ton outil, roule vite et garde un garage libre pour la voiture"
      ]
     ]
    },
-   "Tu veux piquer une voiture sans déclencher l'alarme ni attirer la police ? Selon NoobFeed, le jeu te laisse le choix entre la manière brutale et la manière discrète. On a reformulé ses observations : ce sont celles d'un journaliste, pas les nôtres, donc à tester en jeu. Pour la partie recherche et étoiles, voir notre page Police.",
+   "Tu veux piquer une voiture sans que la police te tombe dessus dans la minute ? Il faut choisir son outil avant de s'approcher. Nous avons croisé PC Gamer, Playnews, GamesRadar et NoobFeed, et nous avons la capture d'un vol de supercar dans notre partie : c'est la seule partie testée de ce guide, le reste vient des sources et est marqué « à tester ». Pour la poursuite qui suit, voir notre page Police dans GTA 6.",
    {
     "h2": "Comment voler une voiture dans GTA 6 ?"
    },
-   "Approche-toi d'un véhicule verrouillé : le jeu affiche deux invites. Tu peux casser la vitre (rapide, bruyant) ou cloner la clé (plus discret). C'est l'invite de clonage, grisée en bas à droite de l'écran, qu'il faut viser.",
+   "Approche-toi de la portière et appuie sur le bouton d'interaction : le jeu t'indique si la voiture est verrouillée, alarmée ou « sans clé ». Selon PC Gamer, la plupart des voitures sont verrouillées et presque toutes ont une alarme. Tu as alors trois options. Casser la vitre te permet de monter en une ou deux secondes, puis de brancher les fils (mini-jeu avec les sticks). Le Slim Jim ouvre la portière sans casser la vitre. Le cloneur de clé, lui, ouvre et démarre la voiture sans branchement direct, mais seulement sur une voiture sans clé.",
    {
     "steps": [
      {
-      "t": "Approche-toi de la portière : ",
-      "d": "deux invites apparaissent sur les voitures de luxe comme la Grotti Carbonizzare ou la Pfister Comet S2."
+      "t": "1. Scanne d'abord : ",
+      "d": "avec l'appli WAiNK, tu vois verrouillage, alarme, traceur, état et prix de revente avant de t'approcher."
      },
      {
-      "t": "Choisis ton mode : ",
-      "d": "casser la vitre pour aller vite, cloner la clé pour rester discret."
+      "t": "2. Choisis ton outil : ",
+      "d": "vitre si tu es pressé, Slim Jim si des PNJ sont autour, cloneur si la voiture est « sans clé »."
      },
      {
-      "t": "Monte et pars : ",
-      "d": "évite de te faire voir par un policier, sinon la recherche se déclenche."
+      "t": "3. Monte et démarre : ",
+      "d": "après la vitre ou le Slim Jim, il reste le mini-jeu de branchement ; le cloneur démarre directement."
+     },
+     {
+      "t": "4. Pars sans t'arrêter : ",
+      "d": "surtout si un traceur rouge est signalé (voir plus bas)."
      }
     ]
    },
    {
-    "h2": "Comment savoir si une voiture a une alarme ou un traceur ?"
+    "capture": "assets/captures/vol-supercar-cloner-cle-gta-6.jpg",
+    "legende": "Notre partie : une supercar orange dans le garage d'une villa. L'invite « Cloner la clé » s'affiche en bas à droite et la recherche est à 3 étoiles. Capture de notre partie."
    },
-   "Utilise l'application WAiNK de ton téléphone pour scanner le véhicule avant de le voler. NoobFeed cite l'exemple d'une van Burrito « Class A '99 », déverrouillée, sans alarme ni traceur : parfaite pour un premier essai. Tout sur le scan est dans notre guide WAiNK.",
+   {
+    "h2": "Casser la vitre, Slim Jim ou clé clonée : lequel choisir ?"
+   },
+   "Les sources s'accordent sur le principe : la vitre est la voie bruyante, les deux autres sont plus discrètes. GamesRadar, qui s'appuie sur l'Extended Look d'août, le dit au conditionnel (une supposition, pas un fait vérifié). PC Gamer et Playnews, plus récents, détaillent davantage. Voici notre synthèse, avec les points où elles divergent.",
+   "Casser la vitre : le plus rapide, mais l'alarme se déclenche sur une voiture alarmée, les PNJ regardent et le propriétaire peut prévenir la police. Playnews signale une icône de bouclier rouge à côté de « Briser la vitre » quand une alarme est présente : repère-la avant d'appuyer.",
+   "Slim Jim : plus lent, mais sans casse ni alarme selon PC Gamer. Il se récupère auprès du mécanicien Moses. Divergence : PC Gamer précise qu'on ne peut pas ouvrir une voiture déjà occupée, Playnews dit qu'il ouvre toute voiture dont l'alarme est la seule protection. Après ouverture, le branchement direct reste à faire (Playnews, à tester en jeu).",
+   "Cloneur de clé : tu te places à côté d'une voiture sans clé et tu utilises ton téléphone. C'est l'option « grisée » en bas à droite que NoobFeed et notre capture montrent sur une supercar. Randy le donne, à mi-parcours selon Playnews. On ne détaille pas la mission pour ne pas spoiler.",
+   {
+    "h2": "Comment fonctionnent les traceurs, et comment s'en débarrasser ?"
+   },
+   "Les deux guides ne nomment pas tout à fait les mêmes choses. Playnews distingue un traceur jaune (la police ne te localise que si tu t'arrêtes quelques secondes) et un traceur rouge (la position part à la police si ta vitesse reste basse environ cinq secondes). PC Gamer parle d'un traceur « standard » qui bloque le tuning et d'un « avancé » qui prévient la police ; nous n'avons lu que le résumé de cette partie, donc prudence.",
+   "Pour s'en débarrasser, seul Playnews donne une méthode : payer l'immatriculation de la voiture dans un Pay 'n' Spray retire le traceur jaune. Le rouge n'a pas de solution décrite : le Pay 'n' Spray refuse ces voitures, elles ne rentrent pas dans un garage perso, et l'abandonner près du départ d'une mission transforme la zone en zone de crime. Conseil de Playnews : la laisser loin de ta destination. Tout cela est à tester en jeu.",
+   {
+    "h2": "Où garer, revendre ou garder la voiture volée ?"
+   },
+   "Selon PC Gamer, un Pay 'n' Spray accepte 3 voitures par jour (information tirée d'un résumé, à vérifier). Moses n'achète que de vieux modèles d'entrée de gamme, Randy que des voitures voyantes et chères : WAiNK te dit laquelle convient à qui. Pour garder une voiture, il faut un garage, à raison d'une voiture par garage : tout est dans notre guide des garages et planques. Si tu cherches les voitures que Randy veut, notre liste de Randy te les donne.",
+   "Sur la capture de la villa avec le 4x4 garé dans l'allée, on voit bien le décor typique d'un vol de voiture de luxe : propriété fermée, véhicule seul devant la maison. Ce sont de bons endroits pour s'entraîner à l'écart des patrouilles.",
+   {
+    "capture": "assets/captures/villa-4x4-allee-gta-6.jpg",
+    "legende": "Une villa de luxe et un 4x4 garé dans l'allée : le genre de cible dont parlent les guides. Capture de notre partie."
+   },
    {
     "h2": "Peut-on voler une voiture de police ?"
    },
-   "Oui, d'après NoobFeed : une Bravado Buffalo State Trooper peut être volée si une policière qui contrôle quelqu'un te voit. Le coffre des voitures de police permettrait aussi de récupérer armes, objets et outils, mais cette info vient d'un « initié » cité par le site : c'est une rumeur, à tester en jeu.",
+   "NoobFeed indique qu'une Bravado Buffalo State Trooper peut être volée si la policière qui contrôle quelqu'un te voit, et qu'un « initié » évoquerait des armes dans le coffre. C'est une rumeur : nous ne l'avons pas testée. Quoi qu'il arrive, voler une voiture de patrouille te met la police sur le dos : relis la page Police avant de t'y risquer.",
+   {
+    "h2": "Notre conseil : quelles erreurs éviter ?"
+   },
+   "Ne casse pas la vitre à côté d'un policier. Ne t'arrête jamais dans une voiture à traceur rouge. Ne prends pas une voiture que ni Moses ni Randy ne rachètera si tu cherches de l'argent : scanne d'abord. Et ne compte pas sur un garage plein : libère une place avant d'aller piquer quelque chose de rare.",
    {
     "h2": "Questions fréquentes"
    },
-   "Cloner la clé est présenté comme la voie discrète, casser la vitre comme la voie rapide : à toi de choisir selon la situation.",
-   "Faut-il scanner avant de voler ? Ce n'est pas obligatoire, mais ça évite les mauvaises surprises (alarme, traceur).",
-   "La police réagit-elle toujours ? Si un agent te voit, la recherche monte : voir la page Police pour la semer."
+   "Quelle méthode est la plus discrète ? Le Slim Jim et le cloneur de clé, car ils n'ouvrent pas la voiture en cassant la vitre ; la vitre déclenche l'alarme sur les voitures alarmées.",
+   "Faut-il scanner avant de voler ? Ce n'est pas obligatoire, mais WAiNK indique alarme, traceur et prix de revente : c'est le meilleur moyen d'éviter une mauvaise surprise.",
+   "Comment retirer un traceur ? Selon Playnews, il faut payer l'immatriculation au Pay 'n' Spray pour le traceur jaune ; aucune méthode connue pour le rouge. À tester en jeu."
   ],
   "sources": [
+   {
+    "t": "PC Gamer",
+    "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-steal-cars/"
+   },
+   {
+    "t": "Playnews",
+    "u": "https://www.playnews.gg/guides/voler-une-voiture-et-retirer-un-traceur-dans-gta-6-comment-s-y-prendre"
+   },
+   {
+    "t": "GamesRadar",
+    "u": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-steal-cars/"
+   },
    {
     "t": "NoobFeed",
     "u": "https://www.noobfeed.com/articles/10-hidden-gta-6-features-first-hours"
    }
   ],
-  "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Voler une voiture dans GTA 6 : vitre ou clé clonée"
+  "credit": "Capture en jeu : GTASTUCE VICE",
+  "seo": "Voler une voiture dans GTA 6 : vitre, Slim Jim, clé clonée",
+  "img_alt": "Notre partie : une supercar orange dans un garage de villa, l'invite « Cloner la clé » en bas à droite et 3 étoiles de recherche en haut à droite",
+  "teste": "2026-11-24",
+  "updated": "2026-12-10T08:40:00+01:00"
  },
  {
   "slug": "2026-11-25-salle-de-sport-jason-muscu-gta-6",
