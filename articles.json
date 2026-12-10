@@ -6454,7 +6454,7 @@
   "date": "2026-11-20T22:40:00+01:00",
   "cat": "actu",
   "title": "GTA 6 en chiffres : ventes, joueurs et records (mis à jour)",
-  "chapo": "Le seul chiffre de ventes officiel de GTA 6 à ce jour : 3,79 milliards de dollars de ventes au détail estimées le jour de sortie, et 32,5 millions d'unités précommandées (Take-Two). Tout le reste, 45 millions d'exemplaires compris, est une estimation ou une déclaration de Sony.",
+  "chapo": "Le seul chiffre de ventes officiel de GTA 6 reste 3,79 milliards de dollars de ventes au détail le jour de sortie, avec 32,5 millions d'unités précommandées (Take-Two). Dernière estimation en date (10 décembre) : environ 58,5 millions d'exemplaires selon GameDiscoverCo, non confirmée.",
   "img": "assets/rs_vicecity_skyline_nuit.jpg",
   "body": [
    {
@@ -6482,6 +6482,36 @@
     ]
    },
    "Entre les estimations de cabinets, les communiqués de l'éditeur et les déclarations de Sony, les chiffres de GTA 6 se mélangent vite. On a tout remis dans l'ordre, avec pour chaque chiffre sa date, sa source et son statut : officiel, déclaration ou estimation.",
+   {
+    "h2": "10 décembre : 58,5 millions d'exemplaires et 5 milliards de dollars, que vaut ce chiffre ?"
+   },
+   "Le dernier chiffre qui circule vient du cabinet GameDiscoverCo, relayé le 8 décembre par Player.One : environ 58,5 millions d'exemplaires de GTA 6 vendus à la fin novembre, pour près de 5 milliards de dollars de revenus bruts. Dans le détail, la répartition serait d'environ 77 % sur PS5 (autour de 45 millions) et 23 % sur Xbox Series X|S (autour de 13,5 millions). Statut : estimation d'analyste. Ni Rockstar ni Take-Two ne l'ont confirmée, et Player.One le dit lui-même : « pour l'instant, le chiffre de 58,5 millions reste une estimation d'analyste ».",
+   "Les sources ne se contredisent pas vraiment, elles ne mesurent pas la même période. Alinea Analytics parlait plus tôt d'environ 53 millions d'exemplaires et 4,7 milliards de dollars sur la première semaine ; GameDiscoverCo arrive à 58,5 millions un peu plus tard, avec une autre méthode. GTA BOOM, de son côté, rappelle que les seuls chiffres sortis de Take-Two restent les 3,79 milliards de dollars de ventes au détail du premier jour et les 32,5 millions de précommandes, et qu'il faudra attendre un chiffre audité. Le même article note un écart de nature entre ces 3,79 milliards (disques compris, selon l'éditeur) et les 2,36 milliards de Sensor Tower (numérique seulement).",
+   {
+    "retenir": [
+     [
+      "58,5 millions",
+      "Exemplaires vendus fin novembre selon GameDiscoverCo : estimation, non confirmée"
+     ],
+     [
+      "≈ 5 milliards $",
+      "Revenus bruts estimés par GameDiscoverCo : estimation"
+     ],
+     [
+      "77 % / 23 %",
+      "Répartition PS5 / Xbox Series X|S estimée par GameDiscoverCo : estimation"
+     ],
+     [
+      "≈ 53 millions, 4,7 Md $",
+      "Alinea Analytics, première semaine : estimation, autre période"
+     ],
+     [
+      "3,79 Md $ et 32,5 M",
+      "Seuls chiffres officiels (Take-Two, 20 novembre)"
+     ]
+    ]
+   },
+   "Ce que ça change pour toi : rien dans ta partie, mais ça éclaire un point utile. Si ces estimations tiennent, trois acheteurs sur quatre jouent sur PS5, donc le gros des retours de bugs et des guides de joueurs vient de cette console. Notre avis : retiens la fourchette (45 à 58 millions selon le cabinet et la date), pas un chiffre unique, et ne compare jamais des exemplaires à des dollars. Pour suivre les correctifs qui en découlent, lis notre point sur les mises à jour de GTA 6 ; pour l'engagement, voir les 683 millions d'heures jouées sur PlayStation.",
    {
     "h2": "Quels chiffres de GTA 6 sont officiels ?"
    },
@@ -6547,6 +6577,14 @@
   ],
   "sources": [
    {
+    "t": "Player.One (estimation GameDiscoverCo, 8 déc.)",
+    "u": "https://www.player.one/gta-6-reportedly-nears-60-million-copies-sold-generates-5-billion-record-time-164744"
+   },
+   {
+    "t": "GTA BOOM (chiffres Take-Two vs Sensor Tower)",
+    "u": "https://www.gtaboom.com/gta-6-just-set-the-biggest-entertainment-launch-record-in-history-5193"
+   },
+   {
     "t": "Journal du Geek (chiffres officiels, 23 nov.)",
     "u": "https://www.journaldugeek.com/2026/11/23/les-chiffres-officiels-de-gta-6-sont-tombes-cest-le-plus-grand-lancement-de-lhistoire-du-divertissement/"
    },
@@ -6580,8 +6618,8 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "GTA 6 en chiffres : ventes, joueurs, records (officiel)",
-  "updated": "2026-12-04T09:00:00+01:00"
+  "seo": "GTA 6 : ventes et records, 58,5 M estimés (10 déc.)",
+  "updated": "2026-12-10T18:40:00+01:00"
  },
  {
   "slug": "2026-11-20-mystere-mount-chiliad-gta-5-dans-gta-6",
