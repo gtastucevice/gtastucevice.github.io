@@ -4682,11 +4682,11 @@
      ],
      [
       "Taille",
-      "environ 1,8 Go selon TechJuice ; 1,77 Go (Xbox) et environ 612 Mo (PS5) selon Digg : les sources divergent"
+      "Xbox : environ 1,77 Go (Insider Gaming) ou 1,8 Go (Playnews). PS5 : 612 Mo selon Insider, 1,8 Go selon Playnews. Les sources divergent sur la PS5"
      ],
      [
       "Numéro de version",
-      "non tranché : 930.087.001 d'un côté, 1.0.3.1 de l'autre"
+      "930.087.001 selon TweakTown, Insider Gaming et Playnews (d'autres titres parlent de 1.003.001)"
      ],
      [
       "Prochain patch",
@@ -4699,6 +4699,43 @@
     ]
    },
    "Si tu as été bloqué dans une mission ces derniers jours, ce patch est sans doute pour toi. Nous n'avons pas lu les notes officielles de Rockstar : tout ce qui suit vient de la presse spécialisée, et nous n'avons pas encore pu tester ces correctifs dans notre partie.",
+   {
+    "h2": "Quoi d'autre dans le patch du 8 décembre, au-delà des trois missions ?"
+   },
+   "Au 11 décembre, aucun patch plus récent n'est annoncé. Les notes que TweakTown et Insider Gaming reprennent de Rockstar contiennent des corrections que beaucoup de résumés oublient :",
+   {
+    "steps": [
+     {
+      "t": "Boutique de tuning : ",
+      "d": "un blocage dans le Joey's Mod Shop, où le joueur restait coincé, est réglé."
+     },
+     {
+      "t": "Niveau de recherche : ",
+      "d": "des cas où il ne s'appliquait pas correctement sont corrigés. C'est utile si tu as vu la police ignorer un crime."
+     },
+     {
+      "t": "Carte et téléphone : ",
+      "d": "le joueur pouvait traverser la carte en utilisant son téléphone. C'est corrigé."
+     },
+     {
+      "t": "Affichage : ",
+      "d": "apparitions brutales de détails au loin (LOD) et personnages invisibles ou fusionnés."
+     },
+     {
+      "t": "Textes : ",
+      "d": "plusieurs problèmes de traduction dans les langues prises en charge. Nous n'avons pas vérifié le français en jeu."
+     },
+     {
+      "t": "Store de la boutique en ligne : ",
+      "d": "des liens de tuiles incorrects sont réparés (TweakTown et Insider seulement)."
+     }
+    ]
+   },
+   "TweakTown situe les trois missions dans les chapitres 3 et 4. Playnews insiste de son côté sur le fait qu'il n'y a ni rééquilibrage ni nouveau contenu : c'est un patch de stabilité pour le solo. Un lecteur d'Insider Gaming signale qu'un bug de garde dans l'ascenseur du Cartel Heist persisterait : c'est un témoignage non vérifié, à prendre comme une rumeur.",
+   {
+    "h2": "Faut-il se précipiter pour l'installer ?"
+   },
+   "Notre avis : oui si tu es dans les chapitres 3 ou 4 ou si tu as perdu une sauvegarde, sinon rien d'urgent. L'écart de taille sur PS5 (612 Mo ou 1,8 Go selon la source) n'est pas un signal d'alerte : regarde simplement ce que ta console affiche. Si le patch ne règle pas ton blocage, garde une sauvegarde manuelle et suis notre historique ci-dessous.",
    {
     "h2": "Que corrige le patch du 8 décembre de GTA 6 ?"
    },
@@ -4825,6 +4862,18 @@
   ],
   "sources": [
    {
+    "t": "TweakTown, patch du 8 décembre (notes de Rockstar)",
+    "u": "https://www.tweaktown.com/news/115164/new-gta-6-update-fixes-3-more-broken-missions-graphical-defects-and-displayed-languages/index.html"
+   },
+   {
+    "t": "Insider Gaming, notes complètes et tailles",
+    "u": "https://insider-gaming.com/gta-6-december-8-update-full-patch-notes-download-size/"
+   },
+   {
+    "t": "Playnews, ce que change la 930.087.001",
+    "u": "https://www.playnews.gg/mises-a-jour/gta-6-que-change-la-mise-a-jour-930-087-001-pour-les-blocages-de-missions"
+   },
+   {
     "t": "TechJuice, patch du 8 décembre",
     "u": "https://www.techjuice.pk/gta-6-december-8-update-fixes-bugs-that-were-disrupting-story-missions/"
    },
@@ -4847,7 +4896,7 @@
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "seo": "Mise à jour GTA 6 du 8 décembre : ce qui change",
-  "updated": "2026-12-09T18:40:00+01:00"
+  "updated": "2026-12-11T18:40:00+01:00"
  },
  {
   "slug": "guide-animaux-caresser-chiens-chats-gta-6",
