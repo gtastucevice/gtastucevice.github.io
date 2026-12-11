@@ -1275,7 +1275,9 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Trophées GTA 6 que le jeu n'explique pas (avion, Rhino…)"
+  "seo": "Trophées GTA 6 que le jeu n'explique pas (avion, Rhino…)",
+  "merged_into": "guide-trophees-succes-gta-6",
+  "updated": "2026-12-11T08:40:00+01:00"
  },
  {
   "slug": "guide-100-pourcent-gta-6",
@@ -6379,6 +6381,47 @@
    },
    "Les trophées d'argent et de loisirs plus courts se cochent seuls : « Master of None » (les 9 types d'activités une fois), « Earn Cash, Not Kudos » (20 courses différentes gagnées), « Top Fun » (une victoire de drone sur chacun des 14 sites), « Dime on the Dollar » (250 000 $ de billets marqués blanchis) et « Treat Yo Self » (100 000 $ dépensés en magasins). Pour les activités, on renvoie à notre guide des activités secondaires.",
    {
+    "h2": "Quels trophées demandent un exploit que le jeu n'explique pas ?"
+   },
+   "Une partie des 55 trophées se débloque toute seule avec l'histoire. D'autres demandent un coup d'éclat qu'aucun menu ne signale. KeenGamer les liste, et on reformule ici ses conditions : nous ne les avons pas toutes testées, donc considère les méthodes comme « à tester ».",
+   {
+    "steps": [
+     {
+      "t": "Catch Me If You Can : ",
+      "d": "voler un avion de ligne qui décolle à l'aéroport international de Vice City. La source ne donne pas la méthode, à tester. Les bases du pilotage sont dans notre guide de l'avion et de l'hélicoptère."
+     },
+     {
+      "t": "Challenging Tank : ",
+      "d": "voler un char Rhino et t'en servir au combat. Aucun emplacement n'est donné par KeenGamer : à chercher en jeu."
+     },
+     {
+      "t": "Let's Go Bowling : ",
+      "d": "voler les 3 objets de valeur du bowling de Kolt & Associates, puis t'échapper. GTABase précise qu'il démarre au chapitre 2 et demande une montre, un fusil à pompe et un coffre, donc prépare-le avant la fin du chapitre."
+     },
+     {
+      "t": "Sneakthief : ",
+      "d": "cambrioler une bijouterie sans déclencher la détection. Voir notre guide du braquage de bijouterie."
+     },
+     {
+      "t": "Gunslinger : ",
+      "d": "éliminer 5 ennemis pendant une seule activation de Combat Focus."
+     },
+     {
+      "t": "Hot Together : ",
+      "d": "échapper avec ton partenaire à une recherche de 4 étoiles."
+     },
+     {
+      "t": "Retail Therapy : ",
+      "d": "braquer 3 boutiques d'affilée avec ton partenaire, sans effacer la recherche entre deux."
+     },
+     {
+      "t": "A Classic Blitz Play : ",
+      "d": "braquer un camion blindé et t'échapper."
+     }
+    ]
+   },
+   "Cinq autres trophées cachés n'ont aucune méthode fiable pour l'instant : « In The Beginning… » (un cocktail face à Ocean Beach, selon KeenGamer), « Capital Offense », « Ten Pin », « Bad Luck, I Guess » et « The Truth Is Out There ». Tant qu'aucun joueur ne les confirme, c'est de la rumeur. Pour les braquages en général, notre guide du braquage de superette te donne les réflexes de base : repérer la sortie avant d'entrer.",
+   {
     "h2": "Notre conseil"
    },
    "Fais une sauvegarde manuelle au début et à la fin de chaque chapitre : il n'y a pas de rejouabilité de mission, et deux sources recommandent plus de dix emplacements. Évite les codes de triche pendant ta chasse aux trophées : ils coupent les trophées et la sauvegarde pour la session. Pour nous, c'est un platine abordable mais long ; ce qui peut vraiment t'agacer, c'est le 100 %, pas les trophées d'histoire. Nous n'avons pas encore testé tous les cas ratables : on les met à jour dès qu'un joueur les confirme.",
@@ -6387,7 +6430,8 @@
    },
    "Y a-t-il des trophées en ligne dans GTA 6 ? Non, les 55 trophées sont solo à ce jour, sans DLC.",
    "Le platine demande-t-il le 100 % ? Oui, via l'or « A Long Road », qui exige le 100 % de la liste du jeu.",
-   "Les codes de triche bloquent-ils les trophées ? Oui, d'après Bloxodes, entrer un code désactive les trophées et la sauvegarde pour la session."
+   "Les codes de triche bloquent-ils les trophées ? Oui, d'après Bloxodes, entrer un code désactive les trophées et la sauvegarde pour la session.",
+   "Quels trophées demandent un exploit précis ? Voler un avion de ligne (« Catch Me If You Can »), piloter un Rhino (« Challenging Tank ») ou braquer le bowling (« Let's Go Bowling »), d'après KeenGamer : méthodes à tester."
   ],
   "sources": [
    {
@@ -6419,7 +6463,7 @@
   "topics": [
    "gta-6-debuter"
   ],
-  "updated": "2026-11-30T08:45:00+01:00",
+  "updated": "2026-12-11T08:40:00+01:00",
   "seo": "Trophées GTA 6 : les 55 succès et le platine"
  },
  {
