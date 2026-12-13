@@ -4695,10 +4695,35 @@
      [
       "Notre conseil",
       "installe-le avant de reprendre une mission, et fais une sauvegarde manuelle"
+     ],
+     [
+      "Bugs restants (13/12)",
+      "Météo figée et tenues Ultimate absentes, d'après des joueurs (Sortiraparis). À tester"
      ]
     ]
    },
    "Si tu as été bloqué dans une mission ces derniers jours, ce patch est sans doute pour toi. Nous n'avons pas lu les notes officielles de Rockstar : tout ce qui suit vient de la presse spécialisée, et nous n'avons pas encore pu tester ces correctifs dans notre partie.",
+   {
+    "h2": "Mise à jour du 13 décembre : quels bugs restent après le patch du 8 décembre ?"
+   },
+   "Cinq jours après le patch, tout n'est pas réglé. Sortiraparis (page mise à jour le 10 décembre) rapporte que certains joueurs voient encore un ciel bleu permanent, sans pluie depuis des semaines de jeu, alors que le patch du 30 novembre devait corriger la météo. Le patch du 8 décembre n'en parle pas, et d'autres joueurs voient bien des orages : le problème ne touche donc pas tout le monde. C'est un retour de joueurs, pas une liste de Rockstar, et nous ne l'avons pas constaté dans notre partie.",
+   {
+    "steps": [
+     {
+      "t": "Météo bloquée : ",
+      "d": "signalée par certains joueurs, aucune mention dans les notes du 8 décembre. À considérer comme une rumeur tant que Rockstar ne la confirme pas."
+     },
+     {
+      "t": "Tenues de l'édition Ultimate absentes : ",
+      "d": "signalées par des joueurs, Rockstar n'a annoncé aucune date de correctif (Sortiraparis). Notre guide de l'édition Ultimate détaille ce que tu dois recevoir et à quel moment."
+     },
+     {
+      "t": "Aucun prochain patch annoncé : ",
+      "d": "Game Informer, qui détaille les corrections du 8 décembre, ne mentionne pas de suite. Notre lecture : le rythme d'un patch par semaine laisse penser qu'un nouveau correctif reste possible, mais ce n'est qu'une estimation."
+     }
+    ]
+   },
+   "Notre conseil : si ta météo ou tes tenues semblent manquer, ne retouche pas ta partie et fais une sauvegarde manuelle avant toute mission importante (voir notre guide pour sauvegarder dans GTA 6). Signale le bug au support de Rockstar plutôt que de recommencer une partie.",
    {
     "h2": "Quoi d'autre dans le patch du 8 décembre, au-delà des trois missions ?"
    },
@@ -4858,7 +4883,7 @@
    },
    "Quelle est la dernière version de GTA 6 ? D'après Beebom, la 01.002.002 du 23 novembre.",
    "Le patch efface-t-il ma sauvegarde ? Rien ne l'indique, mais fais une sauvegarde manuelle avant par précaution.",
-   "Reste-t-il des bugs connus ? La page de suivi n'en signale pas pour l'instant."
+   "Reste-t-il des bugs connus ? Oui selon des joueurs relayés par Sortiraparis : météo bloquée chez certains et tenues de l'édition Ultimate absentes. Rockstar n'a annoncé aucune date de correction."
   ],
   "sources": [
    {
@@ -4892,11 +4917,19 @@
    {
     "t": "Beebom, suivi des patchs",
     "u": "https://beebom.com/gta-6-patch-notes-updates-tracker/"
+   },
+   {
+    "t": "Sortiraparis, le patch du 8 décembre et les bugs qui restent",
+    "u": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360988-gta-6-update-what-the-december-8-patch-fixes-and-the-bugs-that-remain"
+   },
+   {
+    "t": "Game Informer, patch du 8 décembre",
+    "u": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "seo": "Mise à jour GTA 6 du 8 décembre : ce qui change",
-  "updated": "2026-12-11T18:40:00+01:00"
+  "updated": "2026-12-13T18:45:00+01:00"
  },
  {
   "slug": "guide-animaux-caresser-chiens-chats-gta-6",
