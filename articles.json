@@ -8079,32 +8079,104 @@
  {
   "slug": "2026-11-19-jouer-gta-6-xbox-one-cloud",
   "date": "2026-11-19T17:55:00+01:00",
-  "cat": "astuce",
-  "title": "Comment jouer à GTA 6 sur Xbox One grâce au Cloud Gaming",
-  "chapo": "Pas de version Xbox One, mais tu peux y jouer en streaming via Xbox Cloud Gaming, à condition d'acheter le jeu. Voici ce qu'il faut savoir.",
+  "cat": "guide",
+  "title": "Jouer à GTA 6 sur Xbox One, PS4 ou en cloud : ce qui marche vraiment",
+  "chapo": "GTA 6 n'existe pas en version native sur PS4, Xbox One ni PC : sur Xbox One, tu y joues en cloud (réglages Xbox Series S) ; sur PS5 ou PS Portal, via le cloud PS Plus Premium ; sur PS4, rien n'est annoncé.",
   "img": "assets/rs_portgellhorn_banlieue.jpg",
   "body": [
-   "Bonne nouvelle pour ceux qui n'ont pas encore de console récente : selon Xbox Wire, le blog officiel de Microsoft, GTA 6 est jouable sur Xbox One via Xbox Cloud Gaming depuis le 19 novembre.",
-   "Il faut acheter le jeu : il n'est pas inclus dans un abonnement. Microsoft indique aussi qu'on peut acheter du temps de jeu dans le cloud sans être abonné au Game Pass, dans les pays où l'offre existe. Les conditions peuvent changer selon le pays, donc vérifie sur le Microsoft Store.",
-   "Côté image, le streaming utilise les réglages de la Xbox Series S. C'est donc moins net que sur une Series X en local, mais c'est le même jeu.",
-   "Le piège : d'après Windows Central, le cloud ne marche que sur consoles Xbox (Series X|S et Xbox One). Pas de streaming sur PC, téléphone ou télé connectée pour l'instant.",
-   "Pour que ça tourne bien : branche ta console en câble Ethernet plutôt qu'en Wi-Fi, coupe les téléchargements en parallèle et vise une connexion stable d'au moins 20 Mb/s (estimation, Microsoft ne donne pas de chiffre précis pour GTA 6).",
-   "Et sur PS4 ? Rien d'annoncé de ce côté. Pour l'instant, sur PlayStation, il faut une PS5."
+   {
+    "retenir": [
+     [
+      "Xbox One",
+      "Jouable en cloud via Xbox Cloud Gaming, avec les réglages de la Xbox Series S. Il faut acheter le jeu et l'accès au cloud (Game Pass ou heures)."
+     ],
+     [
+      "Xbox Series X|S",
+      "Version native en local, plus nette que le cloud. Le cloud existe aussi, mais n'a aucun intérêt si tu peux lancer le jeu en local."
+     ],
+     [
+      "PS5",
+      "Version native. Cloud possible avec PS Plus Premium si le jeu est acheté en numérique."
+     ],
+     [
+      "PS4",
+      "Aucune version ni cloud annoncé à ce jour. Il faut une PS5 (ou un abonnement cloud sur un appareil compatible)."
+     ],
+     [
+      "PC",
+      "Pas de version PC ni de cloud PC annoncés. Le Remote Play depuis une console est la seule piste, et il faut une console allumée."
+     ],
+     [
+      "Mobile, TV",
+      "Pas de cloud Xbox sur mobile ou TV selon Windows Central. Remote Play possible depuis une console. Certaines TV Samsung ont été évoquées : à tester."
+     ],
+     [
+      "Notre conseil",
+      "Pas de console récente ? Xbox One + cloud + câble Ethernet. Sinon, vise une Series S ou une PS5 : plus stable, plus net."
+     ]
+    ]
+   },
+   "Tu te demandes si tu peux jouer à GTA 6 sans PS5 ni Xbox Series ? Oui sur Xbox One, mais seulement en streaming. Sur PS4, aucune version n'existe, et le PC n'est pas prévu. Le cloud n'est pas une version « allégée » : c'est le même jeu, qui tourne sur des serveurs. Voici ce qui est confirmé, ce qui ne l'est pas, et comment éviter de mal acheter.",
+   {
+    "h2": "Peut-on jouer à GTA 6 sur Xbox One ?"
+   },
+   "Oui, mais pas en local. Rockstar l'écrit dans son annonce : le jeu sera disponible via Xbox Cloud Gaming sur Xbox Series X|S et Xbox One. Windows Central et Dexerto reprennent cette information du 10 novembre 2026. TweakTown précise que la version cloud utilise les réglages graphiques de la Xbox Series S. Autrement dit, ta vieille console ne fait que recevoir l'image : le calcul se fait chez Microsoft.",
+   "Il faut acheter le jeu. Il n'est pas inclus dans un abonnement. D'après Dexerto, il faut aussi payer l'accès au cloud, soit via le Game Pass, soit en achetant des heures. TweakTown cite des forfaits d'heures de Microsoft (10 h pour 3,99 $, 25 h pour 7,99 $, 50 h pour 11,99 $), mais sans les relier explicitement à GTA 6 : vérifie les prix et les pays concernés sur le Microsoft Store avant d'acheter.",
+   {
+    "h2": "Quelle qualité d'image en cloud sur Xbox ?"
+   },
+   "Windows Central le dit clairement : la résolution est inférieure à celle d'une Xbox Series X en local. Les serveurs cloud utilisent typiquement le mode Series S pour économiser de la bande passante vidéo. Aucun chiffre de résolution, d'images par seconde ou de débit n'est donné par Rockstar ni par Microsoft pour GTA 6. Toute valeur précise que tu verras ailleurs est donc une estimation.",
+   "Ce qu'on peut dire : le streaming ajoute toujours un peu de délai entre ta manette et l'écran. Dans un jeu de conduite avec des poursuites de police, ça se sent plus que dans un jeu de plateau. Rockstar prévient d'ailleurs que « les vitesses de connexion et d'autres facteurs techniques peuvent influencer les performances ». Nous n'avons pas testé le cloud sur Xbox One : ces points restent à tester par nos soins.",
+   {
+    "h2": "Et sur PS4 ? Et sur PS5 sans console ?"
+   },
+   "Sur PS4 : rien. Aucune des sources croisées ne mentionne de version PS4 ni de cloud pour cette console. La sortie du 19 novembre concerne la PS5 et les Xbox Series X|S. Si tu es sur PS4, la seule option sûre est de passer à une PS5.",
+   "En revanche, côté PlayStation, GGRecon rapporte que GTA 6 peut être diffusé en cloud sur PS5 et PlayStation Portal, à condition de posséder le jeu en numérique et de payer PS Plus Premium. Le jeu n'est pas dans le catalogue PS Plus Premium. Le même article cite un débit recommandé par Sony d'au moins 13 Mb/s pour du 1080p sur le Portal (information de seconde main). Ce cloud ne concerne donc pas la PS4.",
+   {
+    "h2": "Et le PC, le mobile et la télé ?"
+   },
+   "Windows Central est net : GTA 6 ne sera pas disponible via Xbox Cloud Gaming sur mobile, télé ou PC. Dexerto rappelle que Microsoft (Matthew Ball) a confirmé l'absence de streaming PC « au moins au lancement ». Il n'existe aucune date de version PC.",
+   "Il reste le Remote Play : Rockstar écrit que GTA VI le prendra pleinement en charge sur PlayStation et Xbox. Le principe : ta console allumée à la maison diffuse le jeu vers un PC, un téléphone ou un PS Portal. Ce n'est pas du cloud, il faut déjà une console compatible, et Dexerto note que le Remote Play vers PC n'est pas confirmé dans le détail. Ne compte donc pas dessus pour remplacer une console.",
+   {
+    "h2": "Comment bien régler sa connexion pour le cloud ?"
+   },
+   "Ces conseils sont de notre synthèse, pas des exigences officielles. Branche la console en câble Ethernet plutôt qu'en Wi-Fi. Coupe les téléchargements en parallèle sur les autres appareils. Vise une connexion stable d'au moins 20 Mb/s (estimation : Microsoft ne donne pas de chiffre pour GTA 6). Si ton jeu saccade, baisse d'abord la charge réseau de la maison avant de blâmer la console.",
+   {
+    "h2": "Notre conseil et les erreurs à éviter"
+   },
+   "Première erreur : acheter sans vérifier l'accès au cloud. Le jeu seul ne suffit pas, il faut aussi le Game Pass ou des heures de cloud. Deuxième erreur : croire qu'une PS4 ou un PC pourra le lancer par une astuce. Rien d'officiel ne le permet, et nous ne cautionnons ni mods ni contournements. Troisième erreur : jouer en cloud « pour économiser » et se retrouver à payer des heures sur la durée : le jeu se joue longtemps (voir notre page Durée de vie de GTA 6), donc fais le calcul.",
+   "Notre avis : le cloud sur Xbox One est un bon dépannage pour découvrir l'histoire, pas une solution idéale pour 100 heures de jeu. Si tu comptes viser le platine, regarde notre guide des trophées et prévois plutôt une console récente. Pour bien démarrer, notre page Bien débuter GTA 6 regroupe les réglages et les erreurs à éviter.",
+   {
+    "h2": "Questions fréquentes"
+   },
+   "Peut-on jouer à GTA 6 sur Xbox One sans Game Pass ? Oui, selon Dexerto, on peut acheter des heures de cloud sans abonnement, dans les pays où l'offre existe. Il faut quand même acheter le jeu.",
+   "GTA 6 sort-il sur PS4 ? Non. Aucune version PS4 n'a été annoncée : le jeu est sorti le 19 novembre 2026 sur PS5 et Xbox Series X|S.",
+   "Peut-on jouer à GTA 6 sur PC en cloud ? Non, pas en cloud Xbox selon Windows Central et Dexerto. Seul le Remote Play depuis une console allumée est évoqué, et il n'est pas confirmé en détail."
   ],
   "sources": [
    {
-    "t": "Xbox Wire",
-    "u": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/"
+    "t": "Windows Central – GTA 6 sur Xbox Cloud Gaming, les limites (10/11)",
+    "u": "https://www.windowscentral.com/gaming/xbox/grand-theft-auto-6-will-be-playable-on-xbox-cloud-gaming-but-there-are-a-few-catches"
    },
    {
-    "t": "Windows Central",
-    "u": "https://www.windowscentral.com/gaming/xbox/grand-theft-auto-6-will-be-playable-on-xbox-cloud-gaming-but-there-are-a-few-catches"
+    "t": "Dexerto – cloud Xbox et PC (10/11)",
+    "u": "https://www.dexerto.com/gta/gta-6-confirms-xbox-cloud-gaming-support-but-pc-players-face-a-catch-3427015/"
+   },
+   {
+    "t": "TweakTown – Rockstar confirme le cloud Xbox One, réglages Series S",
+    "u": "https://www.tweaktown.com/news/114599/rockstar-confirms-gta-6-playable-on-xbox-one-at-xbox-series-s-settings-via-cloud-gaming/index.html"
+   },
+   {
+    "t": "GGRecon – cloud PS Plus Premium sur PS5 et PS Portal",
+    "u": "https://www.ggrecon.com/articles/gta-6-ps-plus-premium-cloud-streaming/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "topics": [
    "gta-6-debuter"
-  ]
+  ],
+  "seo": "GTA 6 sur Xbox One, PS4, PC ou cloud : ce qui marche",
+  "updated": "2026-12-13T08:40:00+01:00"
  },
  {
   "slug": "guide-carte-leonida-6-regions",
