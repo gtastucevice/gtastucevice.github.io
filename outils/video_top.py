@@ -11,7 +11,14 @@ spec : {"slug", "hook": {"lines": [[txt, "w|y"]...], "image": "banque/x.jpg"},
 Gameplay : à la place de "image", un élément (ou l'accroche) peut avoir
   "clip": {"src": "video.mp4", "start": s, "len": 14, "speed": 1, "crop": [x, y, l, h]}
   -> plein écran vertical (recadré au centre ; "fx": 0 à 1 pour déplacer le cadrage à gauche/droite), son du jeu coupé,
-  crédit « Capture en jeu : GTASTUCE VICE ». "band": true pour l'ancien format (bande 16:9 au centre, fond flouté)."""
+  crédit « Capture en jeu : GTASTUCE VICE ». "band": true pour l'ancien format (bande 16:9 au centre, fond flouté).
+Améliorations du 14/12 (validées par Roméo) :
+  - plein écran agrandi de 18 % ("hud": 1.18) et bas coupé : plus de sous-titres du jeu ni de mini-carte ;
+  - "zoom": [x, y, l, h] (fractions de l'image source) dans un "clip" = gros plan plein écran sur une PREUVE
+    (message à l'écran, menu, chiffre) : à utiliser dès qu'un texte du jeu doit être lu ; jamais de "band" pour ça ;
+  - "clips": [clip, clip…] sur un élément = plusieurs plans qui s'enchaînent toutes les "shot" s (2,5 par défaut) ;
+  - accroche : seulement le titre choc (pas de sous-titres par-dessus) ;
+  - fin : la question s'affiche en gros sur le dernier plan de jeu (plus d'écran fixe), environ 1,5 s + la voix."""
 import json, math, os, re, subprocess, sys, importlib.util
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -54,11 +61,17 @@ _CLIPS = {}
 def clip_frames(c):
     """Extrait une fois les images d'un passage de vidéo (son coupé : jamais le son du jeu, pour les droits)."""
     full = not c.get("band")
-    key = (c["src"], c["start"], full, c.get("fx", 0.5))
+    key = (c["src"], c["start"], full, c.get("fx", 0.5), tuple(c.get("zoom") or ()), c.get("hud", 1.18))
     if key not in _CLIPS:
         d = f"{vs.TMP}/clip_{'full' if full else BAND_H}_{abs(hash(key))}"
-        vf = (f"fps={FPS},scale=-2:{H}:flags=lanczos,crop={W}:{H}:(iw-{W})*{c.get('fx', 0.5)}:0" if full
-              else f"fps={FPS},scale=-2:{BAND_H}:flags=lanczos,crop={W}:{BAND_H}")
+        if full and c.get("zoom"):  # gros plan sur une preuve (message, menu) : [x, y, l, h] en fractions de l'image
+            zx, zy, zw, zh = c["zoom"]
+            vf = (f"fps={FPS},crop=iw*{zw}:ih*{zh}:iw*{zx}:ih*{zy},"
+                  f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}")
+        elif full:  # 13/12 : on agrandit un peu et on coupe le bas -> plus de sous-titres du jeu ni de mini-carte
+            hz = int(H * c.get("hud", 1.18)) // 2 * 2
+            vf = f"fps={FPS},scale=-2:{hz}:flags=lanczos,crop={W}:{H}:(iw-{W})*{c.get('fx', 0.5)}:0"
+        else: vf = f"fps={FPS},scale=-2:{BAND_H}:flags=lanczos,crop={W}:{BAND_H}"
         if not os.path.isdir(d) or not os.listdir(d):
             os.makedirs(d, exist_ok=True)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["start"]), "-i", c["src"], "-t", str(c.get("len", 14)),
@@ -69,6 +82,13 @@ def clip_frames(c):
 def clip_frame(c, sec):
     fr = clip_frames(c); i = max(0, min(len(fr) - 1, int(sec * FPS * c.get("speed", 1.0))))
     return Image.open(fr[i]).convert("RGB")
+
+def pick_clip(it, sec):
+    """Rythme (14/12) : un élément peut enchaîner plusieurs extraits ("clips"), un nouveau plan toutes les ~2,5 s."""
+    cl = it.get("clips")
+    if not cl: return it.get("clip"), sec
+    shot = it.get("shot", 2.5); k = int(sec // shot)
+    return cl[k % len(cl)], sec - k * shot
 
 def clip_layout(c, sec, dim=1.0):
     """Fond = même image floutée et assombrie, bande nette au centre, fin liseré rose."""
@@ -94,6 +114,13 @@ for y in range(H):
     if y < 380: a = int(140 * (1 - y / 380) ** 1.5)
     if y > 900: a = max(a, int(230 * min(1, (y - 900) / 620) ** 1.2))
     _g.line([(0, y), (W, y)], fill=(12, 6, 26, a))
+
+GRAD_CLIP = Image.new("RGBA", (W, H), (0, 0, 0, 0)); _g2 = ImageDraw.Draw(GRAD_CLIP)
+for y in range(H):  # 14/12 : voile léger sur le gameplay (texte lisible sans assombrir l'image)
+    a = 0
+    if y < 420: a = int(110 * (1 - y / 420) ** 1.6)
+    if y > 1250: a = max(a, int(120 * min(1, (y - 1250) / 670) ** 1.3))
+    _g2.line([(0, y), (W, y)], fill=(8, 4, 18, a))
 
 def text_layer(draw_fn, alpha, dy):
     """Dessine sur un calque transparent puis l'applique avec une opacité et un décalage vertical.
@@ -186,7 +213,8 @@ def ambiance(im, t, mood=None):
 
 def frame_item(img, n, it, t, sec, dur, chunks=None, idx=0, N=10):
     """sec = secondes écoulées dans le plan (pour des animations à vitesse fixe)."""
-    if it.get("clip"): im = clip_layout(it["clip"], sec).convert("RGBA")
+    if it.get("clip") or it.get("clips"):
+        c_, s_ = pick_clip(it, sec); im = clip_layout(c_, s_).convert("RGBA"); im.alpha_composite(GRAD_CLIP)
     else: im = cover(img, t).convert("RGBA"); im.alpha_composite(GRAD); ambiance(im, t, it.get("mood"))
     # numéro : glisse depuis la gauche
     a1 = ease_out(sec / 0.45)
@@ -217,8 +245,9 @@ def frame_item(img, n, it, t, sec, dur, chunks=None, idx=0, N=10):
     im.alpha_composite(text_layer(dbody, a3, int(28 * (1 - a3))))
     # fondu de sortie des textes juste avant la coupe
     out = ease_out((sec - (dur - 0.3)) / 0.3)
-    if chunks: draw_caption(im, chunks, sec, y=1390 if it.get("clip") else 1180); progress(im, idx, N, sec, dur)
-    ImageDraw.Draw(im).text((70, H - 70), CAPTURE_CREDIT if it.get("clip") else "Image : Rockstar Games", font=fnt("Inter.ttf", 28), fill=(210, 200, 230, 255))
+    isclip = it.get("clip") or it.get("clips")
+    if chunks: draw_caption(im, chunks, sec, y=1390 if isclip else 1180); progress(im, idx, N, sec, dur)
+    ImageDraw.Draw(im).text((70, H - 70), CAPTURE_CREDIT if isclip else "Image : Rockstar Games", font=fnt("Inter.ttf", 28), fill=(210, 200, 230, 255))
     return im.convert("RGB"), out
 
 def main():
@@ -227,7 +256,7 @@ def main():
     BG = vs.synth_bg(); segs = []
     hk = spec["hook"]; himg = None if hk.get("clip") else Image.open(P(hk["image"])).convert("RGB")
     def f_hook(t, ta, sec, dur):
-        if hk.get("clip"): im = clip_layout(hk["clip"], sec).convert("RGBA")
+        if hk.get("clip"): im = clip_layout(hk["clip"], sec).convert("RGBA"); im.alpha_composite(GRAD_CLIP)
         else: im = ImageEnhance.Brightness(cover(himg, t, 0.10, 40)).enhance(0.55).convert("RGBA"); ambiance(im, t, hk.get("mood"))
         d0 = ImageDraw.Draw(im); y = 110 if hk.get("clip") else 640
         for k, (txt, c) in enumerate(hk["lines"]):
@@ -240,7 +269,7 @@ def main():
             im.alpha_composite(text_layer(lambda d, txt=txt, fz=fz, w=w, y=y, c=c: shadow_text(d, ((W - w) / 2, y), txt, fz, vs.COL.get(c, WHITE) + (255,)), a, int(30 * (1 - a))))
             y += int(size * 1.12)
         ImageDraw.Draw(im).text((40, H - 70), CAPTURE_CREDIT if hk.get("clip") else "Image : Rockstar Games", font=fnt("Inter.ttf", 28), fill=(210, 200, 230, 255))
-        if hk.get("clip") and CH[0]: draw_caption(im, CH[0], sec, y=1390)
+        if hk.get("clip") and CH[0] and not hk.get("lines"): draw_caption(im, CH[0], sec, y=1390)  # 14/12 : un seul texte à la fois
         return im.convert("RGB"), 0
     segs.append((hk.get("bars", 1.5) * BAR, f_hook))
     items = spec["items"]; N = len(items); bpi = spec.get("bars_per_item", 2.5)
@@ -250,10 +279,27 @@ def main():
         except Exception: return 0
     CH = [chunks_of(word_times(vt[i], 0.18, max(0.5, vdur(vf[i]) - 0.15))) if i < len(vt) and i < len(vf) and vt[i] else None for i in range(N + 2)]
     for i, it in enumerate(items):
-        img = None if it.get("clip") else Image.open(P(it["image"])).convert("RGB"); n = i + 1 if spec.get("order") == "up" else N - i  # "up" : étapes 1, 2, 3… au lieu du compte à rebours
+        img = None if (it.get("clip") or it.get("clips")) else Image.open(P(it["image"])).convert("RGB"); n = i + 1 if spec.get("order") == "up" else N - i  # "up" : étapes 1, 2, 3… au lieu du compte à rebours
         segs.append((bpi * BAR, lambda t, ta, sec, dur, img=img, n=n, it=it, i=i: frame_item(img, n, it, t, sec, dur, CH[i + 1], i, N)))
     ot = spec.get("outro", {})
+    last = items[-1] if items else {}
+    def f_out_game(t, ta, sec, dur):
+        c_, s_ = pick_clip(last, 1e3 + sec) if last.get("clips") else (last.get("clip"), 30 + sec)
+        im = clip_layout(c_, s_, dim=0.75).convert("RGBA"); im.alpha_composite(GRAD_CLIP)
+        q = ot.get("line", "TA NOTE SUR 10 ?").upper()
+        def dq(d):
+            f = fnt("ArchivoBlack.ttf", 112); ls = wrap(d, q, f, 940)
+            while len(ls) > 3: f = fnt("ArchivoBlack.ttf", f.size - 8); ls = wrap(d, q, f, 940)
+            y = 700 - len(ls) * f.size * 0.6
+            for ln in ls:
+                w = d.textlength(ln, font=f); d.text(((W - w) / 2, y), ln, font=f, fill=YEL + (255,), stroke_width=10, stroke_fill=(10, 4, 22)); y += int(f.size * 1.12)
+            f2 = fnt("ArchivoBlack.ttf", 54); s2 = "gtastucevice.fr"; w2 = d.textlength(s2, font=f2)
+            d.text(((W - w2) / 2, y + 60), s2, font=f2, fill=WHITE + (255,), stroke_width=6, stroke_fill=(10, 4, 22))
+        a = ease_out(sec / 0.35); im.alpha_composite(text_layer(dq, a, int(30 * (1 - a))))
+        ImageDraw.Draw(im).text((70, H - 70), CAPTURE_CREDIT, font=fnt("Inter.ttf", 28), fill=(210, 200, 230, 255))
+        return im.convert("RGB"), 0
     def f_out(t, ta, sec, dur):
+        if last.get("clip") or last.get("clips"): return f_out_game(t, ta, sec, dur)
         im = BG.copy().convert("RGBA")
         def dlogo(d):
             f1 = fnt("ArchivoBlack.ttf", 74); w1 = d.textlength("GTASTUCE VICE", font=f1); shadow_text(d, ((W - w1) / 2, 270), "GTASTUCE VICE", f1, WHITE + (255,))
@@ -265,7 +311,7 @@ def main():
         a = ease_out(sec / 0.5); b2 = ease_out((sec - 0.35) / 0.5)
         im.alpha_composite(text_layer(dlogo, a, int(30 * (1 - a)))); im.alpha_composite(text_layer(dcta, b2, int(30 * (1 - b2))))
         return im.convert("RGB"), 0
-    segs.append((ot.get("bars", 2.5) * BAR, f_out))
+    segs.append((ot.get("bars", 1.0) * BAR, f_out))  # 14/12 : fin courte (juste la question), plus d'écran fixe
     # Chaque plan dure au moins le temps de sa voix off (+0,35 s), pour ne jamais couper une phrase
     segs = [(max(d, vdur(vf[i]) + 0.35) if i < len(vf) and vf[i] and os.path.exists(vf[i]) else d, fn) for i, (d, fn) in enumerate(segs)]
     total = sum(s for s, _ in segs); wav = f"{vs.TMP}/music.wav"
