@@ -139,5 +139,9 @@ def main():
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out])
     run(["ffmpeg", "-v", "error", "-y", "-ss", "1.5", "-i", out, "-frames:v", "1", "-q:v", "3", out[:-4] + ".jpg"])
     print(f"OK {out} ({total:.1f} s, {os.path.getsize(out)/1e6:.1f} Mo)")
+    # chapitres YouTube à copier dans la description (00:00 obligatoire en premier)
+    print("CHAPITRES"); print("00:00 Intro")
+    for a_, ch in chapters:
+        if a_ >= 1: print(f"{int(a_ // 60):02d}:{int(a_ % 60):02d} {ch}")
 
 if __name__ == "__main__": main()
