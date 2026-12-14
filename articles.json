@@ -2567,7 +2567,7 @@
   "date": "2026-11-26T17:00:00+01:00",
   "cat": "guide",
   "title": "Comment gagner de l'argent rapidement dans GTA 6 : les 8 méthodes classées (sans glitch)",
-  "chapo": "Pour gagner de l'argent vite dans GTA 6, vise les coffres de banques (jusqu'à environ 200 000 $ selon Gamewave et PowerPyx), les supercars de la liste de Randy (30 000 $ et plus chacune) et les bijouteries (10 000 à 25 000 $). En début de partie, fouille les planques de gangs et revends des voitures à Moses.",
+  "chapo": "Pour gagner de l'argent vite dans GTA 6, vise les coffres de banques (jusqu'à environ 205 000 $ par grande banque selon PowerPyx), les supercars de la liste de Randy (30 000 à 35 000 $ chacune) et les bijouteries (9 000 à 25 000 $). En début de partie, fouille les planques de gangs et revends des voitures à Moses.",
   "img": "assets/rs_jason_lucia_coffre.jpg",
   "topics": [
    "gta-6-argent",
@@ -2578,11 +2578,11 @@
     "retenir": [
      [
       "Le plus rentable",
-      "coffres de banques, jusqu'à environ 200 000 $ (Gamewave, PowerPyx, Insider Gaming)"
+      "coffres de banques, jusqu'à environ 205 000 $ par grande banque (PowerPyx ; autour de 200 000 $ pour Gamewave et Insider Gaming)"
      ],
      [
       "Le plus régulier",
-      "supercars pour Randy, 30 000 $ et plus par voiture intacte"
+      "supercars pour Randy, 30 000 à 35 000 $ par voiture intacte"
      ],
      [
       "En début de partie",
@@ -2614,15 +2614,15 @@
     "steps": [
      {
       "t": "1. Les coffres de banques : ",
-      "d": "c'est le jackpot, jusqu'à environ 200 000 $ (205 000 $ selon PowerPyx) pour quelques minutes d'action, plus de 20 000 $ dans les petites agences selon Gamewave. Ça s'ouvre tard, vers la fin du chapitre 4, via une quête optionnelle. Tu repères une banque en suivant un fourgon de fonds ou en achetant un tuyau à Yasmani (10 000 $ selon PowerPyx). Attends-toi à 4 étoiles tout de suite : prévois une moto rapide et un véhicule de rechange."
+      "d": "c'est le jackpot, jusqu'à environ 205 000 $ par grande banque (PowerPyx ; autour de 200 000 $ selon Gamewave) pour quelques minutes d'action, plus de 20 000 $ dans les petites agences selon Gamewave. Ça s'ouvre tard, vers la fin du chapitre 4, via une quête optionnelle. Tu repères une banque en suivant un fourgon de fonds ou en achetant un tuyau à Yasmani (10 000 $ selon PowerPyx). Attends-toi à 4 étoiles tout de suite : prévois une moto rapide et un véhicule de rechange."
      },
      {
       "t": "2. Les supercars de Randy : ",
-      "d": "une liste de 18 voitures de luxe à livrer, à partir du milieu du chapitre 3, avec le cloneur de clés. Chaque voiture rapporte 30 000 $ ou plus si elle arrive en parfait état. Un SMS à Randy te donne des emplacements. Notre guide de la liste de Randy détaille tout."
+      "d": "une liste de 18 voitures de luxe à livrer, à partir du milieu du chapitre 3, avec le cloneur de clés. Chaque voiture rapporte 30 000 à 35 000 $ si elle arrive en parfait état. Un SMS à Randy te donne des emplacements. Notre guide de la liste de Randy détaille tout."
      },
      {
       "t": "3. Les bijouteries : ",
-      "d": "10 000 à 25 000 $ par casse selon les sources, dès le chapitre 3. Repère les accès et la sécurité avant, et vide aussi le coffre de l'arrière-boutique si ta fuite le permet. Méthode complète dans notre guide du braquage de bijouterie."
+      "d": "9 000 à 25 000 $ par casse selon les sources, dès le chapitre 3. Repère les accès et la sécurité avant, et vide aussi le coffre de l'arrière-boutique si ta fuite le permet. Méthode complète dans notre guide du braquage de bijouterie."
      },
      {
       "t": "4. Les planques de gangs : ",
@@ -2658,11 +2658,11 @@
      },
      {
       "t": "Quand Randy arrive : ",
-      "d": "la liste des supercars devient ta source régulière. Une voiture intacte vaut 30 000 $ ou plus, soit plus de vingt fois une camionnette de Moses. Notre guide de la liste de Randy dit où les repérer."
+      "d": "la liste des supercars devient ta source régulière. Une voiture intacte vaut 30 000 à 35 000 $, soit plus de vingt fois une camionnette de Moses. Notre guide de la liste de Randy dit où les repérer."
      },
      {
       "t": "En parallèle : ",
-      "d": "les bijouteries, 10 000 à 25 000 $ par casse. Le guide du braquage de bijouterie classe les cinq meilleures cibles. Sois équipé avant d'y aller, la police réagit vite."
+      "d": "les bijouteries, 9 000 à 25 000 $ par casse. Le guide du braquage de bijouterie classe les cinq meilleures cibles. Sois équipé avant d'y aller, la police réagit vite."
      },
      {
       "t": "En fin de chapitre 4 : ",
@@ -2692,7 +2692,7 @@
     "h2": "Questions fréquentes"
    },
    "Quelle est la meilleure méthode au début du jeu ? Les planques de gangs, puis les voitures pour Moses dès le chapitre 2. Les gros gains arrivent à partir du chapitre 3 avec Randy et les bijouteries.",
-   "Combien rapporte un braquage de banque ? Jusqu'à environ 200 000 $ pour une grande banque selon Gamewave et Insider Gaming, plus de 20 000 $ pour une petite agence.",
+   "Combien rapporte un braquage de banque ? Jusqu'à environ 205 000 $ pour une grande banque selon PowerPyx (autour de 200 000 $ selon Gamewave et Insider Gaming), plus de 20 000 $ pour une petite agence.",
    "Existe-t-il un glitch d'argent ? On n'en publie pas : ça peut corrompre ta sauvegarde et Rockstar les corrige vite. Les méthodes ci-dessus suffisent largement."
   ],
   "sources": [
