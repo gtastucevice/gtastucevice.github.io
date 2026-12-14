@@ -24,3 +24,7 @@
 - fuite-moto-centre-ville-gta-6.jpg : fuite à moto dans le centre-ville, camion à côté
 - chute-moto-carrefour-gta-6.jpg : le perso éjecté de sa moto en plein carrefour (moment drôle)
 - hors-bord-nuit-baie-vice-city-gta-6.jpg : hors-bord de nuit dans la baie, sillage lumineux, skyline (séquence de mission : ne pas citer la mission)
+
+## Ajout du 14/12 (clip PS5 de Roméo, extrait dans assets/rushs/)
+- quartier-street-art-wonderland-gta-6.jpg : Jason marche devant des fresques colorées et l'enseigne « Wonderland », quartier street-art de Vice City
+- bagarre-passant-projete-street-art-gta-6.jpg : bagarre de rue, un passant projeté en l'air devant les fresques (moment drôle)

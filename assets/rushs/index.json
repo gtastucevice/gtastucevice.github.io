@@ -117,5 +117,19 @@
    "25-45": "le perso sort de la voiture sur une bretelle"
   },
   "ideal_pour": "plans de conduite, voitures rapides"
+ },
+ {
+  "fichier": "assets/rushs/2026-12-14-street-art-bagarre-passant-projete.mp4",
+  "date": "2026-12-14",
+  "duree_s": 30,
+  "source": "Clip PS5 de Roméo du 14/12/2026 (envoyé directement dans le chat)",
+  "contenu": "Jason se gare dans un quartier street-art de Vice City (murs peints, enseigne « Wonderland »), descend de voiture, marche sur le trottoir, puis une bagarre éclate et un passant est projeté en l'air",
+  "moments": {
+   "0-8": "conduite et stationnement le long du trottoir, porte qui s'ouvre",
+   "8-19": "Jason sort de la voiture et attend sur le trottoir (plan calme)",
+   "19-25": "marche devant les fresques et l'enseigne Wonderland, passants",
+   "25-30": "bagarre : un passant est projeté en l'air puis au sol (moment drôle)"
+  },
+  "ideal_pour": "plan d'ambiance quartier street-art ; chute/bagarre drôle (25-30) pour une accroche ou un moment « le jeu est fou »"
  }
 ]
