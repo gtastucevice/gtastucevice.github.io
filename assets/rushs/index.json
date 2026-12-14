@@ -92,5 +92,30 @@
   },
   "attention": "séquence de mission d'histoire : ne pas citer la mission, ne pas montrer d'objectif à l'écran, uniquement pour des plans d'ambiance ou « fuir par l'eau »",
   "ideal_pour": "belles images de nuit, plans d'ambiance Vice City"
+ },
+ {
+  "fichier": "assets/rushs/2026-12-13-reperer-voiture-a-voler-rue.mp4",
+  "date": "2026-12-13",
+  "duree_s": 105,
+  "source": "Partie de Roméo du 13/12/2026 (vidéo PS5 de 55 min, extraits découpés le 14/12)",
+  "contenu": "Jason (cheveux gris) marche dans une rue côtière ensoleillée de Vice City et inspecte les voitures garées, s'approche d'une voiture de sport avec un menu d'interaction",
+  "moments": {
+   "0-30": "marche sur le trottoir en regardant les voitures garées",
+   "30-60": "approche d'une voiture de sport garée, menu d'interaction visible",
+   "60-105": "inspection d'une autre voiture dans un quartier aux façades colorées"
+  },
+  "ideal_pour": "guide voler une voiture / repérer une voiture (illustration du guide guide-voler-voiture-cloner-cle-gta-6)"
+ },
+ {
+  "fichier": "assets/rushs/2026-12-13-sportive-autoroute-bayside.mp4",
+  "date": "2026-12-13",
+  "duree_s": 45,
+  "source": "Partie de Roméo du 13/12/2026 (vidéo PS5 de 55 min, extraits découpés le 14/12)",
+  "contenu": "Conduite nerveuse d'une sportive bleu-vert sur l'autoroute vers Bayside Downtown entre camionnettes et poids lourds, puis arrêt sur une bretelle",
+  "moments": {
+   "0-25": "slalom sur l'autoroute vers Bayside Downtown",
+   "25-45": "le perso sort de la voiture sur une bretelle"
+  },
+  "ideal_pour": "plans de conduite, voitures rapides"
  }
 ]
