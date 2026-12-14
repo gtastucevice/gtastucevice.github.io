@@ -573,25 +573,41 @@ def post_card(a, prefix="", h="h3", attrs=""):
             f'<div class="b">{meta_html(a)}<{h}>{e(a["title"])}</{h}><p>{e(a["chapo"])}</p></div></a>')
 
 
+# Tableau « en un coup d'œil » en tête de page sujet : une seule source pour les chiffres (alignés sur les guides détaillés).
+HUB_TOP = {
+    "gta-6-argent": {
+        "h2": "Les meilleures méthodes pour gagner de l'argent dans GTA 6",
+        "cols": ("Méthode", "Gain estimé", "Disponible", "Guide"),
+        "rows": [
+            ("Coffres de banques", "jusqu'à environ 205 000 $ par grande banque", "fin du chapitre 4", "guide-braquer-banque-gta-6"),
+            ("Supercars de la liste de Randy", "30 000 à 35 000 $ par voiture intacte", "milieu du chapitre 3", "guide-liste-de-randy-voitures-gta-6"),
+            ("Bijouteries", "9 000 à 25 000 $ par casse", "chapitre 3", "guide-braquage-bijouterie-gta-6"),
+            ("Voitures avec traceur (Pay 'n' Spray)", "environ 4 000 $ ou plus par voiture", "début du chapitre 3", "guide-gagner-argent-rapidement-gta-6"),
+            ("Voitures sans traceur pour Moses", "un peu plus de 1 000 $ par voiture", "chapitre 2", "guide-gagner-argent-rapidement-gta-6"),
+        ],
+        "note": "Montants rapportés par les guides cités dans chaque article (PowerPyx, GTABase, Gameblog, Gamewave) : ils peuvent varier selon ta partie. Sans glitch ni triche.",
+    },
+}
+
 # Pages « sujet » : chacune regroupe automatiquement les articles qui en parlent.
 HUBS = [
-    {"slug": "gta-6-argent", "nav": "Argent", "title": "GTA 6 argent : comment gagner de l'argent vite (sans glitch)",
+    {"slug": "gta-6-argent", "sujet": "pour gagner de l'argent", "nav": "Argent", "title": "GTA 6 argent : comment gagner de l'argent vite (sans glitch)",
      "h1": "Gagner de l'argent dans GTA 6", "desc": "Toutes nos astuces pour gagner de l'argent dans GTA 6 sans glitch : premières heures, braquages, plongées, voitures à revendre.",
      "intro": "Au début de GTA 6, l'argent est rare, c'est voulu. Ici on rassemble toutes nos astuces pour remplir ton compte proprement, sans glitch ni triche qui risquent de te faire bannir. La page se met à jour à chaque nouvel article.",
      "kw": ["argent", "cash", "fauché"], "pin": ["2026-11-19-argent-debut-gta-6"]},
-    {"slug": "gta-6-carte", "nav": "Carte & lieux", "title": "Carte de GTA 6 : Leonida, Vice City et tous les lieux",
+    {"slug": "gta-6-carte", "sujet": "sur la carte et les lieux", "nav": "Carte & lieux", "title": "Carte de GTA 6 : Leonida, Vice City et tous les lieux",
      "h1": "La carte de GTA 6 : Leonida et Vice City", "desc": "Les régions de Leonida, les quartiers de Vice City et les lieux à ne pas rater dans GTA 6, mis à jour en continu.",
      "intro": "Leonida, c'est la Floride version Rockstar : Vice City, les Keys, les marais, la côte oubliée, la campagne et la montagne. Retrouve ici tous nos guides et articles sur la carte et les lieux à visiter.",
      "kw": ["carte", "leonida", "région"]},
-    {"slug": "gta-6-easter-eggs", "nav": "Easter eggs", "title": "Easter eggs GTA 6 : tous les secrets trouvés",
+    {"slug": "gta-6-easter-eggs", "sujet": "sur les easter eggs et secrets", "nav": "Easter eggs", "title": "Easter eggs GTA 6 : tous les secrets trouvés",
      "h1": "Tous les easter eggs et secrets de GTA 6", "desc": "Bigfoot, l'œuf de Pâques, l'appartement de Dexter… tous les easter eggs de GTA 6 trouvés par les joueurs, avec où les trouver.",
      "intro": "Rockstar a caché des dizaines de clins d'œil dans Leonida. On liste ici ceux qui sont trouvés et relayés, avec leur statut (confirmé, rumeur, à tester) et où les chercher. Coche ceux que tu as trouvés dans la chasse aux secrets.",
      "kw": ["easter egg", "secret"], "eggs": True},
-    {"slug": "gta-6-police", "nav": "Police", "title": "Police GTA 6 : étoiles, recherche et comment semer les flics",
+    {"slug": "gta-6-police", "sujet": "sur la police et les étoiles", "nav": "Police", "title": "Police GTA 6 : étoiles, recherche et comment semer les flics",
      "h1": "La police dans GTA 6", "desc": "Comment marche le système de recherche de GTA 6 et comment semer la police : étoiles, icônes, zones chaudes.",
      "intro": "La police de GTA 6 a de la mémoire : elle retient ta tenue, ta voiture, ton arme. Tous nos conseils pour comprendre le système de recherche et semer les flics sont ici.",
      "kw": ["police", "flics"]},
-    {"slug": "gta-6-debuter", "nav": "Bien débuter", "title": "Bien débuter GTA 6 : astuces, réglages et erreurs à éviter",
+    {"slug": "gta-6-debuter", "sujet": "pour bien débuter", "nav": "Bien débuter", "title": "Bien débuter GTA 6 : astuces, réglages et erreurs à éviter",
      "h1": "Bien débuter sur GTA 6", "desc": "Les astuces, réglages et réflexes à avoir pour bien démarrer GTA 6 sans spoiler.",
      "intro": "Tu lances GTA 6 pour la première fois ? Réglages, premiers réflexes, erreurs à éviter, spoilers à bloquer : tout ce qu'il faut savoir pour bien démarrer, sans rien te gâcher.",
      "kw": ["débuter", "démarrer", "réglages"]},
@@ -684,7 +700,7 @@ def topics_html(prefix=""):
 def simple_page(path, title, desc, h1, kicker, body, ld=None, topics=True):
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
     title, desc = title_tag(title), trim(desc)
-    more = f'<h2>Les autres sujets</h2>\n<div class="topics">{topics_html()}</div>' if topics else ""
+    more = f'<h2>Les autres dossiers GTA 6</h2>\n<div class="topics">{topics_html()}</div>' if topics else ""
     return f"""<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -1261,18 +1277,29 @@ def build_static_pages(arts, secrets):
         lst = main_ + side
         hub_dates[h["slug"]] = max([a.get("updated", a["date"]) for a in lst], default="")[:10]
         body = f'<p class="lead">{e(h["intro"])}</p>'
+        if hub_dates[h["slug"]]:
+            body += f'<p class="updated">Mis à jour le {fr_date(hub_dates[h["slug"]])}</p>'
+        top = HUB_TOP.get(h["slug"])
+        if top:
+            known = {a["slug"] for a in arts}
+            for r in top["rows"]:
+                assert r[3] in known, ("HUB_TOP : guide introuvable", r[3])
+            c = top["cols"]
+            rows = "".join(f'<tr><th scope="row">{e(r[0])}</th><td data-l="{e(c[1])}">{e(r[1])}</td><td data-l="{e(c[2])}">{e(r[2])}</td><td><a href="actus/{e(r[3])}.html">Le guide</a></td></tr>' for r in top["rows"])
+            body += (f'<h2 id="en-bref">{e(top["h2"])}</h2><div class="hubtop"><table><thead><tr>' + "".join(f"<th>{e(c)}</th>" for c in top["cols"])
+                     + f'</tr></thead><tbody>{rows}</tbody></table></div><p class="hubnote">{e(top["note"])}</p>')
         if h["slug"] == "gta-6-carte":
             body += carte_html(secrets)
         if h.get("eggs"):
             body += ('<h2>La carte et la liste des secrets</h2>' + legend_html() + hunt_html(secrets, check=False)
                      + '<p style="margin-top:16px"><a class="btn" href="index.html#chasse">Coche-les dans la chasse aux secrets</a></p>')
         if main_:
-            body += "<h2>L'essentiel</h2><div class=\"feed\">" + "".join(post_card(a) for a in main_) + "</div>"
+            body += f"<h2 id=\"guides\">Nos guides complets {e(h['sujet'])}</h2><div class=\"feed\">" + "".join(post_card(a) for a in main_) + "</div>"
         if side:
-            body += f"<h2>{'Ça en parle aussi' if main_ else 'Nos articles et guides'}</h2><div class=\"feed\">" + "".join(post_card(a) for a in side) + "</div>"
+            body += f"<h2 id=\"articles\">{'Autres articles utiles ' if main_ else 'Nos articles et guides '}{e(h['sujet'])}</h2><div class=\"feed\">" + "".join(post_card(a) for a in side) + "</div>"
         if not lst:
             body += "<p>Les premiers articles arrivent très vite.</p>"
-        ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": h["title"], "description": h["desc"], "url": f"{BASE}/{h['slug']}.html", "inLanguage": "fr-FR",
+        ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": h["title"], "description": h["desc"], "url": f"{BASE}/{h['slug']}.html", "inLanguage": "fr-FR", **({"dateModified": hub_dates[h["slug"]]} if hub_dates[h["slug"]] else {}),
               "hasPart": [{"@type": "Article", "headline": a["title"][:110], "url": f"{BASE}/actus/{a['slug']}.html"} for a in lst[:20]]}
         open(os.path.join(ROOT, h["slug"] + ".html"), "w", encoding="utf-8").write(
             simple_page(h["slug"] + ".html", h["title"], h["desc"], h["h1"], "Le sujet", body, ld))

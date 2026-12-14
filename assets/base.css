@@ -290,3 +290,18 @@ article.full h1{text-transform:none;font-family:'Archivo Black',sans-serif;lette
  .retenir th,.retenir td,.retenir tr+tr th,.retenir tr+tr td{display:block;padding:0;border-top:0;white-space:normal}
  .retenir th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--yel);margin-bottom:2px}
 }
+/* Pages sujets 14/12 : tableau « en un coup d'œil » */
+.hubtop{overflow-x:auto;margin:0 0 8px;border:1px solid var(--line,#3A2366);border-left:4px solid var(--yel,#FFE45C);border-radius:14px;background:var(--night2,#221042)}
+.hubtop table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+.hubtop th,.hubtop td{text-align:left;vertical-align:top;padding:10px 12px}
+.hubtop thead th{font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--yel,#FFE45C)}
+.hubtop tbody th{color:var(--white,#fff);font-weight:700}
+.hubtop tbody tr{border-top:1px solid var(--line,#3A2366)}
+.hubtop a{color:var(--teal,#2EE6D6);font-weight:700;white-space:nowrap}
+.hubnote{font-size:13px;color:var(--mute,#A99BD6);margin:0 0 24px}
+@media (max-width:560px){
+ .hubtop table{min-width:0}.hubtop thead{display:none}
+ .hubtop tbody,.hubtop tr,.hubtop th,.hubtop td{display:block}
+ .hubtop tr{padding:10px 14px}.hubtop th,.hubtop td{padding:2px 0}
+ .hubtop td[data-l]::before{content:attr(data-l) " : ";color:var(--soft,#C9BFE8);font-size:13px}
+}
