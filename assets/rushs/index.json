@@ -1,6 +1,96 @@
 [
-  {"fichier": "assets/rushs/2026-11-26-braquage-superette.mp4", "date": "2026-11-26", "perso": "Lucia", "duree_s": 95,
-   "contenu": "Braquage de supérette en solo, de nuit, puis dépôt du butin à un distributeur BuckMe",
-   "moments": {"0-8": "Lucia marche de nuit vers la supérette", "8-20": "devanture puis entrée dans la boutique", "20-45": "arrière-boutique, le cash passe de 1 889 $ à 3 814 $ (icône caméra rouge = filmée)", "45-62": "distributeur dans la boutique, sortie en courant", "62-80": "fuite de nuit, 1 étoile, icônes tenue + visage", "80-95": "dépôt des 3 814 $ au distributeur BuckMe (compte BuckMe à 3 844 $)"},
-   "utilise_dans": ["guide-braquer-superette-gta-6"]}
+ {
+  "fichier": "assets/rushs/2026-11-26-braquage-superette.mp4",
+  "date": "2026-11-26",
+  "perso": "Lucia",
+  "duree_s": 95,
+  "contenu": "Braquage de supérette en solo, de nuit, puis dépôt du butin à un distributeur BuckMe",
+  "moments": {
+   "0-8": "Lucia marche de nuit vers la supérette",
+   "8-20": "devanture puis entrée dans la boutique",
+   "20-45": "arrière-boutique, le cash passe de 1 889 $ à 3 814 $ (icône caméra rouge = filmée)",
+   "45-62": "distributeur dans la boutique, sortie en courant",
+   "62-80": "fuite de nuit, 1 étoile, icônes tenue + visage",
+   "80-95": "dépôt des 3 814 $ au distributeur BuckMe (compte BuckMe à 3 844 $)"
+  },
+  "utilise_dans": [
+   "guide-braquer-superette-gta-6"
+  ]
+ },
+ {
+  "fichier": "assets/rushs/2026-12-13-poursuite-autoroute-4-etoiles.mp4",
+  "date": "2026-12-13",
+  "duree_s": 30,
+  "source": "Partie de Roméo du 13/12/2026 (vidéo PS5 de 55 min, extraits découpés le 14/12)",
+  "contenu": "Poursuite policière en voiture de sport abîmée sur l'autoroute surélevée de Vice City près de l'aéroport, 3 à 4 étoiles, hélico au-dessus, trafic à esquiver",
+  "moments": {
+   "0-15": "fuite à toute vitesse sur l'autoroute, hélico et voiture accidentée qui fume",
+   "15-30": "slalom dans le trafic avec plusieurs voitures de police aux trousses"
+  },
+  "ideal_pour": "accroche spectaculaire (poursuite, semer la police)"
+ },
+ {
+  "fichier": "assets/rushs/2026-12-13-plongee-canal-semer-police.mp4",
+  "date": "2026-12-13",
+  "duree_s": 45,
+  "source": "Partie de Roméo du 13/12/2026 (vidéo PS5 de 55 min, extraits découpés le 14/12)",
+  "contenu": "Fuite à 3 étoiles : le perso finit dans un canal sous un pont, nage puis l'invite « PLONGER R1 » permet de passer sous l'eau",
+  "moments": {
+   "0-15": "coincé contre un camion de chantier sur un pont puis chute dans le canal",
+   "15-30": "nage en surface sous l'autoroute, invite PLONGER R1 visible",
+   "30-45": "sous l'eau puis sortie vers une casse"
+  },
+  "ideal_pour": "astuce « plonger pour casser la poursuite » (À TESTER : efficacité non vérifiée)"
+ },
+ {
+  "fichier": "assets/rushs/2026-12-13-fuite-a-pied-casse.mp4",
+  "date": "2026-12-13",
+  "duree_s": 60,
+  "source": "Partie de Roméo du 13/12/2026 (vidéo PS5 de 55 min, extraits découpés le 14/12)",
+  "contenu": "Fuite à pied à 3 étoiles dans une casse au bord de l'eau (carcasses, bus scolaire, pelle mécanique), escalade de clôtures, broussailles sous un échangeur",
+  "moments": {
+   "0-30": "course entre les voitures empilées et le bus, escalade d'une barrière",
+   "30-60": "passage dans les broussailles et escalade d'une clôture au bord de la route"
+  },
+  "ideal_pour": "astuce « semer les flics à pied en cassant la ligne de vue »"
+ },
+ {
+  "fichier": "assets/rushs/2026-12-13-moto-chute-centre-ville.mp4",
+  "date": "2026-12-13",
+  "duree_s": 45,
+  "source": "Partie de Roméo du 13/12/2026 (vidéo PS5 de 55 min, extraits découpés le 14/12)",
+  "contenu": "Fuite à moto à 3 étoiles dans le centre-ville sous les échangeurs, grosse chute en plein carrefour puis le perso repart",
+  "moments": {
+   "0-15": "moto à toute vitesse sous les échangeurs",
+   "15-30": "centre-ville, chute au carrefour",
+   "30-45": "le perso se relève et repart à moto"
+  },
+  "ideal_pour": "moment drôle / action, plan de transition"
+ },
+ {
+  "fichier": "assets/rushs/2026-12-13-pay-n-spray-camion-refuse.mp4",
+  "date": "2026-12-13",
+  "duree_s": 45,
+  "source": "Partie de Roméo du 13/12/2026 (vidéo PS5 de 55 min, extraits découpés le 14/12)",
+  "contenu": "Camion de livraison violet en fuite à 3 étoiles ; message à l'écran « Les Pay n' Spray ne proposent pas de services pour ce véhicule », puis le camion se faufile dans une ruelle très étroite",
+  "moments": {
+   "0-20": "le message Pay n' Spray s'affiche en haut à gauche, vue de dessus sur le camion",
+   "20-45": "le camion passe au millimètre dans une ruelle derrière un immeuble"
+  },
+  "ideal_pour": "astuce piège « le Pay n' Spray ne repeint pas les camions » (vu en jeu)"
+ },
+ {
+  "fichier": "assets/rushs/2026-12-13-fuite-hors-bord-nuit.mp4",
+  "date": "2026-12-13",
+  "duree_s": 75,
+  "source": "Partie de Roméo du 13/12/2026 (vidéo PS5 de 55 min, extraits découpés le 14/12)",
+  "contenu": "Fin d'une fusillade dans une villa au bord de l'eau de nuit puis fuite en hors-bord dans la baie de Vice City, 3 étoiles, police sur l'eau, skyline et pont néon",
+  "moments": {
+   "0-15": "fusillade sur la terrasse de la villa (3 étoiles)",
+   "15-30": "ponton puis départ en hors-bord",
+   "30-75": "hors-bord de nuit face à la skyline, sillage lumineux, police sur l'eau"
+  },
+  "attention": "séquence de mission d'histoire : ne pas citer la mission, ne pas montrer d'objectif à l'écran, uniquement pour des plans d'ambiance ou « fuir par l'eau »",
+  "ideal_pour": "belles images de nuit, plans d'ambiance Vice City"
+ }
 ]
