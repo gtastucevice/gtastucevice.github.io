@@ -4751,6 +4751,27 @@
    },
    "Si tu as été bloqué dans une mission ces derniers jours, ce patch est sans doute pour toi. Nous n'avons pas lu les notes officielles de Rockstar : tout ce qui suit vient de la presse spécialisée, et nous n'avons pas encore pu tester ces correctifs dans notre partie.",
    {
+    "h2": "Mise à jour du 14 décembre : une mise à jour de Noël avec de la neige est-elle prévue ?"
+   },
+   "Pas officiellement. Rockstar n'a annoncé aucun patch de Noël ni aucune neige à Leonida. Ce qui circule vient de joueurs : le moddeur « Nima » a publié le 5 décembre des vidéos d'une Leonida enneigée et affirme que des données de neige sont déjà dans les fichiers du jeu, désactivées, qu'il a réactivées avec un menu de mod (FandomWire, 9 décembre). Les fouilleurs de fichiers évoquent aussi des textures et des shaders de neige, une déformation du terrain et des références à des radios de Noël.",
+   "Pourquoi on reste prudents : FandomWire lui-même précise que ces fichiers ne prouvent pas une sortie proche. Un jeu embarque souvent des éléments qui ne sortent jamais, ou bien plus tard. Les seules mises à jour confirmées restent celles du 23 novembre, du 30 novembre (patch 930.087.001, plus de 100 corrections selon ActuGaming) et du 8 décembre, détaillées plus bas. Nous classons donc la neige en rumeur, sans date, et nous ne l'avons pas vue dans notre partie.",
+   {
+    "steps": [
+     {
+      "t": "Ce qui est établi : ",
+      "d": "les patchs du 23 novembre, du 30 novembre et du 8 décembre corrigent des bugs, sans aucun contenu de saison."
+     },
+     {
+      "t": "Ce qui est une rumeur : ",
+      "d": "la neige et les radios de Noël, tirées de fichiers désactivés et de vidéos modées."
+     },
+     {
+      "t": "Notre conseil : ",
+      "d": "n'installe aucun mod pour « avoir la neige » sur ta partie principale, et ne te fie qu'aux notes de patch publiées sur le support de Rockstar. Pour la suite du jeu en ligne, voir notre page sur la date de sortie du multijoueur de GTA 6."
+     }
+    ]
+   },
+   {
     "h2": "Mise à jour du 13 décembre : quels bugs restent après le patch du 8 décembre ?"
    },
    "Cinq jours après le patch, tout n'est pas réglé. Sortiraparis (page mise à jour le 10 décembre) rapporte que certains joueurs voient encore un ciel bleu permanent, sans pluie depuis des semaines de jeu, alors que le patch du 30 novembre devait corriger la météo. Le patch du 8 décembre n'en parle pas, et d'autres joueurs voient bien des orages : le problème ne touche donc pas tout le monde. C'est un retour de joueurs, pas une liste de Rockstar, et nous ne l'avons pas constaté dans notre partie.",
@@ -4934,6 +4955,14 @@
   ],
   "sources": [
    {
+    "t": "FandomWire, fichiers cachés et rumeur de mise à jour de Noël (9 décembre)",
+    "u": "https://fandomwire.com/gta-6-hidden-game-files-tease-christmas-update/"
+   },
+   {
+    "t": "ActuGaming, patch du 30 novembre (plus de 100 correctifs)",
+    "u": "https://www.actugaming.net/gta-6-deploie-sa-plus-grosse-mise-a-jour-avec-plus-de-100-correctifs-837690/"
+   },
+   {
     "t": "TweakTown, patch du 8 décembre (notes de Rockstar)",
     "u": "https://www.tweaktown.com/news/115164/new-gta-6-update-fixes-3-more-broken-missions-graphical-defects-and-displayed-languages/index.html"
    },
@@ -4976,7 +5005,7 @@
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "seo": "Mise à jour GTA 6 du 8 décembre : ce qui change",
-  "updated": "2026-12-13T18:45:00+01:00"
+  "updated": "2026-12-14T18:30:00+01:00"
  },
  {
   "slug": "guide-animaux-caresser-chiens-chats-gta-6",
