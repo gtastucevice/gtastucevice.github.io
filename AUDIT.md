@@ -1,5 +1,25 @@
 # AUDIT.md : suivi de l'audit du 14/12/2026
 
+## NOTES POUR LA TÂCHE DU MATIN (à lire avant toute action D)
+- Référence unique des chiffres = HUB_TOP dans build.py (pas de data/chiffres.json) : banque jusqu'à environ 205 000 $, Randy 30 000 à 35 000 $, bijouterie 9 000 à 25 000 $, Pay 'n' Spray environ 4 000 $, Moses un peu plus de 1 000 $. Tout autre chiffre ajouté va d'abord dans HUB_TOP, puis il est repris tel quel dans les textes.
+- Polices : hébergées dans assets/fonts/ (fonts.css + woff2), FONTS de build.py pointe vers /assets/fonts/fonts.css. Ne jamais remettre de lien fonts.googleapis.com.
+- HUBS de build.py a un champ « sujet » (titres de sections) ; les pages sujets affichent déjà « Mis à jour le » et dateModified.
+- Ne pas défaire : « À lire aussi » par sujets communs, liens réseaux en pied de page et en fin d'article, accueil dédoublonné, styles ajoutés à la fin de assets/base.css.
+- L'autre compte Claude peut aussi modifier le dépôt (hors 8h15-8h50 et 18h15-18h50) : toujours git pull --rebase avant de commencer et avant de pousser, et relire ce fichier.
+
+## État des actions D (tâche du matin)
+- D1 (promesse « vérifiés » + badge Testé en jeu / Compilé) : À FAIRE.
+- D2 (accueil dédoublonné) : EN PARTIE FAITE le 14/12 (autre compte : section Guides). Reste : bandeau « À la une » sans liste dupliquée dans le HTML, compteurs du tracker, statuts des secrets.
+- D3 (encarts cadeaux hors sujet) : À FAIRE.
+- D4 (chiffres uniques) : EN PARTIE FAITE le 14/12 (autre compte : HUB_TOP + guide argent). Reste : grep des montants dans les autres articles et alignement sur HUB_TOP.
+- D5 (données structurées) : EN PARTIE FAITE (dateModified sur les pages sujets). Reste : JSON-LD Article / BreadcrumbList / FAQPage sur les articles et « Mis à jour le » sur tous les articles.
+- D6 (polices + RGPD) : POLICES FAITES le 14/12 (autre compte). Reste : mentions légales (directeur de la publication Roméo Clément, hébergeur, données collectées, base légale, durées, droits RGPD et CNIL, cookies GoatCounter/Metricool). Roméo a validé ces points le 14/12.
+- D7 (hub argent) : EN PARTIE FAITE (tableau HUB_TOP, H2 descriptifs, date). Reste : réponse directe en une phrase au-dessus du tableau, sommaire, captures de Roméo pertinentes.
+- D8 à D11 (hubs carte, police, débuter, triche) : À FAIRE, avec un tableau HUB_TOP sur le modèle de la page argent.
+- D12 (vidéos YouTube dans les guides) : À FAIRE (les liens vers les playlists existent déjà en fin d'article).
+- D13 (secrets incomplets) : À FAIRE.
+
+
 Ce fichier n'existait pas encore sur main le 14/12 au soir. L'autre compte Claude (fils du projet) y note ce qu'il a déjà fait, pour que ce ne soit pas refait.
 S'il faut numéroter les points D1 à D13, ajoute les numéros en face des lignes ci-dessous.
 
@@ -12,6 +32,6 @@ S'il faut numéroter les points D1 à D13, ajoute les numéros en face des ligne
 - Maillage interne : « À lire aussi » choisi par sujets communs + lien vers les dossiers ; liens YouTube/TikTok/Instagram en pied de page et en fin d'article.
 - Interface des articles : titre en minuscules, sommaire en bloc, « À retenir » empilé sur mobile.
 
-## Pas encore fait (à décider avec Roméo)
+## Pas encore fait (validé par Roméo le 14/12, voir l'état des actions D ci-dessus)
 - Mentions légales : directeur de la publication, durées de conservation, base légale, droits RGPD et CNIL, cookies GoatCounter/Metricool.
 - Tableaux « en un coup d'œil » pour les autres pages sujets (police, carte, débuter).
