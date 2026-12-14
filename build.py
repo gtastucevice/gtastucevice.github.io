@@ -188,6 +188,7 @@ def nav_html(prefix="", current=""):
 
 def footer_inner(prefix=""):
     return (f'<div class="wrap">\n<div>\n<a class="brand" href="{prefix}index.html"><b>GTASTUCE</b><i>Vice</i></a>\n'
+            '<p class="f-social">Suis GTASTUCE VICE : <a href="https://www.youtube.com/@gtastucevice" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@gtastucevice" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/gtastucevice/" rel="noopener">Instagram</a></p>\n'
             '<small>Site de fans non officiel. Non affilié à Rockstar Games ni à Take-Two Interactive. Grand Theft Auto et les éléments associés sont des marques de Take-Two Interactive. Images : Rockstar Games (captures officielles), sauf mention contraire.</small>\n'
             '</div>\n<nav aria-label="Liens légaux">\n'
             f'<a href="{prefix}gta-6-faq.html">FAQ</a>\n<a href="{prefix}a-propos.html">Qui sommes-nous</a>\n<a href="{prefix}contact.html">Contact</a>\n'
@@ -224,6 +225,9 @@ EXTRA_CSS = """<style>
 .c-guide{background:#B9A7FF}
 .cta{margin-top:28px;padding:20px;border-radius:16px;background:linear-gradient(135deg,#2A0F4A,#6B1E6E);border:1px solid var(--line)}
 .cta p{margin:0 0 12px;font-size:16px}
+.cta .socials{margin:12px 0 0;font-size:14px}
+.cta .socials a,.hublinks a{color:var(--teal,#2EE6D6);font-weight:700}
+.hublinks{margin:16px 0 0;font-size:15px}
 .srcs h2{margin:0 0 8px;font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:2px;color:var(--teal)}
 .related .post h3{margin:0;font-size:17px;line-height:1.3}
 .affbox{margin:28px 0;padding:20px;border-radius:16px;background:var(--night2,#21104A);border:1px solid var(--line)}
@@ -422,15 +426,25 @@ def page(a, arts, css, secrets_by_id):
         sbox = (f'<section class="statusbox" aria-labelledby="sb-t"><h2 id="sb-t">Le statut des secrets de cet article</h2><ul>{items}</ul>'
                 f'{legend_html()}</section>')
     upd = f'<p class="updated">Mis à jour le {fr_date(a["updated"])}</p>' if a.get("updated") else ""
-    rel = [x for x in arts if x["slug"] != a["slug"] and x["cat"] == a["cat"]][:3]
-    rel += [x for x in arts if x["slug"] != a["slug"] and x not in rel][: 3 - len(rel)]
+    # « À lire aussi » : d'abord les articles du même sujet (champ topics), puis même rubrique, puis les plus récents
+    # (meilleur maillage interne que « les 3 derniers de la rubrique »).
+    tops = a.get("topics", [])
+    def _score(x):
+        xt = x.get("topics", [])
+        return (3 if tops[:1] and xt[:1] == tops[:1] else 0) + len(set(tops) & set(xt)) + (1 if x["cat"] == a["cat"] else 0)
+    cands = [x for x in arts if x["slug"] != a["slug"]]
+    rel = sorted(cands, key=_score, reverse=True)[:3]  # tri stable : à score égal, le plus récent d'abord
+    hubs_of = [h for t in tops for h in HUBS if h["slug"] == t]
+    hub_links = ("<p class=\"hublinks\">Tout le dossier : " + " · ".join(f'<a href="../{h["slug"]}.html">{e(h["nav"])}</a>' for h in hubs_of) + "</p>") if hubs_of else ""
     rel_html = "".join(
         f'<a class="post" href="{e(x["slug"])}.html">{img_html(x["img"], "../")}<div class="b"><div class="meta"><span class="cat c-{e(x["cat"])}">{e(CATS.get(x["cat"], x["cat"]))}</span><span>{fr_date(x["date"])}</span></div><h3>{e(x["title"])}</h3></div></a>'
         for x in rel)
     if a["cat"] == "secret":
         cta = '<div class="cta"><p><strong>Tu l\'as trouvé ?</strong> Coche-le dans la chasse aux secrets et monte en grade.</p><a class="btn" href="../index.html#chasse">La chasse aux secrets</a></div>'
     else:
-        cta = '<div class="cta"><p><strong>Une astuce GTA 6 par jour</strong>, en français et sans spoiler.</p><a class="btn" href="https://www.tiktok.com/@gtastucevice" target="_blank" rel="noopener">Suis-nous sur TikTok</a></div>'
+        cta = ('<div class="cta"><p><strong>Une astuce GTA 6 par jour</strong>, en français et sans spoiler, en vidéo sur YouTube (rangées en playlists : secrets, astuces, argent, guides complets).</p>'
+               '<a class="btn" href="https://www.youtube.com/@gtastucevice/playlists" target="_blank" rel="noopener">Nos playlists YouTube</a>'
+               '<p class="socials">Aussi sur <a href="https://www.tiktok.com/@gtastucevice" target="_blank" rel="noopener">TikTok</a> et <a href="https://www.instagram.com/gtastucevice/" target="_blank" rel="noopener">Instagram</a> : @gtastucevice</p></div>')
     ld = {
         "@context": "https://schema.org",
         "@type": "Article" if a["cat"] in ("guide", "astuce") else "NewsArticle",
@@ -495,7 +509,7 @@ def page(a, arts, css, secrets_by_id):
 <aside class="authorbox"><img src="../assets/romeo.jpg" alt="Roméo, fondateur de GTASTUCE VICE" width="64" height="64" loading="lazy"><div><p class="an"><a href="../a-propos.html#romeo">Roméo</a> · fondateur de GTASTUCE VICE</p><p>{e(AUTHOR_BIO)}</p><p class="aidea"><a href="../contact.html">Une idée pour le site ? Écris-moi</a></p></div></aside>
 {cta}
 </article>
-<section class="related" aria-labelledby="rel-t"><h2 id="rel-t">À lire aussi</h2><div class="feed">{rel_html}</div></section>
+<section class="related" aria-labelledby="rel-t"><h2 id="rel-t">À lire aussi</h2><div class="feed">{rel_html}</div>{hub_links}</section>
 </div></main>
 {footer_html("../")}
 </body>
