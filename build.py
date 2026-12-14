@@ -672,9 +672,8 @@ h2{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:26px;margin:
 footer{border-top:4px solid var(--teal);background:#12062A;padding:36px 0;margin-top:56px}footer small{display:block;max-width:640px;color:var(--mute);font-size:13px;margin-top:8px}
 </style>"""
 
-FONTS = """<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Yellowtail&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">"""
+FONTS = """<link rel="preload" href="/assets/fonts/inter-latin-8143a9.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">"""
 
 
 def topics_html(prefix=""):
@@ -756,7 +755,7 @@ LEGAL_BODY = """<div class="box legal"><h2 style="margin-top:0" id="editeur">Éd
 <p><strong>Proposer un secret :</strong> ton pseudo et ta proposition sont transmis par FormSubmit à la boîte mail du projet, uniquement pour vérifier le secret et te créditer. Ne mets pas d'information personnelle.</p>
 <p><strong>Chasse aux secrets :</strong> ta progression est enregistrée uniquement dans ton navigateur (stockage local). Rien n'est envoyé. Le choix « Couper les animations » est enregistré de la même façon.</p>
 <p><strong>Mesure d'audience :</strong> le site utilise GoatCounter (gtastucevice.goatcounter.com) et Metricool pour compter les visites de façon agrégée.</p>
-<p><strong>Polices de caractères :</strong> elles sont chargées depuis Google Fonts ; ton navigateur contacte donc les serveurs de Google à l'ouverture des pages.</p></div>
+<p><strong>Polices de caractères :</strong> elles sont hébergées sur ce site (dossier /assets/fonts/) : ton navigateur ne contacte pas les serveurs de Google pour les afficher.</p></div>
 <div class="box legal"><h2 style="margin-top:0" id="affiliation">Liens affiliés</h2>
 <p>Les pages <a href="matos.html">Le matos</a> et <a href="gta-6-idees-cadeaux.html">Idées cadeaux</a>, ainsi que l'encart en bas de certains articles, contiennent des liens affiliés Amazon, toujours signalés. En tant que Partenaire Amazon, GTASTUCE VICE réalise un bénéfice sur les achats remplissant les conditions requises. Ça ne change pas le prix que tu paies.</p></div>
 <div class="box legal"><h2 style="margin-top:0" id="marques">Marques et images</h2>
