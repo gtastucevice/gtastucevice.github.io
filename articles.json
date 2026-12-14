@@ -6421,7 +6421,11 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Oiseaux GTA 6 : observer aux jumelles et carnet"
+  "seo": "Oiseaux GTA 6 : observer aux jumelles et carnet",
+  "topics": [
+   "gta-6-carte",
+   "gta-6-debuter"
+  ]
  },
  {
   "slug": "guide-trophees-succes-gta-6",
@@ -7157,7 +7161,11 @@
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "seo": "The Vault GTA 6 : où la trouver, débloquer la radio",
-  "updated": "2026-12-05T09:00:00+01:00"
+  "updated": "2026-12-05T09:00:00+01:00",
+  "topics": [
+   "gta-6-easter-eggs",
+   "gta-6-carte"
+  ]
  },
  {
   "slug": "2026-11-20-gta-plus-gta-6-mode-histoire-polemique",
@@ -7248,7 +7256,11 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Jeux vidéo jouables dans GTA 6 : où les trouver"
+  "seo": "Jeux vidéo jouables dans GTA 6 : où les trouver",
+  "topics": [
+   "gta-6-easter-eggs",
+   "gta-6-carte"
+  ]
  },
  {
   "slug": "2026-11-20-gta-6-sans-disque-patron-gamestop",
@@ -8148,7 +8160,9 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "topics": [],
+  "topics": [
+   "gta-6-debuter"
+  ],
   "seo": "GTA 6 en 60 FPS sur PS5 Pro ? Rockstar dit non"
  },
  {
