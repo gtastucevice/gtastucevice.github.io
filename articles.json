@@ -2593,8 +2593,16 @@
       "garder trop de liquide sur toi : plafond de 20 000 $, perdu en partie si tu meurs ou te fais arrêter"
      ],
      [
+      "Notre partie",
+      "l'appli BuckMe sur notre téléphone en jeu : compte courant, compte épargne familial et virements (captures plus bas)"
+     ],
+     [
       "Montants",
       "estimations des sources, ça peut varier selon ta partie"
+     ],
+     [
+      "Notre conseil",
+      "commence par les planques et Moses, passe à Randy et aux bijouteries, garde les banques pour quand tu es équipé"
      ]
     ]
    },
@@ -2639,6 +2647,44 @@
     ]
    },
    {
+    "h2": "Dans quel ordre enchaîner ces méthodes ?"
+   },
+   "Les sources se contredisent peu sur les montants, mais aucune ne te dit dans quel ordre t'y prendre : c'est pourtant là que se joue la vitesse. Voici notre classement par étape de la partie, à partir de ce que PowerPyx, Gamewave et Actugaming indiquent sur les déblocages. Il s'agit d'un ordre conseillé, pas d'une règle du jeu.",
+   {
+    "steps": [
+     {
+      "t": "Les premières heures : ",
+      "d": "planques de gangs (masque jaune) pour le liquide, puis voitures sans traceur à revendre à Moses dès qu'il est débloqué. C'est lent, mais ça te finance le Pay 'n' Spray."
+     },
+     {
+      "t": "Quand Randy arrive : ",
+      "d": "la liste des supercars devient ta source régulière. Une voiture intacte vaut 30 000 $ ou plus, soit plus de vingt fois une camionnette de Moses. Notre guide de la liste de Randy dit où les repérer."
+     },
+     {
+      "t": "En parallèle : ",
+      "d": "les bijouteries, 10 000 à 25 000 $ par casse. Le guide du braquage de bijouterie classe les cinq meilleures cibles. Sois équipé avant d'y aller, la police réagit vite."
+     },
+     {
+      "t": "En fin de chapitre 4 : ",
+      "d": "les banques. Le gain est énorme, mais le risque aussi : 4 étoiles d'entrée. Notre guide pour braquer une banque détaille les coffres. Dépose ton argent sur BuckMe avant d'y aller : une mort ou une arrestation te coûte une partie du liquide que tu portes."
+     }
+    ]
+   },
+   "Notre avis après avoir croisé les sept guides : le rapport temps/gain est meilleur chez Randy que dans les banques, parce qu'une livraison réussie ne déclenche pas de poursuite de 4 étoiles. Les banques rapportent plus au total, mais seulement si tu réussis ta fuite du premier coup. Si tu n'as que 30 minutes, vise une ou deux voitures de la liste plutôt qu'un braquage dont tu ne maîtrises pas la sortie. Les montants des sources sont des estimations : ils varient selon la banque, la voiture et ton état.",
+   {
+    "h2": "Où ranger son argent dans l'appli BuckMe ?"
+   },
+   "Le liquide que tu portes peut se perdre, l'argent sur ton compte non. C'est ce que disent GTABase et Actugaming, et c'est pour ça qu'on a regardé l'appli de près sur notre téléphone en jeu. Sur notre partie, BuckMe affiche un compte courant et un compte épargne familial avec un objectif à atteindre, et propose de se faire un virement d'un montant minimum de 100 $. Nous n'avons pas testé ce que chaque virement change côté gameplay au-delà de ces écrans : on t'en dira plus dès qu'on l'aura vérifié.",
+   {
+    "capture": "assets/captures/argent-gta-6-appli-buckme-comptes.jpg",
+    "legende": "Notre partie : l'appli BuckMe avec le compte courant (3 368 $, comme sur l'affichage en haut à droite) et le compte épargne familial avec son objectif. Capture de notre partie."
+   },
+   {
+    "capture": "assets/captures/argent-gta-6-buckme-virement.jpg",
+    "legende": "Notre partie : l'écran de virement vers le compte épargne familial, minimum 100 $. Capture de notre partie."
+   },
+   "Pour aller plus loin sur les débuts sans le sou, lis aussi notre article « Argent au début de GTA 6 : 5 astuces pour ne pas finir fauché ». Il complète bien la première étape de l'ordre ci-dessus.",
+   {
     "h2": "Quelles erreurs éviter pour ne pas perdre son argent ?"
    },
    "Ne te promène pas avec une grosse liasse : le liquide est plafonné à 20 000 $ par personnage et tu en perds tout ou partie si tu meurs ou te fais arrêter (GTABase, Actugaming). Avant une action risquée, dépose ton argent sur BuckMe à un distributeur. Évite aussi de braquer les passants et les petites boutiques : ça rapporte peu et la police arrive vite. Enfin, ne vends pas tout ton butin au même receleur : chacun paie différemment selon le type de marchandise (Actugaming).",
@@ -2680,7 +2726,8 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Gagner de l'argent vite dans GTA 6 : 8 méthodes"
+  "seo": "Gagner de l'argent vite dans GTA 6 : 8 méthodes classées",
+  "updated": "2026-12-14T08:40:00+01:00"
  },
  {
   "slug": "2026-11-26-portail-vice-city-2002-tommy-chemise-velo-gta-6",
