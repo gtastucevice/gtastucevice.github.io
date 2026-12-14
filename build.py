@@ -1199,7 +1199,11 @@ def build_static_pages(arts, secrets):
         t = fill(t, "feed", "".join(cards))
         cats = ["all"] + [c for c in CATS if any(a["cat"] == c for a in home)]
         t = fill(t, "chips", chips_html(cats, "Filtrer les actus"))
-    t = fill(t, "guides", "".join(post_card(a) for a in guides[:6]))
+    # « Les guides » : on saute ceux déjà visibles plus haut (à la une + 9 premiers du fil), pour ne pas afficher deux fois la même carte.
+    seen = {a["slug"] for a in home[:14]}
+    gshow = [a for a in guides if a["slug"] not in seen][:6]
+    gshow += [a for a in guides if a not in gshow][: 6 - len(gshow)]
+    t = fill(t, "guides", "".join(post_card(a) for a in gshow))
     t = fill(t, "topics", topics_html())
     t = fill(t, "legend", legend_html())
     t = fill(t, "hunt", hunt_html(secrets, check=True))
