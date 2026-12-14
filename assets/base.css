@@ -280,3 +280,13 @@ html.map-open,html.map-open body{overflow:hidden}
 html.map-open .spot-info{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:1002;max-height:42vh;overflow:auto;margin:0}html.map-open .spot-info .si-hint{display:none}html.map-open .spot-info:not(:has(*:not(.si-hint))){display:none}
 footer .f-social{margin:0 0 10px;font-size:14px}
 footer .f-social a{color:var(--teal,#2EE6D6);font-weight:700}
+/* Interface 14/12 : titres d'articles lisibles, sommaire en bloc, « À retenir » empilé sur mobile */
+article.full h1{text-transform:none;font-family:'Archivo Black',sans-serif;letter-spacing:0;font-size:clamp(26px,4vw,42px);line-height:1.12;text-shadow:2px 2px 0 #FF3D7F}
+.toc{display:block!important}
+@media (max-width:560px){
+ .retenir table,.retenir tbody{display:block}
+ .retenir tr{display:block;padding:8px 0}
+ .retenir tr+tr{border-top:1px solid var(--line)}
+ .retenir th,.retenir td,.retenir tr+tr th,.retenir tr+tr td{display:block;padding:0;border-top:0;white-space:normal}
+ .retenir th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--yel);margin-bottom:2px}
+}
