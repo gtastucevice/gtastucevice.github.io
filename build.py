@@ -219,7 +219,7 @@ def footer_html(prefix=""):
     return f"<footer>\n{footer_inner(prefix)}\n</footer>"
 
 EXTRA_CSS = """<style>
-.vingame{display:inline-block;background:#FFD23F;color:#1A0F33;font-weight:700;font-size:12px;padding:2px 9px;border-radius:999px;margin-left:8px}
+.vcomp{background:#3a2a66;color:#EDE6FF}.vingame{display:inline-block;background:#FFD23F;color:#1A0F33;font-weight:700;font-size:12px;padding:2px 9px;border-radius:999px;margin-left:8px}
 .related{margin-top:40px}
 .related h2{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:24px;margin:0 0 14px}
 .c-guide{background:#B9A7FF}
@@ -417,8 +417,11 @@ def page(a, arts, css, secrets_by_id):
         else:
             verif = '<p class="verif"><strong>Testé par nous en jeu :</strong> pas encore. Les infos viennent des sources ci-dessus ; on mettra la page à jour après vérification.</p>'
     badge = ""
-    if a["cat"] in GAMEPLAY and (a.get("teste") or own):
-        badge = '<span class="vingame" title="Captures de nos propres parties sur PS5">📸 Vérifié en jeu</span>'
+    if a["cat"] in GAMEPLAY:
+        if a.get("teste"):
+            badge = '<span class="vingame" title="Preuve de Roméo : captures ou extraits de ses parties sur PS5">📸 Testé en jeu</span>'
+        else:
+            badge = '<span class="vingame vcomp" title="Page construite à partir de sources citées, pas encore testée en jeu par Roméo">📚 Compilé depuis les sources</span>'
     sbox = ""
     ids = [i for i in a.get("secrets", []) if i in secrets_by_id]
     if ids:

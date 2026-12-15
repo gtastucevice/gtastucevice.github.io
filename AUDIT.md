@@ -8,7 +8,7 @@
 - L'autre compte Claude peut aussi modifier le dépôt (hors 8h15-8h50 et 18h15-18h50) : toujours git pull --rebase avant de commencer et avant de pousser, et relire ce fichier.
 
 ## État des actions D (tâche du matin)
-- D1 (promesse « vérifiés » + badge Testé en jeu / Compilé) : À FAIRE.
+- D1 faite le 15/12 : accueil « testés ou sourcés », badge « Testé en jeu » (champ teste) ou « Compilé depuis les sources » sur chaque guide, bouton accueil « Guides testés en jeu ».
 - D2 (accueil dédoublonné) : EN PARTIE FAITE le 14/12 (autre compte : section Guides). Reste : bandeau « À la une » sans liste dupliquée dans le HTML, compteurs du tracker, statuts des secrets.
 - D3 (encarts cadeaux hors sujet) : À FAIRE.
 - D4 (chiffres uniques) : EN PARTIE FAITE le 14/12 (autre compte : HUB_TOP + guide argent). Reste : grep des montants dans les autres articles et alignement sur HUB_TOP.
