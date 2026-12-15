@@ -590,6 +590,24 @@ HUB_TOP = {
         ],
         "note": "Montants rapportés par les guides cités dans chaque article (PowerPyx, GTABase, Gameblog, Gamewave) : ils peuvent varier selon ta partie. Sans glitch ni triche.",
     },
+    "gta-6-carte": {
+        "h2": "Les 6 régions de Leonida : où aller et pour quoi faire",
+        "cols": ("Région", "Ce qu'on y trouve", "Pour qui / quand", "Guide"),
+        "rows": [
+            ("Leonida Keys", "chapelet d'îles reliées par des ponts, point de départ du jeu, meilleur coin pour la plongée et les épaves", "dès le début : bateau et plongée", "guide-tresors-kenton-epaves-plongee-gta-6"),
+            ("Vice City", "la grande ville au sud-est : plages, néons, tours, ports, une bonne partie de l'action", "braquages et courses en ville", "guide-lieux-evenements-caches-gta-6"),
+            ("Grassrivers", "marais façon Everglades, alligators, hydroglisseurs", "avec un bateau ou un 4x4", "guide-carte-leonida-6-regions"),
+            ("Port Gellhorn", "côte ouest : motels, centres commerciaux vides, port industriel", "plus tard, pour les lieux cachés", "guide-carte-leonida-6-regions"),
+            ("Ambrosia", "région rurale et industrielle au bord du lac, grosse raffinerie de sucre", "conduite et exploration", "guide-carte-leonida-6-regions"),
+            ("Mount Kalaga", "parc national au nord : canyons, rivières, forêts", "tout-terrain, pêche, photos", "guide-peche-gta-6"),
+        ],
+        "note": "Régions nommées par Rockstar ; Rockstar n'a donné aucune taille officielle de carte, les chiffres qui circulent sont des estimations. Notre conseil : commence par les Keys, monte vers Vice City, garde les marais et Mount Kalaga pour quand tu as un véhicule tout-terrain.",
+        "figs": [
+            ("route-campagne-soleil-gta-6.jpg", "Voiture rouge sur une route de campagne en plein soleil, hors de la ville"),
+            ("bateau-en-mer-keys-gta-6.jpg", "Petit bateau à moteur en pleine mer près des Keys, avec des bouées autour"),
+            ("autoroute-vice-city-voiture-rouge-gta-6.jpg", "Voiture rouge sur l'autoroute, gratte-ciel de Vice City et panneau Bayside Downtown"),
+        ],
+    },
 }
 
 # Pages « sujet » : chacune regroupe automatiquement les articles qui en parlent.
@@ -600,8 +618,8 @@ HUBS = [
      "kw": ["argent", "cash", "fauché"], "pin": ["2026-11-19-argent-debut-gta-6"]},
     {"slug": "gta-6-carte", "sujet": "sur la carte et les lieux", "nav": "Carte & lieux", "title": "Carte de GTA 6 : Leonida, Vice City et tous les lieux",
      "h1": "La carte de GTA 6 : Leonida et Vice City", "desc": "Les régions de Leonida, les quartiers de Vice City et les lieux à ne pas rater dans GTA 6, mis à jour en continu.",
-     "intro": "Leonida, c'est la Floride version Rockstar : Vice City, les Keys, les marais, la côte oubliée, la campagne et la montagne. Retrouve ici tous nos guides et articles sur la carte et les lieux à visiter.",
-     "kw": ["carte", "leonida", "région"]},
+     "intro": "La carte de GTA 6 compte six régions nommées par Rockstar : les Leonida Keys, Vice City, Grassrivers, Port Gellhorn, Ambrosia et Mount Kalaga. Le tableau ci-dessous dit où aller et pour quoi faire, puis viennent la carte interactive et nos guides détaillés.",
+     "kw": ["carte", "leonida", "région"], "maj": "2026-12-15"},
     {"slug": "gta-6-easter-eggs", "sujet": "sur les easter eggs et secrets", "nav": "Easter eggs", "title": "Easter eggs GTA 6 : tous les secrets trouvés",
      "h1": "Tous les easter eggs et secrets de GTA 6", "desc": "Bigfoot, l'œuf de Pâques, l'appartement de Dexter… tous les easter eggs de GTA 6 trouvés par les joueurs, avec où les trouver.",
      "intro": "Rockstar a caché des dizaines de clins d'œil dans Leonida. On liste ici ceux qui sont trouvés et relayés, avec leur statut (confirmé, rumeur, à tester) et où les chercher. Coche ceux que tu as trouvés dans la chasse aux secrets.",
@@ -1288,7 +1306,7 @@ def build_static_pages(arts, secrets):
     for h in HUBS:
         main_, side = hub_articles(h, arts)
         lst = main_ + side
-        hub_dates[h["slug"]] = max([a.get("updated", a["date"]) for a in lst], default="")[:10]
+        hub_dates[h["slug"]] = max([a.get("updated", a["date"]) for a in lst] + [h.get("maj", "")], default="")[:10]
         body = f'<p class="lead">{e(h["intro"])}</p>'
         if hub_dates[h["slug"]]:
             body += f'<p class="updated">Mis à jour le {fr_date(hub_dates[h["slug"]])}</p>'
@@ -1301,6 +1319,9 @@ def build_static_pages(arts, secrets):
             rows = "".join(f'<tr><th scope="row">{e(r[0])}</th><td data-l="{e(c[1])}">{e(r[1])}</td><td data-l="{e(c[2])}">{e(r[2])}</td><td><a href="actus/{e(r[3])}.html">Le guide</a></td></tr>' for r in top["rows"])
             body += (f'<h2 id="en-bref">{e(top["h2"])}</h2><div class="hubtop"><table><thead><tr>' + "".join(f"<th>{e(c)}</th>" for c in top["cols"])
                      + f'</tr></thead><tbody>{rows}</tbody></table></div><p class="hubnote">{e(top["note"])}</p>')
+            if top.get("figs"):
+                body += '<h2 id="captures">Vu dans notre partie</h2><div class="feed">' + "".join(
+                    f'<figure class="capt">{img_html("assets/captures/" + f, "", "hero", alt)}<figcaption>{e(alt)} · capture de notre partie</figcaption></figure>' for f, alt in top["figs"]) + '</div>'
         if h["slug"] == "gta-6-carte":
             body += carte_html(secrets)
         if h.get("eggs"):

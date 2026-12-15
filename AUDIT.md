@@ -15,7 +15,7 @@
 - D5 (données structurées) : EN PARTIE FAITE (dateModified sur les pages sujets). Reste : JSON-LD Article / BreadcrumbList / FAQPage sur les articles et « Mis à jour le » sur tous les articles.
 - D6 (polices + RGPD) : POLICES FAITES le 14/12 (autre compte). Mentions légales faites le 15/12 (autre compte) : directeur de la publication, responsable, base légale, durées, droits RGPD et CNIL, GoatCounter sans cookie. Reste seulement : vérifier si le traceur Metricool dépose des cookies (sinon bandeau de consentement ou retrait du traceur). Reste : mentions légales (directeur de la publication Roméo Clément, hébergeur, données collectées, base légale, durées, droits RGPD et CNIL, cookies GoatCounter/Metricool). Roméo a validé ces points le 14/12.
 - D7 (hub argent) : EN PARTIE FAITE (tableau HUB_TOP, H2 descriptifs, date). Reste : réponse directe en une phrase au-dessus du tableau, sommaire, captures de Roméo pertinentes.
-- D8 à D11 (hubs carte, police, débuter, triche) : À FAIRE, avec un tableau HUB_TOP sur le modèle de la page argent.
+- D8 (hub carte) : D8 faite le 15/12 (tableau des 6 régions, captures de Roméo, date). D9 à D11 (hubs police, débuter, triche) : À FAIRE, avec un tableau HUB_TOP sur le modèle de la page argent.
 - D12 (vidéos YouTube dans les guides) : À FAIRE (les liens vers les playlists existent déjà en fin d'article).
 - D13 (secrets incomplets) : À FAIRE.
 
