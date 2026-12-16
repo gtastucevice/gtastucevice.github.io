@@ -35,3 +35,4 @@ S'il faut numéroter les points D1 à D13, ajoute les numéros en face des ligne
 ## Pas encore fait (validé par Roméo le 14/12, voir l'état des actions D ci-dessus)
 - Mentions légales : directeur de la publication, durées de conservation, base légale, droits RGPD et CNIL, cookies GoatCounter/Metricool.
 - Tableaux « en un coup d'œil » pour les autres pages sujets (police, carte, débuter).
+- D9 (hub police) : D9 faite le 16/12 (tableau HUB_TOP par situation, captures de Roméo, date). D10 (débuter) et D11 (codes) : À FAIRE.

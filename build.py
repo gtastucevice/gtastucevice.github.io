@@ -590,6 +590,22 @@ HUB_TOP = {
         ],
         "note": "Montants rapportés par les guides cités dans chaque article (PowerPyx, GTABase, Gameblog, Gamewave) : ils peuvent varier selon ta partie. Sans glitch ni triche.",
     },
+    "gta-6-police": {
+        "h2": "Police dans GTA 6 : les réflexes qui marchent, du premier crime à la fuite",
+        "cols": ("Situation", "Ce qu'il faut faire", "À savoir", "Guide"),
+        "rows": [
+            ("Tu viens de commettre un crime", "change de tenue, abandonne la voiture repérée, change d'arme : chaque icône rouge effacée rend la recherche plus facile à rompre", "la police retient ta tenue, ton véhicule et ton arme (GTABase)", "guide-police-semer-les-flics-gta-6"),
+            ("Tu cherches à comprendre les étoiles", "regarde les icônes rouges sous les étoiles : elles disent ce que la police sait de toi", "jusqu'à six étoiles, contre cinq dans GTA 5", "guide-police-semer-les-flics-gta-6"),
+            ("Tu sors d'un braquage de banque", "ne reste pas dans la zone où ils t'ont perdu et ne transporte pas le butin trop longtemps", "la fuite se prépare avant d'entrer dans la banque", "guide-braquer-banque-gta-6"),
+            ("Tu veux éviter la reddition impossible", "joue proprement : le profil criminel se rattrape sur les 4 premiers niveaux", "Irrécupérable est définitif ; recharge une sauvegarde antérieure", "guide-profil-criminel-gta-6"),
+            ("Tu tentes de voler une Coil Raiden", "ne le fais pas sans plan : la voiture peut t'emmener au commissariat", "rapporté par un joueur et Supercar Blondie, pas testé par nous", "2026-11-26-voiture-coil-raiden-autopilote-police-gta-6"),
+        ],
+        "note": "Sources : GTABase pour la mémoire de la police, Insider Gaming, MetaForge, PC Gamer et Beebom pour le profil criminel (détail dans chaque guide). Les efficacités de fuite non vérifiées en jeu sont marquées « à tester ». Notre conseil : change d'abord de voiture et de tenue, puis quitte la zone, et ne reviens pas tout de suite.",
+        "figs": [
+            ("poursuite-police-autoroute-vice-city-gta-6.jpg", "Voiture de sport abîmée sur l'autoroute de Vice City, poursuivie à 3 étoiles"),
+            ("plonger-sous-l-eau-semer-police-gta-6.jpg", "Vue sous l'eau pendant une fuite à 3 étoiles, avec les invites PLONGER et REFAIRE SURFACE (efficacité pour semer la police : à tester)"),
+        ],
+    },
     "gta-6-carte": {
         "h2": "Les 6 régions de Leonida : où aller et pour quoi faire",
         "cols": ("Région", "Ce qu'on y trouve", "Pour qui / quand", "Guide"),
@@ -626,8 +642,8 @@ HUBS = [
      "kw": ["easter egg", "secret"], "eggs": True},
     {"slug": "gta-6-police", "sujet": "sur la police et les étoiles", "nav": "Police", "title": "Police GTA 6 : étoiles, recherche et comment semer les flics",
      "h1": "La police dans GTA 6", "desc": "Comment marche le système de recherche de GTA 6 et comment semer la police : étoiles, icônes, zones chaudes.",
-     "intro": "La police de GTA 6 a de la mémoire : elle retient ta tenue, ta voiture, ton arme. Tous nos conseils pour comprendre le système de recherche et semer les flics sont ici.",
-     "kw": ["police", "flics"]},
+     "intro": "Dans GTA 6, la police a de la mémoire : elle retient ta tenue, ta voiture et ton arme, donc il ne suffit plus d'attendre que les étoiles disparaissent. Le tableau ci-dessous donne le bon réflexe selon la situation, avec nos captures, puis viennent les guides détaillés.",
+     "kw": ["police", "flics"], "maj": "2026-12-16"},
     {"slug": "gta-6-debuter", "sujet": "pour bien débuter", "nav": "Bien débuter", "title": "Bien débuter GTA 6 : astuces, réglages et erreurs à éviter",
      "h1": "Bien débuter sur GTA 6", "desc": "Les astuces, réglages et réflexes à avoir pour bien démarrer GTA 6 sans spoiler.",
      "intro": "Tu lances GTA 6 pour la première fois ? Réglages, premiers réflexes, erreurs à éviter, spoilers à bloquer : tout ce qu'il faut savoir pour bien démarrer, sans rien te gâcher.",
