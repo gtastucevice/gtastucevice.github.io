@@ -9,7 +9,7 @@
 
 ## État des actions D (tâche du matin)
 - D1 faite le 15/12 : accueil « testés ou sourcés », badge « Testé en jeu » (champ teste) ou « Compilé depuis les sources » sur chaque guide, bouton accueil « Guides testés en jeu ».
-- D2 (accueil dédoublonné) : EN PARTIE FAITE le 14/12 (autre compte : section Guides). Reste : bandeau « À la une » sans liste dupliquée dans le HTML, compteurs du tracker, statuts des secrets.
+- D2 faite le 16/12 : accueil dédoublonné (bandeau = copie aria-hidden seulement pour l'animation), compteurs du tracker vérifiés (site.js + script accueil mettent à jour 0/31 au clic), statuts harmonisés (« Confirmé par une source » + « Pas encore refait par nous », plus de contradiction).
 - D3 (encarts cadeaux hors sujet) : À FAIRE.
 - D4 (chiffres uniques) : EN PARTIE FAITE le 14/12 (autre compte : HUB_TOP + guide argent). Reste : grep des montants dans les autres articles et alignement sur HUB_TOP.
 - D5 (données structurées) : EN PARTIE FAITE (dateModified sur les pages sujets). Reste : JSON-LD Article / BreadcrumbList / FAQPage sur les articles et « Mis à jour le » sur tous les articles.

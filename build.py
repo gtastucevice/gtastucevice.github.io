@@ -145,7 +145,7 @@ def title_tag(t):
 
 # ---------- Statuts des secrets : une seule définition pour toutes les surfaces ----------
 STATUS = {
-    "confirme": ("Confirmé", "Vu en jeu et documenté (capture, vidéo ou guide précis) par au moins une source identifiée. Ça ne veut pas dire qu'on l'a testé nous-mêmes."),
+    "confirme": ("Confirmé par une source", "Vu en jeu et documenté (capture, vidéo ou guide précis) par au moins une source identifiée. Ça ne veut pas dire qu'on l'a refait nous-mêmes."),
     "rumeur": ("Rumeur", "Rapporté par des joueurs ou un média, sans preuve vérifiable pour l'instant."),
     "a-tester": ("À tester", "Décrit par une source, mais l'emplacement exact ou la façon de le déclencher reste à vérifier en jeu."),
 }
@@ -166,7 +166,7 @@ def legend_html(open_=False):
 def tested_html(x):
     if x.get("teste"):
         return f'<span class="tested yes">Testé par nous le {fr_date(x["teste"])}</span>'
-    return '<span class="tested">Pas encore testé par nous</span>'
+    return '<span class="tested">Pas encore refait par nous</span>'
 
 
 # ---------- En-tête et pied de page : un seul modèle pour toutes les pages ----------
