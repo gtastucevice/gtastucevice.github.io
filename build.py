@@ -355,6 +355,7 @@ GAMEPLAY = ("guide", "astuce", "secret")
 # Choix automatique : "tech" pour les articles sur la console (stockage, réglages, plantages), "none" pour les dramas,
 # "fan" sinon. Un article peut forcer son encart avec le champ "aff": "fan" | "tech" | "none".
 AFF_TECH_WORDS = ("plantage", "reglages", "xbox-one", "heure-de-sortie", "psn", "60-fps", "sans-disque", "telecharg", "stockage")
+AFF_FAN_WORDS = ("cadeau", "collector", "edition", "manette", "dualsense", "casque", "poster", "precommande")
 NOEL_FIN = "2026-12-25"
 AFF_DISC_SHORT = ('<p class="adisc">Liens affiliés Amazon : si tu achètes après avoir cliqué, GTASTUCE VICE touche une petite commission, '
                   'sans que ça te coûte plus cher. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises.</p>')
@@ -369,12 +370,15 @@ def aff_link(label, q, track, main=False):
 def aff_box(a, prefix="../"):
     kind = a.get("aff")
     if not kind:
+        # D3 (17/12) : encart seulement quand l'achat est le sujet de la page ; jamais au milieu d'un guide de jeu
         if a["cat"] == "drama":
             kind = "none"
         elif any(w in a["slug"] for w in AFF_TECH_WORDS):
             kind = "tech"
-        else:
+        elif any(w in a["slug"] for w in AFF_FAN_WORDS):
             kind = "fan"
+        else:
+            kind = "none"
     if kind == "none":
         return ""
     if kind == "tech":
@@ -973,10 +977,9 @@ def carte_html(secrets):
                          ("superette-gta-6-devanture-nuit", "Une supérette de quartier, de nuit : on peut presque toutes les braquer"),
                          ("vice-city-gta-6-vc-heights-apts", "L'escalier de VC Heights Apts, un immeuble de Vice City")]) + '</div>'
             '<section class="aff" aria-labelledby="poster-t"><h2 id="poster-t">Avoir la carte de Leonida en vrai</h2>'
-            '<p>La version standard de GTA 6 n\'a ni disque ni poster dans la boîte. Trois façons d\'avoir la carte chez toi :</p><ol>'
+            '<p>La version standard de GTA 6 n\'a ni disque ni poster dans la boîte. Deux façons d\'avoir la carte chez toi :</p><ol>'
             '<li><strong>Gratuit :</strong> selon Ayther, Rockstar propose depuis le 19 novembre la carte de Leonida en version imprimable sur le site officiel de GTA 6 (à vérifier sur rockstargames.com).</li>'
             '<li><strong>Officiel :</strong> le grand poster recto verso (91 x 66 cm environ) avec la carte complète est inclus dans le coffret collector « The Goodtime State – Vice City Collection », vendu sans le jeu.</li>'
-            f'<li><strong>Poster déco :</strong> <a href="{amazon("poster GTA 6 carte Vice City")}" target="_blank" rel="sponsored noopener">voir les posters GTA 6 sur Amazon</a> (lien affilié : on touche une petite commission, sans surcoût pour toi).</li>'
             '</ol></section>'
             f'<h2>Tous les lieux, région par région</h2><div class="clists">{lists}</div>'
             f'<script>(function(){{var D={data},C={json.dumps({k: v for k, v in CARTE_CATS.items()}, ensure_ascii=False)},box=document.getElementById("spot-info");'
