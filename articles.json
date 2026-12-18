@@ -4934,6 +4934,27 @@
    },
    "Si tu as été bloqué dans une mission ces derniers jours, ce patch est sans doute pour toi. Nous n'avons pas lu les notes officielles de Rockstar : tout ce qui suit vient de la presse spécialisée, et nous n'avons pas encore pu tester ces correctifs dans notre partie.",
    {
+    "h2": "Mise à jour du 18 décembre : y a-t-il eu un nouveau patch depuis le 8 décembre ?"
+   },
+   "Non. Au 18 décembre, ni Sortiraparis (page revue le 10 décembre) ni TweakTown ne signalent de correctif postérieur à celui du 8 décembre, et Rockstar n'a annoncé aucune date pour le suivant. Dix jours sans patch, c'est la première fois que le rythme hebdomadaire des trois semaines précédentes saute : nous ne tirons rien de plus de cette pause, elle peut simplement tenir aux fêtes.",
+   {
+    "steps": [
+     {
+      "t": "Météo bloquée : ",
+      "d": "toujours pas mentionnée par Rockstar. Sortiraparis note que le patch « makes no mention of the weather » ; certains joueurs ont des orages, d'autres un ciel dégagé sans fin. Nous la gardons en rumeur, faute de confirmation."
+     },
+     {
+      "t": "Tenues de l'édition Ultimate : ",
+      "d": "Rockstar « has yet to announce a date for these fixes » (Sortiraparis). Rien n'a bougé."
+     },
+     {
+      "t": "Exploits corrigés sans être annoncés : ",
+      "d": "selon Sortiraparis, la duplication de sacs de butin et un bug de téléphone qui donnait trop tôt un véhicule de mission ont été fermés par le patch du 8 décembre, bien que les notes de Rockstar n'en parlent pas. Nous ne détaillons pas ces manips : ce sont des failles, pas des astuces."
+     }
+    ]
+   },
+   "Notre lecture : le patch du 8 décembre en fait plus que ses notes officielles, c'est une raison de plus de l'installer avant de reprendre une partie en chapitre 3 ou 4. Nous n'avons pas pu vérifier ces corrections dans notre partie. Pour la suite, lis aussi notre page Police si un niveau de recherche te semble mal appliqué.",
+   {
     "h2": "Mise à jour du 14 décembre : une mise à jour de Noël avec de la neige est-elle prévue ?"
    },
    "Pas officiellement. Rockstar n'a annoncé aucun patch de Noël ni aucune neige à Leonida. Ce qui circule vient de joueurs : le moddeur « Nima » a publié le 5 décembre des vidéos d'une Leonida enneigée et affirme que des données de neige sont déjà dans les fichiers du jeu, désactivées, qu'il a réactivées avec un menu de mod (FandomWire, 9 décembre). Les fouilleurs de fichiers évoquent aussi des textures et des shaders de neige, une déformation du terrain et des références à des radios de Noël.",
@@ -5188,7 +5209,7 @@
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "seo": "Mise à jour GTA 6 du 8 décembre : ce qui change",
-  "updated": "2026-12-14T18:30:00+01:00"
+  "updated": "2026-12-18T18:45:00+01:00"
  },
  {
   "slug": "guide-animaux-caresser-chiens-chats-gta-6",
