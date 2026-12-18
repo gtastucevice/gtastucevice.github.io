@@ -487,7 +487,7 @@ def page(a, arts, css, secrets_by_id):
     sbox = ""
     ids = [i for i in a.get("secrets", []) if i in secrets_by_id]
     if ids:
-        items = "".join(f'<li>{status_badge(secrets_by_id[i]["status"])}<a href="../index.html#egg-{e(i)}">{e(secrets_by_id[i]["title"])}</a>{tested_html(secrets_by_id[i])}</li>' for i in ids)
+        items = "".join(f'<li>{status_badge(secrets_by_id[i]["status"])}<a href="../gta-6-easter-eggs.html#egg-{e(i)}">{e(secrets_by_id[i]["title"])}</a>{tested_html(secrets_by_id[i])}</li>' for i in ids)
         sbox = (f'<section class="statusbox" aria-labelledby="sb-t"><h2 id="sb-t">Le statut des secrets de cet article</h2><ul>{items}</ul>'
                 f'{legend_html()}</section>')
     upd = f'<p class="updated">Mis à jour le {fr_date(a.get("updated") or a["date"])}</p>'
@@ -757,7 +757,9 @@ def hub_articles(h, arts):
 CAPTURE_CREDIT = "Capture en jeu : GTASTUCE VICE"
 
 
-def egg_card(x, check=False, found_label="Je l'ai trouvé", prefix=""):
+def egg_card(x, check=False, found_label="Je l'ai trouvé", prefix="", short=False):
+    # short=True (accueil) : seulement « Où » + lien vers la fiche complète de la page easter eggs, pour ne pas
+    # dupliquer gta-6-easter-eggs.html (18/12 : Google ignorait cette page, contenue à 90 % dans l'accueil).
     btn = (f'<button class="check" type="button" data-id="{e(x["id"])}" aria-pressed="false">{found_label}</button>' if check else "")
     z = zone_of(x)
     cap = ""
@@ -767,9 +769,11 @@ def egg_card(x, check=False, found_label="Je l'ai trouvé", prefix=""):
     return (f'<article class="egg" id="egg-{e(x["id"])}" data-st="{e(x["status"])}" data-zone="{z}">'
             f'<div class="egg-top">{status_badge(x["status"])}{tested_html(x)}</div>'
             f'<h4>{e(x["title"])}</h4>'
-            f'<details><summary>Où et comment</summary>{cap}<p><strong>Où :</strong> {e(x["where"])}</p><p>{e(x["how"])}</p>'
-            f'<p><a class="src" href="{e(x["source"]["u"])}" target="_blank" rel="noopener">Source : {e(x["source"]["t"])}</a></p></details>'
-            f'{btn}</article>')
+            + (f'<details><summary>Où et comment</summary><p><strong>Où :</strong> {e(x["where"])}</p>'
+               f'<p><a href="{prefix}gta-6-easter-eggs.html#egg-{e(x["id"])}">Comment faire, capture et source : la fiche complète</a></p></details>' if short else
+               f'<details><summary>Où et comment</summary>{cap}<p><strong>Où :</strong> {e(x["where"])}</p><p>{e(x["how"])}</p>'
+               f'<p><a class="src" href="{e(x["source"]["u"])}" target="_blank" rel="noopener">Source : {e(x["source"]["t"])}</a></p></details>')
+            + f'{btn}</article>')
 
 
 SIMPLE_CSS = """<style>
@@ -1001,7 +1005,7 @@ def carte_html(secrets):
         k = per.get(z, 0); per[z] = k + 1; _, zx, zy = ZONES[z]
         pts.append({"id": "s-" + x["id"], "cat": "secret", "title": x["title"], "where": x.get("where", ""), "zone": z,
                     "x": zx + [0, 22, -22, 12, -12, 30, -30, 0][k % 8], "y": zy + [18, 30, 30, 44, 44, 14, 14, 58][k % 8],
-                    "link": f"index.html#egg-{x['id']}", "st": x.get("status", "")})
+                    "link": f"gta-6-easter-eggs.html#egg-{x['id']}", "st": x.get("status", "")})
     pts += [dict(l) for l in lieux if l.get("zone") in ZONES]
     # Passage du repère schématique (400x500) à la vraie carte officielle de Rockstar (1452x1988) : ancre de la zone + écart agrandi
     for q in pts:
@@ -1072,7 +1076,7 @@ def carte_html(secrets):
             'document.querySelectorAll(\'.spot[data-cat="\'+b.dataset.cat+\'"]\').forEach(function(x){x.style.display=on?"":"none"});});});})();</script>')
 
 
-def hunt_html(secrets, check=True, link_prefix=""):
+def hunt_html(secrets, check=True, link_prefix="", short=False):
     """Chasse aux secrets, version simple : barre collante Carte | Liste + progression ; vue Carte (fiche qui monte au toucher d'un repère) ; vue Liste par zone."""
     zones = [z for z in ZONE_ORDER if any(zone_of(s) == z for s in secrets)]
     if any(zone_of(s) == LOOSE[0] for s in secrets):
@@ -1092,7 +1096,7 @@ def hunt_html(secrets, check=True, link_prefix=""):
         items = [s for s in secrets if zone_of(s) == z]
         groups.append(f'<section class="egg-group" data-zone="{z}" aria-labelledby="zg-{z}"><h3 class="zg" id="zg-{z}">{e(name(z))} '
                       f'<span class="zgn" data-zone-count="{z}">{"0/" if check else ""}{len(items)}</span></h3><div class="eggs">'
-                      + "".join(egg_card(x, check).replace("</article>", (f'<button type="button" class="tomap" data-id="{e(x["id"])}">📍 Voir sur la carte</button>' if z in ZONES else "") + "</article>") for x in items)
+                      + "".join(egg_card(x, check, short=short).replace("</article>", (f'<button type="button" class="tomap" data-id="{e(x["id"])}">📍 Voir sur la carte</button>' if z in ZONES else "") + "</article>") for x in items)
                       + "</div></section>")
     listv = ('<div class="h2list" data-pane="list" hidden>'
              + ('<label class="hide-found"><input type="checkbox" id="egg-hide"> Masquer ceux que j\'ai trouvés</label>' if check else "")
@@ -1189,7 +1193,7 @@ function run(){
  const r=[];
  HUBS.forEach(h=>{const s=score(words,[[h.nav,6],[h.title,3],[h.desc,1]]);if(s)r.push([s+5,`<a class="egglink" href="${h.slug}.html"><span class="cat c-guide">Sujet</span> <strong>${hl(h.title,words)}</strong><small>${esc(h.desc)}</small></a>`])});
  ARTS.forEach(a=>{const s=score(words,[[a.title,6],[a.chapo,3],[flat(a),1]]);if(s)r.push([s,`<a class="post" href="actus/${esc(a.slug)}.html"><img src="${esc(thumb(a.img))}" alt="" loading="lazy" width="480" height="270"><div class="b"><div class="meta"><span class="cat c-${esc(a.cat)}">${CATS[a.cat]||esc(a.cat)}</span></div><h3>${hl(a.title,words)}</h3><p>${esc(a.chapo)}</p></div></a>`])});
- EGGS.forEach(e=>{const s=score(words,[[e.title,6],[e.where,3],[e.how,2]]);if(s)r.push([s,`<a class="egglink" href="index.html#egg-${esc(e.id)}"><span class="cat c-secret">Secret</span> <span class="st st-${esc(e.status)}">${ST[e.status]||''}</span> <strong>${hl(e.title,words)}</strong><small>Où : ${esc(e.where)}</small></a>`])});
+ EGGS.forEach(e=>{const s=score(words,[[e.title,6],[e.where,3],[e.how,2]]);if(s)r.push([s,`<a class="egglink" href="gta-6-easter-eggs.html#egg-${esc(e.id)}"><span class="cat c-secret">Secret</span> <span class="st st-${esc(e.status)}">${ST[e.status]||''}</span> <strong>${hl(e.title,words)}</strong><small>Où : ${esc(e.where)}</small></a>`])});
  r.sort((a,b)=>b[0]-a[0]);
  cnt.textContent=r.length?r.length+' résultat'+(r.length>1?'s':''):'';
  out.innerHTML=r.length?r.map(x=>x[1]).join(''):'<p>Rien trouvé pour « '+esc(v)+' ». Essaie un autre mot, ou demande-nous en commentaire sur <a href="https://www.tiktok.com/@gtastucevice" target="_blank" rel="noopener">TikTok</a> : on en fera peut-être un guide.</p>';
@@ -1329,7 +1333,7 @@ def build_static_pages(arts, secrets):
     t = fill(t, "guides", "".join(post_card(a) for a in gshow))
     t = fill(t, "topics", topics_html())
     t = fill(t, "legend", legend_html())
-    t = fill(t, "hunt", hunt_html(secrets, check=True))
+    t = fill(t, "hunt", hunt_html(secrets, check=True, short=True))
     t = fill(t, "sc", f"0/{len(secrets)}")
     t = fill(t, "css", MAP_CSS + SEARCH_CSS + MOBILE_CSS)
     t = fill(t, "ld", '<script type="application/ld+json">' + json.dumps([
