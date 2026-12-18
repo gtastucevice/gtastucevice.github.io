@@ -432,7 +432,7 @@ def page(a, arts, css, secrets_by_id):
         items = "".join(f'<li>{status_badge(secrets_by_id[i]["status"])}<a href="../index.html#egg-{e(i)}">{e(secrets_by_id[i]["title"])}</a>{tested_html(secrets_by_id[i])}</li>' for i in ids)
         sbox = (f'<section class="statusbox" aria-labelledby="sb-t"><h2 id="sb-t">Le statut des secrets de cet article</h2><ul>{items}</ul>'
                 f'{legend_html()}</section>')
-    upd = f'<p class="updated">Mis à jour le {fr_date(a["updated"])}</p>' if a.get("updated") else ""
+    upd = f'<p class="updated">Mis à jour le {fr_date(a.get("updated") or a["date"])}</p>'
     # « À lire aussi » : d'abord les articles du même sujet (champ topics), puis même rubrique, puis les plus récents
     # (meilleur maillage interne que « les 3 derniers de la rubrique »).
     tops = a.get("topics", [])
@@ -469,6 +469,24 @@ def page(a, arts, css, secrets_by_id):
         {"@type": "ListItem", "position": 1, "name": "Accueil", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": "Actus", "item": f"{BASE}/actus.html"},
         {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}
+    # FAQPage : la section « Questions fréquentes » (h2 suivi d'un bloc steps)
+    faq_q = []
+    _b = a.get("body", [])
+    for _i, _x in enumerate(_b):
+        if isinstance(_x, dict) and "h2" in _x and "uestions" in _x["h2"]:
+            for _y in _b[_i + 1:]:
+                if isinstance(_y, dict) and "steps" in _y:
+                    pairs = [(_s.get("t", ""), _s.get("d", "")) for _s in _y["steps"]]
+                elif isinstance(_y, str) and "?" in _y:
+                    _q, _, _r = _y.partition("?")
+                    pairs = [(_q + "?", _r)]
+                else:
+                    break
+                for _q, _r in pairs:
+                    if _q.strip() and _r.strip():
+                        faq_q.append({"@type": "Question", "name": _q.strip(), "acceptedAnswer": {"@type": "Answer", "text": _r.strip()}})
+            break
+    ld_all = [ld, crumbs] + ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_q}] if faq_q else [])
     dims = f'<meta property="og:image:width" content="{size[0]}">\n<meta property="og:image:height" content="{size[1]}">' if size else ""
     return f"""<!DOCTYPE html>
 <html lang="fr">
@@ -493,7 +511,7 @@ def page(a, arts, css, secrets_by_id):
 {FONTS}
 {css}
 {EXTRA_CSS}
-<script type="application/ld+json">{json.dumps([ld, crumbs], ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(ld_all, ensure_ascii=False)}</script>
 </head>
 <body>
 {header_html("../")}
