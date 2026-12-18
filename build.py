@@ -237,6 +237,14 @@ EXTRA_CSS = """<style>
 .affbox .alinks a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);color:var(--white,#fff);text-decoration:none;font-weight:700}
 .affbox .alinks a.main{background:var(--pink,#FF3EA5);border-color:transparent}
 .affbox .adisc{margin:12px 0 0;font-size:12px;color:var(--mute,#8F84B8)}
+.vids{margin:0 0 26px;padding:18px;border-radius:16px;background:var(--night2,#21104A);border:1px solid var(--line)}
+.vids h2{margin:0 0 4px;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:20px}
+.vids-intro,.vids-more{margin:0 0 12px;font-size:15px}.vids-more{margin:12px 0 0}.vids-more a{color:var(--teal,#2EE6D6);font-weight:700}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,200px));gap:14px}
+.yt{margin:0}.yt-play,.yt iframe{display:block;position:relative;width:100%;aspect-ratio:9/16;border:0;border-radius:12px;overflow:hidden;background:#000;padding:0;cursor:pointer}
+.yt-play img{width:100%;height:100%;object-fit:cover}
+.yt-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:#FF3EA5;color:#fff;font-size:24px;line-height:58px;text-align:center}
+.yt figcaption{margin-top:6px;font-size:13px;line-height:1.3}.yt figcaption a{color:var(--white,#fff)}
 </style>"""
 
 
@@ -400,6 +408,56 @@ def aff_box(a, prefix="../"):
             + aff_link("Casques PS5", "casque gaming ps5 sans fil", "casque") + f"</div>{AFF_DISC_SHORT}</aside>")
 
 
+
+# ---------- Vidéos YouTube (videos.json) ----------
+# Chaque Short : {"id", "date", "title", "page" (page du site vers laquelle pointe la description YouTube),
+# "embed" (facultatif : slugs d'articles où l'intégrer ; par défaut l'article de "page" s'il est dans actus/)}.
+def load_videos():
+    p = os.path.join(ROOT, "videos.json")
+    vids = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else []
+    by_slug = {}
+    for v in vids:
+        assert re.fullmatch(r"[A-Za-z0-9_-]{11}", v["id"]), v["id"]
+        assert os.path.exists(os.path.join(ROOT, v["page"])), (v["id"], v["page"])
+        emb = v.get("embed")
+        if emb is None:
+            emb = [v["page"][6:-5]] if v["page"].startswith("actus/") else []
+        for slug in emb:
+            by_slug.setdefault(slug, []).append(v)
+    for slug in by_slug:
+        by_slug[slug].sort(key=lambda v: v["date"], reverse=True)
+    return vids, by_slug
+
+
+VIDEOS, VIDEOS_BY_SLUG = load_videos()
+
+
+def videos_html(a):
+    vids = VIDEOS_BY_SLUG.get(a["slug"], [])[:3]
+    if not vids:
+        return ""
+    items = "".join(
+        f'<figure class="yt"><button type="button" class="yt-play" data-yt="{v["id"]}" aria-label="Lire la vidéo : {e(v["title"])}">'
+        f'<img src="https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="yt-btn" aria-hidden="true">▶</span></button>'
+        f'<figcaption><a href="https://www.youtube.com/shorts/{v["id"]}" target="_blank" rel="noopener">{e(v["title"])}</a></figcaption></figure>'
+        for v in vids)
+    titre = "En vidéo" if len(vids) == 1 else "En vidéo (Shorts)"
+    return (f'<section class="vids" aria-labelledby="vid-t"><h2 id="vid-t" class="h3">{titre}</h2>'
+            f'<p class="vids-intro">L\'essentiel en moins d\'une minute, puis tout le détail juste en dessous :</p><div class="vgrid">{items}</div>'
+            f'<p class="vids-more"><a href="https://www.youtube.com/@gtastucevice?sub_confirmation=1" target="_blank" rel="noopener">Abonne-toi à la chaîne YouTube</a> : une astuce par jour.</p></section>')
+
+
+def videos_ld(a, url):
+    return [{"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"],
+             "description": f'{v["title"]}. Short de GTASTUCE VICE, le détail est dans l\'article.',
+             "thumbnailUrl": [f'https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg'],
+             "uploadDate": v["date"] + "T18:00:00+01:00",
+             "embedUrl": f'https://www.youtube-nocookie.com/embed/{v["id"]}',
+             "contentUrl": f'https://www.youtube.com/shorts/{v["id"]}',
+             "isPartOf": url}
+            for v in VIDEOS_BY_SLUG.get(a["slug"], [])[:3]]
+
+
 def page(a, arts, css, secrets_by_id):
     url = f"{BASE}/actus/{a['slug']}.html"
     img_abs = f"{BASE}/{a['img']}"
@@ -486,7 +544,7 @@ def page(a, arts, css, secrets_by_id):
                     if _q.strip() and _r.strip():
                         faq_q.append({"@type": "Question", "name": _q.strip(), "acceptedAnswer": {"@type": "Answer", "text": _r.strip()}})
             break
-    ld_all = [ld, crumbs] + ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_q}] if faq_q else [])
+    ld_all = [ld, crumbs] + videos_ld(a, url) + ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_q}] if faq_q else [])
     dims = f'<meta property="og:image:width" content="{size[0]}">\n<meta property="og:image:height" content="{size[1]}">' if size else ""
     return f"""<!DOCTYPE html>
 <html lang="fr">
@@ -525,6 +583,7 @@ def page(a, arts, css, secrets_by_id):
 {quick}
 {img_html(a["img"], "../", "hero", a.get("img_alt", ""), priority=True, extra=' style="margin-bottom:6px"')}
 <p style="font-size:13px;color:#8F84B8;margin:0 0 22px">{e(a.get('credit', ''))}</p>
+{videos_html(a)}
 {vico_box(a)}
 {toc_html}
 {sbox}

@@ -207,3 +207,16 @@
   sync();
   if (location.hash.indexOf('#egg-') === 0) setTimeout(function () { open(location.hash.slice(5), true); }, 80);
 })();
+/* Vidéos YouTube des articles : la vignette est remplacée par le lecteur au clic (rien de YouTube n'est chargé avant). */
+(function () {
+  document.querySelectorAll('.yt-play').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&playsinline=1&rel=0';
+      f.title = b.getAttribute('aria-label') || 'Vidéo YouTube';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      b.replaceWith(f);
+    });
+  });
+})();

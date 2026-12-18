@@ -26,6 +26,13 @@ Laisser `zone` vide si le secret est « partout » ou si le lieu est inconnu : i
 ## Vidéos gameplay (outils/video_top.py, "clip")
 Depuis le 23/11, les extraits de gameplay sont en plein écran vertical par défaut (plus immersif que la bande 16:9 au centre). "fx" (0 à 1) déplace le cadrage ; "band": true remet l'ancien format.
 
+## Vidéos YouTube dans les articles (videos.json)
+`videos.json` relie chaque Short YouTube à une page du site : {id, date, title, page, embed (facultatif)}.
+- `page` : la page vers laquelle renvoie la description YouTube (« 👉 Tout le détail : https://gtastucevice.fr/<page> »).
+- La vidéo est intégrée en haut de cet article (bloc « En vidéo », 3 max, la plus récente d'abord) avec le schéma VideoObject. `embed` : liste de slugs pour l'intégrer ailleurs (ex. quand `page` est un dossier).
+- Le lecteur YouTube (youtube-nocookie) ne se charge qu'au clic : la page reste légère.
+**À chaque nouveau Short** : ajouter sa ligne en tête de `videos.json`, `python3 build.py`, et mettre le lien direct de l'article dans la description YouTube.
+
 ## Vidéo du jour (outils/video_site.py)
 `python3 outils/video_site.py spec.json` fabrique une vidéo verticale (accroche sur une image Rockstar, pages du site filmées dans un téléphone, fin « gtastucevice.fr / lien en bio ») avec une musique synthwave générée (libre de droits). Le format du spec est décrit en tête du script. Sortie : `assets/videos/<slug>.mp4` et `.jpg`, à pousser pour que Metricool puisse la récupérer. Historique des sujets : `assets/videos/historique.json`.
 Effets sonores (fournis par Roméo, licence Pixabay : jamais dans ce dépôt public) : dossier Drive « GTASTUCE VICE / Musiques / Effets », à télécharger dans /tmp/gtv_sfx (ou $GTV_SFX) : riser.wav (montée sur la fin de l'accroche), swoosh1.wav (chaque changement de plan), swoosh2.wav (avant la fin), typewriter.wav (pendant un plan « search »). L'outil les mixe automatiquement.
