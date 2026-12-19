@@ -4934,6 +4934,11 @@
    },
    "Si tu as été bloqué dans une mission ces derniers jours, ce patch est sans doute pour toi. Nous n'avons pas lu les notes officielles de Rockstar : tout ce qui suit vient de la presse spécialisée, et nous n'avons pas encore pu tester ces correctifs dans notre partie.",
    {
+    "h2": "Mise à jour du 19 décembre : Rockstar a-t-il sorti un nouveau patch cette semaine ?"
+   },
+   "Pas à notre connaissance. Au soir du 19 décembre, les pages de TweakTown et de Xboxygen, qui relaient les notes de Rockstar, s'arrêtent toujours au correctif du 8 décembre (la troisième mise à jour de titre depuis la sortie du 19 novembre), et nous ne trouvons aucune annonce de suivant. Onze jours sans patch : la pause du 18 se prolonge, sans explication officielle.",
+   "Ce que ce patch a corrigé, d'après Xboxygen et TweakTown : trois missions bloquantes (Fully Catered, Power Play, The Cartel Heist), les sauvegardes automatiques, l'effet de chaleur, les modèles de personnages fusionnés ou invisibles, un blocage dans le Joey's Mod Shop, des niveaux de recherche mal appliqués et des textes en langues étrangères. Techloy précise qu'il n'ajoute aucun contenu. Aucun de ces points n'a été vérifié dans notre partie. Notre conseil reste le même : installe-le, fais une sauvegarde manuelle avant une mission, et attends les notes publiées sur le support de Rockstar avant de croire une rumeur de patch de Noël.",
+   {
     "h2": "Mise à jour du 18 décembre : y a-t-il eu un nouveau patch depuis le 8 décembre ?"
    },
    "Non. Au 18 décembre, ni Sortiraparis (page revue le 10 décembre) ni TweakTown ne signalent de correctif postérieur à celui du 8 décembre, et Rockstar n'a annoncé aucune date pour le suivant. Dix jours sans patch, c'est la première fois que le rythme hebdomadaire des trois semaines précédentes saute : nous ne tirons rien de plus de cette pause, elle peut simplement tenir aux fêtes.",
@@ -5209,7 +5214,7 @@
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "seo": "Mise à jour GTA 6 du 8 décembre : ce qui change",
-  "updated": "2026-12-18T18:45:00+01:00"
+  "updated": "2026-12-19T18:40:00+01:00"
  },
  {
   "slug": "guide-animaux-caresser-chiens-chats-gta-6",
