@@ -305,3 +305,5 @@ article.full h1{text-transform:none;font-family:'Archivo Black',sans-serif;lette
  .hubtop tr{padding:10px 14px}.hubtop th,.hubtop td{padding:2px 0}
  .hubtop td[data-l]::before{content:attr(data-l) " : ";color:var(--soft,#C9BFE8);font-size:13px}
 }
+
+.quickans{background:linear-gradient(135deg,#2A0F4A,#6B1E6E);border:1px solid var(--pink2,#FF6FA3);border-radius:20px;padding:20px 22px;margin:18px 0}.quickans p{margin:0;font-size:17px}

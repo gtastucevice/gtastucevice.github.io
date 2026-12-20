@@ -669,7 +669,12 @@ HUB_TOP = {
             ("Voitures avec traceur (Pay 'n' Spray)", "environ 4 000 $ ou plus par voiture", "début du chapitre 3", "guide-gagner-argent-rapidement-gta-6"),
             ("Voitures sans traceur pour Moses", "un peu plus de 1 000 $ par voiture", "chapitre 2", "guide-gagner-argent-rapidement-gta-6"),
         ],
-        "note": "Montants rapportés par les guides cités dans chaque article (PowerPyx, GTABase, Gameblog, Gamewave) : ils peuvent varier selon ta partie. Sans glitch ni triche.",
+        "note": "Montants rapportés par les guides cités dans chaque article (PowerPyx, GTABase, Gameblog, Gamewave) : ils peuvent varier selon ta partie. Dans notre partie, une voiture inspectée dans la rue affichait une valeur de revente de 5 700 $ (capture du 13/12) : c'est le même ordre de grandeur que l'estimation des guides.",
+        "direct": "Les plus gros gains viennent des coffres de banque (jusqu'à environ 205 000 $), puis des supercars de la liste de Randy (30 000 à 35 000 $ pièce) et des bijouteries (9 000 à 25 000 $). Au début du jeu, revendre des voitures reste le moyen le plus accessible.",
+        "figs": [
+            ("inspecter-voiture-valeur-revente-gta-6.jpg", "Menu d'inspection d'une voiture garée : valeur de revente 5 700 $, frais d'immatriculation 29 450 $, traceur standard, alarme"),
+            ("pay-n-spray-refuse-camion-gta-6.jpg", "Camion de livraison violet dans une ruelle, avec le message « Les Pay n' Spray ne proposent pas de services pour ce véhicule »"),
+        ],
     },
     "gta-6-police": {
         "h2": "Police dans GTA 6 : les réflexes qui marchent, du premier crime à la fuite",
@@ -712,7 +717,7 @@ HUBS = [
     {"slug": "gta-6-argent", "sujet": "pour gagner de l'argent", "nav": "Argent", "title": "GTA 6 argent : comment gagner de l'argent vite (sans glitch)",
      "h1": "Gagner de l'argent dans GTA 6", "desc": "Toutes nos astuces pour gagner de l'argent dans GTA 6 sans glitch : premières heures, braquages, plongées, voitures à revendre.",
      "intro": "Au début de GTA 6, l'argent est rare, c'est voulu. Ici on rassemble toutes nos astuces pour remplir ton compte proprement, sans glitch ni triche qui risquent de te faire bannir. La page se met à jour à chaque nouvel article.",
-     "kw": ["argent", "cash", "fauché"], "pin": ["2026-11-19-argent-debut-gta-6"]},
+     "kw": ["argent", "cash", "fauché"], "maj": "2026-12-20", "pin": ["2026-11-19-argent-debut-gta-6"]},
     {"slug": "gta-6-carte", "sujet": "sur la carte et les lieux", "nav": "Carte & lieux", "title": "Carte de GTA 6 : Leonida, Vice City et tous les lieux",
      "h1": "La carte de GTA 6 : Leonida et Vice City", "desc": "Les régions de Leonida, les quartiers de Vice City et les lieux à ne pas rater dans GTA 6, mis à jour en continu.",
      "intro": "La carte de GTA 6 compte six régions nommées par Rockstar : les Leonida Keys, Vice City, Grassrivers, Port Gellhorn, Ambrosia et Mount Kalaga. Le tableau ci-dessous dit où aller et pour quoi faire, puis viennent la carte interactive et nos guides détaillés.",
@@ -1417,6 +1422,10 @@ def build_static_pages(arts, secrets):
                 assert r[3] in known, ("HUB_TOP : guide introuvable", r[3])
             c = top["cols"]
             rows = "".join(f'<tr><th scope="row">{e(r[0])}</th><td data-l="{e(c[1])}">{e(r[1])}</td><td data-l="{e(c[2])}">{e(r[2])}</td><td><a href="actus/{e(r[3])}.html">Le guide</a></td></tr>' for r in top["rows"])
+            if top.get("direct"):
+                body += f'<div class="quickans"><p><strong>{e(top["direct"])}</strong></p></div>'
+            toc = [("en-bref", top["h2"])] + ([("captures", "Vu dans notre partie")] if top.get("figs") else []) + [("guides", "Nos guides complets " + h["sujet"])]
+            body += '<nav class="toc" aria-label="Sommaire"><h2>Sommaire</h2><ol>' + "".join(f'<li><a href="#{i}">{e(t)}</a></li>' for i, t in toc) + '</ol></nav>'
             body += (f'<h2 id="en-bref">{e(top["h2"])}</h2><div class="hubtop"><table><thead><tr>' + "".join(f"<th>{e(c)}</th>" for c in top["cols"])
                      + f'</tr></thead><tbody>{rows}</tbody></table></div><p class="hubnote">{e(top["note"])}</p>')
             if top.get("figs"):
