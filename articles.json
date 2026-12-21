@@ -5465,6 +5465,31 @@
    },
    "Si tu as été bloqué dans une mission ces derniers jours, ce patch est sans doute pour toi. Nous n'avons pas lu les notes officielles de Rockstar : tout ce qui suit vient de la presse spécialisée, et nous n'avons pas encore pu tester ces correctifs dans notre partie.",
    {
+    "h2": "Mise à jour du 21 décembre : le patch 1.004 est-il sorti, et y aura-t-il de la neige le 22 ?"
+   },
+   "Pas à notre connaissance. Le liveticker de GamePro (publié le 18 décembre) annonce un « Update 1.004 » pour PS5 et Xbox Series X|S et avance lui-même le lundi 21 décembre « selon notre estimation », tout en reconnaissant qu'aucune date officielle ni aucune liste de corrections n'existe. Au soir du 21, nous ne trouvons ni notes de patch ni annonce de Rockstar : le dernier correctif confirmé reste celui du 8 décembre, soit treize jours sans mise à jour. Les souhaits que GamePro liste (points d'apparition, élastique des IA en course, rejouer les missions, immatriculer bateaux et avions) sont ceux de joueurs, pas des promesses.",
+   {
+    "h2": "La rumeur d'un événement de neige et de Noël le 22 décembre est-elle fondée ?"
+   },
+   "Rien ne la confirme. IBTimes Singapour (18 décembre) rappelle que Rockstar a bien annoncé un événement de fin d'année avec chutes de neige, du 17 décembre au 6 janvier, mais pour GTA Online (le jeu précédent), sans un mot sur GTA 6, Vice City ou Leonida. La date du 22 décembre vient d'un message sur X, que le même article présente comme une affirmation non vérifiée, réservée selon lui aux abonnés GTA+. Les vidéos de neige à Leonida, elles, viennent d'un moddeur qui précise avoir réactivé ces données avec un menu de mod : « il n'est pas inclus dans le jeu actuellement ». Nous tranchons pour la prudence : un événement d'une date précise annoncé par un seul message et aucune source officielle, c'est une rumeur.",
+   {
+    "steps": [
+     {
+      "t": "Établi : ",
+      "d": "dernier patch GTA 6 le 8 décembre ; l'événement neigeux du 17 décembre au 6 janvier concerne GTA Online seulement."
+     },
+     {
+      "t": "À surveiller : ",
+      "d": "un patch 1.004 (estimation de GamePro, sans date officielle) et le Newswire de Rockstar."
+     },
+     {
+      "t": "Rumeur : ",
+      "d": "neige, radios de Noël et événement GTA+ le 22 décembre à Leonida. Nous n'avons rien vérifié dans notre partie."
+     }
+    ]
+   },
+   "Notre conseil : ne cherche pas de « mod neige » avant de lancer ta partie, et fais une sauvegarde manuelle avant d'installer un éventuel patch. Pour l'historique complet, reste sur cette page ; pour comprendre l'enjeu du jeu en ligne, lis notre point sur la date de sortie de GTA 6 Online.",
+   {
     "h2": "Mise à jour du 19 décembre : Rockstar a-t-il sorti un nouveau patch cette semaine ?"
    },
    "Pas à notre connaissance. Au soir du 19 décembre, les pages de TweakTown et de Xboxygen, qui relaient les notes de Rockstar, s'arrêtent toujours au correctif du 8 décembre (la troisième mise à jour de titre depuis la sortie du 19 novembre), et nous ne trouvons aucune annonce de suivant. Onze jours sans patch : la pause du 18 se prolonge, sans explication officielle.",
@@ -5695,6 +5720,14 @@
   ],
   "sources": [
    {
+    "t": "GamePro, liveticker Update 1.004 (18 décembre)",
+    "u": "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html"
+   },
+   {
+    "t": "IBTimes Singapour, GTA 6 Christmas update : ce que Rockstar a confirmé (18 décembre)",
+    "u": "https://www.ibtimes.sg/A000PPB"
+   },
+   {
     "t": "FandomWire, fichiers cachés et rumeur de mise à jour de Noël (9 décembre)",
     "u": "https://fandomwire.com/gta-6-hidden-game-files-tease-christmas-update/"
    },
@@ -5745,7 +5778,7 @@
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "seo": "Mise à jour GTA 6 du 8 décembre : ce qui change",
-  "updated": "2026-12-19T18:40:00+01:00"
+  "updated": "2026-12-21T18:40:00+01:00"
  },
  {
   "slug": "guide-animaux-caresser-chiens-chats-gta-6",
