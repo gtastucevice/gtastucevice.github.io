@@ -710,6 +710,24 @@ HUB_TOP = {
             ("autoroute-vice-city-voiture-rouge-gta-6.jpg", "Voiture rouge sur l'autoroute, gratte-ciel de Vice City et panneau Bayside Downtown"),
         ],
     },
+    "gta-6-debuter": {
+        "h2": "Bien démarrer GTA 6 : les 6 réflexes des premières heures",
+        "cols": ("Tu veux…", "Ce qu'il faut faire", "À savoir", "Guide"),
+        "rows": [
+            ("Ne pas perdre ta progression", "sauvegarde à la main depuis le menu pause, n'importe où en monde ouvert, et refais-le avant chaque grosse mission", "15 emplacements ; l'autosave ne marche pas pendant une mission ni le prologue", "guide-sauvegarder-gta-6"),
+            ("Ne rien rater pour de bon", "fais une sauvegarde manuelle avant chacune des cinq missions qui ferment des quêtes, des armes et des objets", "GTA 6 n'a pas de rejouabilité des missions", "guide-points-de-non-retour-gta-6"),
+            ("Ne pas être bloqué par la difficulté", "ouvre les options d'accessibilité : ennemis moins résistants, voiture plus solide, mini-jeux simplifiés", "pas de choix de difficulté ; selon Push Square, aucun trophée n'est bloqué", "2026-11-20-mode-facile-gta-6-accessibilite"),
+            ("Régler l'image et le son", "passe les réglages PS5 en revue avant de jouer", "30 images par seconde sur toutes les consoles : Rockstar a répondu non au 60 FPS", "guide-reglages-ps5-gta-6"),
+            ("Te soigner sans galérer", "Zombix pour un soin direct, nourriture, trousses de soins, régénération hors combat", "la régénération naturelle s'arrête à un seuil", "guide-se-soigner-gta-6"),
+            ("Garder l'histoire intacte", "coupe les mots-clés et comptes qui spoilent avant de scroller", "des streamers ont déjà fini le jeu, les vidéos circulent", "guide-eviter-spoilers-gta-6"),
+        ],
+        "note": "Chiffres tirés des guides cités dans chaque article (Push Square pour l'accessibilité, Rockstar pour les 30 images par seconde). Notre conseil : sauvegarde à la main dès la première heure, active l'accessibilité si une mission te bloque, et lis les points de non-retour avant d'avancer dans l'histoire. Les raccourcis manette (guide « Raccourcis cachés ») viennent ensuite.",
+        "direct": "Pour bien débuter GTA 6 : sauvegarde à la main (15 emplacements), garde les options d'accessibilité en réserve si une mission te bloque, règle l'image sur PS5 (le jeu reste à 30 images par seconde) et fais une sauvegarde avant chacune des cinq missions qui ferment des quêtes.",
+        "figs": [
+            ("quartier-street-art-wonderland-gta-6.jpg", "Jason marche devant des fresques colorées et l'enseigne « Wonderland », quartier street-art de Vice City"),
+            ("telephone-contacts-jason-gta-6.jpg", "Le téléphone de Jason en jeu, avec la liste des contacts"),
+        ],
+    },
 }
 
 # Pages « sujet » : chacune regroupe automatiquement les articles qui en parlent.
@@ -733,7 +751,7 @@ HUBS = [
     {"slug": "gta-6-debuter", "sujet": "pour bien débuter", "nav": "Bien débuter", "title": "Bien débuter GTA 6 : astuces, réglages et erreurs à éviter",
      "h1": "Bien débuter sur GTA 6", "desc": "Les astuces, réglages et réflexes à avoir pour bien démarrer GTA 6 sans spoiler.",
      "intro": "Tu lances GTA 6 pour la première fois ? Réglages, premiers réflexes, erreurs à éviter, spoilers à bloquer : tout ce qu'il faut savoir pour bien démarrer, sans rien te gâcher.",
-     "kw": ["débuter", "démarrer", "réglages"]},
+     "kw": ["débuter", "démarrer", "réglages"], "maj": "2026-12-21"},
 ]
 
 
