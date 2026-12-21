@@ -28,3 +28,21 @@
 ## Ajout du 14/12 (clip PS5 de Roméo, extrait dans assets/rushs/)
 - quartier-street-art-wonderland-gta-6.jpg : Jason marche devant des fresques colorées et l'enseigne « Wonderland », quartier street-art de Vice City
 - bagarre-passant-projete-street-art-gta-6.jpg : bagarre de rue, un passant projeté en l'air devant les fresques (moment drôle)
+
+## Ajout du 21/12 (partie du 17/12 sur PS5, avec Lucia, vidéo « Grand Theft Auto VI_20261217204202.mp4 » de Roméo)
+- pay-n-spray-port-gellhorn-vendre-6950-gta-6.jpg : Pay 'n' Spray de Port Gellhorn, Vapid Dominator Pyromane volée, menu Réparer / Peinture / Enregistrer / Vendre « + 6 950 $ »
+- reparer-vehicule-non-enregistre-310-gta-6.jpg : Wasteland Off-Road, « Réparer le véhicule non enregistré pour 310 $ ? … l'argent dépensé pour le modifier sera perdu »
+- kit-tout-terrain-avance-7385-gta-6.jpg : kit tout-terrain avancé 7 385 $ (adhérence tout-terrain +3,2, asphalte -1,5)
+- remplacer-motif-unique-14810-gta-6.jpg : « Remplacer le motif unique pour 14 810 $ ? » (motif impossible à racheter)
+- vehicules-non-enregistres-garage-y-hotel-gta-6.jpg : conseil « Garez vos véhicules non enregistrés dans un garage ou au Y Hotel pour les entreposer temporairement »
+- garage-places-occupees-gta-6.jpg : garage Repair & Salvage, « Toutes les places de ce garage sont occupées »
+- garage-bonita-court-34000-gta-6.jpg : carte, garage de Bonita Court 34 000 $, 1 place de parking
+- watkins-vendre-verrouille-vehicule-enregistre-gta-6.jpg : Watkins Auto Parts, Dominator Buggy (1967) de Lucia enregistrée, Vendre verrouillé
+- moses-pas-interesse-waink-gta-6.jpg : chez Moses, « Moses n'est pas intéressé par ce véhicule. Utilisez WAiNK… »
+- receleur-tyrone-profits-gta-6.jpg : fiche carte de Tyrone (stupéfiants profits élevés, bijoux et billets marqués moyens, récupération via Dook)
+- receleur-dunk-mobil-home-gta-6.jpg : fiche carte du mobil-home de Dunk (profits bas / bas / minimes, butin total 1 300 $)
+- deposer-sac-butin-coffre-voiture-gta-6.jpg : Lucia dépose le sac de butin dans un coffre (« Déposer sac »)
+- braquage-casa-guardia-butin-securite-gta-6.jpg : fiche Casa Guardia (sécurité élevée, 12 400 à 20 000 $)
+- braquage-saber-shipping-butin-gta-6.jpg : fiche chantier naval de Saber Shipping (élevée, 9 000 à 18 000 $)
+- cascara-motel-kolt-associates-gta-6.jpg : fiche La Cascara Motel (Kolt & Associates, élevée, 14 600 à 32 100 $)
+- opportunite-cambriolage-boutique-carte-gta-6.jpg : « Opportunité de cambriolage » sur la carte (boutique)

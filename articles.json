@@ -1,5 +1,378 @@
 [
  {
+  "slug": "guide-voiture-volee-tuner-vendre-garder-gta-6",
+  "date": "2026-12-21T10:50:00+01:00",
+  "teste": "2026-12-17",
+  "cat": "guide",
+  "title": "Voiture volée dans GTA 6 : la tuner, la vendre ou la garder ? Mon test (Pay 'n' Spray, 6 950 $)",
+  "chapo": "Dans ma partie, une Vapid Dominator Pyromane volée valait 6 950 $ à la revente au Pay 'n' Spray, alors que son kit tout-terrain le plus cher coûtait 14 810 $. Mon conseil après avoir fini le jeu : ne tune jamais une voiture non enregistrée, décide d'abord si tu la vends ou si tu la gardes.",
+  "img": "assets/captures/pay-n-spray-port-gellhorn-vendre-6950-gta-6.jpg",
+  "img_alt": "Menu du Pay 'n' Spray de Port Gellhorn dans GTA 6 : option Vendre à 6 950 $ pour une Dominator Pyromane volée",
+  "topics": [
+   "gta-6-argent",
+   "gta-6-debuter"
+  ],
+  "credit": "Capture en jeu : GTASTUCE VICE",
+  "seo": "Voiture volée GTA 6 : tuner, vendre ou garder ? (testé)",
+  "quick": "Une voiture volée n'est pas à toi tant qu'elle n'est pas enregistrée : tout l'argent mis dans son tuning est perdu (le jeu te prévient). Dans ma partie, le Pay 'n' Spray de Port Gellhorn la rachetait 6 950 $. Vends-la si tu n'as pas de place libre au garage ; garde-la seulement si tu as un emplacement et que tu l'enregistres.",
+  "vico": {
+   "type": "astuce",
+   "text": "Avant de tuner, regarde la ligne « Vendre » au Pay 'n' Spray : si le kit coûte plus cher que ce que la voiture vaut, tu jettes ton argent."
+  },
+  "sources": [
+   {
+    "t": "PC Gamer, où revendre ses biens et ses voitures dans GTA 6",
+    "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"
+   }
+  ],
+  "body": [
+   {
+    "retenir": [
+     [
+      "Ma voiture",
+      "Vapid Dominator Pyromane volée, partie du 17/12 sur PS5, avec Lucia"
+     ],
+     [
+      "Revente",
+      "6 950 $ au Pay 'n' Spray de Port Gellhorn (menu Réparer, Peinture, Enregistrer, Vendre)"
+     ],
+     [
+      "Tuning",
+      "Kits tout-terrain de 3 405 $ à 14 810 $ chez Wasteland Off-Road, peintures de 400 à 825 $"
+     ],
+     [
+      "Le piège",
+      "Sur une voiture non enregistrée, l'argent du tuning est perdu (message du jeu)"
+     ],
+     [
+      "Ma voiture perso",
+      "La Dominator Buggy de Lucia, enregistrée : l'option Vendre est verrouillée"
+     ],
+     [
+      "Mon conseil",
+      "Vends tout de suite, ou enregistre puis gare. Ne tune qu'une voiture enregistrée"
+     ]
+    ]
+   },
+   "J'ai fini GTA 6 le 20 décembre, et en repassant mes rushs, il y a une erreur que j'ai faite plusieurs fois : traîner avec une voiture volée en me demandant quoi en faire. Le jeu te propose trois chemins (la tuner, la vendre, la garder), et il ne te dit pas clairement lequel est le bon. Voilà ce que j'ai vu à l'écran le 17 décembre, sur PS5, avec Lucia, chiffres relevés dans les menus.",
+   {
+    "h2": "Faut-il tuner une voiture volée dans GTA 6 ?"
+   },
+   "Non, pas tant qu'elle n'est pas enregistrée. J'ai amené ma Dominator Pyromane volée chez Wasteland Off-Road, un garage spécialisé tout-terrain. Avant le moindre réglage, le jeu impose une réparation et affiche ce message : « Réparer le véhicule non enregistré pour 310 $ ? Vous devez réparer ce véhicule avant d'y apporter des modifications. Puisque ce véhicule ne vous appartient pas, l'argent dépensé pour le modifier sera perdu. »",
+   {
+    "capture": "assets/captures/reparer-vehicule-non-enregistre-310-gta-6.jpg",
+    "legende": "Chez Wasteland Off-Road : réparation obligatoire à 310 $ avant tout tuning, et l'avertissement « l'argent dépensé pour le modifier sera perdu »."
+   },
+   "J'ai payé les 310 $ pour voir les prix. Les kits complets exclusifs coûtaient 3 405 $ (standard), 7 385 $ (avancé) et 14 810 $ (élite). Le kit avancé gagne 3,2 points d'adhérence tout-terrain mais en perd 1,5 sur l'asphalte, et un peu de vitesse et d'accélération : sur une muscle car qui roule surtout en ville, ce n'est pas un bon calcul. Les peintures allaient de 400 à 825 $.",
+   {
+    "capture": "assets/captures/kit-tout-terrain-avance-7385-gta-6.jpg",
+    "legende": "Le kit tout-terrain avancé à 7 385 $ : plus d'adhérence hors route, moins sur l'asphalte."
+   },
+   "Autre piège : cette voiture avait un motif unique. Le jeu demande « Remplacer le motif unique pour 14 810 $ ? » et précise qu'il est impossible à racheter ensuite. Si tu aimes le look d'origine d'une voiture rare, ne clique pas par réflexe.",
+   {
+    "capture": "assets/captures/remplacer-motif-unique-14810-gta-6.jpg",
+    "legende": "Le kit élite à 14 810 $ effacerait le motif unique de la voiture, sans retour possible."
+   },
+   "Bon à savoir : les garages spécialisés comme Wasteland Off-Road n'apparaissent sur la carte que quand tu conduis un véhicule compatible (ici, une voiture qui accepte les pièces tout-terrain). Si tu ne les vois pas, c'est normal.",
+   {
+    "h2": "Combien rapporte une voiture volée au Pay 'n' Spray ?"
+   },
+   "Pour ma Dominator Pyromane, le Pay 'n' Spray de Port Gellhorn affichait « Vendre : + 6 950 $ » avec la mention « Ce véhicule peut être vendu ». C'est plus que les 4 000 $ environ qu'on donne en moyenne sur notre page argent : le prix dépend du modèle. Le même menu propose Réparer, Peinture et Enregistrer.",
+   {
+    "capture": "assets/captures/pay-n-spray-port-gellhorn-vendre-6950-gta-6.jpg",
+    "legende": "Au Pay 'n' Spray de Port Gellhorn, la Dominator Pyromane volée se revend 6 950 $."
+   },
+   "Le calcul est vite fait : 6 950 $ de revente, contre 7 385 $ pour un seul kit avancé. Tuner une voiture volée, puis la revendre, te fait perdre de l'argent. Et comme l'argent du tuning est perdu tant qu'elle n'est pas enregistrée, l'ordre est toujours le même : décider, puis payer.",
+   {
+    "h2": "Où garer une voiture volée si tu veux la garder ?"
+   },
+   "En sortant du garage, le jeu m'a affiché ce conseil : « Garez vos véhicules non enregistrés dans un garage ou au Y Hotel pour les entreposer temporairement. » Le mot important est « temporairement ». Et un garage plein ne sert à rien : au garage Repair & Salvage, j'ai eu « Toutes les places de ce garage sont occupées ». J'ai dû faire de la place avant de pouvoir y laisser la voiture.",
+   {
+    "capture": "assets/captures/vehicules-non-enregistres-garage-y-hotel-gta-6.jpg",
+    "legende": "Le conseil du jeu : un garage ou le Y Hotel pour entreposer « temporairement » une voiture non enregistrée."
+   },
+   {
+    "capture": "assets/captures/garage-places-occupees-gta-6.jpg",
+    "legende": "Garage plein : « Toutes les places de ce garage sont occupées ». Vérifie avant de voler une deuxième voiture."
+   },
+   "Si tu veux plus de places, il faut acheter des garages. Sur la carte, le garage de Bonita Court coûtait 34 000 $ pour une seule place de parking. C'est cher pour une voiture : lis notre guide des garages avant d'acheter, il compare les 8 garages et leur nombre de places.",
+   {
+    "capture": "assets/captures/garage-bonita-court-34000-gta-6.jpg",
+    "legende": "Le garage de Bonita Court : 34 000 $ pour une seule place de parking."
+   },
+   {
+    "h2": "Peut-on vendre sa propre voiture dans GTA 6 ?"
+   },
+   "Pas celle de l'histoire. Chez Watkins Auto Parts, la Dominator Buggy (1967) de Lucia apparaissait comme achetée et enregistrée, et la ligne Vendre était verrouillée (cadenas). Les voitures données par le jeu se gardent. Sur la carte, la fiche d'un autre véhicule de Lucia, le Canis Kamacho, affichait quand même une valeur de revente de 11 150 $ : c'est une info, pas une offre.",
+   {
+    "capture": "assets/captures/watkins-vendre-verrouille-vehicule-enregistre-gta-6.jpg",
+    "legende": "La Dominator Buggy de Lucia est enregistrée : réparation possible, mais Vendre est verrouillé."
+   },
+   "Détail que je n'avais pas compris avant : la réparation de 760 $ chez Watkins a d'abord vidé mon cash en poche (595 $), puis pris les 165 $ restants sur mon compte en banque. Le jeu paie avec le liquide d'abord. Si tu gardes du cash pour autre chose, passe à un distributeur avant.",
+   {
+    "h2": "Et le mécanicien Moses, il rachète tout ?"
+   },
+   "Non. Quand je me suis présenté chez Moses avec le buggy, le jeu a répondu : « Moses n'est pas intéressé par ce véhicule. Utilisez WAiNK pour vérifier si un véhicule l'intéresse. » Scanne la voiture avec l'appli WAiNK avant de faire la route : tu sauras tout de suite si Moses la prend.",
+   {
+    "capture": "assets/captures/moses-pas-interesse-waink-gta-6.jpg",
+    "legende": "Chez Moses : « pas intéressé par ce véhicule ». WAiNK te le dit avant de te déplacer."
+   },
+   {
+    "h2": "Mon verdict : le bon choix avec une voiture volée"
+   },
+   {
+    "steps": [
+     {
+      "t": "1. Scanne avec WAiNK : ",
+      "d": "valeur de revente et acheteur (Moses ou non) avant de voler."
+     },
+     {
+      "t": "2. Si tu n'as pas de place libre au garage : ",
+      "d": "vends-la au Pay 'n' Spray, c'est de l'argent immédiat (6 950 $ pour la mienne)."
+     },
+     {
+      "t": "3. Si tu veux la garder : ",
+      "d": "enregistre-la, gare-la, et seulement ensuite, tune-la."
+     },
+     {
+      "t": "4. Jamais l'inverse : ",
+      "d": "un tuning sur une voiture non enregistrée est perdu, et coûte souvent plus que la voiture."
+     }
+    ]
+   },
+   "Ce test vient d'une seule partie : les prix changent selon les voitures. Pour la façon de voler sans alerter la police (vitre, Slim Jim, clé clonée), lis notre guide Comment voler une voiture dans GTA 6."
+  ]
+ },
+ {
+  "slug": "guide-receleurs-tyrone-dunk-vendre-butin-gta-6",
+  "date": "2026-12-21T10:45:00+01:00",
+  "teste": "2026-12-17",
+  "cat": "guide",
+  "title": "Receleurs GTA 6 : Tyrone ou Dunk, à qui vendre ton butin ? J'ai comparé leurs fiches",
+  "chapo": "Dans ma partie, Dunk ne proposait que 1 300 $ pour mes stupéfiants, avec des « profits bas », alors que Tyrone annonçait des « profits élevés » sur la même marchandise. Le bon choix : vends la drogue à Tyrone, et ne passe chez Dunk que s'il est sur ta route.",
+  "img": "assets/captures/receleur-tyrone-profits-gta-6.jpg",
+  "img_alt": "Fiche du receleur Tyrone sur la carte de GTA 6 : profits élevés sur les stupéfiants",
+  "topics": [
+   "gta-6-argent"
+  ],
+  "credit": "Capture en jeu : GTASTUCE VICE",
+  "seo": "Receleurs GTA 6 : Tyrone ou Dunk ? (testé)",
+  "quick": "Tyrone paie mieux : profits élevés sur les stupéfiants, moyens sur les bijoux et les billets marqués, et il peut faire récupérer ton butin à ton garage via Dook. Dunk, dans son mobil-home, n'offre que des profits bas (stupéfiants, bijoux) et minimes (billets marqués). Dans ma partie, il m'en proposait 1 300 $.",
+  "vico": {
+   "type": "astuce",
+   "text": "Avant de vendre, ouvre la carte et passe le curseur sur le receleur : sa fiche affiche ce qu'il paie bien et ce qu'il paie mal."
+  },
+  "sources": [
+   {
+    "t": "PC Gamer, tous les receleurs de GTA 6",
+    "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"
+   }
+  ],
+  "body": [
+   {
+    "retenir": [
+     [
+      "Tyrone",
+      "Dans son appartement en ville. Stupéfiants : profits élevés. Bijoux et billets marqués : profits moyens"
+     ],
+     [
+      "Option de Tyrone",
+      "Pour une petite somme, il fait récupérer ton butin à ton garage ou à un point de récupération (appel à Dook)"
+     ],
+     [
+      "Dunk",
+      "Mobil-home dans Kelly County. Stupéfiants et bijoux : profits bas. Billets marqués : profits minimes"
+     ],
+     [
+      "Mon cas",
+      "Dunk m'offrait 1 300 $ pour mes stupéfiants"
+     ],
+     [
+      "Où est le butin",
+      "Dans un sac (compteur à part du cash), que tu peux déposer dans le coffre d'une voiture"
+     ],
+     [
+      "Mon conseil",
+      "Drogue chez Tyrone ; Dunk seulement s'il est sur ta route et que tu es pressé"
+     ]
+    ]
+   },
+   "Quand j'ai fini GTA 6, j'avais l'impression d'avoir laissé beaucoup d'argent chez les receleurs. En reprenant ma partie du 17 décembre (PS5, Lucia), je comprends pourquoi : ils ne paient pas tous pareil, et le jeu l'écrit noir sur blanc dans leur fiche sur la carte. Voici ce que j'ai relevé.",
+   {
+    "h2": "Comment marche le butin dans GTA 6 ?"
+   },
+   "Pendant un vol, le butin ne va pas dans ton cash. Il remplit un sac, avec son propre compteur en haut à droite (le mien affichait 3 950 $ en sortant d'une planque). Le cash ramassé sur place, lui, va directement dans ta poche. Le sac peut se déposer dans le coffre d'une voiture (« Déposer sac »), pratique pour ne pas courir avec. Mais tant qu'il n'est pas vendu à un receleur, ce n'est pas de l'argent.",
+   {
+    "capture": "assets/captures/deposer-sac-butin-coffre-voiture-gta-6.jpg",
+    "legende": "Lucia dépose le sac de butin dans le coffre de la voiture : invite « Déposer sac »."
+   },
+   {
+    "h2": "Tyrone ou Dunk : qui paie le mieux ?"
+   },
+   "Tyrone, sans hésiter, pour la drogue. Sa fiche dit : « Tyrone achètera vos biens volés dans son appartement. Pour une petite compensation, il les fera même chercher à votre garage ou à un point de récupération, en appelant Dook. » Et en dessous : stupéfiants profits élevés, bijoux profits moyens, billets marqués profits moyens.",
+   {
+    "capture": "assets/captures/receleur-tyrone-profits-gta-6.jpg",
+    "legende": "La fiche de Tyrone : profits élevés sur les stupéfiants, moyens sur le reste, et le service de récupération via Dook."
+   },
+   "Dunk, lui, « vous paiera du mieux qu'il peut lorsque vous déposerez des biens volés à son mobil-home ». Traduction : pas beaucoup. Stupéfiants profits bas, bijoux profits bas, billets marqués profits minimes. Pour mes stupéfiants, sa fiche annonçait un butin total de 1 300 $. Je n'ai pas vendu.",
+   {
+    "capture": "assets/captures/receleur-dunk-mobil-home-gta-6.jpg",
+    "legende": "Le mobil-home de Dunk : profits bas, et seulement 1 300 $ proposés pour mes stupéfiants."
+   },
+   {
+    "h2": "Quel receleur pour quel butin ?"
+   },
+   {
+    "steps": [
+     {
+      "t": "Stupéfiants : ",
+      "d": "Tyrone (profits élevés). Chez Dunk, c'est le pire choix."
+     },
+     {
+      "t": "Bijoux : ",
+      "d": "Tyrone (profits moyens) plutôt que Dunk (profits bas)."
+     },
+     {
+      "t": "Billets marqués : ",
+      "d": "Tyrone (profits moyens). Dunk ne donne que des profits minimes."
+     },
+     {
+      "t": "Tu es loin de tout : ",
+      "d": "utilise l'option de Tyrone, qui fait récupérer le butin à ton garage contre une petite somme, au lieu de brader chez le receleur le plus proche."
+     }
+    ]
+   },
+   "Ces deux receleurs sont ceux que j'ai croisés dans cet extrait. D'autres existent (PC Gamer en liste plusieurs) : le réflexe est le même, lire la fiche sur la carte avant de rouler.",
+   {
+    "h2": "Cash ou banque : où va ton argent ?"
+   },
+   "En haut à droite, GTA 6 affiche deux montants : ton compte en banque et le cash en poche. Le cash se perd plus facilement, et le jeu le dépense en premier : une réparation de 760 $ a vidé mes 595 $ de liquide avant de toucher la banque. Une fois le butin vendu, mets le cash à l'abri dans un distributeur BuckMe (voir notre guide de la supérette, où on l'a testé).",
+   {
+    "h2": "Ce que j'aurais fait autrement"
+   },
+   "Je serais allé directement chez Tyrone avec le sac, au lieu de faire un détour par Dunk. Et je n'aurais pas laissé le sac dormir dans le coffre d'une voiture volée que je comptais revendre : vide le coffre avant de passer au Pay 'n' Spray (voir notre test sur les voitures volées)."
+  ]
+ },
+ {
+  "slug": "guide-choisir-braquage-carte-securite-butin-gta-6",
+  "date": "2026-12-21T10:40:00+01:00",
+  "teste": "2026-12-17",
+  "cat": "guide",
+  "title": "Braquages sur la carte de GTA 6 : comment choisir ta cible (sécurité et butin, de 9 000 à 32 100 $)",
+  "chapo": "Chaque planque à braquer de GTA 6 a une fiche sur la carte : sécurité, valeur du butin et type de marchandise. Dans ma partie, la fourchette allait de 9 000 à 18 000 $ (chantier naval de Saber Shipping) jusqu'à 14 600 à 32 100 $ (La Cascara Motel), toutes en sécurité élevée. Voici comment les lire pour bien choisir.",
+  "img": "assets/captures/braquage-casa-guardia-butin-securite-gta-6.jpg",
+  "img_alt": "Fiche de la planque Casa Guardia sur la carte de GTA 6 : sécurité élevée, butin de 12 400 à 20 000 $",
+  "topics": [
+   "gta-6-argent",
+   "gta-6-carte"
+  ],
+  "credit": "Capture en jeu : GTASTUCE VICE",
+  "sources": [
+   {
+    "t": "GTABase – How to make money in GTA 6",
+    "u": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+   },
+   {
+    "t": "PC Gamer, tous les receleurs de GTA 6",
+    "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"
+   }
+  ],
+  "seo": "Braquages GTA 6 : choisir sa cible sur la carte (testé)",
+  "quick": "Passe le curseur sur une icône de planque sur la carte : la fiche donne le gang, la sécurité, la fourchette de butin et les types de marchandise. Dans ma partie : La Cascara Motel 14 600 à 32 100 $, Casa Guardia 12 400 à 20 000 $, chantier naval de Saber Shipping 9 000 à 18 000 $, toutes en sécurité élevée. Vise la fourchette haute, puis pense au receleur.",
+  "vico": {
+   "type": "verifier",
+   "text": "Les fourchettes viennent des fiches du jeu dans une seule partie : ce que tu ramènes vraiment dépend de ce que tu ramasses."
+  },
+  "body": [
+   {
+    "retenir": [
+     [
+      "La Cascara Motel",
+      "Kolt & Associates, pilules et cannabis. Sécurité élevée. Butin 14 600 à 32 100 $"
+     ],
+     [
+      "Casa Guardia",
+      "Guardia Brothers, Little Cuba. Sécurité élevée. Butin 12 400 à 20 000 $ (cash, bijoux, stupéfiants)"
+     ],
+     [
+      "Saber Shipping",
+      "Chantier naval, cocaïne des Guardia Brothers. Sécurité élevée. Butin 9 000 à 18 000 $"
+     ],
+     [
+      "Opportunité de cambriolage",
+      "Événement ponctuel sur la carte (ici, une boutique après un « accord »)"
+     ],
+     [
+      "À deux",
+      "Les fiches proposent « Inviter Jason »"
+     ],
+     [
+      "Mon conseil",
+      "Compare le haut de la fourchette, puis choisis le receleur avant d'y aller"
+     ]
+    ]
+   },
+   "En finissant GTA 6, je me suis rendu compte que je choisissais mes braquages au hasard, juste parce qu'une icône était proche. Erreur : la carte te donne presque tout ce qu'il faut pour décider. Voici les fiches que j'ai relevées dans ma partie du 17 décembre (PS5, Lucia). Pas de spoiler d'histoire : ce sont des activités libres.",
+   {
+    "h2": "Comment lire la fiche d'un braquage sur la carte ?"
+   },
+   "Ouvre la carte et passe le curseur sur une icône de planque. La fiche affiche le gang et ce qu'il trafique, le niveau de « Sécurité », la « Valeur du butin » sous forme de fourchette, de petites icônes pour le type de marchandise (cash, bijoux, stupéfiants), et une ligne « Biens de valeur » qui reste en points d'interrogation tant que tu ne les as pas découverts. Le bouton « Inviter Jason » permet d'y aller à deux.",
+   {
+    "capture": "assets/captures/braquage-casa-guardia-butin-securite-gta-6.jpg",
+    "legende": "Casa Guardia, à Little Cuba : sécurité élevée, 12 400 à 20 000 $, cash, bijoux et stupéfiants."
+   },
+   {
+    "h2": "Quelle planque rapporte le plus ?"
+   },
+   "Parmi celles que j'ai vues, La Cascara Motel a la fourchette la plus haute : 14 600 à 32 100 $. Selon sa fiche, les Kolt & Associates utilisent ce motel abandonné comme base pour un trafic de pilules et de cannabis à grande échelle. Casa Guardia (12 400 à 20 000 $) est un point de transit des Guardia Brothers pour leurs cambriolages. Le chantier naval de Saber Shipping (9 000 à 18 000 $) sert de passage à leur cocaïne.",
+   {
+    "capture": "assets/captures/cascara-motel-kolt-associates-gta-6.jpg",
+    "legende": "La Cascara Motel : jusqu'à 32 100 $ de butin annoncé, sécurité élevée."
+   },
+   {
+    "capture": "assets/captures/braquage-saber-shipping-butin-gta-6.jpg",
+    "legende": "Le chantier naval de Saber Shipping : 9 000 à 18 000 $, la fourchette la plus basse des trois."
+   },
+   "Les trois sont en sécurité élevée : aucune n'est une promenade. À risque égal, autant viser la fourchette la plus haute.",
+   {
+    "h2": "Pourquoi le type de butin compte autant que le montant ?"
+   },
+   "Parce que le butin n'est payé qu'une fois revendu, et que les receleurs ne paient pas tous pareil. Une planque à stupéfiants (Cascara, Saber Shipping) se revend bien chez Tyrone, qui annonce des profits élevés sur la drogue, et mal chez Dunk, qui annonce des profits bas. Choisis ton receleur avant le braquage : j'ai tout comparé dans notre guide des receleurs Tyrone et Dunk.",
+   {
+    "h2": "Les « opportunités de cambriolage », c'est quoi ?"
+   },
+   "En plus des planques fixes, la carte affiche parfois une « Opportunité de cambriolage » : un événement ponctuel. Dans ma partie, la fiche disait : « Un homme est sorti de l'arrière-salle de cette boutique après avoir conclu un accord. » Elle n'affiche pas de fourchette de butin, contrairement aux planques : c'est plus un pari.",
+   {
+    "capture": "assets/captures/opportunite-cambriolage-boutique-carte-gta-6.jpg",
+    "legende": "Une opportunité de cambriolage sur la carte : pas de fourchette de butin affichée."
+   },
+   {
+    "h2": "Mon ordre conseillé"
+   },
+   {
+    "steps": [
+     {
+      "t": "1. Ouvre la carte : ",
+      "d": "compare les fiches proches, sécurité et haut de fourchette."
+     },
+     {
+      "t": "2. Regarde le type de marchandise : ",
+      "d": "et choisis le receleur qui la paie bien."
+     },
+     {
+      "t": "3. Prévois où mettre le sac : ",
+      "d": "le coffre d'une voiture à toi plutôt que celui d'une voiture volée que tu vas revendre."
+     },
+     {
+      "t": "4. Vends vite : ",
+      "d": "un sac non vendu, ce n'est pas encore de l'argent."
+     }
+    ]
+   },
+   "Pour les braquages « classiques » (supérette, bijouterie, banque), nos guides détaillés donnent les gains et la méthode, dont la supérette testée en jeu."
+  ]
+ },
+ {
   "slug": "guide-chasse-animaux-uniques-gta-6",
   "date": "2026-12-21T11:30:00+01:00",
   "cat": "guide",
