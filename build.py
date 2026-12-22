@@ -1545,10 +1545,22 @@ def cheat_page():
     verified = [c for c in known if c.get("teste")]
     known_by_cat = ", ".join(f'{c["name"]}' for c in known[:3])
     body = ['<div class="cheat-alert" role="note"><p class="ca-t">⚠️ Avant de chercher un code : les 3 choses à savoir</p><ol>'
-            '<li><strong>Il faut finir les 91 missions de l\'histoire.</strong> Avant le générique de fin, aucun code ne marche : le menu « Triches » n\'apparaît même pas dans Progression (Eurogamer et PC Gamer l\'ont testé sur des sauvegardes en cours d\'histoire).</li>'
+            '<li><strong>Il faut finir les 91 missions de l\'histoire.</strong> Avant le générique de fin, aucun code ne marche : le menu « Triches » n\'apparaît même pas dans Progression (<a href="https://pcgamer.com/games/grand-theft-auto/gta-6-cheats-list" target="_blank" rel="noopener">PC Gamer</a> et <a href="https://www.tweaktown.com/news/114769/gta-6-has-61-cheats-but-youll-have-to-beat-the-story-before-using-any-of-them/index.html" target="_blank" rel="noopener">TweakTown</a> le confirment : les 61 codes se débloquent après l\'histoire).</li>'
             '<li><strong>Chaque code se gagne ensuite avec un défi</strong> (stand de tir, survies, cascades…) : finir l\'histoire ne débloque pas tout d\'un coup.</li>'
             '<li><strong>Méfie-toi des « numéros de téléphone de triche »</strong> qui circulent : ce sont les codes de GTA 5 recyclés, ils ne font rien dans GTA 6. Et un code actif bloque la sauvegarde et les trophées jusqu\'à ce que tu quittes.</li>'
             '</ol></div>',
+            f'<p class="updated">Mis à jour le {fr_date(data["updated"] + "T12:00:00")}</p>',
+            '<nav class="toc" aria-label="Sommaire"><h2>Sommaire</h2><ol>'
+            '<li><a href="#reponse">Les codes de triche en 5 réponses</a></li><li><a href="#activer">Comment taper un code</a></li><li><a href="#liste">La liste des 61 codes</a></li>'
+            '<li><a href="#guides">Les guides pour aller plus loin</a></li><li><a href="#faq">Questions fréquentes</a></li></ol></nav>',
+            '<h2 id="reponse">Les codes de triche de GTA 6 en 5 réponses</h2>'
+            '<div class="hubtop"><table><thead><tr><th>Ta question</th><th>La réponse</th></tr></thead><tbody>'
+            '<tr><td>Quand peut-on tricher ?</td><td>Après les 91 missions de l\'histoire ; chaque code se gagne ensuite avec un défi.</td></tr>'
+            '<tr><td>Comment taper un code ?</td><td>Téléphone (flèche haut), puis L1 + R1 (PS5) ou LB + RB (Xbox) et la suite de flèches.</td></tr>'
+            '<tr><td>Que perd-on en trichant ?</td><td>Sauvegarde et trophées sont bloqués tant qu\'un code est actif : sauvegarde avant.</td></tr>'
+            '<tr><td>Y a-t-il un code d\'argent ?</td><td>Oui, 250 000 $, mais cet argent ne reste pas dans ta sauvegarde (Vice).</td></tr>'
+            '<tr><td>Les numéros de téléphone de GTA 5 ?</td><td>Non, ils ne font rien : tout passe par les flèches.</td></tr>'
+            '</tbody></table></div>',
             f'<p class="lead">Les codes de triche sont bien dans GTA 6 : <strong>{len(codes)} cheats</strong> en mode histoire, sur PS5 et Xbox Series. '
             f'Voici la liste des 61 cheats, les <strong>{len(known)} combinaisons rapportées</strong> par les sites spécialisés et comment débloquer les autres.</p>'
             f'<div class="cstat"><p><span class="cs cs-r">{len(known) - len(verified)} rapportés</span> combinaisons relayées par plusieurs sites, pas encore refaites par nous.</p>'
@@ -1591,6 +1603,13 @@ def cheat_page():
                         + f'{seq}'
                         f'<p>{e(c["effect"])}</p><p class="unl"><strong>Déblocage :</strong> {e(c["unlock"])}</p></article>')
         body.append("</div></section>")
+    body.append('<h2 id="guides">Les guides pour aller plus loin</h2>'
+                '<figure class="capt"><img src="assets/captures/telephone-contacts-jason-gta-6.jpg" alt="Le téléphone de Jason en jeu, avec la liste des contacts" loading="lazy" width="1280" height="720">'
+                '<figcaption>Capture de notre partie : le téléphone de Jason, d\'où l\'on tape les codes une fois l\'histoire terminée. Nous n\'avons pas encore refait les combinaisons nous-mêmes.</figcaption></figure>'
+                '<ul><li><a href="gta-6-argent.html">Gagner de l\'argent dans GTA 6</a> : les vraies méthodes, sans code ni glitch.</li>'
+                '<li><a href="actus/guide-coffres-codes-braquage-gta-6.html">Codes de coffres-forts</a> : à ne pas confondre avec les codes de triche.</li>'
+                '<li><a href="actus/guide-trophees-succes-gta-6.html">Trophées et succès</a> : ce que la triche bloque.</li>'
+                '<li><a href="gta-6-debuter.html">Bien débuter dans GTA 6</a> et <a href="gta-6-police.html">la police</a>.</li></ul>')
     body.append('<h2 id="faq">Questions fréquentes</h2><div class="faq">'
                 + "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in CHEAT_FAQ) + "</div>")
     body.append('<div class="box"><p><strong>Codes de triche, oui. Glitchs et mods, non.</strong> Les codes de cette page sont prévus par Rockstar dans le mode histoire. '
