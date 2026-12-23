@@ -1,5 +1,150 @@
 [
  {
+  "slug": "guide-taille-gta-6-stockage-ps5-xbox",
+  "date": "2026-12-23T12:15:00+01:00",
+  "cat": "guide",
+  "title": "Taille de GTA 6 : combien de Go sur PS5 et Xbox, et comment faire de la place",
+  "chapo": "GTA 6 demande jusqu'à 212 Go, sans compter les mises à jour. Selon ta console, c'est un quart de l'espace… ou plus de la moitié. Voici combien libérer, quoi déplacer gratuitement, et dans quel cas acheter du stockage sert vraiment.",
+  "img": "assets/rs_vicecity_marina.jpg",
+  "img_alt": "Une marina de Vice City dans GTA 6",
+  "topics": [
+   "gta-6-debuter"
+  ],
+  "credit": "Image : Rockstar Games (capture officielle)",
+  "seo": "Taille GTA 6 : combien de Go sur PS5 et Xbox ?",
+  "aff": "tech",
+  "quick": "Jusqu'à 212 Go selon Rockstar, plus les mises à jour. Vise environ 240 Go libres pour être tranquille. Un disque USB peut ranger le jeu, mais pas le lancer : pour jouer, il faut le stockage interne, un SSD M.2 (PS5) ou une carte d'extension (Xbox Series).",
+  "body": [
+   {
+    "retenir": [
+     [
+      "Taille annoncée",
+      "Jusqu'à 212 Go selon la console (Rockstar)"
+     ],
+     [
+      "Espace conseillé",
+      "Environ 240 Go libres, mises à jour et marge comprises"
+     ],
+     [
+      "Sur PS5 (825 Go)",
+      "Environ 667 Go utilisables : GTA 6 en prend près d'un tiers"
+     ],
+     [
+      "Sur Series S (512 Go)",
+      "Environ 364 Go utilisables : GTA 6 en prend plus de la moitié"
+     ],
+     [
+      "Disque USB",
+      "Pour ranger le jeu, pas pour y jouer"
+     ],
+     [
+      "Avant d'acheter",
+      "Fais le tri d'abord : c'est gratuit et ça suffit souvent"
+     ]
+    ]
+   },
+   "Tu viens de recevoir GTA 6, une PS5 ou une Xbox Series, et la console te dit qu'elle est pleine ? Avec un jeu aussi lourd, ça va vite. On a recoupé les chiffres de Rockstar, de Sony, de Microsoft et des sites qui suivent les mises à jour. On n'a pas mesuré ces tailles nous-mêmes.",
+   {
+    "h2": "Combien de Go fait GTA 6 sur PS5 et Xbox ?"
+   },
+   "Rockstar annonce jusqu'à 212 Go selon la console. Sur Xbox, la fiche du Microsoft Store affiche environ 210 Go d'après GTA6FileSize. Tu verras parfois passer « 225 Go » ou « 230 Go » : ces chiffres viennent de relevés ou de photos de boîtes, et Rockstar ne les a pas confirmés.",
+   "Et la version en boîte ? Elle ne change rien : il n'y a pas de disque, seulement un code de téléchargement. Il faut donc la même place et une bonne connexion.",
+   {
+    "h2": "Quelle place garder pour les mises à jour ?"
+   },
+   "Les correctifs sortis depuis le lancement pèsent chacun entre 600 Mo et 2,4 Go environ, selon la console et la version (relevés de GTA Culture). Ce n'est pas énorme, mais une console pleine peut bloquer l'installation. GTA6FileSize conseille de garder autour de 240 Go libres au total : 212 pour le jeu, le reste en marge.",
+   {
+    "h2": "Est-ce que GTA 6 rentre sur ta console ?"
+   },
+   "Espace vraiment utilisable, console vide : environ 667 Go sur une PS5 de 825 Go, 848 Go sur une PS5 Slim de 1 To, 1 890 Go sur une PS5 Pro de 2 To, 364 Go sur une Xbox Series S de 512 Go et 802 Go sur une Series X de 1 To.",
+   "Ces capacités sont celles relevées par GTA6FileSize : une partie du stockage est toujours réservée au système. Le jeu rentre donc sur toutes les consoles. La vraie question, c'est ce qu'il reste pour tes autres jeux. Sur une Series S de 512 Go, une fois GTA 6 installé, il reste environ 150 Go.",
+   {
+    "h2": "Comment libérer de la place sans rien acheter ?"
+   },
+   {
+    "steps": [
+     {
+      "t": "Regarde ce qui prend de la place : ",
+      "d": "sur PS5, va dans Paramètres, puis Stockage, puis Stockage sur console, puis Jeux et applications."
+     },
+     {
+      "t": "Supprime les jeux finis : ",
+      "d": "tu pourras les retélécharger plus tard. Sur PS5, le jeu et ses sauvegardes sont deux choses séparées dans le menu Stockage : vérifie bien que tu supprimes le jeu, pas les données sauvegardées."
+     },
+     {
+      "t": "Cherche « Personnaliser » à côté d'un titre : ",
+      "d": "quand l'option existe, Sony permet de supprimer seulement une partie du jeu, par exemple un mode que tu n'utilises pas."
+     },
+     {
+      "t": "Range tes autres jeux sur un disque USB : ",
+      "d": "si tu as déjà un disque qui traîne, il doit faire au moins 250 Go sur PS5 et être en USB SuperSpeed 5 Gbit/s ou plus. Garde le stockage rapide pour GTA 6."
+     }
+    ]
+   },
+   {
+    "h2": "Peut-on jouer à GTA 6 depuis un disque dur USB ?"
+   },
+   "Non, et c'est le piège à éviter avant d'acheter. Sur PS5, Sony est clair : un jeu PS5 rangé sur un disque USB doit être recopié sur la console pour être lancé. C'est la même logique sur Xbox Series X|S : un jeu optimisé pour ces consoles se lance depuis le stockage interne ou une carte d'extension, pas depuis un disque USB.",
+   "Le disque USB reste utile comme entrepôt : tu y ranges les jeux auxquels tu ne joues pas en ce moment, et tu les recopies au lieu de les retélécharger.",
+   {
+    "h2": "Quand faut-il acheter un SSD ou une carte d'extension ?"
+   },
+   "Si tu joues surtout à GTA 6 et à un ou deux autres jeux, n'achète rien : le tri suffit. L'achat se justifie si tu as une Series S de 512 Go, une PS5 de 825 Go déjà bien remplie, ou si tu passes ton temps à supprimer et réinstaller.",
+   {
+    "steps": [
+     {
+      "t": "Sur PS5 : ",
+      "d": "un SSD M.2 NVMe PCIe Gen4, de 250 Go à 8 To, avec dissipateur obligatoire. Sony recommande au moins 5 500 Mo/s en lecture. Les M.2 SATA ne marchent pas. Largeur maximale de 25 mm, épaisseur maximale de 11,25 mm avec le dissipateur."
+     },
+     {
+      "t": "Sur Xbox Series X|S : ",
+      "d": "une carte d'extension de stockage faite pour Series X|S. Un SSD de PS5 ne se branche pas dessus."
+     },
+     {
+      "t": "Quelle capacité ? ",
+      "d": "1 To suffit pour GTA 6 et plusieurs gros jeux. 2 To seulement si tu gardes beaucoup de jeux installés."
+     }
+    ]
+   },
+   {
+    "h2": "Questions fréquentes"
+   },
+   "Combien de temps pour télécharger GTA 6 ? Pour 212 Go, compte environ 1 h avec un débit réel de 500 Mbit/s, un peu moins de 5 h à 100 Mbit/s et près de 24 h à 20 Mbit/s. C'est un calcul théorique : les serveurs peuvent être plus lents.",
+   "GTA 6 est-il plus léger sur Xbox Series S ? Aucune taille à part n'est publiée. Prévois la même place que sur Series X.",
+   "Est-ce que supprimer GTA 6 efface ma partie ? Sur PS5, les sauvegardes sont gérées à part du jeu. Par prudence, vérifie dans les paramètres de la console que tes données sauvegardées sont bien là avant de supprimer quoi que ce soit."
+  ],
+  "sources": [
+   {
+    "t": "HudWire, 212 Go confirmés par Rockstar",
+    "u": "https://hudwire.com/gta-6-file-size/"
+   },
+   {
+    "t": "GTA6FileSize, tailles et espace utilisable par console",
+    "u": "https://gta6filesize.com/"
+   },
+   {
+    "t": "GTA Culture, taille des mises à jour",
+    "u": "https://gtaculture.com/guides/gta-6-file-size"
+   },
+   {
+    "t": "PlayStation, SSD M.2 compatibles PS5",
+    "u": "https://www.playstation.com/fr-fr/support/hardware/ps5-install-m2-ssd/"
+   },
+   {
+    "t": "PlayStation, stockage étendu USB",
+    "u": "https://www.playstation.com/fr-ch/support/hardware/ps5-extended-storage/"
+   },
+   {
+    "t": "PlayStation, gérer l'espace de stockage",
+    "u": "https://www.playstation.com/fr-fr/support/hardware/ps5-manage-storage-space/"
+   },
+   {
+    "t": "Xbox Wire, options de stockage Series X|S",
+    "u": "https://news.xbox.com/fr-fr/2020/09/24/stockage-xbox-series-x-et-s/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-23-gta-6-dlc-5-chapitres-janvier-2027-rumeur",
   "date": "2026-12-23T11:25:00+01:00",
   "cat": "actu",

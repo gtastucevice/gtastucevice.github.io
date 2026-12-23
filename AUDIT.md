@@ -5,6 +5,7 @@
 - Polices : hébergées dans assets/fonts/ (fonts.css + woff2), FONTS de build.py pointe vers /assets/fonts/fonts.css. Ne jamais remettre de lien fonts.googleapis.com.
 - HUBS de build.py a un champ « sujet » (titres de sections) ; les pages sujets affichent déjà « Mis à jour le » et dateModified.
 - Indexation (18/12) : l'accueil n'affiche plus que « Où » + un lien vers la fiche complète de chaque secret ; le texte complet (comment faire, capture, source) n'est que sur gta-6-easter-eggs.html, et tous les liens #egg- des articles, de la carte et de la recherche pointent vers cette page. Ne pas remettre le texte complet sur l'accueil (Google ignorait la page easter eggs, contenue à 90 % dans l'accueil).
+- Revenus (23/12, autre compte) : guide-taille-gta-6-stockage-ps5-xbox = page d'achat (stockage), champ aff « tech » voulu et conforme à D3. Ne pas le retirer ; mettre à jour la taille des patchs dedans si une actu de mise à jour la donne.
 - Ne pas défaire : « À lire aussi » par sujets communs, liens réseaux en pied de page et en fin d'article, accueil dédoublonné, styles ajoutés à la fin de assets/base.css.
 - L'autre compte Claude peut aussi modifier le dépôt (hors 8h15-8h50 et 18h15-18h50) : toujours git pull --rebase avant de commencer et avant de pousser, et relire ce fichier.
 
