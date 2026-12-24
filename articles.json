@@ -1827,7 +1827,7 @@
   "date": "2026-11-28T08:50:00+01:00",
   "cat": "secret",
   "title": "GTA 6 : comment accéder à la mission secrète de l'Enfer (Satan) à Port Gellhorn",
-  "chapo": "Une maison de Port Gellhorn cache une mission secrète qui t'envoie « en Enfer » : il faut y aller la nuit et parler aux métalleux du garage. Voici le chemin, les récompenses annoncées et les pièges, sur la base d'un seul guide pour l'instant.",
+  "chapo": "Une maison de Port Gellhorn cache une mission secrète qui t'envoie « en Enfer » : il faut y aller la nuit et parler aux métalleux du garage. Voici le chemin, les récompenses et les pièges, confirmés par plusieurs guides.",
   "img": "assets/rs_port_gellhorn_01.jpg",
   "topics": [
    "gta-6-easter-eggs",
@@ -1842,27 +1842,27 @@
      ],
      [
       "Quand",
-      "de nuit, certains joueurs conseillent entre minuit et 4 h ; garage fermé = reviens plus tard"
+      "de nuit, entre minuit et 4 h (dès 22 h selon Beebom), à partir du chapitre 2 ; garage fermé = reviens plus tard"
      ],
      [
       "Accès",
       "parler aux deux métalleux du garage, répliques « Having Fun? » puis « It's Good », monter dans la camionnette"
      ],
      [
-      "Récompenses annoncées",
-      "fusil unique Hellspawn Comshot 12, haut « Circles of Hell », motif de tatouage, bonus de santé max (ampleur non vérifiée)"
+      "Récompenses",
+      "fusil unique Hellspawn Comshot 12, haut « Circles of Hell », motif de tatouage, hausse permanente de la santé max"
      ],
      [
       "Fiabilité",
-      "1 seule source (GamingBible) : à tester en jeu, on ne l'a pas faite nous-mêmes"
+      "Confirmé par VGC, Beebom et GamingBible ; on ne l'a pas faite nous-mêmes"
      ]
     ]
    },
-   "Tu cherches une mission cachée qui ne figure dans aucun menu ? Celle-ci se déclenche sans avoir fini l'histoire, d'après le guide qui la décrit. Elle commence dans une maison de Port Gellhorn et finit dans un campement de satanistes, d'où tu bascules en Enfer. Attention : on n'a pas encore pu la vérifier nous-mêmes et elle n'est documentée que par un seul média, donc prends les détails ci-dessous comme « à tester ». On ne dévoile rien de l'histoire principale.",
+   "Tu cherches une mission cachée qui ne figure dans aucun menu ? Celle-ci se déclenche sans avoir fini l'histoire, d'après les guides qui la décrivent. Elle commence dans une maison de Port Gellhorn et finit dans un campement de satanistes, d'où tu bascules en Enfer. VGC, Beebom et GamingBible décrivent la même mission ; on ne l'a pas faite nous-mêmes. On ne dévoile rien de l'histoire principale.",
    {
     "h2": "Où se trouve la maison « Circles of Hell House » ?"
    },
-   "Dans le nord de Port Gellhorn, dans le comté de Kelly : une maison dont le garage est ouvert, au nord du lieu appelé Stash House Illegal Operation. Si le garage est fermé, c'est que tu n'es pas au bon moment : la mission se joue la nuit. GamingBible cite des joueurs qui conseillent la tranche minuit-4 h, ce qui reste une indication de joueurs, pas un horaire officiel.",
+   "Dans le nord de Port Gellhorn, dans le comté de Kelly : une maison dont le garage est ouvert, au nord du lieu appelé Stash House Illegal Operation. Si le garage est fermé, c'est que tu n'es pas au bon moment : la mission se joue la nuit. VGC donne la tranche minuit-4 h, Beebom 22 h-4 h : vise après minuit, les deux sont d'accord.",
    {
     "h2": "Comment déclencher la mission de l'Enfer ?"
    },
@@ -1890,7 +1890,7 @@
     "h2": "Comment battre Satan et que gagne-t-on ?"
    },
    "Tu arrives avec un fusil à pompe et traverses des vagues de démons jusqu'à une arène. Quand la barre de vie de Satan est noire, il est invulnérable ; elle devient rouge quand tu peux le toucher. Il invoque des ennemis explosifs et des animaux : les abattre le rend vulnérable. Une seconde phase se joue à mains nues, puis un dernier échange au fusil. Si tu meurs, tu te réveilles au campement : approche du grand trône et mange la nourriture posée dessus pour retourner en Enfer.",
-   "Récompenses annoncées : le Hellspawn Comshot 12 (fusil à pompe unique, à prendre près du trône avant de partir), le haut « Circles of Hell », un motif de tatouage exclusif et une hausse permanente de la santé maximale. Ce dernier point est répété par plusieurs guides mais personne n'a vérifié de chiffre, donc on le note « à tester ».",
+   "Récompenses : le Hellspawn Comshot 12 (fusil à pompe unique, à prendre près du trône avant de partir), le haut « Circles of Hell », un motif de tatouage exclusif et une hausse permanente de la santé maximale. VGC et Beebom confirment le bonus de santé, sans donner de chiffre.",
    {
     "h2": "Notre conseil"
    },
@@ -1898,18 +1898,27 @@
    {
     "h2": "Questions fréquentes"
    },
-   "Faut-il avoir fini l'histoire pour faire la mission de l'Enfer ? Non d'après le guide, elle devient jouable dès que Port Gellhorn est accessible, au chapitre 2.",
-   "À quelle heure y aller ? De nuit ; des joueurs citent minuit à 4 h, et si le garage est fermé il faut revenir plus tard.",
+   "Faut-il avoir fini l'histoire pour faire la mission de l'Enfer ? Non d'après les guides, elle devient jouable dès que Port Gellhorn est accessible, au chapitre 2.",
+   "À quelle heure y aller ? De nuit ; entre minuit et 4 h, et si le garage est fermé il faut revenir plus tard.",
    "Que se passe-t-il si je meurs en Enfer ? Tu reviens au campement : mange la nourriture sur le grand trône pour y retourner."
   ],
   "sources": [
    {
     "t": "GamingBible",
     "u": "https://www.gamingbible.com/news/gta-6-secret-hell-mission-satan-location-rewards-623661-20261123"
+   },
+   {
+    "t": "VGC : la mission de l’Enfer",
+    "u": "https://www.videogameschronicle.com/guide/gta-6-hell-mission-guide-how-to-get-a-permanent-health-boost/"
+   },
+   {
+    "t": "Beebom : Circles of Hell",
+    "u": "https://beebom.com/gta-6-defeat-satan-circles-of-hell-side-mission/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Mission secrète de l'Enfer GTA 6 : comment y accéder"
+  "seo": "Mission secrète de l'Enfer GTA 6 : comment y accéder",
+  "updated": "2026-12-24"
  },
  {
   "slug": "guide-tank-gta-6",
@@ -6419,7 +6428,7 @@
    {
     "h2": "Questions fréquentes"
    },
-   "Quand débloque-t-on le laptop ? Au chapitre 3, dans l'appartement de Vanessa à Vice City.",
+   "Quand débloque-t-on le laptop ? Au chapitre 3, dans l'appartement de Vanessa à Vice City. Fais-le avant de finir ce chapitre : ensuite, l'énigme n'est plus faisable, selon Insider Gaming.",
    "Peut-on taper le mot de passe soi-même ? Non, tu choisis parmi des mots proposés.",
    "Où retrouver d'autres secrets du même genre ? Dans notre chasse aux secrets, sur la page Easter eggs."
   ],
@@ -6427,10 +6436,19 @@
    {
     "t": "Big N",
     "u": "https://big-n.fr/actualites/68166-gta-6-laptop-vanessa-password-aunties-place-la-perle/"
+   },
+   {
+    "t": "PC Gamer",
+    "u": "https://pcgamer.com/au/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle"
+   },
+   {
+    "t": "Insider Gaming",
+    "u": "https://insider-gaming.com/gta-6-laptop-password-puzzle-muffins-la-perle-garage"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Laptop de Vanessa GTA 6 : mot de passe et voiture rose"
+  "seo": "Laptop de Vanessa GTA 6 : mot de passe et voiture rose",
+  "updated": "2026-12-24"
  },
  {
   "slug": "guide-quete-ovni-aliens-gta-6",
@@ -6444,11 +6462,11 @@
    "gta-6-carte"
   ],
   "body": [
-   "Voici comment lancer la quête OVNI de GTA 6 sans te perdre. Les infos viennent d'un guide de Big N du 22 novembre : à tester en jeu, surtout le rêve, dont le déclenchement est aléatoire. On ne dévoile rien de l'histoire principale. Le secret est déjà listé dans notre chasse aux secrets.",
+   "Voici comment lancer la quête OVNI de GTA 6 sans te perdre. L'enlèvement et le trophée sont confirmés par plusieurs guides (Beebom, Mobalytics, Playnews). La suite détaillée, avec le rêve et le laboratoire, vient surtout du guide de Big N ; le rêve se déclenche au hasard. On ne l'a pas refaite nous-mêmes. On ne dévoile rien de l'histoire principale. Le secret est déjà listé dans notre chasse aux secrets.",
    {
     "h2": "Comment déclencher la quête des aliens dans GTA 6 ?"
    },
-   "Il faut avoir atteint le chapitre 2, être seul, de nuit et après minuit. Va dans le comté de Kelly, au nord-ouest de la prison d'État de Leonida ou au sud-est de Port Gellhorn, et cherche une voiture abandonnée aux feux clignotants au bord de la route. Rien à l'écran ? Reviens une autre nuit.",
+   "Il faut avoir atteint le chapitre 2, être seul, de nuit et après minuit. Va dans le comté de Kelly, au nord-ouest de la prison d'État de Leonida ou au sud-est de Port Gellhorn, et cherche une voiture abandonnée aux feux clignotants au bord de la route. Beebom et Playnews conseillent d'y être vers 2 h du matin, à l'est de Port Gellhorn. Rien à l'écran ? Reviens une autre nuit.",
    {
     "h2": "Que se passe-t-il pendant l'enlèvement ?"
    },
@@ -6511,10 +6529,23 @@
    {
     "t": "Big N",
     "u": "https://big-n.fr/actualites/67614-gta-6-guide-quete-secrete-aliens-ovni/"
+   },
+   {
+    "t": "Beebom : le trophée de l’OVNI",
+    "u": "https://beebom.com/gta-6-ufo-location-trophy-guide/"
+   },
+   {
+    "t": "Mobalytics",
+    "u": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-the-truth-is-out-there-trophy"
+   },
+   {
+    "t": "Playnews",
+    "u": "https://www.playnews.gg/en/guides/la-verite-est-ailleurs-trophy-in-gta-6-how-to-get-abducted-by-aliens"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Quête secrète OVNI GTA 6 : où et récompenses"
+  "seo": "Quête secrète OVNI GTA 6 : où et récompenses",
+  "updated": "2026-12-24"
  },
  {
   "slug": "guide-wain-scanner-gta-6",
@@ -7110,7 +7141,7 @@
    {
     "h2": "Où trouver ce post dans GTA 6 ?"
    },
-   "Le média indique que le post est visible assez tôt dans le jeu, sans donner le chemin exact dans les menus. Ouvre Snapmatic sur ton téléphone et fais défiler le fil dès que tu y as accès. Ça reste à tester en jeu de ton côté : on n'a pas encore vérifié nous-mêmes.",
+   "Le média indique que le post est visible assez tôt dans le jeu, sans donner le chemin exact dans les menus. Ouvre Snapmatic sur ton téléphone et fais défiler le fil dès que tu y as accès. Kotaku l'a vu aussi, très tôt dans le jeu.",
    {
     "h2": "Est-ce que ça annonce GTA 7 ?"
    },
@@ -7124,9 +7155,14 @@
    {
     "t": "Journal du Geek",
     "u": "https://www.journaldugeek.com/2026/11/19/gta-6-tease-gta-7-voici-trouver-secret-cache-debut-rockstar/"
+   },
+   {
+    "t": "Kotaku",
+    "u": "https://kotaku.com/grand-theft-auto-6-includes-a-joke-about-gta-7-2000755921"
    }
   ],
-  "seo": "GTA 6 : le Snapmatic qui se moque de Race and Chase 7"
+  "seo": "GTA 6 : le Snapmatic qui se moque de Race and Chase 7",
+  "updated": "2026-12-24"
  },
  {
   "slug": "2026-11-21-premier-record-monde-speedrun-gta-6",
@@ -7906,25 +7942,34 @@
   "date": "2026-11-20T22:35:00+01:00",
   "cat": "secret",
   "title": "Le mystère du Mont Chiliad (GTA 5) refait surface dans GTA 6",
-  "chapo": "Des joueurs ont entendu des passants de GTA 6 parler des phénomènes étranges du Mont Chiliad, la grande énigme de GTA 5. Ça se passe au début du jeu, dans une mission avec Jason : tends l'oreille. À tester en jeu.",
+  "chapo": "Des joueurs ont entendu des passants de GTA 6 parler des phénomènes étranges du Mont Chiliad, la grande énigme de GTA 5. Ça se passe au début du jeu, dans une mission avec Jason : tends l'oreille.",
   "img": "assets/rs_kalaga_kayak.jpg",
   "body": [
    "Si tu as joué à GTA 5, tu te souviens forcément du Mont Chiliad : une fresque cachée au sommet de la montagne avec un OVNI, un jetpack, un œuf et des symboles bizarres. Pendant des années, la communauté a cherché à percer ce mystère, jusqu'à la mise à jour du Casse de la fin du monde de GTA Online en 2017, qui avait ajouté un jetpack et une base secrète sous terre.",
    "Treize ans plus tard, GTA 6 y fait un clin d'œil. Selon GamingBible, un joueur a partagé sur Reddit une conversation entre deux passants qui évoquent les choses étranges qui se passeraient sur le Mont Chiliad, dans le comté de Blaine. Ils parlent même d'un bunker caché sous la montagne avec des jetpacks et des œufs.",
-   "Où l'entendre ? Dans une des premières missions de Jason, quand on lui donne rendez-vous et qu'il marche vers un bar du coin. C'est en chemin que les PNJ discutent. Un deuxième joueur affirme avoir entendu exactement le même échange, mais GamingBible précise ne pas avoir pu le vérifier lui-même. Comme les dialogues de passants sont souvent aléatoires, on le classe en « à tester en jeu ».",
+   "Où l'entendre ? Dans une des premières missions de Jason, quand on lui donne rendez-vous et qu'il marche vers un bar du coin. C'est en chemin que les PNJ discutent. Un deuxième joueur a entendu le même échange, et Red Bull le décrit aussi : deux hommes devant le bar, pendant une des premières missions avec Donny et Brian. Ces dialogues de passants semblent aléatoires : marche doucement et laisse-les finir. Si tu n'entends rien, recharge le point de contrôle.",
    "Pour les fans, c'est surtout une confirmation sympa : l'univers de GTA 5 et de GTA Online existe toujours quelque part dans celui de GTA 6. Certains y voient même la preuve que le Casse de la fin du monde fait partie de « l'histoire officielle » de la série. Rumeur de fans, évidemment, Rockstar ne commente jamais ce genre de détail.",
-   "Et ce n'est pas le seul pont avec GTA 5 : Wade, le copain de Trevor, apparaît déjà dans un podcast du jeu. Toutes les références repérées sont rassemblées sur notre page Chasse aux secrets, et si tu entends la conversation du Chiliad dans ta partie, c'est le moment de la passer en « confirmé »."
+   "Et ce n'est pas le seul pont avec GTA 5 : Wade, le copain de Trevor, apparaît déjà dans un podcast du jeu. Toutes les références repérées sont rassemblées sur notre page Chasse aux secrets, avec la conversation du Chiliad."
   ],
   "sources": [
    {
     "t": "GamingBible",
     "u": "https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120"
+   },
+   {
+    "t": "Red Bull : les easter eggs de GTA 6",
+    "u": "https://www.redbull.com/ca-en/gta-6-easter-eggs"
+   },
+   {
+    "t": "Vice City Times",
+    "u": "https://vicecitytimes.com/news/gta-6-mount-chiliad-easter-egg/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "topics": [
    "gta-6-easter-eggs"
-  ]
+  ],
+  "updated": "2026-12-24"
  },
  {
   "slug": "guide-garages-proprietes-gta-6",
