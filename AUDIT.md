@@ -19,7 +19,7 @@
 - D7 (hub argent) : D7 faite le 20/12 (réponse directe en tête, sommaire sur les hubs à tableau, captures de Roméo valeur de revente 5 700 $ et Pay n' Spray, formule « sans glitch » retirée, date du jour).
 - D8 (hub carte) : D8 faite le 15/12 (tableau des 6 régions, captures de Roméo, date). D9 à D11 (hubs police, débuter, triche) : À FAIRE, avec un tableau HUB_TOP sur le modèle de la page argent.
 - D12 faite le 23/12 : mécanisme en place (videos.json -> build.py : vignette lazy, lecteur youtube-nocookie au clic, VideoObject dans le JSON-LD). 47 vidéos reliées à leur guide (4 ajoutées le 23/12 : CLEAVES, crash/livraison, police 9 astuces, rumeurs maison/poissons). Refaire le lundi : Metricool blogId 8209053, connecteur « videos published in range » (YTVP01/04/17). Les Shorts des 21 et 22/12 n'apparaissaient pas encore dans Metricool : à ajouter s'ils manquent. Prochaine action du matin : D13.
-- D13 (secrets incomplets) : À FAIRE.
+- D13 faite le 24/12 : seuls 2 secrets n'avaient pas de lieu. Coil Raiden : aucun lieu dans Dexerto/Gadget Review/PowerPyx, passé en « Rumeur » (comportement des voitures Coil décrit par Gadget Review, sans confirmation Rockstar). Vice City Horn : lieu précisé (article sur le téléphone de Jason, spots à la télé, selon DotEsports), reste « Rumeur », source remplacée. Les autres rumeurs (maison-belville, bateau-michael, monument-manifest-canyon) ont un lieu et restent étiquetées. Prochaine action du matin : B2.
 
 
 Ce fichier n'existait pas encore sur main le 14/12 au soir. L'autre compte Claude (fils du projet) y note ce qu'il a déjà fait, pour que ce ne soit pas refait.
