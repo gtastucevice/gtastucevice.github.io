@@ -8420,6 +8420,10 @@
       "Aucune : Rockstar et Take-Two n'ont rien annoncé"
      ],
      [
+      "Fuite « Gold Bars » (22-24/12)",
+      "Démentie par le dataminer Tex2 et corrigée par son auteur : à ignorer"
+     ],
+     [
       "Dernière rumeur (9-10/12)",
       "Pas avant l'été 2027, peut-être une bêta avant, et un nouveau report reste possible (sources anonymes de Kotaku)"
      ],
@@ -8436,6 +8440,16 @@
       "Jouer au solo, ou à GTA Online (GTA 5), toujours suivi"
      ]
     ]
+   },
+   {
+    "h2": "Mise à jour du 24 décembre : la fuite « Gold Bars et crossplay » est démentie"
+   },
+   "Depuis quelques jours, un post Reddit attribué à un dataminer nommé « Roro » circule : il affirmerait avoir trouvé dans les fichiers de la version Xbox Series X|S du crossplay Xbox/PlayStation, une monnaie premium appelée « Gold Bars », le retour des Shark Cards, un abonnement, 12 missions coopératives et un nouveau système de matchmaking. Vu la date, certains y ont lu un cadeau de Noël. Il n'en est rien : Xboxygen résume le 22 décembre pourquoi cette fuite n'est pas fiable.",
+   "Premier problème : l'auteur a lui-même corrigé son post. Les données présentées comme des réglages de modes, de matchmaking et d'économie étaient en fait des caractéristiques techniques de véhicules. Deuxième problème : le dataminer Tex2, connu sur GTAForums, répond qu'il n'y a ni fichier de configuration, ni Shark Cards, ni Gold Bars dans le jeu. D'après lui, les noms qui ressemblent à du multijoueur (CrossNetworkFriend, MatchmakingService, XStoreQueryConsumableBalanceRemainingAsync) viennent du kit de développement Xbox de Microsoft, dont la documentation est publique, donc ils sont présents dans n'importe quel jeu Xbox. Il ne compte que 4 références PvE, dans les statistiques du mode Histoire, et attribue les mentions de 32 joueurs à des restes de Red Dead Redemption 2.",
+   "Pourquoi on tranche en faveur de Tex2 : l'auteur du post a reconnu une erreur sur la moitié de ses « preuves », et l'explication du GDK se vérifie dans une documentation publique, alors que les Gold Bars n'ont aucune trace chez Rockstar. Ça ne prouve pas que GTA 6 Online n'existe pas, seulement que ces fichiers ne disent rien de ses modes ni de ses prix. Ça reste une rumeur, et on le classe ainsi : Rockstar n'a toujours rien annoncé.",
+   "Ce que ça change pour toi : rien dans ta partie. Ne dépense pas d'argent réel sur la foi d'une vidéo qui promet des « Gold Bars » ou un accès anticipé, et ne cherche pas de menu en ligne qui n'existe pas. Le calendrier le plus détaillé reste celui de Kotaku (9 décembre), pas avant l'été 2027, et il repose lui aussi sur des sources anonymes. Pour avancer en attendant, regarde nos pages sur bien débuter dans GTA 6 et sur le patch du 8 décembre.",
+   {
+    "h2": "Ce qu'on sait depuis le 9 décembre"
    },
    {
     "h2": "Mise à jour du 12 décembre : GTA 6 Online pas avant l'été 2027 ?"
@@ -8461,6 +8475,10 @@
    "Notre conseil : profite du mode histoire tranquillement, il y a largement de quoi t'occuper des dizaines d'heures. Méfie-toi des vidéos qui promettent une « date de sortie de GTA 6 Online » ou des « accès anticipés » : sans annonce de Rockstar, c'est du vent, voire une arnaque. On mettra cet article à jour dès que Rockstar parle."
   ],
   "sources": [
+   {
+    "t": "Xboxygen – fuite sur le multijoueur « pas fiable » (22/12)",
+    "u": "https://www.xboxygen.com/News/379566-gta-6-online-ne-vous-emballez-pas-cette-enorme-fuite-sur-le-multijoueur-nest-pas-fiable"
+   },
    {
     "t": "Dexerto – GTA 6 Online pas avant l'été 2027 (10/12)",
     "u": "https://www.dexerto.fr/gta/gta-6-online-ne-sortirait-pas-avant-ete-2027-et-pourrait-encore-etre-repousse-1666524/"
@@ -8507,11 +8525,11 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "updated": "2026-12-20T18:35:00+01:00",
+  "updated": "2026-12-24T18:40:00+01:00",
   "topics": [
    "gta-6-debuter"
   ],
-  "seo": "GTA 6 Online : pas avant l'été 2027 ? Ce qu'on sait"
+  "seo": "GTA 6 Online : fuite Gold Bars démentie, sortie ?"
  },
  {
   "slug": "2026-11-20-gta-6-record-streaming-8-millions-spectateurs",
