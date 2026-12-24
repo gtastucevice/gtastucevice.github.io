@@ -37,6 +37,11 @@ Depuis le 23/11, les extraits de gameplay sont en plein écran vertical par déf
 `python3 outils/video_site.py spec.json` fabrique une vidéo verticale (accroche sur une image Rockstar, pages du site filmées dans un téléphone, fin « gtastucevice.fr / lien en bio ») avec une musique synthwave générée (libre de droits). Le format du spec est décrit en tête du script. Sortie : `assets/videos/<slug>.mp4` et `.jpg`, à pousser pour que Metricool puisse la récupérer. Historique des sujets : `assets/videos/historique.json`.
 Effets sonores (fournis par Roméo, licence Pixabay : jamais dans ce dépôt public) : dossier Drive « GTASTUCE VICE / Musiques / Effets », à télécharger dans /tmp/gtv_sfx (ou $GTV_SFX) : riser.wav (montée sur la fin de l'accroche), swoosh1.wav (chaque changement de plan), swoosh2.wav (avant la fin), typewriter.wav (pendant un plan « search »). L'outil les mixe automatiquement.
 
+## Règle des vidéos (demande de Roméo, 24/12/2026)
+1. **« À tester » en dernier recours.** Le statut du site date parfois de novembre : avant de l'écrire dans une vidéo, chercher au moins 2 sources récentes. Confirmé : l'affirmer, et passer le secret en `confirme` avec sa source. Introuvable ou contredit : choisir un autre sujet. Ne jamais dire « testé en jeu » sans capture de Roméo.
+2. **L'image montre ce qui est dit.** Pour chaque phrase (voix ou texte), le plan montre le lieu, l'objet, le menu ou le prix cité, avec le même chiffre à l'écran. Sans rush qui le montre : retirer la phrase ou changer de sujet, pas d'image de remplissage.
+3. **Relire la vidéo finie avant de la publier** : extraire une image par phrase et la comparer au texte.
+
 ## Captures en jeu (outils/captures.py)
 Depuis la sortie du jeu, on illustre les astuces avec nos propres captures PS5 (crédit « Capture en jeu : GTASTUCE VICE »).
 1. Roméo dépose ses captures PS5 ou les vidéos brutes de gameplay dans le dossier Drive « GTASTUCE VICE / Captures PS5 ».

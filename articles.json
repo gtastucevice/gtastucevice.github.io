@@ -1944,7 +1944,7 @@
      ],
      [
       "Le Ridgway",
-      "Bunker près de Big Pine, quête optionnelle en 3 étapes (une seule source, à tester)"
+      "Bunker près de Big Pine, quête optionnelle en 3 étapes (confirmée par VGC, KeenGamer et allthings.how)"
      ],
      [
       "Garage",
@@ -1952,7 +1952,7 @@
      ]
     ]
    },
-   "Tu veux un tank dans GTA 6 ? C'est possible dès les premières heures, mais le jeu ne te le dit nulle part. On a croisé trois guides (KeenGamer, Kami Labs et MetaForge) pour te donner un plan fiable, et on te signale ce qui change d'une source à l'autre. Rien de tout ça n'a été testé dans notre partie : on te dit « à tester » quand on ne peut pas affirmer. Aucun spoiler d'histoire ici.",
+   "Tu veux un tank dans GTA 6 ? C'est possible dès les premières heures, mais le jeu ne te le dit nulle part. On a croisé plusieurs guides (KeenGamer, Kami Labs, MetaForge, VGC et allthings.how) pour te donner un plan fiable, et on te signale ce qui change d'une source à l'autre. On ne l'a pas refait dans notre partie. Aucun spoiler d'histoire ici.",
    {
     "h2": "Où trouver un tank dans GTA 6 ?"
    },
@@ -2004,7 +2004,7 @@
    {
     "h2": "Le Ridgway : où est le bunker secret près de Big Pine ?"
    },
-   "Seul KeenGamer décrit ce deuxième char, le Hauners Ridgway. C'est une quête optionnelle en trois étapes, et aucune des deux autres sources ne la mentionne : prends-la comme à tester. L'idée générale : un contact te donne un indice dans Vice City, tu vas ensuite sur une île du nord accessible en bateau, puis tu ouvres un bunker caché dans la forêt de Big Pine, au nord-ouest de Grassrivers.",
+   "Ce deuxième char, le Hauners Ridgway, se gagne au bout d'une quête optionnelle en trois étapes, décrite par KeenGamer, VGC et allthings.how. Une seule chose diffère : VGC place le char dans le premier bunker, les deux autres dans celui de Big Pine. L'idée générale : un contact te donne un indice dans Vice City, tu vas ensuite sur une île du nord accessible en bateau, puis tu ouvres un bunker caché dans la forêt de Big Pine, au nord-ouest de Grassrivers.",
    {
     "retenir": [
      [
@@ -2013,11 +2013,11 @@
      ],
      [
       "Étape 2",
-      "Sharktooth Island, au nord de Waning Sands, en bateau : clavier côté opposé de l'île, code 010317 (à tester)"
+      "Sharktooth Island, au nord de Waning Sands, en bateau : clavier côté opposé de l'île, code 010317"
      ],
      [
       "Étape 3",
-      "Trappe cachée dans la forêt de Big Pine, clavier sur un tronc, code 085355 (à tester)"
+      "Trappe cachée dans la forêt de Big Pine, clavier sur un tronc, code 085355"
      ],
      [
       "Fin",
@@ -2029,7 +2029,7 @@
      ]
     ]
    },
-   "Une fois le bunker ouvert, tu peux y revenir reprendre un Ridgway si tu l'as perdu. Comme le Rhino, il ne se range pas au garage. On ne détaille pas le contenu des enregistrements ni des documents trouvés dans la quête, pour ne rien te gâcher. Cette quête figure déjà dans notre chasse aux secrets avec le statut « à tester ». Pour les autres armes uniques, voir notre guide des armes uniques.",
+   "Une fois le bunker ouvert, tu peux y revenir reprendre un Ridgway si tu l'as perdu. Comme le Rhino, il ne se range pas au garage. On ne détaille pas le contenu des enregistrements ni des documents trouvés dans la quête, pour ne rien te gâcher. Cette quête figure déjà dans notre chasse aux secrets. Pour les autres armes uniques, voir notre guide des armes uniques.",
    {
     "h2": "Rhino ou Ridgway : lequel choisir ?"
    },
@@ -2056,7 +2056,7 @@
    {
     "h2": "Notre conseil"
    },
-   "Fais le Rhino une fois, tôt, avec une sauvegarde manuelle derrière toi : c'est drôle, c'est court, et le trophée tombe presque tout seul si tu détruis quelques véhicules de l'armée. Ne cherche pas à t'y accrocher : il est trop lent et trop attaqué pour servir de véhicule du quotidien. Garde le Ridgway pour une soirée tranquille, quand tu auras un bateau et que tu voudras chercher des secrets. Et surtout, vérifie les codes des claviers avant d'y croire : ils viennent d'une seule source, et le jeu peut changer avec les mises à jour. Si tu en testes un, dis-nous ce que ça donne via la page contact.",
+   "Fais le Rhino une fois, tôt, avec une sauvegarde manuelle derrière toi : c'est drôle, c'est court, et le trophée tombe presque tout seul si tu détruis quelques véhicules de l'armée. Ne cherche pas à t'y accrocher : il est trop lent et trop attaqué pour servir de véhicule du quotidien. Garde le Ridgway pour une soirée tranquille, quand tu auras un bateau et que tu voudras chercher des secrets. Les deux codes des claviers sont les mêmes dans les guides qu'on a croisés : note-les avant de partir.",
    {
     "h2": "Questions fréquentes"
    },
@@ -2089,10 +2089,19 @@
    {
     "t": "MetaForge : fighter jet and tank location",
     "u": "https://metaforge.app/gta-6/gta-6-fighter-jet-and-tank-location-how-to-steal-them-from-mile-zero"
+   },
+   {
+    "t": "VGC : la quête du bunker présidentiel, lieux et codes",
+    "u": "https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/"
+   },
+   {
+    "t": "allthings.how : où trouver le tank",
+    "u": "https://allthings.how/gta-6-tank-location/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Avoir un tank dans GTA 6 : le Rhino de Mile Zero"
+  "seo": "Avoir un tank dans GTA 6 : le Rhino de Mile Zero",
+  "updated": "2026-12-24"
  },
  {
   "slug": "2026-11-27-vice-city-horn-journal-loi-furries-gta-6",
@@ -2424,7 +2433,7 @@
   "date": "2026-11-27T08:45:00+01:00",
   "cat": "secret",
   "title": "GTA 6 : l'hôtel Marbelle à Crosstown, le toit dans le brouillard et le coffre à code (clin d'œil à Silent Hill)",
-  "chapo": "À Crosstown, un hôtel abandonné en vente cache un secret : par la porte arrière, une porte s'ouvre toute seule à l'étage et, sur le toit, un brouillard épais t'attend avec une note qui donne le code d'un coffre au rez-de-chaussée. À tester en jeu.",
+  "chapo": "À Crosstown, un hôtel abandonné en vente cache un secret : par la porte arrière, une porte s'ouvre toute seule à l'étage et, sur le toit, un brouillard épais t'attend avec une note qui donne le code du coffre du rez-de-chaussée : 955214.",
   "img": "assets/rs_vice_city_26.jpg",
   "topics": [
    "gta-6-easter-eggs",
@@ -2435,61 +2444,70 @@
     "retenir": [
      [
       "Où",
-      "Hôtel Marbelle, quartier de Crosstown (Vice City)"
+      "Hôtel Marbelle, NW 8th Street, au sud de Crosstown (Vice City)"
      ],
      [
       "Entrée",
       "Par la porte arrière"
      ],
      [
+      "Code du coffre",
+      "955214"
+     ],
+     [
       "Récompense",
-      "Argent et une montre à collectionner (selon GamerPapers, qui cite GameRant et VICE)"
+      "De l'argent et une montre Crowex Ambassador « Breakfast »"
      ],
      [
       "Fiabilité",
-      "Une source relayant d'autres médias, à tester en jeu"
+      "Confirmé par VGC, qui donne le lieu et le code"
      ]
     ]
    },
-   "Les joueurs ont repéré un hôtel abandonné « à vendre » dans le quartier de Crosstown, à Vice City. D'après GamerPapers, qui cite GameRant et VICE, il s'agit d'un clin d'œil à Silent Hill. On ne l'a pas encore testé, donc prends les étapes comme un point de départ.",
+   "Les joueurs ont repéré un hôtel abandonné « à vendre » dans le quartier de Crosstown, à Vice City. D'après GamerPapers, qui cite GameRant et VICE, il s'agit d'un clin d'œil à Silent Hill. Le guide de VGC (Video Games Chronicle) confirme le lieu, le code et la récompense. On ne l'a pas refait nous-mêmes.",
    {
     "h2": "Comment trouver l'hôtel Marbelle dans GTA 6 ?"
    },
-   "Rends-toi à Crosstown, à Vice City, et cherche l'hôtel abandonné marqué à vendre : c'est l'hôtel Marbelle. Ne passe pas par l'entrée de devant, entre par la porte arrière. Repère-le sur la carte interactive du site (zone Vice City).",
+   "Rends-toi à Crosstown, à Vice City, et cherche l'hôtel abandonné marqué à vendre : c'est l'hôtel Marbelle, sur NW 8th Street, au sud du quartier. Ne passe pas par l'entrée de devant, entre par la porte arrière. Repère-le sur la carte interactive du site (zone Vice City).",
    {
     "h2": "Comment ouvrir le coffre de l'hôtel Marbelle ?"
    },
    "1. Entre par la porte arrière de l'hôtel.",
    "2. Monte à l'étage : une porte s'ouvre toute seule sur ton passage.",
    "3. Grimpe jusqu'au toit : la ville y disparaît dans un brouillard épais.",
-   "4. Lis la note posée sur le toit : elle donne le code d'un coffre.",
+   "4. Lis la note posée sur le toit : elle donne le code du coffre, 955214.",
    "5. Redescends au rez-de-chaussée et ouvre le coffre avec ce code.",
    {
     "h2": "Que gagne-t-on en ouvrant le coffre ?"
    },
-   "Selon la source, le brouillard se lève, et tu récupères de l'argent et une montre à collectionner. Le montant n'est pas précisé : on attend un retour en jeu. Pour les autres coffres du jeu, voir notre guide des codes de coffres-forts.",
+   "Le brouillard se lève, et tu récupères de l'argent et une montre à collectionner, la Crowex Ambassador « Breakfast » (VGC). Pour les autres coffres du jeu, voir notre guide des codes de coffres-forts.",
    {
     "h2": "Questions fréquentes"
    },
-   "Faut-il avancer dans l'histoire ? La source ne le précise pas, à tester.",
-   "Le code change-t-il d'une partie à l'autre ? Inconnu : lis la note sur le toit dans ta partie.",
+   "Faut-il avancer dans l'histoire ? Nos sources ne signalent aucune condition.",
+   "Le code change-t-il d'une partie à l'autre ? Non d'après VGC, qui donne un code fixe : 955214.",
    "Est-ce lié à Silent Hill ? C'est l'avis de GameRant et de VICE, cités par GamerPapers."
   ],
   "sources": [
    {
     "t": "GamerPapers (récap des trouvailles de joueurs)",
     "u": "https://en.gamerpapers.com/gta-6-hidden-details-players-found/"
+   },
+   {
+    "t": "VGC : hôtel Marbelle, lieu et code du coffre",
+    "u": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Hôtel Marbelle GTA 6 : le clin d'œil à Silent Hill"
+  "seo": "Hôtel Marbelle GTA 6 : le clin d'œil à Silent Hill",
+  "updated": "2026-12-24"
  },
  {
   "slug": "2026-11-27-hyde-island-chasseur-fusil-island-poacher-gta-6",
   "date": "2026-11-27T08:50:00+01:00",
   "cat": "secret",
   "title": "GTA 6 : Hyde Island, l'île où un chasseur te traque (et le fusil Island Poacher FF-50)",
-  "chapo": "Tout au nord-est de la carte, Hyde Island cache un événement façon Saw : une fléchette t'endort, tu te réveilles en cage avec un collier et un chasseur te traque. Le vaincre donnerait le fusil Island Poacher FF-50. À tester en jeu.",
+  "chapo": "Tout au nord-est de la carte, Hyde Island cache un événement façon Saw : une fléchette t'endort, tu te réveilles en cage avec un collier et un chasseur te traque. Si tu le bats, tu récupères son fusil, l'Island Poacher FF-50.",
   "img": "assets/rs_grassrivers_05.jpg",
   "topics": [
    "gta-6-easter-eggs",
@@ -2507,16 +2525,20 @@
       "Chapitre 2 ou plus tard (selon GamerPapers)"
      ],
      [
+      "Condition",
+      "Y aller seul, sans ton partenaire"
+     ],
+     [
       "Ennemi",
       "Un chasseur avec jumelles de vision nocturne, fusil de précision et chien"
      ],
      [
       "Récompense",
-      "Fusil Island Poacher FF-50 ; argent variable selon les sources"
+      "Fusil Island Poacher FF-50, et 20 000 $ dans le hangar à bateaux à l'ouest de l'île (HoldToReset)"
      ],
      [
       "Fiabilité",
-      "Une source (GamerPapers, citant Polygon), à tester"
+      "Confirmé par plusieurs sources (HoldToReset, GamerPapers)"
      ]
     ]
    },
@@ -2524,7 +2546,7 @@
    {
     "h2": "Où se trouve Hyde Island dans GTA 6 ?"
    },
-   "Hyde Island se situe à l'extrême nord-est de la carte de Leonida. L'événement se déclenche quand tu t'approches du centre de l'île, à partir du chapitre 2 d'après la source.",
+   "Hyde Island se situe à l'extrême nord-est de la carte de Leonida. Vas-y seul : l'événement se déclenche quand tu t'approches du centre de l'île, à partir du chapitre 2 d'après la source.",
    {
     "h2": "Que se passe-t-il quand on s'approche du centre ?"
    },
@@ -2539,7 +2561,7 @@
    {
     "h2": "Quelle récompense pour le chasseur de Hyde Island ?"
    },
-   "Vaincre le chasseur donne son fusil, l'Island Poacher FF-50. L'argent gagné varie selon les sources, donc on n'avance pas de chiffre. C'est un clin d'œil à Saw d'après Polygon.",
+   "Vaincre le chasseur donne son fusil, l'Island Poacher FF-50. HoldToReset signale aussi 20 000 $ à prendre dans le hangar à bateaux, à l'ouest de l'île. C'est un clin d'œil à Saw d'après Polygon.",
    {
     "h2": "Questions fréquentes"
    },
@@ -2555,10 +2577,15 @@
    {
     "t": "Polygon (cité par GamerPapers)",
     "u": "https://www.polygon.com/"
+   },
+   {
+    "t": "HoldToReset : survivre à Hyde Island",
+    "u": "https://holdtoreset.com/how-to-survive-hyde-island-in-gta-6-and-get-the-island-poacher-ff-50/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Hyde Island GTA 6 : le chasseur et le fusil FF-50"
+  "seo": "Hyde Island GTA 6 : le chasseur et le fusil FF-50",
+  "updated": "2026-12-24"
  },
  {
   "slug": "2026-11-26-sondage-joueurs-gta-6-note-chats-pnj",
@@ -3705,7 +3732,7 @@
   "date": "2026-11-26T12:40:00+01:00",
   "cat": "secret",
   "title": "GTA 6 : le portail secret vers Vice City 2002 et les cadeaux de Tommy Vercetti (comment le déclencher)",
-  "chapo": "Un joueur affirme avoir trouvé un portail caché qui renvoie dans la boîte de nuit de Vice City (2002) et offre la chemise et le vélo de Tommy Vercetti. Le chemin est long (12 sous-stations, code « Life is Passing Me By », centrale LPL de nuit), et plusieurs joueurs disent que le portail n'apparaît pas chez eux : à tester.",
+  "chapo": "Un portail caché renvoie dans la boîte de nuit de Vice City (2002) et offre la chemise et le vélo de Tommy Vercetti. Le chemin est long (12 sous-stations, code « Life is Passing Me By », centrale LPL de nuit), mais plusieurs guides décrivent les mêmes étapes.",
   "img": "assets/rs_vicecity_skyline_nuit.jpg",
   "topics": [
    "gta-6-easter-eggs",
@@ -3732,11 +3759,11 @@
      ],
      [
       "Statut",
-      "À tester : plusieurs joueurs disent que le portail ne s'affiche pas"
+      "Confirmé par plusieurs guides (Pure Xbox, Beebom). S'il ne s'affiche pas, revérifie les 12 sous-stations"
      ]
     ]
    },
-   "Un nouveau secret fait le tour de la communauté : un portail qui te ramène dans une boîte de nuit inspirée de Vice City sur PS2, avec deux cadeaux de Tommy Vercetti à la clé. Selon Pure Xbox (24/11), c'est l'easter egg le plus spectaculaire trouvé jusqu'ici. Il a été repéré par le joueur Memelo, qui a publié sa vidéo sur X le 23/11. On te résume le parcours, sans rien d'autre que ce que rapportent les médias : on ne l'a pas refait en jeu.",
+   "Un nouveau secret fait le tour de la communauté : un portail qui te ramène dans une boîte de nuit inspirée de Vice City sur PS2, avec deux cadeaux de Tommy Vercetti à la clé. Selon Pure Xbox (24/11), c'est l'easter egg le plus spectaculaire trouvé jusqu'ici. Il a été repéré par le joueur Memelo, qui a publié sa vidéo sur X le 23/11. On te résume le parcours, tel que le décrivent Pure Xbox et Beebom : on ne l'a pas refait nous-mêmes.",
    {
     "h2": "Comment déclencher le portail de Vice City 2002 ?"
    },
@@ -3762,9 +3789,9 @@
    },
    "Une fois sorti, tu reçois deux objets de Tommy Vercetti : sa chemise classique et son vélo, tels qu'ils étaient dans le jeu de 2002. Le portail te renvoie dans un décor années 80 de boîte de nuit.",
    {
-    "h2": "Est-ce que ça marche pour tout le monde ?"
+    "h2": "Le portail n'apparaît pas : que vérifier ?"
    },
-   "Pas sûr. Plusieurs joueurs disent que le portail n'apparaît pas chez eux, sans cause identifiée. Les images montrent surtout Jason, et un joueur affirme que ça marche aussi avec Lucia, à condition de jouer seul. Considère donc ce secret comme « à tester ». Si tu l'as fait, tu peux nous dire ce qui a débloqué le portail.",
+   "Le portail existe bien, mais plusieurs joueurs ne le voient pas chez eux. Vérifie d'abord les conditions données par les guides : les 12 sous-stations visitées sans voyage rapide, les boutons dans le bon ordre, le SMS reçu, puis le réacteur 2 entre 19h et 6h. Un joueur affirme que ça marche aussi avec Lucia, à condition de jouer seul.",
    {
     "h2": "Où trouver d'autres secrets du même genre ?"
    },
@@ -3780,10 +3807,15 @@
    {
     "t": "Pure Xbox",
     "u": "https://www.purexbox.com/news/2026/11/gta-6s-most-spectacular-easter-egg-so-far-has-just-been-discovered"
+   },
+   {
+    "t": "Beebom",
+    "u": "https://beebom.com/gta-6-old-vice-city-portal-easter-egg/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Portail secret vers Vice City 2002 dans GTA 6"
+  "seo": "Portail secret vers Vice City 2002 dans GTA 6",
+  "updated": "2026-12-24"
  },
  {
   "slug": "2026-11-26-voiture-coil-raiden-autopilote-police-gta-6",
@@ -4693,8 +4725,8 @@
       "Slim Jim donné par le mécanicien Moses, cloneur de clé par Randy : tous deux en cours d'histoire (les sources divergent sur le moment exact)"
      ],
      [
-      "Traceur jaune / rouge",
-      "jaune : repéré seulement à l'arrêt ; rouge : la police est prévenue si tu ralentis trop (selon Playnews)"
+      "Traceur standard / avancé",
+      "standard (jaune) : bloque le tuning, ne prévient pas la police ; avancé (rouge) : la police est prévenue si tu ralentis ou t'arrêtes"
      ],
      [
       "Notre partie",
@@ -4745,8 +4777,8 @@
    {
     "h2": "Comment fonctionnent les traceurs, et comment s'en débarrasser ?"
    },
-   "Les deux guides ne nomment pas tout à fait les mêmes choses. Playnews distingue un traceur jaune (la police ne te localise que si tu t'arrêtes quelques secondes) et un traceur rouge (la position part à la police si ta vitesse reste basse environ cinq secondes). PC Gamer parle d'un traceur « standard » qui bloque le tuning et d'un « avancé » qui prévient la police ; nous n'avons lu que le résumé de cette partie, donc prudence.",
-   "Pour s'en débarrasser, seul Playnews donne une méthode : payer l'immatriculation de la voiture dans un Pay 'n' Spray retire le traceur jaune. Le rouge n'a pas de solution décrite : le Pay 'n' Spray refuse ces voitures, elles ne rentrent pas dans un garage perso, et l'abandonner près du départ d'une mission transforme la zone en zone de crime. Conseil de Playnews : la laisser loin de ta destination. Tout cela est à tester en jeu.",
+   "WAiNK distingue deux traceurs. Le standard (jaune) empêche seulement de modifier la voiture tant qu'elle n'est pas enregistrée : il ne prévient pas la police. L'avancé (rouge) envoie ta position à la police si tu ralentis ou t'arrêtes environ cinq secondes. Tech4Gamers, LibertyCity et Mobalytics décrivent la même chose. Playnews dit que le jaune te localise aussi à l'arrêt, mais les autres guides le contredisent.",
+   "Pour le traceur standard, paie l'enregistrement de la voiture dans un Pay 'n' Spray : il disparaît et tu peux la modifier. Pour l'avancé, Playnews ne donne pas de solution : le Pay 'n' Spray refuse ces voitures, elles ne rentrent pas dans un garage perso, et l'abandonner près du départ d'une mission transforme la zone en zone de crime. Conseil de Playnews : la laisser loin de ta destination.",
    {
     "h2": "Où garer, revendre ou garder la voiture volée ?"
    },
@@ -4769,7 +4801,7 @@
    },
    "Quelle méthode est la plus discrète ? Le Slim Jim et le cloneur de clé, car ils n'ouvrent pas la voiture en cassant la vitre ; la vitre déclenche l'alarme sur les voitures alarmées.",
    "Faut-il scanner avant de voler ? Ce n'est pas obligatoire, mais WAiNK indique alarme, traceur et prix de revente : c'est le meilleur moyen d'éviter une mauvaise surprise.",
-   "Comment retirer un traceur ? Selon Playnews, il faut payer l'immatriculation au Pay 'n' Spray pour le traceur jaune ; aucune méthode connue pour le rouge. À tester en jeu."
+   "Comment retirer un traceur ? Le standard (jaune) part quand tu paies l'enregistrement au Pay 'n' Spray. Pour l'avancé (rouge), nos sources ne donnent pas de méthode : continue de rouler et livre la voiture vite."
   ],
   "sources": [
    {
@@ -4787,13 +4819,25 @@
    {
     "t": "NoobFeed",
     "u": "https://www.noobfeed.com/articles/10-hidden-gta-6-features-first-hours"
+   },
+   {
+    "t": "Tech4Gamers : les traceurs",
+    "u": "https://gta.tech4gamers.com/gta-6/guides/vehicle-trackers/"
+   },
+   {
+    "t": "LibertyCity : le scanner WAiNK",
+    "u": "https://libertycity.net/guides/gta-6/10610-gta-6-waink-scanner-guide-how-to-check.html"
+   },
+   {
+    "t": "Mobalytics",
+    "u": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-how-to-steal-cars"
    }
   ],
   "credit": "Capture en jeu : GTASTUCE VICE",
   "seo": "Voler une voiture dans GTA 6 : vitre, Slim Jim, clé clonée",
   "img_alt": "Notre partie : une supercar orange dans un garage de villa, l'invite « Cloner la clé » en bas à droite et 3 étoiles de recherche en haut à droite",
   "teste": "2026-11-24",
-  "updated": "2026-12-10T08:40:00+01:00"
+  "updated": "2026-12-24"
  },
  {
   "slug": "2026-11-25-salle-de-sport-jason-muscu-gta-6",
@@ -9213,7 +9257,7 @@
    "Dans le jeu, elle s'appellerait Maibatsu Penumbra FF, avec la déco noire sur le capot, le gros aileron et une plaque perso « HAD YOU ». Rockstar n'a rien dit officiellement : c'est un easter egg repéré par des joueurs.",
    "Où la trouver : file vers l'ouest depuis Vice Beach jusqu'à Vespucci Island, dans le coin résidentiel des Rialto Islands. Cherche une villa moderne avec une grande haie et une porte de garage blanche.",
    "Repères utiles d'après VGTimes : une maison en construction avec un panneau noir devant, et un immeuble blanc avec un parasol bleu sur le toit. Le garage est juste en face.",
-   "Comment la prendre : le garage est derrière une porte à l'intérieur de la villa, qu'il faut forcer. Casse ensuite la vitre de la voiture et démarre-la aux fils avec les deux sticks. Pas de mission spéciale à faire, mais il faut peut-être avoir avancé dans l'histoire pour accéder à la zone (à tester en jeu).",
+   "Comment la prendre : le garage est derrière une porte à l'intérieur de la villa, qu'il faut forcer. Casse ensuite la vitre de la voiture et démarre-la aux fils avec les deux sticks. Pas de mission spéciale à faire, et elle est accessible dès que le monde s'ouvre, selon Insider Gaming.",
    "Bonus : selon VGTimes, ouvrir le coffre libère un gros serpent, un autre clin d'œil caché au même endroit. Garde tes distances."
   ],
   "sources": [
@@ -9224,6 +9268,10 @@
    {
     "t": "HotCars",
     "u": "https://www.hotcars.com/fast-furious-car-hiding-gta-6-garage/"
+   },
+   {
+    "t": "Insider Gaming",
+    "u": "https://insider-gaming.com/paul-walker-gta-6-easter-egg/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
@@ -9233,7 +9281,8 @@
   ],
   "secrets": [
    "eclipse-paul-walker"
-  ]
+  ],
+  "updated": "2026-12-24"
  },
  {
   "slug": "2026-11-19-jouer-gta-6-xbox-one-cloud",

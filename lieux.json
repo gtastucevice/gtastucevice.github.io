@@ -153,7 +153,7 @@
   "id": "hotel-marbelle",
   "cat": "activite",
   "title": "Hôtel Marbelle (coffre à code)",
-  "where": "Crosstown : entre par la porte arrière, monte au toit, lis la note (à tester).",
+  "where": "Crosstown : entre par la porte arrière, monte au toit, lis la note, code du coffre 955214.",
   "zone": "vice-city",
   "x": 332,
   "y": 344,
@@ -172,7 +172,7 @@
  {
   "id": "bunker-ridgway",
   "cat": "activite",
-  "title": "Bunker du char Ridgway (à tester)",
+  "title": "Bunker du char Ridgway",
   "where": "Trappe cachée dans la forêt de Big Pine, au nord-ouest de Grassrivers.",
   "zone": "grassrivers",
   "x": 186,
