@@ -4739,7 +4739,7 @@
      ],
      [
       "Notre partie",
-      "l'invite « Cloner la clé » sur une supercar dans un garage de villa, 3 étoiles (capture ci-dessous)"
+      "menu d'inspection d'une voiture de rue (13/12) : cloneur de clé, alarme, traceur standard, revente 5 700 $, immatriculation 29 450 $ ; supercar « Cloner la clé » avec 3 étoiles (24/11)"
      ],
      [
       "Notre conseil",
@@ -4747,7 +4747,7 @@
      ]
     ]
    },
-   "Tu veux piquer une voiture sans que la police te tombe dessus dans la minute ? Il faut choisir son outil avant de s'approcher. Nous avons croisé PC Gamer, Playnews, GamesRadar et NoobFeed, et nous avons la capture d'un vol de supercar dans notre partie : c'est la seule partie testée de ce guide, le reste vient des sources et est marqué « à tester ». Pour la poursuite qui suit, voir notre page Police dans GTA 6.",
+   "Tu veux piquer une voiture sans que la police te tombe dessus dans la minute ? Il faut choisir son outil avant de s'approcher. Nous avons croisé PC Gamer, Playnews, GamesRadar et NoobFeed, et nous avons deux séries de captures de nos parties : le vol d'une supercar (24/11) et l'inspection d'une voiture garée dans la rue (13/12). Tout ce que ces images montrent est testé ; le reste vient des sources et est marqué « à tester ». Pour la poursuite qui suit, voir notre page Police dans GTA 6.",
    {
     "h2": "Comment voler une voiture dans GTA 6 ?"
    },
@@ -4776,6 +4776,19 @@
     "capture": "assets/captures/vol-supercar-cloner-cle-gta-6.jpg",
     "legende": "Notre partie : une supercar orange dans le garage d'une villa. L'invite « Cloner la clé » s'affiche en bas à droite et la recherche est à 3 étoiles. Capture de notre partie."
    },
+   {
+    "h2": "Que montre le menu d'inspection d'une voiture garée ?"
+   },
+   "Dans notre partie du 13/12, Jason s'approche d'une voiture de sport garée dans une rue de Vice City, et le jeu affiche une fiche avant même qu'on la touche. Ce qu'on y lit : accès par cloneur de clé, sécurité « avec alarme », traceur « standard », valeur de revente de 5 700 $ et frais d'immatriculation de 29 450 $.",
+   {
+    "capture": "assets/captures/reperer-voiture-garee-rue-gta-6.jpg",
+    "legende": "Notre partie (13/12) : Jason marche vers une voiture de sport garée dans une rue ensoleillée de Vice City, avant l'inspection. Capture de notre partie."
+   },
+   {
+    "capture": "assets/captures/inspecter-voiture-valeur-revente-gta-6.jpg",
+    "legende": "Notre partie (13/12) : le menu d'inspection indique « Accès : cloneur de clé », « Sécurité : avec alarme », « Traceur : standard », « Valeur de revente : 5 700 $ » et « Frais d'immatriculation : 29 450 $ ». Capture de notre partie."
+   },
+   "Trois choses à en tirer. D'abord, l'alarme et le cloneur de clé sont annoncés ensemble : sur cette voiture, il faut donc le cloneur, et l'alarme reste à prévoir. Ensuite, le traceur est « standard » : conformément à ce que décrivent PC Gamer et Tech4Gamers, il bloque le tuning sans prévenir la police ; la capture ne nous dit rien de plus, nous ne tranchons donc pas la divergence de Playnews à partir d'elle. Enfin, l'écart de prix : revendre la voiture rapporte 5 700 $, alors que l'enregistrer pour la garder coûte 29 450 $. À l'œil, la garder ne vaut le coup que pour une voiture que tu aimes vraiment : pour l'argent, vends-la. Cette valeur de 5 700 $ est celle de notre partie, pas un tarif officiel ; elle rejoint l'ordre de grandeur de notre page Argent.",
    {
     "h2": "Casser la vitre, Slim Jim ou clé clonée : lequel choisir ?"
    },
@@ -4845,8 +4858,8 @@
   "credit": "Capture en jeu : GTASTUCE VICE",
   "seo": "Voler une voiture dans GTA 6 : vitre, Slim Jim, clé clonée",
   "img_alt": "Notre partie : une supercar orange dans un garage de villa, l'invite « Cloner la clé » en bas à droite et 3 étoiles de recherche en haut à droite",
-  "teste": "2026-11-24",
-  "updated": "2026-12-24"
+  "teste": "2026-12-13",
+  "updated": "2026-12-25T08:40:00+01:00"
  },
  {
   "slug": "2026-11-25-salle-de-sport-jason-muscu-gta-6",
