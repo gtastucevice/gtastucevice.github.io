@@ -666,6 +666,7 @@ HUB_TOP = {
             ("Coffres de banques", "jusqu'à environ 205 000 $ par grande banque", "fin du chapitre 4", "guide-braquer-banque-gta-6"),
             ("Supercars de la liste de Randy", "30 000 à 35 000 $ par voiture intacte", "milieu du chapitre 3", "guide-liste-de-randy-voitures-gta-6"),
             ("Animaux uniques de la chasse (Bret)", "11 250 à 28 250 $ par animal intact (9 en tout)", "chapitre 2, avec Jason", "guide-chasse-animaux-uniques-gta-6"),
+            ("Les 25 base jumps (prime Berserker)", "20 000 $ une seule fois, selon Vandal et GTAVice.net", "dès le début, avec un parachute", "guide-base-jump-parachute-gta-6"),
             ("Bijouteries", "9 000 à 25 000 $ par casse", "chapitre 3", "guide-braquage-bijouterie-gta-6"),
             ("Voitures avec traceur (Pay 'n' Spray)", "environ 4 000 $ ou plus par voiture", "début du chapitre 3", "guide-gagner-argent-rapidement-gta-6"),
             ("Voitures sans traceur pour Moses", "un peu plus de 1 000 $ par voiture", "chapitre 2", "guide-gagner-argent-rapidement-gta-6"),
