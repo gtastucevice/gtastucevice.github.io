@@ -49,6 +49,13 @@
    },
    "Si tu cherches une raison de rallumer ta console un 25 décembre, il y en a une toute petite : une maison de Noël est cachée dans les Keys. Elle ne donne ni mission ni récompense en argent, mais elle fait partie de ces détails qu'on adore croiser en roulant. On a recoupé quatre pages publiées entre le 2 et le 22 décembre pour te dire où elle est et ce qui est vraiment établi.",
    {
+    "h2": "Du nouveau le 26 décembre : une pub radio de Thanksgiving, mais toujours pas de Noël officiel"
+   },
+   "Lendemain de Noël, le point reste le même côté Rockstar : rien d'annoncé pour une mise à jour festive de GTA 6. Le dernier correctif connu est le Title Update 1.003.001 du 8 décembre, qui corrige trois missions de l'histoire et n'a rien de saisonnier, selon GTABoom (article du 20 décembre).",
+   "Le détail qui a fait parler les joueurs est ailleurs : une nouvelle pub passe sur la radio WKTT, celle d'Uncle Jack's Liquor, une famille qui remercie la boutique pour ses courses de fêtes. D'après Player.One, qui cite Game Informer (1er décembre), personne ne l'avait signalée depuis la sortie du 19 novembre. Les notes de patch n'en parlent pas, et le site n'a pas trouvé d'explication de Rockstar.",
+   "Trois pistes circulent : un correctif discret, un réglage caché, ou la date de la console qui déclencherait du contenu déjà présent dans les fichiers. Aucune n'est confirmée, donc c'est une rumeur à ranger au rayon « à tester ». Notre avis : si tu veux vérifier, laisse tourner la radio WKTT quelques minutes en roulant ; la pub n'est peut-être diffusée qu'autour des fêtes, et on n'a pas encore pu l'entendre dans notre partie.",
+   "Même prudence pour la neige : GTABoom précise que l'événement de neige annoncé le 3 décembre (du 17 décembre au 6 janvier) concerne Los Santos et Blaine County dans GTA Online, pas Leonida. Les vidéos enneigées de GTA 6 viennent toujours d'un moddeur (Sortiraparis), qui dit avoir réactivé des données inaccessibles en temps normal : cela ne prouve rien sur les intentions de Rockstar.",
+   {
     "h2": "Où trouver la maison de Noël dans GTA 6 ?"
    },
    "Elle se trouve sur l'île de Key Lento, dans les Leonida Keys. Xboxygen la place « sur l'île de Key Lento » et à environ 800 m au sud-ouest de la première maison de Jason, près de la tour Badger R&D. Gamingdeputy et Geo.tv ajoutent la rue : Sunset Drive. Gamingdeputy reprend aussi la position donnée par le wiki gta.wiki (édition du 14 décembre) : au sud-ouest de la tour Badger R&D et de la caravane de Donnie.",
@@ -98,8 +105,21 @@
    {
     "t": "Fandomwire, la neige dans les fichiers du jeu (9 décembre)",
     "u": "https://fandomwire.com/gta-6-hidden-game-files-tease-christmas-update/"
+   },
+   {
+    "t": "GTABoom, Noël et Leonida (20 décembre)",
+    "u": "https://gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b"
+   },
+   {
+    "t": "Player.One, pubs radio de fêtes (9 décembre)",
+    "u": "https://www.player.one/gta-6-hidden-holiday-radio-ads-spark-speculation-about-secret-christmas-update-164784"
+   },
+   {
+    "t": "Sortiraparis, neige moddée à Leonida (8 décembre)",
+    "u": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/360732-gta-6-in-the-snow-leonida-is-blanketed-in-white-thanks-to-a-hidden-in-game-weather-system"
    }
-  ]
+  ],
+  "updated": "2026-12-26T18:45:00+01:00"
  },
  {
   "slug": "guide-base-jump-parachute-gta-6",
