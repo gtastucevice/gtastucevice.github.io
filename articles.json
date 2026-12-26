@@ -3869,7 +3869,7 @@
   "slug": "guide-gagner-argent-rapidement-gta-6",
   "date": "2026-11-26T17:00:00+01:00",
   "cat": "guide",
-  "title": "Comment gagner de l'argent rapidement dans GTA 6 : les 8 méthodes classées (sans glitch)",
+  "title": "Comment gagner de l'argent rapidement dans GTA 6 : les 8 méthodes classées",
   "chapo": "Pour gagner de l'argent vite dans GTA 6, vise les coffres de banques (jusqu'à environ 205 000 $ par grande banque selon PowerPyx), les supercars de la liste de Randy (30 000 à 35 000 $ chacune) et les bijouteries (9 000 à 25 000 $). En début de partie, fouille les planques de gangs et revends des voitures à Moses.",
   "img": "assets/rs_jason_lucia_coffre.jpg",
   "topics": [
@@ -3909,7 +3909,7 @@
      ]
     ]
    },
-   "Les missions de l'histoire paient peu : le vrai cash de Leonida est ailleurs. On a croisé les guides de PowerPyx, Gamewave, Actugaming, GTABase, Insider Gaming et du Journal du Geek pour classer les méthodes, de la plus rentable à la plus modeste. Aucun glitch ni code de triche ici, que des activités normales du jeu. On précise à chaque fois quand la méthode se débloque, sans rien te spoiler de l'histoire.",
+   "Les missions de l'histoire paient peu : le vrai cash de Leonida vient des braquages, des livraisons de voitures et des planques de gangs. On a croisé PowerPyx, Gamewave, Actugaming, GTABase, Insider Gaming et le Journal du Geek, puis ajouté ce que Roméo a relevé sur sa propre partie (menus d'inspection, Pay 'n' Spray, appli BuckMe). Chaque méthode indique quand elle se débloque, sans rien te dévoiler de l'histoire.",
    {
     "h2": "Quelles sont les meilleures méthodes pour gagner de l'argent dans GTA 6 ?"
    },
@@ -3917,7 +3917,7 @@
     "steps": [
      {
       "t": "1. Les coffres de banques : ",
-      "d": "c'est le jackpot, jusqu'à environ 205 000 $ par grande banque (PowerPyx ; autour de 200 000 $ selon Gamewave) pour quelques minutes d'action, plus de 20 000 $ dans les petites agences selon Gamewave. Ça s'ouvre tard, vers la fin du chapitre 4, via une quête optionnelle. Tu repères une banque en suivant un fourgon de fonds ou en achetant un tuyau à Yasmani (10 000 $ selon PowerPyx). Attends-toi à 4 étoiles tout de suite : prévois une moto rapide et un véhicule de rechange."
+      "d": "c'est le jackpot, jusqu'à environ 205 000 $ par grande banque (chiffre de PowerPyx, qu'on retient parce qu'il est détaillé banque par banque ; Gamewave et Insider Gaming arrondissent à 200 000 $) pour quelques minutes d'action, plus de 20 000 $ dans les petites agences selon Gamewave. Ça s'ouvre tard, vers la fin du chapitre 4, via une quête optionnelle. Tu repères une banque en suivant un fourgon de fonds ou en achetant un tuyau à Yasmani (10 000 $ selon PowerPyx). Attends-toi à 4 étoiles tout de suite : prévois une moto rapide et un véhicule de rechange."
      },
      {
       "t": "2. Les supercars de Randy : ",
@@ -3933,11 +3933,11 @@
      },
      {
       "t": "5. Les voitures avec traceur au Pay 'n' Spray : ",
-      "d": "environ 4 000 $ ou plus par voiture, avec un bonus si la carrosserie est propre, à partir du début du chapitre 3. Scanne la voiture avec l'appli WAiNK pour voir ce qu'elle vaut avant de la voler."
+      "d": "environ 4 000 $ ou plus par voiture selon les guides, avec un bonus si la carrosserie est propre, à partir du début du chapitre 3. Sur notre partie, une Vapid Dominator Pyromane volée s'est vendue 6 950 $ au Pay 'n' Spray de Port Gellhorn : le prix dépend donc de la voiture, et les 4 000 $ des guides sont un plancher pour une voiture ordinaire. Scanne la voiture avec l'appli WAiNK pour voir ce qu'elle vaut avant de la voler."
      },
      {
       "t": "6. Les voitures sans traceur pour Moses : ",
-      "d": "un peu plus de 1 000 $ par voiture, dès le chapitre 2. Vise les camionnettes (Gamewave cite les vans Weazel News). Compte environ 2 minutes entre deux ventes et évite de voler près de ton garage (PowerPyx)."
+      "d": "un peu plus de 1 000 $ par voiture, dès le chapitre 2. Vise les camionnettes (Gamewave cite les vans Weazel News). Compte environ 2 minutes entre deux ventes et évite de voler près de ton garage (PowerPyx). Moses refuse certains modèles : sur notre partie, il a répondu qu'il n'était pas intéressé par le véhicule présenté et renvoyé vers WAiNK pour savoir ce qu'il achète."
      },
      {
       "t": "7. Les courses clandestines : ",
@@ -3948,6 +3948,14 @@
       "d": "chasse (les alligators seraient la prise la plus rentable selon Actugaming), trésors de Kenton en plongée, et tout au début l'activité « Bruits suspects » au Three Sheets Liquor, qui rapporterait 2 284 $ au total (Actugaming, à tester en jeu)."
      }
     ]
+   },
+   {
+    "capture": "assets/captures/pay-n-spray-port-gellhorn-vendre-6950-gta-6.jpg",
+    "legende": "Notre partie : au Pay 'n' Spray de Port Gellhorn, la Vapid Dominator Pyromane volée peut être vendue 6 950 $. Capture de notre partie."
+   },
+   {
+    "capture": "assets/captures/moses-pas-interesse-waink-gta-6.jpg",
+    "legende": "Notre partie : Moses refuse ce véhicule et renvoie vers WAiNK. Capture de notre partie."
    },
    {
     "h2": "Dans quel ordre enchaîner ces méthodes ?"
@@ -3973,7 +3981,7 @@
      }
     ]
    },
-   "Notre avis après avoir croisé les sept guides : le rapport temps/gain est meilleur chez Randy que dans les banques, parce qu'une livraison réussie ne déclenche pas de poursuite de 4 étoiles. Les banques rapportent plus au total, mais seulement si tu réussis ta fuite du premier coup. Si tu n'as que 30 minutes, vise une ou deux voitures de la liste plutôt qu'un braquage dont tu ne maîtrises pas la sortie. Les montants des sources sont des estimations : ils varient selon la banque, la voiture et ton état.",
+   "Notre conseil : pour une demi-heure de jeu, vise une ou deux voitures de la liste de Randy plutôt qu'un braquage de banque. Une livraison réussie ne lance pas de poursuite à 4 étoiles, alors qu'une banque ne rapporte plus que si ta fuite réussit du premier coup. Sur la durée, les banques paient davantage. Les montants des guides sont des estimations : ils varient selon la banque, la voiture et ta progression. Si tu cherches les routes de fuite, ouvre aussi notre guide de la police.",
    {
     "h2": "Où ranger son argent dans l'appli BuckMe ?"
    },
@@ -3987,6 +3995,14 @@
     "legende": "Notre partie : l'écran de virement vers le compte épargne familial, minimum 100 $. Capture de notre partie."
    },
    "Pour aller plus loin sur les débuts sans le sou, lis aussi notre article « Argent au début de GTA 6 : 5 astuces pour ne pas finir fauché ». Il complète bien la première étape de l'ordre ci-dessus.",
+   {
+    "h2": "Combien vaut vraiment une voiture volée ?"
+   },
+   "Les guides donnent des fourchettes, mais le jeu affiche le détail. En inspectant une voiture garée dans la rue, Roméo a lu : cloneur de clé requis, alarme, traceur standard, valeur de revente 5 700 $ et frais d'immatriculation de 29 450 $. Le menu t'évite donc de voler une voiture qui ne vaudra rien. Si deux guides divergent sur le gain d'une voiture, fie-toi à ce menu, qui reflète ta partie. Le détail de ces écrans est dans notre guide pour voler une voiture et cloner la clé.",
+   {
+    "capture": "assets/captures/inspecter-voiture-valeur-revente-gta-6.jpg",
+    "legende": "Notre partie : menu d'inspection d'une voiture, avec la valeur de revente de 5 700 $. Capture de notre partie."
+   },
    {
     "h2": "Quelles erreurs éviter pour ne pas perdre son argent ?"
    },
@@ -4030,7 +4046,7 @@
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
   "seo": "Gagner de l'argent vite dans GTA 6 : 8 méthodes classées",
-  "updated": "2026-12-14T08:40:00+01:00"
+  "updated": "2026-12-26T08:35:00+01:00"
  },
  {
   "slug": "2026-11-26-portail-vice-city-2002-tommy-chemise-velo-gta-6",

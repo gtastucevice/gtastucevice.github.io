@@ -38,3 +38,6 @@ S'il faut numéroter les points D1 à D13, ajoute les numéros en face des ligne
 - Mentions légales : directeur de la publication, durées de conservation, base légale, droits RGPD et CNIL, cookies GoatCounter/Metricool.
 - Tableaux « en un coup d'œil » pour les autres pages sujets (police, carte, débuter).
 - D9 (hub police) : D9 faite le 16/12 (tableau HUB_TOP par situation, captures de Roméo, date). D10 (débuter) faite le 21/12 (tableau HUB_TOP 6 réflexes, réponse directe, captures, date). D11 (codes) faite le 22/12 (réponse directe en tableau, sommaire, « Mis à jour le », capture du téléphone de Roméo, sources PC Gamer et TweakTown liées dans le texte, liens vers argent, coffres, trophées).
+
+## 26/12 (tâche du matin)
+- C « guide-gagner-argent-rapidement-gta-6 » faite le 26/12 : titre sans « sans glitch », banque tranchée (PowerPyx retenu car détaillé), Pay 'n' Spray 6 950 $ (Dominator, capture de Roméo) vs 4 000 $ des guides, Moses refuse (capture), section « Combien vaut vraiment une voiture volée ? » avec le menu d'inspection (5 700 $ / 29 450 $). Prochaine action du matin : C « guide-entrainer-force-cardio-concentration-gta-6 ».
