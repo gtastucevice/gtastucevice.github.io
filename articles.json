@@ -1592,7 +1592,7 @@
      ]
     ]
    },
-   "Tu veux plus de santé, plus d'endurance, un ralenti de visée plus long ? Dans GTA 6, ces trois stats se travaillent comme un vrai programme sportif, et le jeu l'explique très mal. Nous avons croisé cinq guides (MetaForge, Insider Gaming, KeenGamer, PlayNews et Shacknews), qui sont d'accord sur l'essentiel mais se contredisent sur plusieurs détails : on te dit où ils divergent. Précision honnête : nous n'avons pas encore mesuré les gains dans notre partie, donc les points marqués « à tester » restent à confirmer. Pour la salle de Jason en détail, lis aussi notre article sur la salle de sport du repaire de Jason, et pour les bases, notre page Bien débuter.",
+   "Plus de santé, plus d'endurance, un ralenti de visée plus long : dans GTA 6, ces trois stats se travaillent comme un programme sportif, et le jeu l'explique très mal. Nous avons recoupé cinq guides (MetaForge, Insider Gaming, KeenGamer, PlayNews et Shacknews). Quand ils se contredisent, nous choisissons une version et nous disons pourquoi. Attention : nous n'avons pas encore filmé de séance ni mesuré les gains dans notre partie, donc ce guide est compilé depuis les sources et les points marqués « à tester » restent à confirmer. Pour la salle de Jason en détail, lis aussi notre article sur la salle de sport du repaire de Jason, et pour les bases, notre page Bien débuter.",
    {
     "h2": "À quoi servent la Force, le Cardio et la Concentration dans GTA 6 ?"
    },
@@ -1616,7 +1616,7 @@
      },
      {
       "t": "Réussis tes séries : ",
-      "d": "chaque exercice a ses boutons à maintenir et un petit QTE. Trop de répétitions ratées font échouer la série."
+      "d": "chaque exercice a ses boutons à maintenir et un petit QTE. Les guides se contredisent sur les répétitions ratées : une série ratée peut faire perdre le gain pour MetaForge, alors que NoobFeed (voir notre article sur la salle de Jason) dit qu'elle ne retire rien. Nous retenons la version prudente : vise la série complète, c'est gratuit et ça évite le doute."
      },
      {
       "t": "Mange et dors : ",
@@ -1636,15 +1636,38 @@
    {
     "h2": "Que manger, boire et comment dormir ?"
    },
-   "Les cinq guides s'accordent : manger avant l'entraînement, protéines après, dormir au refuge. Les aliments avec une icône de cœur ou un shake protéiné donnent un bonus de santé temporaire, ceux avec un éclair de l'endurance temporaire. Pour la barre de Concentration vidée, MetaForge conseille de manger ou boire chez soi, ou de se laver le visage, et Insider Gaming de prendre un café ou un thé. Attention au poids : l'appli Fitness suit tes calories, et sodas, fast-food et bonbons font grossir. PlayNews affirme que le muscle se construit quel que soit le régime, les autres disent qu'une bonne alimentation améliore les gains : on te conseille de bien manger, ça ne coûte rien.",
+   "Côté repas, la ligne est la même partout : manger avant l'entraînement, protéines après, dormir au refuge. Les aliments avec une icône de cœur ou un shake protéiné donnent un bonus de santé temporaire, ceux avec un éclair de l'endurance temporaire. Pour la barre de Concentration vidée, MetaForge conseille de manger ou boire chez soi, ou de se laver le visage, et Insider Gaming de prendre un café ou un thé. Attention au poids : l'appli Fitness suit tes calories, et sodas, fast-food et bonbons font grossir. PlayNews affirme que le muscle se construit quel que soit le régime, les autres disent qu'une bonne alimentation améliore les gains. Nous suivons la majorité : manger correctement ne coûte rien et aucune source ne dit que ça nuit.",
    {
     "h2": "Que se passe-t-il si tu arrêtes de t'entraîner ?"
    },
    "Tu perds du muscle, mais pas tout de suite. PlayNews parle de plusieurs jours en jeu sans séance avant une vraie perte ; MetaForge et KeenGamer restent vagues (« trop longtemps » ou séances obligatoires manquées). Aucune durée précise n'est donnée : à tester en jeu. Le rythme de MetaForge, attribué à un développeur de Rockstar et non vérifié, est de trois exercices par jour pendant trois jours d'affilée.",
    {
+    "h2": "À quoi ressemble une semaine d'entraînement type ?"
+   },
+   {
+    "steps": [
+     {
+      "t": "Jour 1, Force : ",
+      "d": "trois exercices chez Jason (développé couché, squats, soulevé de terre), séance terminée dans la fenêtre Fitness."
+     },
+     {
+      "t": "Jour 2, Cardio : ",
+      "d": "séance complète au sac de frappe du cabanon de Jason, puis un repas et du repos au refuge."
+     },
+     {
+      "t": "Jour 3, Concentration : ",
+      "d": "une tentative au Market Range (Beginner) après avoir pris le Waiver Pass à 5 $ ; à répéter autant que tu veux, chaque essai dure environ 5 secondes."
+     },
+     {
+      "t": "Ensuite : ",
+      "d": "on recommence, en alternant. Cette semaine est notre proposition, bâtie sur les conseils de MetaForge et KeenGamer ; elle n'a pas encore été chronométrée dans notre partie (à tester)."
+     }
+    ]
+   },
+   {
     "h2": "Notre conseil"
    },
-   "Ne cherche pas la routine parfaite. Chaque jour en jeu, ouvre Fitness, finis une séance (trois exercices de Force un jour, sac de frappe le lendemain) et glisse le défi de tir à 5 $ dès que tu passes à Port Gellhorn. Erreurs à éviter : couper une séance en cours, s'entraîner le ventre vide, et boire des sodas toute la journée. Temps estimé : une séance dure quelques minutes de jeu, mais compte plusieurs jours en jeu avant de sentir la différence (estimation). Utile pour tous ceux qui veulent tenir plus longtemps en fusillade, mais pas indispensable pour finir l'histoire.",
+   "Ne cherche pas la routine parfaite. Chaque jour en jeu, ouvre Fitness, finis une séance (trois exercices de Force un jour, sac de frappe le lendemain) et glisse le défi de tir à 5 $ dès que tu passes à Port Gellhorn. Erreurs à éviter : couper une séance en cours, s'entraîner le ventre vide, et boire des sodas toute la journée. Temps estimé : une séance dure quelques minutes de jeu, mais compte plusieurs jours en jeu avant de sentir la différence (estimation). Cet entraînement sert surtout à tenir plus longtemps en fusillade ; il n'est pas obligatoire pour avancer. Pour les captures de la salle et des machines, regarde plutôt la fiche de la salle de Jason, et pour la suite de ta progression, la page Bien débuter.",
    {
     "h2": "Questions fréquentes"
    },
@@ -1675,7 +1698,9 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Monter force, cardio, concentration dans GTA 6"
+  "seo": "Monter force, cardio, concentration dans GTA 6",
+  "img_alt": "Paysage de Leonida au bord de l'eau, image officielle Rockstar (pas une capture de notre partie)",
+  "updated": "2026-12-27T08:40:00+01:00"
  },
  {
   "slug": "guide-enlever-brouillard-carte-gta-6",

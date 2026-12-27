@@ -41,3 +41,6 @@ S'il faut numéroter les points D1 à D13, ajoute les numéros en face des ligne
 
 ## 26/12 (tâche du matin)
 - C « guide-gagner-argent-rapidement-gta-6 » faite le 26/12 : titre sans « sans glitch », banque tranchée (PowerPyx retenu car détaillé), Pay 'n' Spray 6 950 $ (Dominator, capture de Roméo) vs 4 000 $ des guides, Moses refuse (capture), section « Combien vaut vraiment une voiture volée ? » avec le menu d'inspection (5 700 $ / 29 450 $). Prochaine action du matin : C « guide-entrainer-force-cardio-concentration-gta-6 ».
+
+## 27/12 (tâche du matin)
+- C « guide-entrainer-force-cardio-concentration-gta-6 » faite le 27/12 : intro sans formule répétée, désaccord sur les séries ratées tranché (MetaForge vs NoobFeed), régime tranché, semaine type, texte alternatif descriptif, mention claire « compilé, pas encore testé » (aucune capture de Roméo sur le sujet). Prochaine action du matin : C « guide-voitures-plus-rapides-gta-6 ».
