@@ -4078,8 +4078,8 @@
   "slug": "guide-voitures-plus-rapides-gta-6",
   "date": "2026-11-26T17:05:00+01:00",
   "cat": "guide",
-  "title": "Les voitures les plus rapides de GTA 6 : le classement provisoire et où les trouver",
-  "chapo": "Aucune vitesse de pointe en km/h n'a encore été mesurée dans GTA 6. D'après les notes de vitesse de GTABase, la plus rapide est pour l'instant la Thrax d'Andrew Node (9,2/10), devant les Progen Emerus (8,9/10). Voici le top 7 provisoire et où trouver chaque voiture.",
+  "title": "Les voitures les plus rapides de GTA 6 : le classement par note de vitesse et où les trouver",
+  "chapo": "Personne n'a encore publié de vitesse de pointe mesurée en km/h dans GTA 6 : tous les classements reposent sur la note de vitesse /10 de l'appli WAiNK. À ce jeu, la Thrax d'Andrew Node (9,2) devance les Emerus (8,9). Voici le top 10, où trouver les premières, et comment la garder.",
   "img": "assets/rs_vicecity_meeting_voitures.jpg",
   "topics": [
    "gta-6-carte",
@@ -4089,76 +4089,171 @@
    {
     "retenir": [
      [
-      "N° 1 provisoire",
-      "Truffade Thrax d'Andrew Node, 9,2/10 en vitesse (GTABase)"
+      "N° 1 en note de vitesse",
+      "Truffade Thrax d'Andrew Node, 9,2/10 (Dexerto, GameLeap, GTABase)"
+     ],
+     [
+      "Juste derrière",
+      "Progen Emerus (Black Widow, Seaspray, Honeycomb), 8,9/10"
      ],
      [
       "Attention",
-      "notes sur 10, pas des km/h : le classement n'est pas encore définitif"
+      "des notes /10 lues avec l'appli WAiNK, pas des km/h : le jeu n'affiche jamais la vitesse réelle"
      ],
      [
       "Pour la garder",
       "l'enregistrer chez Moses (sans traceur) ou au Pay 'n' Spray (traceur)"
      ],
      [
-      "Où l'améliorer",
-      "Whisler Motorsport pour les voitures de course (PowerPyx)"
+      "Notre partie",
+      "aucune mesure de vitesse de notre côté : nous n'avons pas chronométré ces voitures"
+     ],
+     [
+      "Notre conseil",
+      "vise la Thrax d'Andrew Node si tu aimes la quête, sinon une Emerus au port de Vice City"
      ]
     ]
    },
-   "Méfie-toi des classements qui circulent : certains reprennent tout simplement les vitesses de GTA 5. Au 26 novembre, la seule source qui teste les voitures du jeu, GTABase, donne des notes de vitesse sur 10 et précise que son classement n'est pas encore final. C'est ce classement qu'on reprend, avec les emplacements de ses fiches. On le mettra à jour dès que de vraies mesures sortiront.",
+   "Méfie-toi des tableaux qui affichent des « 330 km/h » : aucune des trois sources que nous avons recoupées n'en publie de mesurés. GameLeap l'écrit noir sur blanc (le jeu ne donne jamais la vitesse réelle d'une voiture), et Dexerto précise que ses notes ne correspondent pas à des vitesses maximales. Tous classent donc avec la note Speed de WAiNK, sur 10. On reprend ce classement et on le mettra à jour dès que de vraies mesures sortiront.",
    {
     "h2": "Quelle est la voiture la plus rapide de GTA 6 ?"
    },
+   "La Truffade Thrax d'Andrew Node, avec 9,2/10 : Dexerto, GameLeap et GTABase sont d'accord. Beebom, lui, place la Thrax normale en tête à 8,7 et ne parle pas de la version d'Andrew Node. Nous suivons Dexerto et GameLeap : leurs pages sont plus récentes (15 et 4 décembre contre le 21 novembre pour Beebom) et couvrent toutes les variantes, alors que Beebom ne classe que 7 modèles de base.",
    {
-    "steps": [
-     {
-      "t": "1. Truffade Thrax d'Andrew Node (9,2) : ",
-      "d": "dans le garage d'un manoir de Savile Circle, au sud de Starfish Island (Vice Beach). Tu l'obtiens en terminant la quête annexe « No Flusher » (une vingtaine de minutes, 10 tags à scanner avec l'appli WAiNK). L'enregistrer au Pay 'n' Spray coûte 70 000 $ selon GTABase."
-     },
-     {
-      "t": "2. Progen Honeycomb Emerus (8,9) : ",
-      "d": "chez Dolos Exotic Car Rental."
-     },
-     {
-      "t": "3. Progen Black Widow Emerus (8,9) : ",
-      "d": "dans un conteneur du port de Vice City."
-     },
-     {
-      "t": "4. Progen Seaspray Emerus (8,9) : ",
-      "d": "dans un garage à Capri. Prix indiqué : 59 900 $."
-     },
-     {
-      "t": "5. Truffade Thrax (8,7) : ",
-      "d": "prix indiqué 100 000 $. Elle n'apparaît pas à tous les coups : GTABase conseille de sauvegarder puis recharger si elle n'est pas là."
-     },
-     {
-      "t": "6. Grotti Status RSX (8,7) : ",
-      "d": "vue au Gellhorn International Raceway."
-     },
-     {
-      "t": "7. Pegassi Dante's Vitello (8,6) : ",
-      "d": "au manoir de Dante Fresh, sur Starfish Island."
-     }
-    ]
+    "table": {
+     "cols": [
+      "Rang",
+      "Voiture",
+      "Vitesse /10",
+      "Où la trouver"
+     ],
+     "rows": [
+      [
+       "1",
+       "Truffade Thrax d'Andrew Node",
+       "9,2",
+       "Garage d'un manoir de Savile Circle, Starfish Island, après la quête annexe « No Flusher » (GTABase, Dexerto)"
+      ],
+      [
+       "2",
+       "Progen Honeycomb Emerus",
+       "8,9",
+       "Dolos Exotic Car Rental (GTABase)"
+      ],
+      [
+       "3",
+       "Progen Black Widow Emerus",
+       "8,9",
+       "Conteneur du port de Vice City (Dexerto, GTABase)"
+      ],
+      [
+       "4",
+       "Progen Seaspray Emerus",
+       "8,9",
+       "Garage à Capri (Dexerto, GTABase)"
+      ],
+      [
+       "5",
+       "Truffade Thrax",
+       "8,7",
+       "Prix indiqué 100 000 $, n'apparaît pas à tous les coups (GTABase)"
+      ],
+      [
+       "6",
+       "Grotti Status RSX",
+       "8,7",
+       "Vue au Gellhorn International Raceway (GTABase)"
+      ],
+      [
+       "7",
+       "Pegassi Dante's Vitello",
+       "8,6",
+       "Manoir de Dante Fresh, Starfish Island (GTABase)"
+      ],
+      [
+       "8",
+       "Grotti Dolce Vita RSX",
+       "8,6",
+       "Lieu non précisé par nos sources"
+      ],
+      [
+       "9",
+       "Progen Royal Ruby Emerus",
+       "8,6",
+       "Lieu non précisé par nos sources"
+      ],
+      [
+       "10",
+       "Piccia Dragon Gate Furia",
+       "8,5",
+       "Lieu non précisé par nos sources"
+      ]
+     ],
+     "note": "Notes de vitesse WAiNK reprises de Dexerto et GameLeap. Les lieux viennent surtout de GTABase et n'ont pas été vérifiés dans notre partie."
+    }
    },
-   "Toutes ces voitures (sauf celle d'Andrew Node, d'après sa fiche) ont une sécurité avancée : il te faut le cloneur de clés. Les emplacements et prix viennent d'une seule source (les fiches GTABase), on n'a pas encore pu tout vérifier en jeu.",
+   "Dans cette liste, seule la Thrax d'Andrew Node est liée à une quête : « No Flusher », à Vice Beach, une vingtaine de minutes et 10 tags à scanner avec WAiNK. L'enregistrer au Pay 'n' Spray coûte 70 000 $ selon GTABase. Pour les autres, GameLeap ne confirme la méthode d'obtention que pour trois voitures sur trente : mieux vaut compter sur les fiches de GTABase et sur ta propre exploration.",
    {
-    "h2": "Pourquoi les classements ne sont-ils pas tous d'accord ?"
+    "h2": "Où trouver la Thrax standard et les Emerus ? Les sources divergent"
    },
-   "GTABase utilise plusieurs notes. Dans sa liste des supercars classée par note de route (le « Road Rating »), c'est la Pegassi Dante's Vitello qui passe en tête, devant les Emerus, et la Thrax d'Andrew Node recule à la 7e place. L'appli WAiNK du jeu affiche aussi sa propre note de vitesse, sur une autre échelle. Bref : la plus rapide en ligne droite n'est pas forcément la meilleure sur route.",
+   "Beebom affirme que la Thrax s'obtient en finissant la liste de souhaits de Randy sur Dalton Island ou en spawn après le jeu, et que l'Emerus apparaît après les défis Véhicules. GTABase, de son côté, donne des emplacements précis (port, Capri, location de luxe). Nous retenons GTABase pour les lieux : ses fiches sont détaillées et indiquent une adresse, là où Beebom reste vague. Si tu veux vérifier la piste Beebom, la carte des voitures de Randy est sur notre page dédiée.",
+   {
+    "capture": "assets/captures/vol-supercar-cloner-cle-gta-6.jpg",
+    "legende": "Notre partie (24/11) : une supercar orange volée dans le garage d'une villa, avec l'invite « Cloner la clé » et 3 étoiles de recherche. Capture de notre partie ; nous n'avons pas relevé son modèle ni sa vitesse."
+   },
+   "Cette capture montre ce que demande une supercar : presque toutes ont une sécurité avancée, donc il te faut le cloneur de clés (voir notre guide pour voler une voiture et cloner une clé). L'exception est celle d'Andrew Node, d'après sa fiche GTABase.",
+   {
+    "h2": "La plus rapide en ligne droite est-elle la meilleure sur route ?"
+   },
+   "Pas forcément. GTABase publie aussi une liste des supercars classée par note de route (« Road Rating ») : la Dante's Vitello passe en tête, devant les Emerus, et la Thrax d'Andrew Node recule à la 7e place. Notre lecture : si tu fais surtout des courses en ligne droite sur l'autoroute, vise la Thrax ; pour les virages de Vice City et les poursuites, la Vitello est le meilleur compromis annoncé. À tester en jeu.",
+   {
+    "capture": "assets/captures/sportive-autoroute-bayside-gta-6.jpg",
+    "legende": "Notre partie : une sportive verte sur l'autoroute en direction de Bayside Downtown, entourée de poids lourds. Capture de notre partie ; la vitesse n'a pas été chronométrée."
+   },
    {
     "h2": "Comment garder et améliorer sa voiture rapide ?"
    },
-   "Une voiture volée ne t'appartient que si tu l'enregistres. Les voitures sans traceur s'enregistrent au garage de Moses dès le chapitre 2 (la première fois est gratuite selon KeenGamer). Celles qui ont un traceur standard passent au Pay 'n' Spray à partir du chapitre 3. Les supercars à traceur avancé demandent d'avancer plus loin. Pour les améliorer, il existe 14 ateliers, chacun spécialisé : Whisler Motorsport, dans le comté de Kelly, s'occupe des voitures de course (PowerPyx). Si ta voiture est détruite ou à la fourrière, l'appli ScooterBros te la fait livrer (service payant).",
+   "Une voiture volée ne t'appartient que si tu l'enregistres. Les voitures sans traceur s'enregistrent au garage de Moses dès le chapitre 2 (la première fois est gratuite selon KeenGamer). Celles à traceur standard passent au Pay 'n' Spray à partir du chapitre 3 ; les supercars à traceur avancé demandent d'avancer plus loin. Dans notre partie, le menu d'inspection d'une voiture de rue (13/12) annonçait 29 450 $ de frais d'immatriculation pour une valeur de revente de 5 700 $ : l'enregistrement d'une supercar se prépare donc financièrement. Pour l'améliorer, il existe 14 ateliers spécialisés ; Whisler Motorsport, dans le comté de Kelly, s'occupe des voitures de course (PowerPyx). Si ta voiture est détruite ou à la fourrière, l'appli ScooterBros te la fait livrer, service payant.",
+   {
+    "h2": "Erreurs à éviter"
+   },
+   "Ne paie pas de frais d'immatriculation avant d'avoir de la place : un garage plein bloque l'enregistrement. Ne compte pas non plus sur une apparition garantie pour la Thrax standard : GTABase conseille de sauvegarder puis de recharger si elle n'est pas là. Enfin, ne prends pas une note /10 pour une vitesse : l'écart entre 8,9 et 9,2 peut ne rien changer à l'œil.",
+   {
+    "liens": [
+     [
+      "Voler une voiture et cloner une clé",
+      "guide-voler-voiture-cloner-cle-gta-6.html"
+     ],
+     [
+      "Meilleures modifs de voiture",
+      "guide-meilleures-modifs-voitures-gta-6.html"
+     ],
+     [
+      "Voiture volée : la tuner, la vendre ou la garder ?",
+      "guide-voiture-volee-tuner-vendre-garder-gta-6.html"
+     ]
+    ]
+   },
    {
     "h2": "Questions fréquentes"
    },
-   "Quelle est la voiture la plus rapide de GTA 6 ? Pas encore tranché officiellement. En note de vitesse GTABase, c'est la Thrax d'Andrew Node (9,2/10).",
+   "Quelle est la voiture la plus rapide de GTA 6 ? Pas de vitesse mesurée à ce jour. En note de vitesse WAiNK, c'est la Thrax d'Andrew Node (9,2/10), devant les Emerus (8,9).",
    "Peut-on garder une supercar volée ? Oui, à condition de l'enregistrer : chez Moses ou au Pay 'n' Spray selon son traceur.",
    "Où modifier sa voiture ? Dans l'un des 14 ateliers, repérés sur la carte par une icône de voiture orange."
   ],
   "sources": [
+   {
+    "t": "Dexerto FR : voitures et motos les plus rapides (mis à jour le 15/12)",
+    "u": "https://www.dexerto.fr/gta/voitures-motos-les-plus-rapides-gta-6-1664740/"
+   },
+   {
+    "t": "GameLeap : les 30 voitures les plus rapides, note Speed (4/12)",
+    "u": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+   },
+   {
+    "t": "Beebom : 7 Fastest Cars in GTA 6 (21/11)",
+    "u": "https://beebom.com/gta-6-fastest-cars/"
+   },
    {
     "t": "GTABase : classement des voitures les plus rapides",
     "u": "https://www.gtabase.com/fr/articles/gta-6/classement-des-voitures-les-plus-rapides-de-gta-6-par-vitesse-de-pointe"
@@ -4172,10 +4267,6 @@
     "u": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax"
    },
    {
-    "t": "egamers.io : Fastest cars in GTA 6",
-    "u": "https://egamers.io/fastest-cars-in-gta-6-supercar-contenders-and-where-guides-say-to-find-them/"
-   },
-   {
     "t": "PowerPyx : All Mod Shops",
     "u": "https://www.powerpyx.com/gta-6-all-mod-shops/"
    },
@@ -4185,7 +4276,9 @@
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Voitures les plus rapides de GTA 6 : le classement"
+  "seo": "Voiture la plus rapide de GTA 6 : classement et lieux",
+  "img_alt": "Voitures de luxe garées lors de la réunion de Vice City, vue de face",
+  "updated": "2026-12-27T18:40:00+01:00"
  },
  {
   "slug": "guide-gagner-argent-rapidement-gta-6",

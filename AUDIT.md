@@ -44,3 +44,6 @@ S'il faut numéroter les points D1 à D13, ajoute les numéros en face des ligne
 
 ## 27/12 (tâche du matin)
 - C « guide-entrainer-force-cardio-concentration-gta-6 » faite le 27/12 : intro sans formule répétée, désaccord sur les séries ratées tranché (MetaForge vs NoobFeed), régime tranché, semaine type, texte alternatif descriptif, mention claire « compilé, pas encore testé » (aucune capture de Roméo sur le sujet). Prochaine action du matin : C « guide-voitures-plus-rapides-gta-6 ».
+
+## 27/12 (tâche du soir)
+- Aucune actu forte dans les dernières 24 h (patch du 8/12 et ventes déjà couverts) : consolidation à la place. C « guide-voitures-plus-rapides-gta-6 » faite le 27/12 : classement WAiNK recoupé (Dexerto 15/12, GameLeap 4/12, Beebom 21/11), divergence Thrax 9,2 vs 8,7 tranchée, aucun km/h mesuré (dit clairement), tableau top 10, captures de Roméo sans prétendre mesurer. Prochaine action du matin : C « guide-avion-helicoptere-gta-6 ».
