@@ -25,7 +25,9 @@ Les 14 garages sont dans `lieux.json` (cat `garage` : n, ou, spec, pour, et rx/r
 Blocs utilisables dans `body` : `{"table": {"cols": [...], "rows": [[...]], "note": "..."}}`, `{"liens": [["Texte", "page.html"]]}` (liens internes, relatifs à `actus/`), `{"garages": true}` (carte + tableau des garages). `"illus": false` sur un article coupe les images d'illustration automatiques.
 
 ## Carte des voitures de Randy (actus/guide-liste-de-randy-voitures-gta-6.html)
-`voitures-randy.json` : les 22 voitures {n, nom, x, y (repère 1354x1891 de la carte officielle), quartier, ou, alt (lieu de secours), paie, fixe, note}. Un repère n'est placé que si au moins 2 guides donnent le même quartier. Le bloc `{"carte": "randy"}` dans `body` affiche la carte et la liste.
+`voitures-randy.json` : les 22 voitures {n, nom, court (nom sur la vignette), x, y (repère 1354x1891 de la carte officielle), exact (false = à quelques rues près, point en pointillés), dx, dy (centre de la vignette par rapport au point), forme (silhouette : super, coupe, suv), photo, quartier, ou, alt (lieu de secours), paie, fixe, note}. Un repère n'est placé que si au moins 2 guides donnent le même lieu. Le bloc `{"carte": "randy"}` dans `body` affiche la carte et la liste.
+**Ajouter la photo d'une voiture** : capture de Roméo où le jeu affiche le nom du modèle, recadrée en 480x320 dans `assets/voitures/randy-<nom>.jpg`, puis `"photo": "<nom>"` dans le JSON et `python3 build.py`. Sans photo, une silhouette s'affiche. Jamais de photo prise sur un autre site.
+Fond : `assets/carte-leonida-est-hd.webp` = carte officielle HD (2805x3840), zone x 690 à 1250, y 290 à 1420 du repère 1354x1891 (HD = 1,93146 x repère + 94,5 ; 93).
 
 ## FAQ (gta-6-faq.html)
 `faq.json` : [{g (groupe), q, a (réponse courte sourcée), l (lien vers le guide)}]. build.py génère la page avec le schema FAQPage.

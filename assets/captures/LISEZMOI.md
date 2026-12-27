@@ -46,3 +46,6 @@
 - braquage-saber-shipping-butin-gta-6.jpg : fiche chantier naval de Saber Shipping (élevée, 9 000 à 18 000 $)
 - cascara-motel-kolt-associates-gta-6.jpg : fiche La Cascara Motel (Kolt & Associates, élevée, 14 600 à 32 100 $)
 - opportunite-cambriolage-boutique-carte-gta-6.jpg : « Opportunité de cambriolage » sur la carte (boutique)
+
+## Vignettes de la carte de Randy (27/12), dans assets/voitures/
+- randy-vitello, randy-jubilee, randy-dubsta (session du 24/11), randy-tempesta (26/11), randy-growler (13/12) : modèle vérifié avec le nom affiché par le jeu. Voir README, « Carte des voitures de Randy ».

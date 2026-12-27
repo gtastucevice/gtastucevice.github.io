@@ -353,22 +353,46 @@ def garages_html():
                               "rows": [[f'{g["n"]}. {g["title"]}', g["ou"], g["spec"], g["pour"]] for g in gs]})
 
 
+RV_FORMES = {  # silhouettes (92 x 60) pour les voitures sans capture
+    "super": "M8 41 Q9 34 24 32 Q38 21 52 21 Q64 22 72 31 Q83 33 85 39 L84 43 H76 A7.5 7.5 0 0 0 61 43 H32 A7.5 7.5 0 0 0 17 43 H9 Z M36 31 H63 Q58 25 51 25 Q43 25 36 31 Z",
+    "coupe": "M7 41 Q7 33 22 31 L35 21 H56 L69 30 Q84 31 85 37 L84 43 H76 A7.5 7.5 0 0 0 61 43 H32 A7.5 7.5 0 0 0 17 43 H8 Z M30 30 H46 V24 H37 Z M49 30 H63 L55 24 H49 Z",
+    "suv": "M8 43 V30 L24 27 L33 15 H72 Q78 15 80 27 L84 31 V43 H77 A8 8 0 0 0 61 43 H33 A8 8 0 0 0 17 43 Z M30 27 H50 V19 H36 Z M54 27 H74 L72 19 H54 Z",
+}
+
+
 def randy_html():
-    """Carte des voitures de Randy (voitures-randy.json) : partie est de la carte officielle, repères numérotés, fiche au clic, liste complète dessous."""
+    """Carte des voitures de Randy (voitures-randy.json) : est de la carte officielle en HD, point exact + vignette (capture ou silhouette) reliée par un trait, fiche au clic, liste complète dessous."""
     d = json.load(open(os.path.join(ROOT, "voitures-randy.json"), encoding="utf-8"))
-    X0, Y0, W, H = 720, 275, 540, 1100  # zone affichée, dans le repère 1354x1891 de la carte officielle
-    pins, items = [], []
+    X0, Y0, W, H = 690, 290, 560, 1130  # zone couverte par carte-leonida-est-hd.webp, dans le repère 1354x1891 de la carte officielle
+    TW, TH, PH = 92, 82, 60  # vignette : largeur, hauteur, hauteur de la photo
+
+    def repere(v, nom, dessin):
+        """Point à l'endroit exact, trait, vignette centrée en (dx, dy)."""
+        x, y = v["dx"] - TW / 2, v["dy"] - TH / 2
+        taille = ' textLength="84" lengthAdjust="spacingAndGlyphs"' if len(nom) > 9 else ""
+        return (f'<g class="pg"><line class="tr" x2="{v["dx"]}" y2="{v["dy"]}"/><circle class="dot" r="7"/>'
+                f'<g class="tuile" transform="translate({x:g} {y:g})"><rect class="fd" width="{TW}" height="{TH}" rx="9"/>{dessin}'
+                f'<text x="{TW / 2:g}" y="{TH - 6}" text-anchor="middle"{taille}>{e(nom)}</text><rect class="bd" width="{TW}" height="{TH}" rx="9"/></g></g>')
+
+    traits, items = [], []
     for v in d["voitures"]:
-        k = "fixe" if v["fixe"] else "varie"
-        pins.append(f'<a class="spot rv-{k}" href="#randy-{v["n"]}" data-n="{v["n"]}" transform="translate({v["x"] - X0} {v["y"] - Y0})" aria-label="{v["n"]}. {e(v["nom"])}, {e(v["quartier"])}">'
-                    f'<g class="pg"><circle class="dot" r="17"/><text y="6" text-anchor="middle">{v["n"]}</text></g></a>')
-        items.append(f'<li id="randy-{v["n"]}" class="rv-{k}"><h3><i>{v["n"]}</i>{e(v["nom"])}</h3>'
+        k = ("fixe" if v["fixe"] else "varie") + ("" if v["exact"] else " rv-approx")
+        photo = f'/assets/voitures/randy-{v["photo"]}.jpg' if v["photo"] else ""
+        dessin = (f'<image href="{photo}" width="{TW}" height="{PH}" preserveAspectRatio="xMidYMid slice" clip-path="url(#rv-clip)"/>' if photo
+                  else f'<path class="sil" fill-rule="evenodd" d="{RV_FORMES[v["forme"]]}"/><circle class="sil" cx="24.5" cy="44" r="5.5"/><circle class="sil" cx="68.5" cy="44" r="5.5"/>')
+        traits.append(f'<a class="spot rv-{k}" href="#randy-{v["n"]}" data-n="{v["n"]}" transform="translate({v["x"] - X0} {v["y"] - Y0})" aria-label="{e(v["nom"])}, {e(v["quartier"])}">'
+                      + repere(v, v["court"], dessin) + '</a>')
+        items.append(f'<li id="randy-{v["n"]}" class="rv-{k}">'
+                     + (f'<img src="{photo}" width="480" height="320" loading="lazy" alt="{e(v["nom"])} dans GTA 6">' if photo else "")
+                     + f'<h3><i>{v["n"]}</i>{e(v["nom"])}</h3>'
                      f'<p><strong>{e(v["quartier"])}.</strong> {e(v["ou"])}</p>'
                      + (f'<p>Sinon : {e(v["alt"])}.</p>' if v["alt"] else "")
                      + (f'<p>{e(v["note"])}</p>' if v["note"] else "")
+                     + ("" if v["exact"] else '<p>Point placé à quelques rues près.</p>')
                      + f'<p class="rv-paie">Paie : {e(v["paie"] or "pas de montant fiable pour l’instant")}</p></li>')
     r = d["randy"]
-    pins.append(f'<g class="spot rv-randy" transform="translate({r["x"] - X0} {r["y"] - Y0})"><title>Randy, {e(r["nom"])} ({e(r["quartier"])})</title><g class="pg"><circle class="dot" r="17"/><text y="6" text-anchor="middle">R</text></g></g>')
+    traits.append(f'<g class="spot rv-randy" transform="translate({r["x"] - X0} {r["y"] - Y0})"><title>Randy, {e(r["nom"])} ({e(r["quartier"])})</title>'
+                  + repere(r, "Randy", '<path class="sil" fill-rule="evenodd" d="M16 52 V26 L46 11 L76 26 V52 Z M27 52 H65 V32 H27 Z M31 36 H61 V40 H31 Z M31 44 H61 V48 H31 Z"/>') + '</g>')
     ctrl = ('<div class="map-ctrl" role="group" aria-label="Zoom de la carte"><button type="button" data-zoom="in" aria-label="Zoomer">+</button>'
             '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button><button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button>'
             '<button type="button" data-zoom="full" aria-label="Plein écran" title="Plein écran">⛶</button></div>')
@@ -376,13 +400,14 @@ def randy_html():
     lien = (f'<p>Tu gardes une de ces voitures ? <a href="{modifs}">Les meilleures modifs et où les faire</a>.</p>'
             if any(x["slug"] + ".html" == modifs for x in json.load(open(os.path.join(ROOT, "articles.json"), encoding="utf-8"))) else "")
     return ('<div class="randy"><p class="rv-leg"><span class="rv-fixe"><i></i>Lieu fixe</span><span class="rv-varie"><i></i>Peut varier</span><span class="rv-randy"><i></i>Randy (livraison)</span></p>'
-            f'<figure class="map" data-map>{ctrl}<svg viewBox="0 0 {W} {H}" role="group" aria-label="Carte de l\'est de Leonida avec les 22 voitures de Randy">'
-            f'<image href="/assets/carte-leonida-officielle.jpg" x="{-X0}" y="{-Y0}" width="{MAP_W}" height="{MAP_H}"/>{"".join(pins)}</svg>'
-            '<figcaption>Carte officielle : Rockstar Games. Repères ajoutés par GTASTUCE VICE, placés dans le bon quartier ; l\'adresse est dans la fiche.</figcaption></figure>'
-            '<div class="spot-info" aria-live="polite"><p class="si-hint">Touche un numéro pour voir où est la voiture.</p></div>'
+            f'<figure class="map" data-map data-tuiles>{ctrl}<svg viewBox="0 0 {W} {H}" role="group" aria-label="Carte de l\'est de Leonida avec les 22 voitures de Randy">'
+            f'<defs><clipPath id="rv-clip"><path d="M0 {PH} V9 A9 9 0 0 1 9 0 H{TW - 9} A9 9 0 0 1 {TW} 9 V{PH} Z"/></clipPath></defs>'
+            f'<image href="/assets/carte-leonida-est-hd.webp" width="{W}" height="{H}" preserveAspectRatio="none"/>{"".join(traits)}</svg>'
+            '<figcaption>Carte officielle : Rockstar Games. Captures en jeu et repères : GTASTUCE VICE. Une silhouette remplace les voitures pas encore photographiées.</figcaption></figure>'
+            '<div class="spot-info" aria-live="polite"><p class="si-hint">Touche une voiture pour voir où elle est. Zoome pour séparer celles qui sont côte à côte.</p></div>'
             f'<ol class="rv-list">{"".join(items)}</ol>{lien}</div>'
             '<script>(function(){var R=document.querySelector(".randy"),box=R.querySelector(".spot-info");R.querySelectorAll("a.spot").forEach(function(a){a.addEventListener("click",function(ev){'
-            'ev.preventDefault();R.querySelectorAll(".spot.on").forEach(function(x){x.classList.remove("on")});a.classList.add("on");'
+            'ev.preventDefault();R.querySelectorAll(".spot.on").forEach(function(x){x.classList.remove("on")});a.classList.add("on");a.parentNode.appendChild(a);'
             'var li=document.getElementById("randy-"+a.dataset.n);box.className="spot-info "+li.className;box.innerHTML=li.innerHTML;'
             'if(!document.documentElement.classList.contains("map-open"))box.scrollIntoView({block:"nearest",behavior:"smooth"});});});})();</script>')
 

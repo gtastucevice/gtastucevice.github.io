@@ -311,11 +311,15 @@ article.full h1{text-transform:none;font-family:'Archivo Black',sans-serif;lette
 /* ---------- Carte des voitures de Randy (build.py, randy_html) ---------- */
 .randy .map:not(.map-full){height:auto}
 .randy .map{position:relative;margin:0 0 14px;background:#170A33;border:1px solid #3A2366;border-radius:18px;padding:14px}
-.randy .map svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;background:#08B0CC;border-radius:14px}
+@media (max-width:640px){.randy .map:not(.map-full){padding:0 0 12px}}
+.randy .map svg{display:block;width:100%;max-width:680px;height:auto;margin:0 auto;background:#08B0CC;border-radius:14px}
 .randy .map figcaption{margin-top:10px;font-size:13px;color:#A99BD6;text-align:center}
-.randy .spot{cursor:pointer}.randy .spot .dot{stroke:#170A33;stroke-width:2.5}
-.randy .spot text{font:700 17px Inter,system-ui,sans-serif;fill:#170A33;pointer-events:none}
-.randy .spot.on .dot,.randy .spot:focus-visible .dot{stroke:#fff;stroke-width:5}.randy .spot:focus-visible{outline:none}
+.randy .spot{cursor:pointer}.randy .spot:focus{outline:none}
+.randy .spot .tr{stroke:#170A33;stroke-width:3}.randy .spot .dot{stroke:#170A33;stroke-width:3}.randy .rv-approx .dot{fill-opacity:.35;stroke-dasharray:4 3}
+.randy .spot text{font:700 16px Inter,system-ui,sans-serif;fill:#fff;pointer-events:none}
+.randy .spot .fd{fill:#221042}.randy .spot .bd{fill:none;stroke:var(--rv);stroke-width:3}.randy .spot .sil{fill:var(--rv)}
+.randy .spot.on .bd,.randy .spot:focus-visible .bd{stroke:#fff;stroke-width:6}.randy .spot.on .tr{stroke:#fff}
+.randy .rv-list img,.randy .spot-info img{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px;margin:0 0 10px}
 .randy .rv-fixe{--rv:#FF7FA8}.randy .rv-varie{--rv:#FFE45C}.randy .rv-randy{--rv:#2EE6D6;cursor:default}
 .randy .spot .dot{fill:var(--rv)}
 .randy .rv-leg{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 12px;font-size:15px}

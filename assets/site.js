@@ -41,12 +41,13 @@
 (function () {
   document.querySelectorAll('[data-map]').forEach(function (fig) {
     var svg = fig.querySelector('svg'); if (!svg) return;
-    var vb = svg.viewBox.baseVal, B = { x: 0, y: 0, w: vb.width || 400, h: vb.height || 500 }, v = { x: 0, y: 0, w: B.w, h: B.h }, MIN = B.w * 0.4;
+    var vb = svg.viewBox.baseVal, B = { x: 0, y: 0, w: vb.width || 400, h: vb.height || 500 }, v = { x: 0, y: 0, w: B.w, h: B.h }, TU = fig.hasAttribute('data-tuiles'), MIN = B.w * (TU ? 0.2 : 0.4);
     var anim = null;
     function apply() {
       svg.setAttribute('viewBox', v.x + ' ' + v.y + ' ' + v.w + ' ' + v.h);
       var k = B.w / v.w, R = svg.getBoundingClientRect(), ppu = Math.min(R.width / v.w, R.height / v.h) || 1;
       var s = Math.max(0.25, Math.min(3, (fig.classList.contains('map-full') ? 13 : 11) / (17 * ppu))); // repères d'environ 11-13 px à l'écran, quel que soit le zoom
+      if (TU) s = Math.pow(v.w / B.w, 0.8); // vignettes photo : même place dans la carte, un peu plus grandes quand on zoome
       svg.querySelectorAll('.pg').forEach(function (g) { g.setAttribute('transform', 'scale(' + s + ')'); });
       svg.querySelectorAll('.lbl text').forEach(function (t) { t.style.fontSize = (13 * Math.pow(1 / k, 0.75)) + 'px'; });
       fig.classList.toggle('zoomed', k > 1.05);
