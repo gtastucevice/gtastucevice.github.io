@@ -20,6 +20,10 @@ Laisser `zone` vide si le secret est « partout » ou si le lieu est inconnu : i
 ## Carte interactive (page gta-6-carte.html, onglet « Carte »)
 `lieux.json` liste les lieux utiles hors secrets : {id, cat (arme|plongee|peche|activite), title, where, zone, x, y (repère 400x500 de la carte), link}. Les secrets de `secrets.json` avec une zone y sont ajoutés automatiquement. Fond de carte schématique dessiné dans build.py (land_svg) : à remplacer par une capture en jeu de la carte quand on l'aura.
 
+## Garages de modification et blocs d'article
+Les 14 garages sont dans `lieux.json` (cat `garage` : n, ou, spec, pour, et rx/ry = position sur la carte officielle 1354x1891). Ils alimentent la carte interactive et le guide `guide-meilleures-modifs-voitures-gta-6`.
+Blocs utilisables dans `body` : `{"table": {"cols": [...], "rows": [[...]], "note": "..."}}`, `{"liens": [["Texte", "page.html"]]}` (liens internes, relatifs à `actus/`), `{"garages": true}` (carte + tableau des garages). `"illus": false` sur un article coupe les images d'illustration automatiques.
+
 ## FAQ (gta-6-faq.html)
 `faq.json` : [{g (groupe), q, a (réponse courte sourcée), l (lien vers le guide)}]. build.py génère la page avec le schema FAQPage.
 

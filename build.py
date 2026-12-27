@@ -106,6 +106,8 @@ def text_of(a):
             out += [s["t"] + " " + s["d"] for s in b["steps"]]
         elif "controls" in b:
             out += [" ".join(r) for r in b["controls"]["rows"]]
+        elif "table" in b:
+            out += [" ".join(r) for r in b["table"]["rows"]]
     return " ".join(out)
 
 
@@ -247,6 +249,13 @@ EXTRA_CSS = """<style>
 .yt figcaption{margin-top:6px;font-size:13px;line-height:1.3}.yt figcaption a{color:var(--white,#fff)}
 </style>"""
 
+# Style des blocs « garages » et « liens », ajouté seulement aux articles qui les utilisent
+BLOC_CSS = """<style>
+.gmaps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 6px}.gmaps figure{margin:0}.gmaps svg{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.gmaps figcaption{margin-top:6px;font-size:13px;line-height:1.35;color:var(--soft,#C9BFE8)}@media(max-width:640px){.gmaps{grid-template-columns:1fr}}
+.liens{margin:0 0 18px;padding-left:20px}.liens li{padding:6px 0}.liens a{color:var(--teal,#2EE6D6);font-weight:700}
+</style>"""
+
 
 # ---------- Images d'illustration ajoutées automatiquement dans les articles longs (moins de « mur de texte ») ----------
 ILLUS = {
@@ -306,11 +315,49 @@ def illus_html(f):
             f'<figcaption>{e(alt)} · <span>{cr}</span></figcaption></figure>')
 
 
+def garages():
+    """Garages de modification (lieux.json, cat "garage"), dans l'ordre de leur numéro."""
+    lieux = json.load(open(os.path.join(ROOT, "lieux.json"), encoding="utf-8"))
+    return sorted((l for l in lieux if l["cat"] == "garage"), key=lambda l: l["n"])
+
+
+def table_html(t):
+    """Tableau simple, empilé en fiches sur mobile (style .hubtop) : {"cols": [...], "rows": [[...]], "note": "..."}"""
+    c = t["cols"]
+    rows = "".join(f'<tr><th scope="row">{e(r[0])}</th>' + "".join(f'<td data-l="{e(c[i])}">{e(v)}</td>' for i, v in enumerate(r[1:], 1)) + "</tr>" for r in t["rows"])
+    note = f'<p class="hubnote">{e(t["note"])}</p>' if t.get("note") else ""
+    return ('<div class="hubtop"><table><thead><tr>' + "".join(f'<th scope="col">{e(x)}</th>' for x in c) + f"</tr></thead><tbody>{rows}</tbody></table></div>{note}")
+
+
+def garages_html():
+    """Carte numérotée des garages (Leonida + zoom sur Vice City) et tableau assorti."""
+    gs = garages()
+    def pin(x, y, r, txt, title):
+        return (f'<g transform="translate({x} {y})"><title>{e(title)}</title><circle r="{r}" fill="#FFE45C" stroke="#160A2C" stroke-width="{r / 7:.1f}"/>'
+                f'<text y="{r * .37:.1f}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="{r * 1.05:.0f}" fill="#160A2C">{e(txt)}</text></g>')
+    def fig(vb, pins, label, cap):
+        return (f'<figure><svg viewBox="{vb}" role="img" aria-label="{e(label)}"><image href="../assets/carte-leonida-officielle.jpg" width="1354" height="1891"/>{pins}</svg>'
+                f"<figcaption>{e(cap)}</figcaption></figure>")
+    vc = [g for g in gs if g["zone"] == "vice-city"]
+    hors = [g for g in gs if g["zone"] != "vice-city"]
+    box = (755, 790, 330, 490)
+    cadre = (f'<rect x="{box[0]}" y="{box[1]}" width="{box[2]}" height="{box[3]}" rx="14" fill="none" stroke="#FFE45C" stroke-width="7"/>'
+             + pin(box[0] + box[2] / 2, box[1] + box[3] / 2, 52, f'{vc[0]["n"]}-{vc[-1]["n"]}', "Vice City : voir le zoom"))
+    big = "".join(pin(g["rx"], g["ry"], 34, str(g["n"]), g["title"]) for g in hors)
+    zoom = "".join(pin(g["rx"], g["ry"], 14, str(g["n"]), g["title"]) for g in vc)
+    maps = ('<div class="gmaps">'
+            + fig("240 320 900 1400", cadre + big, "Carte de Leonida avec les garages hors de Vice City", f'Leonida : garages {hors[0]["n"]} à {hors[-1]["n"]}. Le cadre jaune est agrandi dans la carte de Vice City.')
+            + fig(" ".join(map(str, box)), zoom, "Zoom sur Vice City avec ses garages", f'Vice City : garages {vc[0]["n"]} à {vc[-1]["n"]}.')
+            + '</div><p class="hubnote">Carte officielle : Rockstar Games. Repères ajoutés par GTASTUCE VICE, placés dans le bon quartier (pas à la rue près).</p>')
+    return maps + table_html({"cols": ["Garage", "Où", "Spécialité", "Vas-y pour"],
+                              "rows": [[f'{g["n"]}. {g["title"]}', g["ou"], g["spec"], g["pour"]] for g in gs]})
+
+
 def body_html(a):
     """Corps d'article : paragraphes, intertitres (sommaire auto), étapes numérotées, tableau de commandes PS5/Xbox."""
     out, toc, n = [], [], 0
     texts = sum(1 for b in a["body"] if isinstance(b, str) or "steps" in b)
-    budget = 0 if texts < 4 else 1 if texts < 8 else 2 if texts < 13 else 3
+    budget = 0 if texts < 4 or a.get("illus") is False else 1 if texts < 8 else 2 if texts < 13 else 3
     used = {a.get("img")} | {b["capture"] for b in a["body"] if isinstance(b, dict) and "capture" in b}
     since = 0
     def maybe(ctx, need):
@@ -345,6 +392,16 @@ def body_html(a):
             cr = e(b.get("credit", CAPTURE_CREDIT))
             out.append(f'<figure class="capt">{img_html(b["capture"], "../", "hero", b.get("legende", ""))}'
                        f'<figcaption>{leg}{" · " if leg else ""}<span>{cr}</span></figcaption></figure>')
+        elif "table" in b:
+            out.append(table_html(b["table"]))
+            since = 0
+        elif "garages" in b:  # carte + tableau des garages de modification (lieux.json)
+            out.append(garages_html())
+            since = 0
+        elif "liens" in b:  # liens internes : {"liens": [["Texte", "slug-ou-page"], ...]}
+            for _, u in b["liens"]:
+                assert os.path.exists(os.path.join(ROOT, "actus", u.split("#")[0])), ("liens : page introuvable", u)
+            out.append('<ul class="liens">' + "".join(f'<li><a href="{e(u)}">{e(t)}</a></li>' for t, u in b["liens"]) + "</ul>")
         elif "controls" in b:
             c = b["controls"]
             rows = "".join(f'<tr><th scope="row">{e(r[0])}</th><td data-label="PS5">{e(r[1])}</td><td data-label="Xbox">{e(r[2])}</td></tr>' for r in c["rows"])
@@ -465,6 +522,7 @@ def page(a, arts, css, secrets_by_id):
     cat = CATS.get(a["cat"], a["cat"])
     desc = a.get("desc") or trim(a["chapo"])
     toc_html, body = body_html(a)
+    bloc_css = "\n" + BLOC_CSS if any(isinstance(b, dict) and ("garages" in b or "liens" in b) for b in a["body"]) else ""
     quick = f'<section class="quick" aria-labelledby="q-t"><h2 id="q-t">Réponse rapide</h2><p>{e(a["quick"])}</p></section>' if a.get("quick") else ""
     srcs = "".join(f'<li><a href="{e(s["u"])}" target="_blank" rel="noopener">{e(s["t"])}</a></li>' for s in a["sources"])
     verif = ""
@@ -568,7 +626,7 @@ def page(a, arts, css, secrets_by_id):
 {ICONS}
 {FONTS}
 {css}
-{EXTRA_CSS}
+{EXTRA_CSS}{bloc_css}
 <script type="application/ld+json">{json.dumps(ld_all, ensure_ascii=False)}</script>
 </head>
 <body>
@@ -1011,9 +1069,9 @@ def map_svg(secrets, link_prefix=""):
 
 MAP_W, MAP_H = 1354, 1891
 
-CARTE_ICO = {"secret": "🔍", "arme": "🎯", "plongee": "🤿", "peche": "🎣", "activite": "⭐"}
+CARTE_ICO = {"secret": "🔍", "arme": "🎯", "plongee": "🤿", "peche": "🎣", "activite": "⭐", "garage": "🔧"}
 CARTE_CATS = {"secret": ("Secrets", "#FF3D7F"), "arme": ("Armes gratuites", "#FFE45C"), "plongee": ("Plongée et épaves", "#2EE6D6"),
-              "peche": ("Pêche", "#7FB2FF"), "activite": ("Activités", "#FF9A3D")}
+              "peche": ("Pêche", "#7FB2FF"), "activite": ("Activités", "#FF9A3D"), "garage": ("Garages de modification", "#B98CFF")}
 
 
 REAL_ZONES = {"kalaga": (671, 407), "ambrosia": (756, 652), "gellhorn": (391, 667), "grassrivers": (606, 1270), "vice-city": (926, 986), "keys": (776, 1608), "mer": (1101, 1392)}
@@ -1035,7 +1093,10 @@ def carte_html(secrets):
     # Passage du repère schématique (400x500) à la vraie carte officielle de Rockstar (1452x1988) : ancre de la zone + écart agrandi
     for q in pts:
         _, zx, zy = ZONES[q["zone"]]; rx, ry = REAL_ZONES[q["zone"]]
-        q["x"], q["y"] = rx + (q["x"] - zx) * 2.6, ry + (q["y"] - zy) * 2.6
+        if "rx" in q:  # position donnée directement sur la carte officielle (garages)
+            q["x"], q["y"] = q["rx"], q["ry"]
+        else:
+            q["x"], q["y"] = rx + (q["x"] - zx) * 2.6, ry + (q["y"] - zy) * 2.6
     for _ in range(80):  # écarte les repères qui se chevauchent
         moved = False
         for i in range(len(pts)):
@@ -1062,9 +1123,9 @@ def carte_html(secrets):
         items = [p for p in pts if p["cat"] == k]
         if items:
             lists += (f'<section class="clist" data-cat="{k}"><h3><i style="background:{c}"></i>{e(n)}</h3><ul>'
-                      + "".join(f'<li><a href="{e(p["link"])}"><strong>{e(p["title"])}</strong></a> <span class="cz">{e(ZONES[p["zone"]][0])}</span><br>{e(p["where"])}</li>' for p in items)
+                      + "".join(f'<li><a href="{e(p["link"])}"><strong>{e(p["title"])}</strong></a> <span class="cz">{e(p.get("zn") or ZONES[p["zone"]][0])}</span><br>{e(p["where"])}</li>' for p in items)
                       + "</ul></section>")
-    data = json.dumps([{k: p[k] for k in ("title", "where", "link", "cat", "x", "y")} | {"zone": ZONES[p["zone"]][0]} for p in pts], ensure_ascii=False).replace("</", "<\\/")
+    data = json.dumps([{k: p[k] for k in ("title", "where", "link", "cat", "x", "y")} | {"zone": p.get("zn") or ZONES[p["zone"]][0]} for p in pts], ensure_ascii=False).replace("</", "<\\/")
     return ('<h2>La carte interactive de Leonida</h2>'
             f'<div class="carte-tools" role="group" aria-label="Afficher sur la carte">{chips}</div>'
             f'<div class="carte-grid"><figure class="map map-big" data-map>{ctrl}<svg viewBox="0 0 1354 1891" role="img" aria-label="Carte officielle de Leonida (Rockstar Games) avec les secrets et les lieux utiles">'
