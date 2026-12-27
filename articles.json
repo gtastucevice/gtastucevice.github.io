@@ -1295,7 +1295,7 @@
     "h2": "Où vendre tes prises et combien ça rapporte ?"
    },
    "Tout se vend à Bret. Selon Mobalytics, tu peux mettre jusqu'à 5 animaux dans le coffre (touche Carré ou X), puis aller les livrer. En survolant son icône sur la carte, tu vois une estimation de ce que va rapporter ton chargement. Aucun des trois guides ne donne de prix pour les animaux courants : ils disent seulement qu'une carcasse en parfait état rapporte plus.",
-   "Le vrai argent est dans les animaux uniques. Avec 11 250 à 28 250 $ pièce, ils se placent juste après les supercars de la liste de Randy (30 000 à 35 000 $). Le cumul des 9, en parfait état, dépasse 150 000 $ d'après les montants de Gameblog et d'ActuGaming.",
+   "Le vrai argent est dans les animaux uniques. Avec 11 250 à 28 250 $ pièce, ils se placent au niveau des supercars de la liste de Randy (environ 3 000 à 21 000 $, plus une prime si la voiture est intacte). Le cumul des 9, en parfait état, dépasse 150 000 $ d'après les montants de Gameblog et d'ActuGaming.",
    {
     "h2": "Où trouver les 9 animaux uniques ?"
    },
@@ -4192,7 +4192,7 @@
   "date": "2026-11-26T17:00:00+01:00",
   "cat": "guide",
   "title": "Comment gagner de l'argent rapidement dans GTA 6 : les 8 méthodes classées",
-  "chapo": "Pour gagner de l'argent vite dans GTA 6, vise les coffres de banques (jusqu'à environ 205 000 $ par grande banque selon PowerPyx), les supercars de la liste de Randy (30 000 à 35 000 $ chacune) et les bijouteries (9 000 à 25 000 $). En début de partie, fouille les planques de gangs et revends des voitures à Moses.",
+  "chapo": "Pour gagner de l'argent vite dans GTA 6, vise les coffres de banques (jusqu'à environ 205 000 $ par grande banque selon PowerPyx), les supercars de la liste de Randy (jusqu'à environ 21 000 $ chacune, plus une prime) et les bijouteries (9 000 à 25 000 $). En début de partie, fouille les planques de gangs et revends des voitures à Moses.",
   "img": "assets/rs_jason_lucia_coffre.jpg",
   "topics": [
    "gta-6-argent",
@@ -4207,7 +4207,7 @@
      ],
      [
       "Le plus régulier",
-      "supercars pour Randy, 30 000 à 35 000 $ par voiture intacte"
+      "supercars pour Randy, environ 3 000 à 21 000 $ par voiture, plus 5 000 à 10 000 $ si elle est intacte"
      ],
      [
       "En début de partie",
@@ -4243,7 +4243,7 @@
      },
      {
       "t": "2. Les supercars de Randy : ",
-      "d": "une liste de 18 voitures de luxe à livrer, à partir du milieu du chapitre 3, avec le cloneur de clés. Chaque voiture rapporte 30 000 à 35 000 $ si elle arrive en parfait état. Un SMS à Randy te donne des emplacements. Notre guide de la liste de Randy détaille tout."
+      "d": "une liste de 22 voitures de luxe à livrer, à partir du milieu du chapitre 3, avec le cloneur de clés. Chaque voiture rapporte environ 3 000 à 21 000 $, plus une prime de 5 000 à 10 000 $ si elle arrive en parfait état. Un SMS à Randy te donne des emplacements. Notre guide de la liste de Randy détaille tout."
      },
      {
       "t": "3. Les bijouteries : ",
@@ -4291,7 +4291,7 @@
      },
      {
       "t": "Quand Randy arrive : ",
-      "d": "la liste des supercars devient ta source régulière. Une voiture intacte vaut 30 000 à 35 000 $, soit plus de vingt fois une camionnette de Moses. Notre guide de la liste de Randy dit où les repérer."
+      "d": "la liste des supercars devient ta source régulière. Une voiture vaut environ 3 000 à 21 000 $, plus une prime si elle est intacte, contre un peu plus de 1 000 $ pour une camionnette chez Moses. Notre carte des voitures de Randy dit où les repérer."
      },
      {
       "t": "En parallèle : ",
@@ -9828,92 +9828,97 @@
   "slug": "guide-liste-de-randy-voitures-gta-6",
   "date": "2026-11-19T18:25:00+01:00",
   "cat": "guide",
-  "title": "Liste de Randy dans GTA 6 : où trouver les voitures rares, quelle paie et par où commencer",
-  "chapo": "La Liste de Randy te fait voler des voitures de luxe pour environ 30 000 à 35 000 $ pièce, à condition de les livrer intactes. Voici les 10 voitures déjà localisées, l'heure où elles apparaissent, et l'ordre que nous te conseillons.",
+  "title": "Voitures de Randy dans GTA 6 : la carte des 22 modèles à trouver",
+  "chapo": "Randy te demande de voler 22 voitures de luxe et de les lui livrer. Voici la carte avec un lieu pour chacune, ce qu'elle rapporte et les endroits de secours si elle n'est pas là.",
   "img": "assets/rs_vicecity_gas_nuit.jpg",
   "body": [
    {
     "retenir": [
      [
       "Déblocage",
-      "mission principale « Clonin' Keys, Makin' GS » (chapitre 3), celle qui te donne aussi le clonage de clés"
-     ],
-     [
-      "Paie",
-      "environ 30 000 à 35 000 $ par voiture en parfait état ; chaque dégât fait baisser le prix"
+      "chapitre 3, avec la mission « Clonin' Keys, Makin' GS », qui te donne le cloneur de clés"
      ],
      [
       "Nombre de voitures",
-      "22 selon Push Square, 16 à 18 selon d'autres guides (voir plus bas) : le total n'est pas tranché"
+      "22 : 20 au départ, puis la Mamba GT et la Thrax"
      ],
      [
-      "Localisées ici",
-      "10 voitures avec lieu et heure"
+      "Paie",
+      "environ 3 000 à 21 000 $ selon la voiture, plus une prime de 5 000 à 10 000 $ si elle arrive sans dégât"
      ],
      [
-      "Où suivre",
-      "Touch Pad > Robberies > Randy's Wish List ; Randy à Leonida Auto World (Balsero)"
+      "Où livrer",
+      "chez Randy, à Leonida Auto World (Balsero), sauf la Thrax"
      ],
      [
-      "Temps estimé",
-      "estimation : 15 à 30 minutes par voiture, plus selon l'heure d'apparition (non chronométré)"
+      "À la fin",
+      "25 000 $, une Pegassi Tempesta et le garage Domestic Timbers"
      ]
     ]
    },
-   "La Liste de Randy (Randy's Wish List en VO) est une série de vols de voitures dans GTA 6 : Randy, vendeur chez Leonida Auto World, veut des modèles précis et chers, tu les lui livres, il te paie en cash à la livraison. Ce n'est pas une activité qu'on recommence : c'est une liste unique, donc elle sert surtout à ramasser un gros paquet d'argent une fois, au milieu de l'aventure. Estimation : si tu les fais toutes, le total tourne autour de 540 000 à 630 000 $ d'après les guides qui ont fait le calcul.",
+   {
+    "h2": "La carte des voitures de Randy"
+   },
+   {
+    "carte": "randy"
+   },
    {
     "h2": "Comment débloquer la Liste de Randy ?"
    },
-   "Il faut avancer dans l'histoire jusqu'à la mission « Clonin' Keys, Makin' GS », vers le milieu du chapitre 3 : tu y voles une Zorrusso pour Randy et tu récupères le clonage de clés. Tant que tu n'as pas fait cette mission, la liste n'apparaît pas. Ensuite, ouvre le Touch Pad, puis Robberies (braquages) et Randy's Wish List pour voir ce qu'il te reste à ramener. Tu peux aussi relancer Randy depuis les rappels du téléphone pour avoir un indice. Pour comprendre le clonage de clés, lis notre guide sur voler une voiture et cloner une clé.",
+   "Avance dans l'histoire jusqu'à la mission « Clonin' Keys, Makin' GS », au chapitre 3 : tu y voles la Zorrusso pour Randy et tu récupères le cloneur de clés. Ensuite, ouvre le Touch Pad, puis Robberies et Randy's Wish List pour voir ce qu'il te reste à livrer.",
+   "Après une livraison, redemande du travail à Randy : il te donne un indice et le lieu s'affiche sur ta carte. Certaines voitures n'apparaissent à leur lieu fixe qu'après cet appel, comme la Gauntlet Hellfire ou la Paragon.",
    {
-    "h2": "Combien rapporte chaque voiture, et pourquoi ne pas l'abîmer ?"
+    "h2": "La voiture n'est pas là : que faire ?"
    },
-   "Les guides donnent entre 30 000 et 35 000 $ par voiture quand elle arrive en parfait état : PowerPyx parle de « 30 000 $ et plus », GTABase et FandomWire de « 35 000 $ ou plus ». Comme les deux fourchettes se recoupent, retiens environ 30 à 35 000 $. Tous sont d'accord sur le point important : chaque dégât (carrosserie, vitres, pneus) retire de l'argent. Pour la paie exacte selon l'état, c'est à tester en jeu et nous mettrons la page à jour dès qu'on aura nos propres chiffres. Notre guide pour gagner de l'argent rapidement te montre où la Liste de Randy se place par rapport aux autres méthodes.",
+   "Les voitures en jaune sur la carte peuvent apparaître à plusieurs endroits. Éloigne-toi, en taxi par exemple, puis reviens : les véhicules garés sont renouvelés. Sinon, va voir le lieu de secours indiqué dans la fiche. Le nord de Capri, sur la côte ouest, est la meilleure zone de repli : les guides y ont croisé une bonne partie de la liste.",
    {
-    "h2": "Combien y a-t-il de voitures sur la liste ?"
+    "h2": "Combien paie Randy ?"
    },
-   "Les sources ne s'accordent pas. Le guide de Push Square, qui est le plus détaillé sur les lieux, compte 22 voitures. D'autres guides (FandomWire, PowerPyx, repris par Timesaver) parlent de 16 à 18 voitures. Plusieurs explications sont possibles : certains guides comptent les voitures à débloquer plus tard, d'autres seulement celles visibles tout de suite. Nous ne savons pas encore laquelle est la bonne, et nous préférons te le dire plutôt que de choisir un chiffre. Ce qui est sûr, c'est que les 10 voitures ci-dessous ont toutes un lieu précis rapporté par au moins un guide.",
+   "La paie dépend de la voiture : environ 21 000 $ pour la Zorrusso, 20 000 $ pour la Furia, mais moins de 7 000 $ pour la Dubsta ou la Banshee. Une voiture livrée sans dégât peut ajouter une prime, de 5 000 $ pour les moins chères à 10 000 $ pour la Zorrusso. Un choc fait baisser la paie et peut te faire perdre la prime.",
+   "Si tu as abîmé la voiture, répare-la à la station-service en face du garage de Randy avant de la livrer. La station coupe aussi le traceur.",
    {
-    "h2": "Où trouver les 10 premières voitures de Randy ?"
+    "h2": "Dans quel ordre les faire ?"
    },
-   "Voici les voitures déjà localisées, avec l'heure en jeu quand elle compte. Les positions viennent du guide de Push Square, que nous n'avons pas pu recouper voiture par voiture : traite-les comme « rapportées par un média, à confirmer en jeu ».",
-   "Bravado Banshee : devant le Sweetbay Inn, East Buckley Dr, à Capri, tard dans la nuit (vers 3 h du matin).",
-   "Pegassi Tempesta : NE 3rd St à Vice City, pendant un événement aléatoire de dépanneuse (vers 13 h). Menace le propriétaire, puis détache la voiture du camion.",
-   "Pegassi Infernus : au 7e niveau du parking du commissariat de Crosstown. Elle a un traceur, donc ne traîne pas une fois au volant.",
-   "Pegassi Vitello : dans le garage le plus proche de la maison d'une villa sur Flamingo Pkwy, à Waning Sands, à l'est de Belville. Push Square conseille de faire sauter le portail pour sortir vite.",
-   "Bravado Gauntlet Hellfire : au fond de la casse M7, à l'est du Boone Speedway (Galerina St, Hamlet, sud du comté de Vice-Dale). Longe le côté droit pour ne pas te faire repérer.",
-   "Mamba GT : elle s'ajoute à la liste via la mission « ¡Dale Mamba! », après quelques livraisons. Elle est dans une villa de Leaf Links, à Vice Beach. La clé est dans un bol derrière un canapé du bâtiment principal. Grosse sécurité et traceur : prépare ta fuite.",
-   "Ascot Paragon : devant le bar The Banana Hole, Shore Dr, Ocean Beach, vers 18 h. Traceur aussi.",
-   "Piccia Furia : villa sur Palladia Ln, à Peacock Estates (Peacock Bay). Évite le portail : passe à gauche par-dessus la haie, puis entre par la porte du garage.",
-   "Pegassi Toros : devant les Pegassi Residences, Bayside Dr, à Tequesta Retreat, vers 18 h 30. Un peu de sécurité dans le coin.",
-   "Pfister Growler : dans le parking à étages de Fig St, à Ocean Beach, vers 17 h.",
+   "Groupe-les par quartier. Southside en réunit quatre : Banshee, Growler, Cypher et Baller ST-D. Belville en a quatre aussi, avec la Paragon juste au nord : Jugular, Neon, Jubilee et Paragon. Si tu cherches surtout l'argent, commence par la Furia, la Vitello, l'Itali RSX et la Tempesta, les mieux payées après la Zorrusso.",
    {
-    "h2": "Dans quel ordre faire la liste ?"
+    "h2": "Que gagne-t-on à la fin ?"
    },
-   "Notre conseil : ne pars pas dans l'ordre de la liste, regroupe par heure et par quartier. Commence par les parkings, comme la Pfister Growler (parking de Fig St, vers 17 h) ou la Pegassi Infernus (parking du commissariat de Crosstown, avec traceur : file tout de suite), pour t'habituer à la livraison. Garde pour la fin celles qui demandent de forcer une villa ou de fuir avec un traceur (Mamba GT, Piccia Furia, Pegassi Vitello). Joue ensuite la fin de journée en jeu (17 h à 18 h 30) : Pfister Growler, Ascot Paragon et Pegassi Toros se trouvent toutes à cette heure-là. Pour les voitures de nuit, comme la Bravado Banshee vers 3 h, passe le temps en jeu au lieu d'attendre.",
-   {
-    "h2": "Quelles erreurs éviter ?"
-   },
-   "Première erreur : abîmer la voiture en fuyant la police, car c'est de l'argent perdu. Deuxième : prendre une voiture à traceur et rouler sur les grandes routes, la police te suit tant que le signal n'a pas sauté. Troisième : y aller sans connaître l'heure d'apparition et tourner dans le vide. Quatrième : oublier que la Mamba GT n'apparaît qu'après la mission « ¡Dale Mamba! », donc inutile de la chercher avant. Si tu cherches d'autres endroits à explorer pendant que tu roules, regarde notre guide des lieux et événements cachés.",
-   {
-    "h2": "Notre conseil"
-   },
-   "La Liste de Randy vaut le coup si tu as besoin d'argent au milieu du chapitre 3, mais ce n'est pas la méthode la plus rapide : compte une bonne heure et plus pour quelques voitures, avec le risque de perdre le gain à cause d'un accrochage. Fais-la en une fois, et ne vise que les voitures dont tu as lieu, heure et plan de fuite. Les voitures de villa avec traceur sont les plus risquées pour le gain : fais-les en dernier, avec une voiture propre en réserve.",
+   "La dernière mission, Delivery Day, rapporte 25 000 $. Tu reçois aussi la Pegassi Tempesta de Raul, le garage Domestic Timbers à Balsero et le trophée Supply & Demand.",
    {
     "h2": "Questions fréquentes"
    },
-   "Combien de voitures y a-t-il dans la Liste de Randy ? Les guides ne sont pas d'accord : 22 pour Push Square, entre 16 et 18 pour d'autres, donc le total n'est pas confirmé.",
-   "Combien paie Randy ? Environ 30 000 à 35 000 $ par voiture en parfait état, moins si elle est abîmée.",
-   "Quand débloque-t-on la Liste de Randy ? Après la mission principale « Clonin' Keys, Makin' GS », vers le milieu du chapitre 3."
+   "Combien y a-t-il de voitures dans la Liste de Randy ? 22 en comptant la Zorrusso de la première mission, la Coquette D10, la Mamba GT et la Thrax. Les guides qui annoncent 15 à 19 voitures laissent de côté celles demandées à part.",
+   "Peut-on garder une voiture de Randy ? Oui, tu peux l'enregistrer à ton nom, mais il faudra en trouver une autre pour la livraison.",
+   "Pourquoi la Mamba GT et la Thrax n'apparaissent-elles pas ? Randy ne les demande qu'à la fin, au chapitre 4."
   ],
   "sources": [
    {
-    "t": "Push Square – Randy's Wish List (lieux des voitures)",
+    "t": "Push Square – Randy's Wish List (lieux)",
     "u": "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
    },
    {
-    "t": "Timesaver – Randy's Wish List (paie, déblocage, total)",
-    "u": "https://timesaver.gg/tools/gta-6/money/randy-wish-list"
+    "t": "Dexerto – Où trouver toutes les voitures de Randy (lieux, récompense finale)",
+    "u": "https://www.dexerto.fr/gta/ou-trouver-toutes-voitures-randy-gta-6-1667510/"
+   },
+   {
+    "t": "KeenGamer – All Randy's Wish List Car Locations and Rewards (lieux, paie)",
+    "u": "https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/"
+   },
+   {
+    "t": "games.gg – All Randy's Car Locations (lieux, paie)",
+    "u": "https://games.gg/grand-theft-auto-vi/guides/all-randys-car-locations-gta-6/"
+   },
+   {
+    "t": "GTA BOOM – Randy's Wish List Payouts (paie testée en jeu, 22/12)",
+    "u": "https://www.gtaboom.com/gta-6-randys-wish-list-payouts-6813"
+   },
+   {
+    "t": "GamesFuze – All Randy's Wish List Car Locations (lieux, chapitres)",
+    "u": "https://gamesfuze.com/locations/all-randys-wish-list-car-locations-in-gta-6/"
+   },
+   {
+    "t": "Vandal – Lista de deseos de Randy (réparation, traceurs)",
+    "u": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/lista-de-deseos-de-randy"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
@@ -9921,8 +9926,9 @@
    "gta-6-argent",
    "gta-6-carte"
   ],
-  "updated": "2026-11-29T08:45:00+01:00",
-  "seo": "Liste de Randy GTA 6 : voitures rares et paie"
+  "updated": "2026-12-27T15:00:00+01:00",
+  "seo": "Voitures de Randy GTA 6 : carte des 22 lieux",
+  "desc": "La carte des 22 voitures de Randy dans GTA 6 : où trouver chaque modèle, combien il rapporte, les lieux de secours et la récompense finale."
  },
  {
   "slug": "2026-11-19-gta-6-60-fps-rockstar-repond",

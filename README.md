@@ -24,6 +24,9 @@ Laisser `zone` vide si le secret est « partout » ou si le lieu est inconnu : i
 Les 14 garages sont dans `lieux.json` (cat `garage` : n, ou, spec, pour, et rx/ry = position sur la carte officielle 1354x1891). Ils alimentent la carte interactive et le guide `guide-meilleures-modifs-voitures-gta-6`.
 Blocs utilisables dans `body` : `{"table": {"cols": [...], "rows": [[...]], "note": "..."}}`, `{"liens": [["Texte", "page.html"]]}` (liens internes, relatifs à `actus/`), `{"garages": true}` (carte + tableau des garages). `"illus": false` sur un article coupe les images d'illustration automatiques.
 
+## Carte des voitures de Randy (actus/guide-liste-de-randy-voitures-gta-6.html)
+`voitures-randy.json` : les 22 voitures {n, nom, x, y (repère 1354x1891 de la carte officielle), quartier, ou, alt (lieu de secours), paie, fixe, note}. Un repère n'est placé que si au moins 2 guides donnent le même quartier. Le bloc `{"carte": "randy"}` dans `body` affiche la carte et la liste.
+
 ## FAQ (gta-6-faq.html)
 `faq.json` : [{g (groupe), q, a (réponse courte sourcée), l (lien vers le guide)}]. build.py génère la page avec le schema FAQPage.
 

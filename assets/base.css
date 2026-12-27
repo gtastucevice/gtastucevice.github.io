@@ -307,3 +307,23 @@ article.full h1{text-transform:none;font-family:'Archivo Black',sans-serif;lette
 }
 
 .quickans{background:linear-gradient(135deg,#2A0F4A,#6B1E6E);border:1px solid var(--pink2,#FF6FA3);border-radius:20px;padding:20px 22px;margin:18px 0}.quickans p{margin:0;font-size:17px}
+
+/* ---------- Carte des voitures de Randy (build.py, randy_html) ---------- */
+.randy .map:not(.map-full){height:auto}
+.randy .map{position:relative;margin:0 0 14px;background:#170A33;border:1px solid #3A2366;border-radius:18px;padding:14px}
+.randy .map svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;background:#08B0CC;border-radius:14px}
+.randy .map figcaption{margin-top:10px;font-size:13px;color:#A99BD6;text-align:center}
+.randy .spot{cursor:pointer}.randy .spot .dot{stroke:#170A33;stroke-width:2.5}
+.randy .spot text{font:700 17px Inter,system-ui,sans-serif;fill:#170A33;pointer-events:none}
+.randy .spot.on .dot,.randy .spot:focus-visible .dot{stroke:#fff;stroke-width:5}.randy .spot:focus-visible{outline:none}
+.randy .rv-fixe{--rv:#FF7FA8}.randy .rv-varie{--rv:#FFE45C}.randy .rv-randy{--rv:#2EE6D6;cursor:default}
+.randy .spot .dot{fill:var(--rv)}
+.randy .rv-leg{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 12px;font-size:15px}
+.randy .rv-leg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;background:var(--rv)}
+.randy .spot-info{scroll-margin:100px 0 90px;background:#221042;border:1px solid #3A2366;border-radius:18px;padding:16px 18px;margin:0 0 22px}
+.randy .rv-list{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:0 28px}
+.randy .rv-list li{padding:14px 0;border-top:1px solid #3A2366;margin:0;scroll-margin-top:90px}
+.randy h3{display:flex;align-items:center;gap:10px;margin:0 0 6px;font-size:17px;line-height:1.3}
+.randy h3 i{flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--rv);color:#170A33;font:700 14px Inter,system-ui,sans-serif}
+.randy .rv-list p,.randy .spot-info p{margin:0 0 4px;font-size:15px}.randy .rv-paie{color:#C9BFE8}
+@media (min-width:760px){.randy .rv-list{grid-template-columns:1fr 1fr}}

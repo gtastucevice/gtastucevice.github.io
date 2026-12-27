@@ -353,6 +353,40 @@ def garages_html():
                               "rows": [[f'{g["n"]}. {g["title"]}', g["ou"], g["spec"], g["pour"]] for g in gs]})
 
 
+def randy_html():
+    """Carte des voitures de Randy (voitures-randy.json) : partie est de la carte officielle, repères numérotés, fiche au clic, liste complète dessous."""
+    d = json.load(open(os.path.join(ROOT, "voitures-randy.json"), encoding="utf-8"))
+    X0, Y0, W, H = 720, 275, 540, 1100  # zone affichée, dans le repère 1354x1891 de la carte officielle
+    pins, items = [], []
+    for v in d["voitures"]:
+        k = "fixe" if v["fixe"] else "varie"
+        pins.append(f'<a class="spot rv-{k}" href="#randy-{v["n"]}" data-n="{v["n"]}" transform="translate({v["x"] - X0} {v["y"] - Y0})" aria-label="{v["n"]}. {e(v["nom"])}, {e(v["quartier"])}">'
+                    f'<g class="pg"><circle class="dot" r="17"/><text y="6" text-anchor="middle">{v["n"]}</text></g></a>')
+        items.append(f'<li id="randy-{v["n"]}" class="rv-{k}"><h3><i>{v["n"]}</i>{e(v["nom"])}</h3>'
+                     f'<p><strong>{e(v["quartier"])}.</strong> {e(v["ou"])}</p>'
+                     + (f'<p>Sinon : {e(v["alt"])}.</p>' if v["alt"] else "")
+                     + (f'<p>{e(v["note"])}</p>' if v["note"] else "")
+                     + f'<p class="rv-paie">Paie : {e(v["paie"] or "pas de montant fiable pour l’instant")}</p></li>')
+    r = d["randy"]
+    pins.append(f'<g class="spot rv-randy" transform="translate({r["x"] - X0} {r["y"] - Y0})"><title>Randy, {e(r["nom"])} ({e(r["quartier"])})</title><g class="pg"><circle class="dot" r="17"/><text y="6" text-anchor="middle">R</text></g></g>')
+    ctrl = ('<div class="map-ctrl" role="group" aria-label="Zoom de la carte"><button type="button" data-zoom="in" aria-label="Zoomer">+</button>'
+            '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button><button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button>'
+            '<button type="button" data-zoom="full" aria-label="Plein écran" title="Plein écran">⛶</button></div>')
+    modifs = "guide-meilleures-modifs-voitures-gta-6.html"
+    lien = (f'<p>Tu gardes une de ces voitures ? <a href="{modifs}">Les meilleures modifs et où les faire</a>.</p>'
+            if any(x["slug"] + ".html" == modifs for x in json.load(open(os.path.join(ROOT, "articles.json"), encoding="utf-8"))) else "")
+    return ('<div class="randy"><p class="rv-leg"><span class="rv-fixe"><i></i>Lieu fixe</span><span class="rv-varie"><i></i>Peut varier</span><span class="rv-randy"><i></i>Randy (livraison)</span></p>'
+            f'<figure class="map" data-map>{ctrl}<svg viewBox="0 0 {W} {H}" role="group" aria-label="Carte de l\'est de Leonida avec les 22 voitures de Randy">'
+            f'<image href="/assets/carte-leonida-officielle.jpg" x="{-X0}" y="{-Y0}" width="{MAP_W}" height="{MAP_H}"/>{"".join(pins)}</svg>'
+            '<figcaption>Carte officielle : Rockstar Games. Repères ajoutés par GTASTUCE VICE, placés dans le bon quartier ; l\'adresse est dans la fiche.</figcaption></figure>'
+            '<div class="spot-info" aria-live="polite"><p class="si-hint">Touche un numéro pour voir où est la voiture.</p></div>'
+            f'<ol class="rv-list">{"".join(items)}</ol>{lien}</div>'
+            '<script>(function(){var R=document.querySelector(".randy"),box=R.querySelector(".spot-info");R.querySelectorAll("a.spot").forEach(function(a){a.addEventListener("click",function(ev){'
+            'ev.preventDefault();R.querySelectorAll(".spot.on").forEach(function(x){x.classList.remove("on")});a.classList.add("on");'
+            'var li=document.getElementById("randy-"+a.dataset.n);box.className="spot-info "+li.className;box.innerHTML=li.innerHTML;'
+            'if(!document.documentElement.classList.contains("map-open"))box.scrollIntoView({block:"nearest",behavior:"smooth"});});});})();</script>')
+
+
 def body_html(a):
     """Corps d'article : paragraphes, intertitres (sommaire auto), étapes numérotées, tableau de commandes PS5/Xbox."""
     out, toc, n = [], [], 0
@@ -402,6 +436,8 @@ def body_html(a):
             for _, u in b["liens"]:
                 assert os.path.exists(os.path.join(ROOT, "actus", u.split("#")[0])), ("liens : page introuvable", u)
             out.append('<ul class="liens">' + "".join(f'<li><a href="{e(u)}">{e(t)}</a></li>' for t, u in b["liens"]) + "</ul>")
+        elif b.get("carte") == "randy":
+            out.append(randy_html())
         elif "controls" in b:
             c = b["controls"]
             rows = "".join(f'<tr><th scope="row">{e(r[0])}</th><td data-label="PS5">{e(r[1])}</td><td data-label="Xbox">{e(r[2])}</td></tr>' for r in c["rows"])
@@ -722,7 +758,7 @@ HUB_TOP = {
         "cols": ("Méthode", "Gain estimé", "Disponible", "Guide"),
         "rows": [
             ("Coffres de banques", "jusqu'à environ 205 000 $ par grande banque", "fin du chapitre 4", "guide-braquer-banque-gta-6"),
-            ("Supercars de la liste de Randy", "30 000 à 35 000 $ par voiture intacte", "milieu du chapitre 3", "guide-liste-de-randy-voitures-gta-6"),
+            ("Supercars de la liste de Randy", "environ 3 000 à 21 000 $ par voiture, plus 5 000 à 10 000 $ si elle est intacte", "milieu du chapitre 3", "guide-liste-de-randy-voitures-gta-6"),
             ("Animaux uniques de la chasse (Bret)", "11 250 à 28 250 $ par animal intact (9 en tout)", "chapitre 2, avec Jason", "guide-chasse-animaux-uniques-gta-6"),
             ("Les 25 base jumps (prime Berserker)", "20 000 $ une seule fois, selon Vandal et GTAVice.net", "dès le début, avec un parachute", "guide-base-jump-parachute-gta-6"),
             ("Bijouteries", "9 000 à 25 000 $ par casse", "chapitre 3", "guide-braquage-bijouterie-gta-6"),
@@ -730,7 +766,7 @@ HUB_TOP = {
             ("Voitures sans traceur pour Moses", "un peu plus de 1 000 $ par voiture", "chapitre 2", "guide-gagner-argent-rapidement-gta-6"),
         ],
         "note": "Montants rapportés par les guides cités dans chaque article (PowerPyx, GTABase, Gameblog, Gamewave) : ils peuvent varier selon ta partie. Dans notre partie, une voiture inspectée dans la rue affichait une valeur de revente de 5 700 $ (capture du 13/12) : c'est le même ordre de grandeur que l'estimation des guides.",
-        "direct": "Les plus gros gains viennent des coffres de banque (jusqu'à environ 205 000 $), puis des supercars de la liste de Randy (30 000 à 35 000 $ pièce) et des bijouteries (9 000 à 25 000 $). Au début du jeu, revendre des voitures reste le moyen le plus accessible.",
+        "direct": "Les plus gros gains viennent des coffres de banque (jusqu'à environ 205 000 $), puis des supercars de la liste de Randy (jusqu'à environ 21 000 $ pièce, plus une prime) et des bijouteries (9 000 à 25 000 $). Au début du jeu, revendre des voitures reste le moyen le plus accessible.",
         "figs": [
             ("inspecter-voiture-valeur-revente-gta-6.jpg", "Menu d'inspection d'une voiture garée : valeur de revente 5 700 $, frais d'immatriculation 29 450 $, traceur standard, alarme"),
             ("pay-n-spray-refuse-camion-gta-6.jpg", "Camion de livraison violet dans une ruelle, avec le message « Les Pay n' Spray ne proposent pas de services pour ce véhicule »"),
@@ -1134,6 +1170,7 @@ def carte_html(secrets):
             '<figcaption>Carte officielle de Leonida : Rockstar Games (carte imprimable offerte sur rockstargames.com). Repères ajoutés par GTASTUCE VICE, placés dans la bonne région : '
             'l\'emplacement exact est dans la fiche. Zoome avec + ou en pinçant, touche un repère pour voir où et comment.</figcaption></figure>'
             '<aside class="spot-info" id="spot-info" aria-live="polite"><p class="si-hint">Touche un repère sur la carte pour voir ce qu\'il cache.</p></aside></div>'
+            '<h2>Les 22 voitures de Randy</h2><p>Elles ont leur propre carte, avec le lieu et la paie de chacune : <a href="actus/guide-liste-de-randy-voitures-gta-6.html">voir la carte des voitures de Randy</a>.</p>'
             '<h2>Zoom sur Key Lento, sur la vraie carte du jeu</h2><p>Nos captures de la carte en jeu (PS5), autour de Key Lento, là où démarre l\'aventure (la boutique de Kenton et l\'épave Nuestra Señora de la Ética Laxa), puis l\'arrivée à Vice City par Little Cuba et Downtown.</p>'
             '<div class="cmaps">' + "".join(f'<figure><img src="assets/captures/{f}.jpg" alt="{e(a)}" loading="lazy" width="1280" height="715"><figcaption>{e(a)} · Capture en jeu : GTASTUCE VICE</figcaption></figure>'
             for f, a in [("carte-gta-6-key-lento-kenton", "Key Lento sur la carte du jeu, avec la fiche de Kenton (plongées au trésor)"),
