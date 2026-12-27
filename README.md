@@ -41,6 +41,12 @@ Effets sonores (fournis par Roméo, licence Pixabay : jamais dans ce dépôt pub
 1. **« À tester » en dernier recours.** Le statut du site date parfois de novembre : avant de l'écrire dans une vidéo, chercher au moins 2 sources récentes. Confirmé : l'affirmer, et passer le secret en `confirme` avec sa source. Introuvable ou contredit : choisir un autre sujet. Ne jamais dire « testé en jeu » sans capture de Roméo.
 2. **L'image montre ce qui est dit.** Pour chaque phrase (voix ou texte), le plan montre le lieu, l'objet, le menu ou le prix cité, avec le même chiffre à l'écran. Sans rush qui le montre : retirer la phrase ou changer de sujet, pas d'image de remplissage.
 3. **Relire la vidéo finie avant de la publier** : extraire une image par phrase et la comparer au texte.
+4. **Un vrai conseil, dit tout de suite** (27/12, après un commentaire « Du coup c'était quoi le conseil ? »). Avant de monter, écrire le conseil en une phrase : « Fais X, parce que Y ». Il passe seulement si :
+   - il est **précis** : un nom, un lieu, un prix ou un bouton, pas « fouille partout » ou « fais attention » ;
+   - il n'est **pas évident** : un joueur qui a 10 h de jeu ne le devinerait pas seul, et le jeu ne le dit pas déjà en gros ;
+   - il **rapporte quelque chose** : argent, temps ou erreur évitée ;
+   - il est **dit en entier dans les 3 premières secondes** (texte et voix), et la fin le répète ou le complète.
+   Un prix seul ou une description (« repeindre coûte 100 $ ») n'est pas un conseil. S'il manque un point : changer d'angle ou de sujet.
 
 ## Captures en jeu (outils/captures.py)
 Depuis la sortie du jeu, on illustre les astuces avec nos propres captures PS5 (crédit « Capture en jeu : GTASTUCE VICE »).
