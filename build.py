@@ -370,7 +370,7 @@ def randy_html():
         """Point à l'endroit exact, trait, vignette centrée en (dx, dy)."""
         x, y = v["dx"] - TW / 2, v["dy"] - TH / 2
         taille = ' textLength="84" lengthAdjust="spacingAndGlyphs"' if len(nom) > 9 else ""
-        return (f'<g class="pg"><line class="tr" x2="{v["dx"]}" y2="{v["dy"]}"/><circle class="dot" r="7"/>'
+        return (f'<g class="pg"><line class="tr" x2="{v["dx"]}" y2="{v["dy"]}"/><circle class="dot" r="6"/>'
                 f'<g class="tuile" transform="translate({x:g} {y:g})"><rect class="fd" width="{TW}" height="{TH}" rx="9"/>{dessin}'
                 f'<text x="{TW / 2:g}" y="{TH - 6}" text-anchor="middle"{taille}>{e(nom)}</text><rect class="bd" width="{TW}" height="{TH}" rx="9"/></g></g>')
 

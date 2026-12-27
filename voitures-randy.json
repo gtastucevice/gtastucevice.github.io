@@ -4,8 +4,8 @@
   "y": 952,
   "nom": "Leonida Auto World",
   "quartier": "Balsero",
-  "dx": 61,
-  "dy": 29
+  "dx": -12,
+  "dy": 56
  },
  "voitures": [
   {
@@ -23,8 +23,8 @@
    "exact": true,
    "forme": "super",
    "photo": "",
-   "dx": -12,
-   "dy": -50
+   "dx": -11,
+   "dy": -63
   },
   {
    "n": 2,
@@ -41,8 +41,8 @@
    "exact": true,
    "forme": "super",
    "photo": "",
-   "dx": 9,
-   "dy": 58
+   "dx": 12,
+   "dy": -51
   },
   {
    "n": 3,
@@ -50,7 +50,7 @@
    "x": 1080,
    "y": 665,
    "quartier": "Waning Sands",
-   "ou": "Garage d'une villa sur Flamingo Pkwy, à l'est de Belville.",
+   "ou": "Garage sud d'une villa sur Flamingo Pkwy, tout au sud de Vinewood Beach.",
    "alt": "",
    "paie": "environ 15 900 à 17 150 $",
    "fixe": true,
@@ -59,8 +59,8 @@
    "exact": true,
    "forme": "super",
    "photo": "vitello",
-   "dx": 58,
-   "dy": 13
+   "dx": 74,
+   "dy": -1
   },
   {
    "n": 4,
@@ -68,7 +68,7 @@
    "x": 864,
    "y": 1192,
    "quartier": "Southside",
-   "ou": "Dans la vitrine de Sunrise Premium Autos, sur El Joven Blvd.",
+   "ou": "Dans la vitrine de Sunrise Premium Autos, sur El Joven Blvd, entre Marlin Motors au nord et Übermacht au sud.",
    "alt": "devant le Sweetbay Inn, East Buckley Dr, à Capri, tard dans la nuit",
    "paie": "environ 3 150 à 6 400 $ selon les guides",
    "fixe": true,
@@ -77,8 +77,8 @@
    "exact": true,
    "forme": "coupe",
    "photo": "",
-   "dx": -32,
-   "dy": -119
+   "dx": -14,
+   "dy": 152
   },
   {
    "n": 5,
@@ -95,8 +95,8 @@
    "exact": true,
    "forme": "coupe",
    "photo": "",
-   "dx": 35,
-   "dy": 93
+   "dx": -68,
+   "dy": -1
   },
   {
    "n": 6,
@@ -113,8 +113,8 @@
    "exact": true,
    "forme": "super",
    "photo": "",
-   "dx": -37,
-   "dy": 54
+   "dx": 56,
+   "dy": 6
   },
   {
    "n": 7,
@@ -131,8 +131,8 @@
    "exact": true,
    "forme": "coupe",
    "photo": "",
-   "dx": -13,
-   "dy": -51
+   "dx": -36,
+   "dy": -58
   },
   {
    "n": 8,
@@ -149,8 +149,8 @@
    "exact": true,
    "forme": "super",
    "photo": "",
-   "dx": -70,
-   "dy": -56
+   "dx": -35,
+   "dy": -53
   },
   {
    "n": 9,
@@ -167,8 +167,8 @@
    "exact": true,
    "forme": "super",
    "photo": "tempesta",
-   "dx": -25,
-   "dy": 56
+   "dx": -62,
+   "dy": 15
   },
   {
    "n": 10,
@@ -185,8 +185,8 @@
    "exact": true,
    "forme": "coupe",
    "photo": "",
-   "dx": -171,
-   "dy": -89
+   "dx": 44,
+   "dy": -240
   },
   {
    "n": 11,
@@ -203,16 +203,16 @@
    "exact": true,
    "forme": "coupe",
    "photo": "",
-   "dx": 106,
-   "dy": -54
+   "dx": -49,
+   "dy": 52
   },
   {
    "n": 12,
    "nom": "Buckingham Jubilee",
-   "x": 863,
-   "y": 689,
+   "x": 865,
+   "y": 690,
    "quartier": "Belville",
-   "ou": "Allées des grandes maisons.",
+   "ou": "Allées des grandes maisons autour du Château Cellerica, le même domaine que la Paragon.",
    "alt": "Starfish Island, Status Auto Imports à Bayside, ou le nord de Capri",
    "paie": "environ 15 200 à 15 650 $",
    "fixe": false,
@@ -221,8 +221,8 @@
    "exact": false,
    "forme": "suv",
    "photo": "jubilee",
-   "dx": -71,
-   "dy": -6
+   "dx": 30,
+   "dy": -61
   },
   {
    "n": 13,
@@ -239,8 +239,8 @@
    "exact": true,
    "forme": "suv",
    "photo": "",
-   "dx": 96,
-   "dy": 35
+   "dx": 1,
+   "dy": 53
   },
   {
    "n": 14,
@@ -248,7 +248,7 @@
    "x": 862,
    "y": 1187,
    "quartier": "Southside",
-   "ou": "Chez Marlin Motors, le concessionnaire du nord du quartier.",
+   "ou": "Devant Marlin Motors, le concessionnaire d'El Joven Blvd, juste au nord de Sunrise Premium Autos.",
    "alt": "parking à étages de Fig St, à Ocean Beach",
    "paie": "environ 12 100 à 13 200 $",
    "fixe": false,
@@ -257,8 +257,8 @@
    "exact": true,
    "forme": "super",
    "photo": "growler",
-   "dx": -69,
-   "dy": 4
+   "dx": -20,
+   "dy": -80
   },
   {
    "n": 15,
@@ -275,8 +275,8 @@
    "exact": true,
    "forme": "super",
    "photo": "",
-   "dx": -35,
-   "dy": 51
+   "dx": -30,
+   "dy": -54
   },
   {
    "n": 16,
@@ -293,8 +293,8 @@
    "exact": true,
    "forme": "suv",
    "photo": "dubsta",
-   "dx": -18,
-   "dy": 52
+   "dx": -75,
+   "dy": 21
   },
   {
    "n": 17,
@@ -311,8 +311,8 @@
    "exact": false,
    "forme": "suv",
    "photo": "",
-   "dx": 130,
-   "dy": 45
+   "dx": -68,
+   "dy": -20
   },
   {
    "n": 18,
@@ -320,7 +320,7 @@
    "x": 885,
    "y": 703,
    "quartier": "Belville",
-   "ou": "Allée d'une grande maison au bord du lac, au nord de la ville.",
+   "ou": "Allée du manoir de Cecilia, au bord du lac, au nord de la ville.",
    "alt": "villas de Peacock Estates",
    "paie": "",
    "fixe": false,
@@ -329,8 +329,8 @@
    "exact": false,
    "forme": "super",
    "photo": "",
-   "dx": 4,
-   "dy": -64
+   "dx": 58,
+   "dy": 38
   },
   {
    "n": 19,
@@ -347,8 +347,8 @@
    "exact": true,
    "forme": "super",
    "photo": "",
-   "dx": 64,
-   "dy": 68
+   "dx": 44,
+   "dy": -51
   },
   {
    "n": 20,
@@ -356,7 +356,7 @@
    "x": 865,
    "y": 1199,
    "quartier": "Southside",
-   "ou": "Devant le concessionnaire Übermacht.",
+   "ou": "Devant le concessionnaire Übermacht, à la verrière ronde, juste au sud de Sunrise Premium Autos.",
    "alt": "devant le Dominion Hotel, Shore Dr, à Vice Beach",
    "paie": "",
    "fixe": false,
@@ -365,8 +365,8 @@
    "exact": true,
    "forme": "coupe",
    "photo": "",
-   "dx": 55,
-   "dy": -25
+   "dx": 56,
+   "dy": -3
   },
   {
    "n": 21,
@@ -383,8 +383,8 @@
    "exact": false,
    "forme": "coupe",
    "photo": "",
-   "dx": -4,
-   "dy": 58
+   "dx": 68,
+   "dy": 2
   },
   {
    "n": 22,
@@ -401,8 +401,8 @@
    "exact": false,
    "forme": "super",
    "photo": "",
-   "dx": -36,
-   "dy": -63
+   "dx": -25,
+   "dy": 52
   }
  ]
 }
