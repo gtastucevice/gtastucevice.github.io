@@ -1,5 +1,414 @@
 [
  {
+  "slug": "guide-operations-illegales-gangs-gta-6",
+  "date": "2026-12-28T11:35:00+01:00",
+  "cat": "guide",
+  "title": "Opérations illégales dans GTA 6 : où trouver les 39 repaires et les codes de leurs coffres",
+  "chapo": "Il y a 39 opérations illégales à braquer dans GTA 6, tenues par 8 gangs et quelques trafiquants isolés. Voici où elles sont, les 16 codes de coffre connus et ce qu'il faut ramasser pour que chaque repaire compte vraiment.",
+  "img": "assets/captures/cascara-motel-kolt-associates-gta-6.jpg",
+  "img_alt": "Fiche de La Cascara Motel sur la carte de GTA 6 : repaire des Kolt & Associates, sécurité élevée, butin de 14 600 à 32 100 $",
+  "topics": [
+   "gta-6-argent",
+   "gta-6-carte"
+  ],
+  "credit": "Capture en jeu : GTASTUCE VICE",
+  "seo": "Opérations illégales GTA 6 : 39 repaires et codes",
+  "quick": "GTA 6 compte 39 opérations illégales : 26 repaires de gangs et 13 sites de trafiquants sans gang. Un repaire apparaît sur la carte quand tu t'en approches. Pour qu'il soit validé, prends tous les « biens de valeur » de sa fiche (coffre, arme, montre, véhicule), pas seulement la drogue. Un repaire de chaque groupe suffit pour le trophée, les 39 sont demandés pour le 100 %.",
+  "vico": {
+   "type": "astuce",
+   "text": "À Port Gellhorn, passe d'abord par Brooks Boatworks : le plan accroché au mur donne aussi les codes du Kingpin Bowling et de La Cascara Motel."
+  },
+  "body": [
+   {
+    "retenir": [
+     [
+      "Combien",
+      "39 : 26 repaires pour 8 gangs, plus 13 sites sans gang."
+     ],
+     [
+      "Les trouver",
+      "Approche-toi : l'icône jaune reste ensuite sur la carte."
+     ],
+     [
+      "Pour valider",
+      "Tous les biens de valeur de la fiche, y compris le véhicule s'il y en a un."
+     ],
+     [
+      "Les codes",
+      "Fixes dans presque tous les repaires, contrairement aux magasins et aux banques."
+     ],
+     [
+      "À quoi ça sert",
+      "Argent, armes et voitures uniques, un trophée et le 100 %."
+     ]
+    ]
+   },
+   "Les opérations illégales sont les planques, labos et entrepôts des gangs de Leonida. Le jeu ne les montre pas toutes d'entrée, et beaucoup de joueurs repartent avec la drogue en oubliant ce qui compte. On a croisé les listes de PowerPyx, ActuGaming, Vandal et KeenGamer avec les codes relevés par AllThings.How, Dexerto et MetaForge.",
+   {
+    "h2": "Comment fonctionnent les opérations illégales dans GTA 6 ?"
+   },
+   {
+    "steps": [
+     {
+      "t": "Découvre le repaire : ",
+      "d": "tant que tu n'y es pas passé, la carte peut n'afficher qu'une « opportunité de cambriolage » sans nom. Le filtre se trouve dans la carte, rubrique des braquages (PowerPyx)."
+     },
+     {
+      "t": "Lis sa fiche : ",
+      "d": "passe le curseur dessus pour voir la sécurité, la valeur du butin et les biens de valeur. Un point d'interrogation est un objet que tu n'as pas encore trouvé."
+     },
+     {
+      "t": "Élimine ou évite les gardes : ",
+      "d": "Vandal conseille d'y aller de nuit, avec un silencieux et la concentration."
+     },
+     {
+      "t": "Prends tout : ",
+      "d": "le coffre, l'arme, la montre. Si l'objet est un véhicule, il faut partir avec (MetaForge)."
+     },
+     {
+      "t": "Revends la marchandise : ",
+      "d": "la drogue ne valide rien, mais un receleur te l'achète."
+     }
+    ]
+   },
+   "Un repaire terminé devient gris sur la carte, puis il se remplit de nouveau au bout d'un moment. Tu peux donc y retourner pour l'argent. Pour voir où tu en es gang par gang, ouvre le menu Progression, puis la partie sur les gangs (PowerPyx).",
+   {
+    "h2": "Où sont les 26 repaires de gangs de GTA 6 ?"
+   },
+   "Certains noms sont ceux de la version anglaise : ils peuvent être un peu différents chez toi.",
+   {
+    "table": {
+     "cols": [
+      "Gang",
+      "Zone",
+      "Repaires"
+     ],
+     "rows": [
+      [
+       "Kingfishers (3)",
+       "Grassrivers et comté de Mariana",
+       "Sunrise RV Park (Cottonmouth Lake), cabanes de pêche (Wetman Bay, au nord-ouest de Key Lento), Manatee Motel (sud de Hamlet)"
+      ],
+      [
+       "Kolt & Associates (5)",
+       "Port Gellhorn",
+       "Kingpin Bowling (sud), La Cascara Motel (ouest), June Warehouse (à l'ouest du cabaret Delights), Brooks Boatworks et Stash House (nord)"
+      ],
+      [
+       "M7 (2)",
+       "Hamlet et comté de Lummox",
+       "Casse Nova Auto (Hamlet), plantation de cannabis (à l'est du lac Tallaloko)"
+      ],
+      [
+       "La Polilla Negra (2)",
+       "Watson Bay, comté de Mariana",
+       "Entrepôt de pêche Palmer (Bobcat Key), planque de Watson Bay (bout est)"
+      ],
+      [
+       "Final Chapter (4)",
+       "Ambrosia et ses environs",
+       "Labo Farm Fix (près de Belville), repaire de motards du bar Thirsty Wolf, garage Hog Stars, Irons Building Supply"
+      ],
+      [
+       "San4San (5)",
+       "La Perle et alentours, à Vice City",
+       "JanJak's Garage (sud), planque de La Perle (nord-ouest), trafic de sneakers (centre), studio Sound4Sound (Stockyard), Parlor Apartments (sud de Rockridge)"
+      ],
+      [
+       "PTT Youngin$ (2)",
+       "Southside, à Vice City",
+       "Centre social Kamar Devon, planque de Southside"
+      ],
+      [
+       "Guardia Brothers (3)",
+       "Little Cuba et Balsero, à Vice City",
+       "Casa Guardia (nord-est de Little Cuba), chantier naval de Saber Shipping (ouest de Little Cuba), complexe de Saber Shipping (Balsero)"
+      ]
+     ],
+     "note": "Liste et zones croisées entre PowerPyx, ActuGaming et Vandal. L'édition Ultimate ajoute un magasin de marchandises illégales à Southside : c'est un bonus, il ne compte pas dans les 39."
+    }
+   },
+   {
+    "capture": "assets/captures/braquage-saber-shipping-butin-gta-6.jpg",
+    "legende": "Le chantier naval de Saber Shipping dans notre partie : sécurité élevée, 9 000 à 18 000 $ de butin et deux biens de valeur à trouver."
+   },
+   {
+    "h2": "Où sont les 13 opérations sans gang ?"
+   },
+   "Le jeu les range à part, avec les autres criminels. Elles comptent comme un neuvième groupe : il t'en faut une pour le trophée, et les 13 pour le 100 %.",
+   {
+    "table": {
+     "cols": [
+      "Site",
+      "Où",
+      "À prendre"
+     ],
+     "rows": [
+      [
+       "Façade d'animaux exotiques",
+       "Key Lento, derrière le magasin Three Sheets Liquor",
+       "Coffre et argent dans une gaine d'aération"
+      ],
+      [
+       "Mill Station Radar Base",
+       "Au nord de Watson Bay",
+       "Fusil à pompe Super400, coffre"
+      ],
+      [
+       "Plantation industrielle de cannabis",
+       "Nord du comté de Mariana",
+       "Pick-up Sandking, pistolet-mitrailleur Vatra"
+      ],
+      [
+       "Slator Towing Inc",
+       "Salton",
+       "Imponte Phoenix unique"
+      ],
+      [
+       "Entrepôt Leonida Carrier",
+       "Balsero",
+       "Canis Kamacho, montre, coffre à code"
+      ],
+      [
+       "Façade d'import de cigares",
+       "La Perle, derrière Palmis Liquor",
+       "Beaucoup d'argent, porte à code"
+      ],
+      [
+       "Chatfield Storage & Logistics",
+       "Waxman Island",
+       "Progen Emerus, coffre à code"
+      ],
+      [
+       "Labo d'Ocean Beach",
+       "Garage au nord de la banque Fleeca",
+       "Revolver Nipper, coffre"
+      ],
+      [
+       "Villa Vespucci",
+       "Vespucci Island, à l'ouest",
+       "Progen Emerus, arme unique, deux coffres"
+      ],
+      [
+       "Station-service (meth)",
+       "Emerald Springs, au sud-ouest d'Ambrosia",
+       "Marchandise et coffre"
+      ],
+      [
+       "Ferme Walker",
+       "Frogswater",
+       "Marchandise et coffre"
+      ],
+      [
+       "Arrière-boutique du salon Pearl House",
+       "Sud de Port Gellhorn",
+       "Drogue et coffre, porte à défoncer"
+      ],
+      [
+       "Hangar à bateaux Carter Mining",
+       "Bonanza, au nord",
+       "Coffre, site très bien gardé"
+      ]
+     ],
+     "note": "Emplacements : ActuGaming et Gameblog. Butin : ActuGaming, Gameblog et Vandal."
+    }
+   },
+   {
+    "h2": "Quels sont les codes des coffres des gangs ?"
+   },
+   "Bonne nouvelle : dans ces repaires, le code est le même à chaque visite, selon KeenGamer et AllThings.How. Tu peux le taper directement, sans avoir trouvé l'indice. C'est différent dans les magasins et les banques, où il change d'un braquage à l'autre.",
+   {
+    "table": {
+     "cols": [
+      "Repaire",
+      "Code",
+      "Où est l'indice"
+     ],
+     "rows": [
+      [
+       "Kingpin Bowling",
+       "0300",
+       "Plan au mur de Brooks Boatworks"
+      ],
+      [
+       "La Cascara Motel",
+       "6969",
+       "Plan au mur de Brooks Boatworks"
+      ],
+      [
+       "Brooks Boatworks",
+       "6823",
+       "Plan au mur, sur place"
+      ],
+      [
+       "Sunrise RV Park",
+       "6769",
+       "Mot dans le camp"
+      ],
+      [
+       "Casse Nova Auto",
+       "7777",
+       "Écrit sur le mur face au coffre"
+      ],
+      [
+       "Entrepôt de pêche Palmer",
+       "1886",
+       "Ordinateur du rez-de-chaussée"
+      ],
+      [
+       "Planque de Watson Bay",
+       "1819",
+       "E-mail sur l'ordinateur de la cuisine"
+      ],
+      [
+       "Labo Farm Fix",
+       "2121",
+       "Bloc-notes dans le labo"
+      ],
+      [
+       "Repaire du Thirsty Wolf",
+       "1982",
+       "Drapeau noir du gang, près de la sortie arrière"
+      ],
+      [
+       "JanJak's Garage",
+       "4444",
+       "Post-it sur le frigo du bureau"
+      ],
+      [
+       "Trafic de sneakers",
+       "4124",
+       "Mot dans la boutique ; le coffre est dans l'immeuble d'en face"
+      ],
+      [
+       "Casa Guardia",
+       "1965",
+       "Note qui liste les trois codes des Guardia"
+      ],
+      [
+       "Complexe de Saber Shipping",
+       "1122",
+       "Même note"
+      ],
+      [
+       "Chantier naval de Saber Shipping",
+       "8046",
+       "Même note"
+      ],
+      [
+       "Entrepôt Leonida Carrier",
+       "9256",
+       "Coffre du bureau du fond"
+      ],
+      [
+       "Chatfield Storage",
+       "5800",
+       "E-mail sur un portable, dans un conteneur"
+      ]
+     ],
+     "note": "Codes donnés par au moins deux guides parmi AllThings.How, KeenGamer, Dexerto, MetaForge, Vandal et ActuGaming. On ne les a pas encore tapés nous-mêmes en jeu."
+    }
+   },
+   "Trois cas à part. Pour Palmer, KeenGamer note 1886 ou 1887 : si le premier ne marche pas, lis l'ordinateur. Pour Chatfield, il précise que le code peut varier. Au hangar Carter Mining, Vandal donne 9525, mais KeenGamer dit que le code change : regarde le post-it jaune sur la table d'emballage. Enfin, le 1426 de la façade de cigares ouvre la porte, pas le coffre.",
+   {
+    "h2": "Que faire si le coffre n'a pas de code ?"
+   },
+   "Une bonne partie des repaires ont un coffre sans clavier, qu'il faut forcer. Pour les coffres à clavier, une bombe collante fonctionne aussi, mais le bruit attire les gardes et la police (Dexerto). Garde donc l'explosif pour la fin, quand tu as déjà ramassé le reste.",
+   {
+    "h2": "Par quels repaires commencer ?"
+   },
+   {
+    "steps": [
+     {
+      "t": "À Key Lento : ",
+      "d": "la façade d'animaux exotiques est facile et tu peux la repérer très tôt, en allant acheter du rhum pour Shirley (FinalBoss)."
+     },
+     {
+      "t": "À Port Gellhorn : ",
+      "d": "Brooks Boatworks d'abord, pour les codes, puis Kingpin Bowling et La Cascara Motel. Tu avances sur trois repaires du même gang sans traverser la carte."
+     },
+     {
+      "t": "À Vice City : ",
+      "d": "les Guardia Brothers ont leurs trois codes sur une seule note. Dans notre partie, Casa Guardia annonçait 12 400 à 20 000 $ de butin."
+     },
+     {
+      "t": "Pour les voitures : ",
+      "d": "vise les repaires avec un véhicule unique, comme JanJak's Garage (Tulip rose), Nova Auto (Manana), Hog Stars (Gauntlet) ou Slator Towing (Phoenix)."
+     }
+    ]
+   },
+   {
+    "h2": "Que rapportent les opérations illégales ?"
+   },
+   "La fiche de chaque repaire donne une fourchette. Sur les trois qu'on a relevées dans notre partie, elle va de 9 000 à 18 000 $ (chantier naval de Saber Shipping) jusqu'à 14 600 à 32 100 $ (La Cascara Motel). C'est la valeur annoncée : une partie est de la marchandise, que les receleurs ne paient pas tous au même prix.",
+   "Côté progression, braquer une opération de chacun des neuf groupes débloque le trophée « Lutte contre les nuisibles » (« Pest Control » en anglais). Pour le 100 %, il faut les 39. Pas de stress : tu peux les finir après l'histoire (ActuGaming).",
+   {
+    "liens": [
+     [
+      "Comment choisir ta cible avec la fiche de la carte",
+      "guide-choisir-braquage-carte-securite-butin-gta-6.html"
+     ],
+     [
+      "Tyrone ou Dunk : à qui vendre ton butin",
+      "guide-receleurs-tyrone-dunk-vendre-butin-gta-6.html"
+     ],
+     [
+      "Codes des magasins et des banques : où les trouver",
+      "guide-coffres-codes-braquage-gta-6.html"
+     ],
+     [
+      "Tout ce qu'il faut pour le 100 %",
+      "guide-100-pourcent-gta-6.html"
+     ]
+    ]
+   },
+   {
+    "h2": "Questions fréquentes"
+   },
+   "Combien y a-t-il d'opérations illégales dans GTA 6 ? 39 pour le 100 %. Certains guides en comptent 40, car ils ajoutent le magasin réservé à l'édition Ultimate.",
+   "Pourquoi mon repaire n'est-il pas validé ? Il te manque sûrement un bien de valeur. Regarde sa fiche sur la carte : s'il reste un point d'interrogation, un objet, un coffre ou un véhicule t'attend encore.",
+   "Les codes des repaires de gangs changent-ils ? Non pour presque tous, selon KeenGamer et AllThings.How. Ce sont ceux des magasins et des banques qui changent."
+  ],
+  "sources": [
+   {
+    "t": "PowerPyx, les 39 opérations illégales (en anglais)",
+    "u": "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations"
+   },
+   {
+    "t": "ActuGaming, repaires de gangs et codes",
+    "u": "https://www.actugaming.net/repaires-gangs-codes-coffres-gta-6-836318/"
+   },
+   {
+    "t": "Gameblog, les opérations illégales",
+    "u": "https://www.gameblog.fr/jeu-video/ed/astuces/guide-gta-6-toutes-operations-illegales-indispensables-728142"
+   },
+   {
+    "t": "Vandal, operaciones ilegales (en espagnol)",
+    "u": "https://vandal.elespanol.com/guias-amp/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/operaciones-ilegales"
+   },
+   {
+    "t": "MetaForge, repaires et codes (en anglais)",
+    "u": "https://metaforge.app/gta-6/gta-6-gang-operations-locations"
+   },
+   {
+    "t": "AllThings.How, codes de coffres (en anglais)",
+    "u": "https://allthings.how/gta-6-robbery-safe-codes/"
+   },
+   {
+    "t": "KeenGamer, codes et emplacements (en anglais)",
+    "u": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+   },
+   {
+    "t": "Dexerto, codes de coffres (en anglais)",
+    "u": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/"
+   },
+   {
+    "t": "FinalBoss, les 39 emplacements (en anglais)",
+    "u": "https://finalboss.io/gta-6-gang-operations"
+   }
+  ]
+ },
+ {
   "slug": "guide-meilleures-modifs-voitures-gta-6",
   "date": "2026-12-27T14:50:00+01:00",
   "cat": "guide",
@@ -5855,7 +6264,7 @@
   "date": "2026-11-25T12:45:00+01:00",
   "cat": "guide",
   "title": "Codes de coffres-forts dans GTA 6 : où les trouver et que faire sans code",
-  "chapo": "Dans GTA 6, les codes de coffre changent à chaque braquage : inutile de chercher une liste. Fouille les gardes neutralisés, les post-it et les écrans d'ordinateur, sinon crochète le coffre ou fais-le sauter aux explosifs. Un seul code fixe circule : 0420 pour la mission Lab Fees (à tester).",
+  "chapo": "Dans GTA 6, les codes des magasins et des banques changent à chaque braquage : inutile de chercher une liste. Fouille les gardes neutralisés, les post-it et les écrans d'ordinateur, sinon crochète le coffre ou fais-le sauter aux explosifs. Exception : les repaires de gangs, où les codes sont fixes et connus.",
   "img": "assets/rs_jason_lucia_coffre.jpg",
   "topics": [
    "gta-6-argent",
@@ -5866,7 +6275,7 @@
     "retenir": [
      [
       "Codes",
-      "aléatoires, différents à chaque braquage (selon Playnews)"
+      "aléatoires dans les magasins et les banques, fixes dans les repaires de gangs"
      ],
      [
       "Où chercher",
@@ -5886,7 +6295,15 @@
      ]
     ]
    },
-   "Tu as le coffre devant toi, l'alarme tourne et le code te manque ? Les codes de braquage sont générés au hasard, même dans un magasin déjà visité, donc les listes qui circulent ne servent à rien, selon Playnews. Voici où regarder et comment t'en passer. Pour la méthode complète, voir notre guide du braquage de bijouterie.",
+   "Tu as le coffre devant toi, l'alarme tourne et le code te manque ? Dans les magasins et les banques, les codes sont générés au hasard, même si tu y es déjà passé, donc une liste ne sert à rien, selon Playnews. Dans les repaires de gangs, c'est l'inverse : KeenGamer et AllThings.How donnent des codes fixes. Voici où regarder et comment t'en passer. Pour la méthode complète, voir notre guide du braquage de bijouterie.",
+   {
+    "liens": [
+     [
+      "Les 16 codes fixes des repaires de gangs",
+      "guide-operations-illegales-gangs-gta-6.html"
+     ]
+    ]
+   },
    {
     "h2": "Où trouver le code d'un coffre dans GTA 6 ?"
    },
@@ -5926,7 +6343,7 @@
    {
     "h2": "Questions fréquentes"
    },
-   "Les codes de coffre sont-ils toujours les mêmes ? Non, ils changent à chaque braquage, sauf cas particulier comme Lab Fees (à confirmer).",
+   "Les codes de coffre sont-ils toujours les mêmes ? Non dans les magasins et les banques, où ils changent à chaque braquage. Oui dans presque tous les repaires de gangs, selon KeenGamer et AllThings.How.",
    "Peut-on ouvrir un coffre sans code ? Oui, par crochetage, Snap Gun ou explosifs.",
    "À quoi sert le mode Focus ? Il met en évidence les objets interactifs, comme les post-it, autour du coffre."
   ],
@@ -5938,10 +6355,19 @@
    {
     "t": "Ayther",
     "u": "https://ayther.fr/gta-6-code-laboratoire/"
+   },
+   {
+    "t": "AllThings.How, codes de coffres (en anglais)",
+    "u": "https://allthings.how/gta-6-robbery-safe-codes/"
+   },
+   {
+    "t": "KeenGamer, codes et emplacements (en anglais)",
+    "u": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "Codes de coffres-forts GTA 6 : où les trouver"
+  "seo": "Codes de coffres-forts GTA 6 : où les trouver",
+  "updated": "2026-12-28T11:35:00+01:00"
  },
  {
   "slug": "2026-11-25-mini-jeux-simplifies-option-cachee-gta-6",

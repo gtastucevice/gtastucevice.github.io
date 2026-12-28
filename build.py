@@ -787,6 +787,7 @@ HUB_TOP = {
             ("Animaux uniques de la chasse (Bret)", "11 250 à 28 250 $ par animal intact (9 en tout)", "chapitre 2, avec Jason", "guide-chasse-animaux-uniques-gta-6"),
             ("Les 25 base jumps (prime Berserker)", "20 000 $ une seule fois, selon Vandal et GTAVice.net", "dès le début, avec un parachute", "guide-base-jump-parachute-gta-6"),
             ("Bijouteries", "9 000 à 25 000 $ par casse", "chapitre 3", "guide-braquage-bijouterie-gta-6"),
+            ("Repaires de gangs (39 opérations illégales)", "9 000 à 32 100 $ de butin annoncé, sur trois fiches relevées dans notre partie", "dès le début, selon le repaire", "guide-operations-illegales-gangs-gta-6"),
             ("Voitures avec traceur (Pay 'n' Spray)", "environ 4 000 $ ou plus par voiture", "début du chapitre 3", "guide-gagner-argent-rapidement-gta-6"),
             ("Voitures sans traceur pour Moses", "un peu plus de 1 000 $ par voiture", "chapitre 2", "guide-gagner-argent-rapidement-gta-6"),
         ],

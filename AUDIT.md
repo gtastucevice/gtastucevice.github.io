@@ -50,3 +50,6 @@ S'il faut numéroter les points D1 à D13, ajoute les numéros en face des ligne
 
 ## 28/12 (tâche du matin)
 - C « guide-avion-helicoptere-gta-6 » NON faite : la lecture de PC Gamer et de Metaforge a été refusée (PROVENANCE_REQUIRED, permission sans réponse) et la recherche web ne renvoie que des titres. Rien n'a été réécrit pour ne pas inventer de faits. Prochaine action du matin : retenter cette page (lire PC Gamer, Metaforge, PowerPyx, DotEsports) ; si la lecture est encore refusée, passer à « guide-100-pourcent-gta-6 ».
+
+## 28/12 (nouvel article, 11h07)
+- Nouvelle page guide-operations-illegales-gangs-gta-6 (39 repaires, 16 codes). Les codes sont FIXES dans les repaires de gangs, aléatoires dans les magasins et banques (KeenGamer, AllThings.How) : guide-coffres-codes-braquage-gta-6 corrigé en ce sens, ne pas remettre « tous les codes sont aléatoires ». Ligne ajoutée à HUB_TOP argent.
