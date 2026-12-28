@@ -53,3 +53,6 @@ S'il faut numéroter les points D1 à D13, ajoute les numéros en face des ligne
 
 ## 28/12 (nouvel article, 11h07)
 - Nouvelle page guide-operations-illegales-gangs-gta-6 (39 repaires, 16 codes). Les codes sont FIXES dans les repaires de gangs, aléatoires dans les magasins et banques (KeenGamer, AllThings.How) : guide-coffres-codes-braquage-gta-6 corrigé en ce sens, ne pas remettre « tous les codes sont aléatoires ». Ligne ajoutée à HUB_TOP argent.
+
+## 28/12 (tâche du soir)
+- Aucune actu forte et vérifiable dans les dernières 24 h : consolidation. C « guide-100-pourcent-gta-6 » faite le 28/12 : 35 objectifs recoupés (GTABase, GTABoss, Xboxygen du 14/12, KeenGamer), désaccords tranchés (stick-ups 50 sur 91, billets marqués 250 000 $), durée 100–120 h (100 %) vs ~200 h (platine). build.py accepte maintenant les liens [texte](https://…) dans les paragraphes et les étapes. Aucune capture de Roméo sur ce menu. Prochaine action du matin : retenter « guide-avion-helicoptere-gta-6 », sinon « guide-lieux-evenements-caches-gta-6 ».

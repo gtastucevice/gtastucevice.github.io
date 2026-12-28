@@ -3290,8 +3290,8 @@
   "slug": "guide-100-pourcent-gta-6",
   "date": "2026-11-27T12:40:00+01:00",
   "cat": "guide",
-  "title": "100 % dans GTA 6 : la liste des objectifs chiffrés (gangs, braquages, cascades, drones…) et par quoi commencer",
-  "chapo": "Pour atteindre les 100 % de GTA 6, il faut notamment 39 opérations de gangs, 22 braquages de banque, 300 cascades et 42 médailles d'or au stand de tir. Voici la liste chiffrée, dans l'ordre conseillé, selon KeenGamer (à vérifier en jeu).",
+  "title": "100 % dans GTA 6 : les 35 objectifs chiffrés, ce qui pèse le plus et l'ordre pour les finir",
+  "chapo": "Le 100 % de GTA 6 repose sur 35 objectifs : l'histoire pèse 50 %, les tâches (gangs, braquages, reventes) 27 %, l'exploration 20 % et les découvertes 3 %. Aucun n'est ratable, et il faut compter 100 à 120 heures.",
   "img": "assets/rs_vice_city_24.jpg",
   "topics": [
    "gta-6-debuter",
@@ -3301,76 +3301,286 @@
    {
     "retenir": [
      [
-      "Quoi",
-      "Les objectifs chiffrés pour la complétion à 100 %"
-     ],
-     [
-      "Source",
-      "Guide de trophées de KeenGamer, pas Rockstar : à vérifier en jeu"
+      "Combien d'objectifs",
+      "35, répartis en quatre blocs : histoire 50 %, tâches 27 %, exploration 20 %, découvertes 3 %"
      ],
      [
       "Durée",
-      "Environ 200 h pour le platine (estimation)"
+      "100 à 120 h pour le 100 % (estimation GTABase) ; environ 200 h pour le platine (estimation KeenGamer, trophées compris)"
      ],
      [
-      "Trophée lié",
-      "« A Long Road » : atteindre 100 % de complétion"
+      "Ratable ?",
+      "Non pour le 100 % (GTABase). Seule la méditation de Lucia, côté trophée « Positive Mental Attitude », est à faire tôt (à tester)"
      ],
      [
-      "Bon à savoir",
-      "Pas de replay de mission : sauvegarde à la main"
+      "Cheats",
+      "Ils coupent sauvegardes et trophées pendant la session (KeenGamer)"
+     ],
+     [
+      "Notre état",
+      "Chiffres compilés depuis trois checklists, pas encore vérifiés en jeu : aucune capture de notre partie sur le menu 100 %"
+     ],
+     [
+      "Notre conseil",
+      "Garde les gros compteurs (cascades, drones, gangs) pour après l'histoire et coche-les au fil de l'eau"
      ]
     ]
    },
-   "Le 100 % de GTA 6 ne demande pas de tout ramasser : il exige une partie de chaque activité. KeenGamer a publié une feuille de route chiffrée, et on te la reformule ici. Ce sont les chiffres du site, pas ceux de Rockstar, et on ne les a pas tous vérifiés en jeu : lis « à tester » partout.",
+   "Le 100 % de GTA 6 n'exige pas de tout ramasser : chaque activité a un quota, et l'histoire seule vaut la moitié du total. On a recoupé [GTABase](https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist), [GTABoss](https://www.gtaboss.gg/gta-6/100-percent-completion-checklist) et [Xboxygen](https://www.xboxygen.com/en/News-en/377204-gta-6-100-percent-completion-checklist), qui comptent les mêmes 35 objectifs et les mêmes pondérations. Ce sont des checklists de sites, pas une liste de Rockstar : les quotas se vérifient dans le menu Progression de ta partie.",
    {
-    "h2": "Quels sont les objectifs à atteindre pour les 100 % de GTA 6 ?"
+    "h2": "Comment est calculé le 100 % de GTA 6 ?"
    },
-   "Selon KeenGamer, voici le total à viser :",
-   "1. 39 opérations de gangs à braquer.",
-   "2. 22 braquages de banque et 8 coffres de banque (ils se débloquent au chapitre 4).",
-   "3. 7 prêts sur salaire.",
-   "4. 100 tâches optionnelles.",
-   "5. 42 médailles d'or au stand de tir et 42 courses de drone.",
-   "6. 300 cascades (le trophée « Cunning Stunts » en demande 250 uniques).",
-   "7. 70 défis sur 80 : tout est dans notre guide des défis.",
-   "8. 15 objectifs de chasse de Bret, 200 véhicules de base scannés et 100 espèces d'animaux.",
+   {
+    "table": {
+     "cols": [
+      "Bloc",
+      "Poids",
+      "Contenu"
+     ],
+     "rows": [
+      [
+       "Histoire",
+       "50 %",
+       "L'histoire principale, 1 objectif"
+      ],
+      [
+       "Tâches",
+       "27 %",
+       "11 objectifs : tâches optionnelles, gangs, braquages, prêts, reventes, coffres"
+      ],
+      [
+       "Exploration et activités",
+       "20 %",
+       "20 objectifs à 1 % chacun : cascades, drones, défis, collections, sports…"
+      ],
+      [
+       "Découvertes",
+       "3 %",
+       "3 objectifs : véhicules scannés, armes, animaux"
+      ]
+     ],
+     "note": "Pondérations identiques sur GTABase, GTABoss et Xboxygen."
+    }
+   },
+   {
+    "h2": "Quels sont les objectifs du bloc « tâches » (27 %) ?"
+   },
+   {
+    "table": {
+     "cols": [
+      "Objectif",
+      "Quota",
+      "Poids"
+     ],
+     "rows": [
+      [
+       "Tâches optionnelles",
+       "100",
+       "6 %"
+      ],
+      [
+       "Opérations de gangs",
+       "39 sur 39",
+       "3 %"
+      ],
+      [
+       "Braquages de banque",
+       "22 sur 22",
+       "2 %"
+      ],
+      [
+       "Prêts sur salaire",
+       "7 sur 7",
+       "2 %"
+      ],
+      [
+       "Smash 'N' Grabs",
+       "34 sur 35",
+       "2 %"
+      ],
+      [
+       "Stick-ups (commerces)",
+       "50 sur 91",
+       "2 %"
+      ],
+      [
+       "Narcotiques revendus",
+       "100 000 $",
+       "2 %"
+      ],
+      [
+       "Bijoux revendus",
+       "100 000 $",
+       "2 %"
+      ],
+      [
+       "Billets marqués blanchis",
+       "250 000 $",
+       "2 %"
+      ],
+      [
+       "Coffres de banque",
+       "8 sur 8",
+       "2 %"
+      ],
+      [
+       "Véhicules revendus",
+       "200 000 $",
+       "2 %"
+      ]
+     ],
+     "note": "Quotas de GTABase et GTABoss ; voir plus bas pour les deux points où Xboxygen diffère."
+    }
+   },
+   "Les gangs, les banques et les coffres sont les plus longs. Pour les 39 repaires, notre guide des opérations illégales les liste un par un ; pour les banques, voir notre guide du braquage de banque. GTABase précise que 19 opérations de gangs se cochent toutes seules avec l'histoire : il t'en reste donc 20 à faire à la main (à vérifier dans ta partie).",
+   {
+    "h2": "Quand deux checklists divergent, laquelle croire ?"
+   },
+   "Trois chiffres posent problème, et on tranche à chaque fois pour le quota le plus exigeant, parce que mieux vaut en faire trop que passer à côté. Stick-ups : [GTABase](https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist) et [GTABoss](https://www.gtaboss.gg/gta-6/100-percent-completion-checklist) demandent 50 sur 91, [Xboxygen](https://www.xboxygen.com/en/News-en/377204-gta-6-100-percent-completion-checklist) écrit « 100 commerces ». On retient 50 sur 91, deux checklists interactives contre une. Billets marqués : 250 000 $ chez GTABase et GTABoss, 100 000 $ chez Xboxygen ; on retient 250 000 $ pour la même raison. Tâches optionnelles : Xboxygen parle de « 100 % des missions optionnelles » au lieu de 100 tâches, ce qui est une formulation, pas un désaccord de fond. Le compteur du menu Progression de ta partie tranchera : on le vérifiera quand on y sera.",
+   {
+    "h2": "Que faut-il faire pour l'exploration et les activités (20 %) ?"
+   },
+   {
+    "table": {
+     "cols": [
+      "Objectif (1 % chacun)",
+      "Quota"
+     ],
+     "rows": [
+      [
+       "Cascades",
+       "300 sur 397"
+      ],
+      [
+       "Courses de drone",
+       "42 sur 42 (14 lieux, 3 par lieu)"
+      ],
+      [
+       "Médailles d'or au stand de tir",
+       "42 sur 42"
+      ],
+      [
+       "Défis",
+       "70 sur 80"
+      ],
+      [
+       "Courses uniques gagnées",
+       "30 sur 40"
+      ],
+      [
+       "Médailles d'or des défis de course",
+       "10 sur 13"
+      ],
+      [
+       "Styles découverts",
+       "70 sur 79"
+      ],
+      [
+       "Paniers de basket",
+       "90 sur 100"
+      ],
+      [
+       "Magazines, livres et BD",
+       "30 sur 34"
+      ],
+      [
+       "Méditations",
+       "15 sur 18"
+      ],
+      [
+       "Flamants à la cocaïne détruits",
+       "100 sur 125"
+      ],
+      [
+       "Découvertes sous-marines",
+       "33 sur 33"
+      ],
+      [
+       "Cartes à collectionner",
+       "15 sets sur 18"
+      ],
+      [
+       "Trésors de Kenton",
+       "5 sur 7"
+      ],
+      [
+       "Adversaires de billard",
+       "5 sur 7"
+      ],
+      [
+       "Mini-golf",
+       "2 sur 3"
+      ],
+      [
+       "Jeux vidéo joués",
+       "4 sur 4"
+      ],
+      [
+       "Playlists uniques",
+       "2 sur 2"
+      ],
+      [
+       "Objectifs de chasse de Bret",
+       "15 sur 15"
+      ],
+      [
+       "Scans WAiNK (voir ci-dessous)",
+       "100"
+      ]
+     ],
+     "note": "Chiffres identiques sur les trois checklists, sauf Kenton (5 sur 7 ou simplement 5, selon l'affichage)."
+    }
+   },
+   "Les cascades sont le plus gros compteur : 300 sur 397, alors que le trophée « Cunning Stunts » n'en veut que 250 uniques (KeenGamer). Les défis (70 sur 80) sont détaillés dans notre guide des défis, et les cartes dans notre guide des cartes à collectionner.",
+   {
+    "h2": "Que faut-il découvrir pour les 3 % restants ?"
+   },
+   "Trois objectifs à 1 % : étudier 100 espèces animales sur 255, trouver 50 armes standard sur 66 et scanner 200 modèles de véhicules sur 277 avec le téléphone (le dénominateur 277 vient de GTABase et Xboxygen ; GTABoss n'affiche que « 200 »). Le plus sûr est de scanner chaque voiture que tu croises : voir notre guide de l'appli WAiNK. Les animaux comptent sans les chasser, avec les jumelles.",
    {
     "h2": "Dans quel ordre faire le 100 % de GTA 6 ?"
    },
-   "Commence par l'histoire et les activités importantes, en scannant les véhicules avec WAiNK et en étudiant la faune dès le début : KeenGamer compte 60 à 80 heures pour cette étape. Ensuite viennent les gros compteurs (gangs, braquages, cascades, drones, défis), autour de 100 heures. Les quêtes de personnages et les trophées restants prennent 10 à 20 heures. Pour la liste des trophées, voir notre guide des trophées.",
+   "On propose cet ordre, qui reprend la feuille de route de [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/) (60 à 80 h pour l'histoire et les bases, environ 100 h pour les gros compteurs, 10 à 20 h pour les restes) : d'abord l'histoire, en scannant véhicules et animaux dès le début ; ensuite les braquages, gangs et reventes, qui rapportent aussi de l'argent ; puis les cascades, drones, défis et le stand de tir, qui se font en séries ; enfin les collections et les quotas oubliés repérés dans le menu Progression. Les trois checklists ne donnent pas de durée, sauf GTABase : 100 à 120 h pour le 100 %. L'écart avec les 200 h de KeenGamer vient du platine, qui ajoute des trophées hors 100 %. On retient donc 100 à 120 h pour le seul 100 %, en estimation.",
    {
-    "h2": "Y a-t-il des trophées à ne pas rater ?"
+    "h2": "Quelles erreurs éviter pendant le 100 % ?"
    },
-   "Un seul est signalé comme ratable : « Positive Mental Attitude », qui demande de méditer aux 18 endroits requis. Le guide recommande de faire la méditation de Lucia à la maison de Jason pendant le chapitre 1, avant de partir, car elle devient inaccessible ensuite (à tester). Comme il n'y a ni replay de mission ni New Game Plus, garde plusieurs sauvegardes manuelles : le jeu propose 15 emplacements.",
-   {
-    "h2": "Les cheats bloquent-ils le 100 % ?"
-   },
-   "Oui : KeenGamer précise que les codes désactivent sauvegardes et trophées pendant la session. Garde-les pour plus tard, ou lis notre page des codes.",
+   "Ne pas activer de cheat : [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/) précise que les codes désactivent sauvegardes et trophées pendant la session (notre page des codes détaille quand ils s'ouvrent). Ne pas compter sur un replay de mission : il n'y en a pas, donc fais des sauvegardes manuelles avant les moments importants (15 emplacements d'après KeenGamer). Et ne pas courir après la méditation de Lucia trop tard : KeenGamer conseille de la faire à la maison de Jason pendant le chapitre 1, car elle devient inaccessible ensuite (à tester). C'est le seul point ratable signalé, et il concerne le trophée « Positive Mental Attitude », pas le 100 %.",
    {
     "h2": "Questions fréquentes"
    },
    {
     "h2": "Combien d'heures pour le 100 % de GTA 6 ?"
    },
-   "Environ 200 heures pour le platine d'après KeenGamer, c'est une estimation.",
+   "100 à 120 heures d'après GTABase, en estimation. Le platine, lui, est donné autour de 200 heures par KeenGamer.",
    {
-    "h2": "Faut-il tout collecter pour les 100 % ?"
+    "h2": "Faut-il tout collecter pour avoir 100 % ?"
    },
-   "Non, il faut seulement une partie de chaque activité, d'après le même guide.",
+   "Non : chaque activité a un quota (300 cascades sur 397, 100 animaux sur 255, 200 véhicules sur 277…), pas la totalité.",
    {
-    "h2": "Peut-on refaire une mission ratée ?"
+    "h2": "Peut-on rater le 100 % de GTA 6 ?"
    },
-   "Non, il n'y a pas de replay de mission : sauvegarde avant les moments importants."
+   "Selon GTABase, rien n'est ratable pour le 100 %. Le seul point à surveiller, la méditation de Lucia, concerne un trophée et reste à tester."
   ],
   "sources": [
    {
-    "t": "KeenGamer (guide des trophées)",
+    "t": "GTABase : checklist de complétion à 100 %",
+    "u": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "t": "GTABoss : checklist de complétion à 100 %",
+    "u": "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"
+   },
+   {
+    "t": "Xboxygen : checklist 100 % (14/12/2026)",
+    "u": "https://www.xboxygen.com/en/News-en/377204-gta-6-100-percent-completion-checklist"
+   },
+   {
+    "t": "KeenGamer : guide des trophées (platine)",
     "u": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
    }
   ],
   "credit": "Image : Rockstar Games (capture officielle)",
-  "seo": "100 % GTA 6 : tous les objectifs et par quoi commencer"
+  "seo": "100 % GTA 6 : les 35 objectifs chiffrés et l'ordre à suivre",
+  "updated": "2026-12-28T18:45:00+01:00"
  },
  {
   "slug": "guide-lieux-evenements-caches-gta-6",

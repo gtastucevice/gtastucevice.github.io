@@ -17,6 +17,10 @@ CATS = {"actu": "Actu", "test": "Tests", "astuce": "Astuces", "secret": "Secrets
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 
 e = lambda s: html.escape(str(s), quote=True)
+_ML = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)')
+def ml(s):
+    # texte échappé, avec liens de sources [texte](https://…) rendus en <a>
+    return _ML.sub(lambda m: f'<a href="{m.group(2)}" target="_blank" rel="noopener">{m.group(1)}</a>', e(s))
 
 
 def fr_date(iso):
@@ -432,7 +436,7 @@ def body_html(a):
         if isinstance(b, dict) and "h2" in b:
             maybe(b["h2"], 3)
         if isinstance(b, str):
-            out.append(f"<p>{e(b)}</p>")
+            out.append(f"<p>{ml(b)}</p>")
             since += 1
             maybe(b, 4)
         elif "h2" in b:
@@ -441,7 +445,7 @@ def body_html(a):
             toc.append((sid, b["h2"]))
             out.append(f'<h2 class="sec2" id="{sid}">{e(b["h2"])}</h2>')
         elif "steps" in b:
-            out.append('<ol class="steps">' + "".join(f"<li><strong>{e(s['t'])}</strong>{e(s['d'])}</li>" for s in b["steps"]) + "</ol>")
+            out.append('<ol class="steps">' + "".join(f"<li><strong>{e(s['t'])}</strong>{ml(s['d'])}</li>" for s in b["steps"]) + "</ol>")
             since += 2
         elif "retenir" in b:  # tableau « À retenir » : {"retenir": [["Où", "..."], ["Prix", "..."]]}
             rows = "".join(f'<tr><th scope="row">{e(r[0])}</th><td>{e(r[1])}</td></tr>' for r in b["retenir"])
