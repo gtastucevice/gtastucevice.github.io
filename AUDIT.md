@@ -47,3 +47,6 @@ S'il faut numéroter les points D1 à D13, ajoute les numéros en face des ligne
 
 ## 27/12 (tâche du soir)
 - Aucune actu forte dans les dernières 24 h (patch du 8/12 et ventes déjà couverts) : consolidation à la place. C « guide-voitures-plus-rapides-gta-6 » faite le 27/12 : classement WAiNK recoupé (Dexerto 15/12, GameLeap 4/12, Beebom 21/11), divergence Thrax 9,2 vs 8,7 tranchée, aucun km/h mesuré (dit clairement), tableau top 10, captures de Roméo sans prétendre mesurer. Prochaine action du matin : C « guide-avion-helicoptere-gta-6 ».
+
+## 28/12 (tâche du matin)
+- C « guide-avion-helicoptere-gta-6 » NON faite : la lecture de PC Gamer et de Metaforge a été refusée (PROVENANCE_REQUIRED, permission sans réponse) et la recherche web ne renvoie que des titres. Rien n'a été réécrit pour ne pas inventer de faits. Prochaine action du matin : retenter cette page (lire PC Gamer, Metaforge, PowerPyx, DotEsports) ; si la lecture est encore refusée, passer à « guide-100-pourcent-gta-6 ».
