@@ -406,7 +406,7 @@ def randy_html():
     return ('<div class="randy"><p class="rv-leg"><span class="rv-fixe"><i></i>Lieu fixe</span><span class="rv-varie"><i></i>Peut varier</span><span class="rv-randy"><i></i>Randy (livraison)</span></p>'
             f'<figure class="map" data-map data-tuiles>{ctrl}<svg viewBox="0 0 {W} {H}" role="group" aria-label="Carte de l\'est de Leonida avec les 22 voitures de Randy">'
             f'<defs><clipPath id="rv-clip"><path d="M0 {PH} V9 A9 9 0 0 1 9 0 H{TW - 9} A9 9 0 0 1 {TW} 9 V{PH} Z"/></clipPath></defs>'
-            f'<image href="/assets/carte-leonida-est-hd.webp" width="{W}" height="{H}" preserveAspectRatio="none"/>{"".join(traits)}</svg>'
+            f'<image data-hd="/assets/carte-leonida-est-zoom.webp" href="/assets/carte-leonida-est-hd.webp" width="{W}" height="{H}" preserveAspectRatio="none"/>{"".join(traits)}</svg>'
             '<figcaption>Carte officielle : Rockstar Games. Captures en jeu et repères : GTASTUCE VICE. Une silhouette remplace les voitures pas encore photographiées.</figcaption></figure>'
             '<div class="spot-info" aria-live="polite"><p class="si-hint">Touche une voiture pour voir où elle est. Zoome pour séparer celles qui sont côte à côte.</p></div>'
             f'<ol class="rv-list">{"".join(items)}</ol>{lien}</div>'

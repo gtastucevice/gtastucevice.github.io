@@ -41,7 +41,7 @@
 (function () {
   document.querySelectorAll('[data-map]').forEach(function (fig) {
     var svg = fig.querySelector('svg'); if (!svg) return;
-    var vb = svg.viewBox.baseVal, B = { x: 0, y: 0, w: vb.width || 400, h: vb.height || 500 }, v = { x: 0, y: 0, w: B.w, h: B.h }, TU = fig.hasAttribute('data-tuiles'), MIN = B.w * (TU ? 1 / 3 : 0.4);
+    var vb = svg.viewBox.baseVal, B = { x: 0, y: 0, w: vb.width || 400, h: vb.height || 500 }, v = { x: 0, y: 0, w: B.w, h: B.h }, TU = fig.hasAttribute('data-tuiles'), MIN = B.w * (TU ? 1 / 4 : 0.4), HD = svg.querySelector('image[data-hd]');
     var anim = null;
     function apply() {
       svg.setAttribute('viewBox', v.x + ' ' + v.y + ' ' + v.w + ' ' + v.h);
@@ -51,6 +51,11 @@
       svg.querySelectorAll('.pg').forEach(function (g) { g.setAttribute('transform', 'scale(' + s + ')'); });
       svg.querySelectorAll('.lbl text').forEach(function (t) { t.style.fontSize = (13 * Math.pow(1 / k, 0.75)) + 'px'; });
       fig.classList.toggle('zoomed', k > 1.05);
+      if (HD && (k > 1.05 || fig.classList.contains('map-full'))) { // fond détaillé : chargé au premier zoom seulement, posé une fois prêt
+        var bas = HD, im = new Image(); HD = null;
+        im.onload = function () { var n = bas.cloneNode(); n.removeAttribute('data-hd'); n.setAttribute('href', im.src); bas.after(n); };
+        im.src = bas.dataset.hd;
+      }
     }
     function clamp() {
       v.w = Math.min(B.w, Math.max(MIN, v.w)); v.h = v.w * B.h / B.w;
