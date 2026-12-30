@@ -1,5 +1,170 @@
 [
   {
+    "slug": "2026-12-30-relation-jason-lucia-baisse-plus-vite-patch-gta-6",
+    "date": "2026-12-30T11:30:00+01:00",
+    "cat": "actu",
+    "title": "GTA 6 : la relation de Jason et Lucia baisserait deux fois plus vite depuis un patch",
+    "chapo": "Ta jauge de couple chute sans raison dans GTA 6 ? Un dataminer affirme que Rockstar a durci le système sans le dire : 3 heures à l'horloge du jeu avant la baisse, au lieu de 6, et moins de points gagnés à deux. Rockstar n'a rien confirmé. Voici ce qu'on sait et comment limiter la casse.",
+    "img": "assets/rs_jason_lucia_03.jpg",
+    "img_alt": "Lucia accoudée à la portière d'une voiture, Jason au volant, dans GTA 6",
+    "topics": [
+      "gta-6-debuter"
+    ],
+    "credit": "Image : Rockstar Games (capture officielle)",
+    "seo": "Relation Jason et Lucia GTA 6 : elle baisserait plus vite",
+    "quick": "Selon le dataminer Tex2, la relation de Jason et Lucia commence à baisser après 3 heures dans le jeu passées séparés (environ 15 minutes réelles), contre 6 avant un patch récent. Rockstar n'a rien confirmé. Pour limiter la baisse, prends des nouvelles avec « Check In » dès que l'option s'affiche, ou rentre à la planque.",
+    "body": [
+      {
+        "retenir": [
+          [
+            "Ce qui aurait changé",
+            "la baisse démarre après 3 heures dans le jeu au lieu de 6, et plusieurs activités rapportent moins de points"
+          ],
+          [
+            "En temps réel",
+            "environ 15 minutes loin l'un de l'autre"
+          ],
+          [
+            "Qui le dit",
+            "le dataminer Tex2, sur GTAForums. Rockstar n'a rien annoncé ni confirmé"
+          ],
+          [
+            "Quoi faire",
+            "flèche droite maintenue, puis « Check In » dès que l'option apparaît. À la planque, le compteur est en pause"
+          ]
+        ]
+      },
+      "Tu joues une petite heure en solo avec Jason, et le couple a perdu un niveau. Tu n'es peut-être pas en cause. Depuis le 29 décembre, plusieurs sites relaient la même découverte : une mise à jour de GTA 6 aurait rendu la relation plus dure à garder au maximum, sans une ligne dans les notes de patch. Toutes ces infos viennent d'une seule personne, donc on les donne au conditionnel. Et nous ne les avons pas mesurées nous-mêmes.",
+      {
+        "h2": "Qu'est-ce qui aurait changé dans la relation de Jason et Lucia ?"
+      },
+      "Voici ce que Tex2, un dataminer connu de la communauté, a publié sur GTAForums, d'après Dexerto, VICE et GameRant :",
+      {
+        "table": {
+          "cols": [
+            "Point du système",
+            "Avant le patch",
+            "Maintenant, selon Tex2"
+          ],
+          "rows": [
+            [
+              "Temps séparés avant la baisse",
+              "6 heures dans le jeu",
+              "3 heures dans le jeu (environ 15 minutes réelles)"
+            ],
+            [
+              "Points gagnés à deux",
+              "Non précisé",
+              "Moins de points pour beaucoup d'activités, sans chiffre"
+            ],
+            [
+              "Dormir ou avancer dans les missions",
+              "Non précisé",
+              "Le saut dans le temps peut coûter 5 points"
+            ],
+            [
+              "Compteur à la planque",
+              "En pause",
+              "Toujours en pause"
+            ],
+            [
+              "Effet de « Check In »",
+              "Remet le compteur à zéro",
+              "Remet toujours le compteur à zéro"
+            ]
+          ],
+          "note": "Informations non confirmées par Rockstar. « Non précisé » : les articles lus ne donnent pas la valeur."
+        }
+      },
+      {
+        "h2": "Pourquoi la relation baisse même quand tu prends des nouvelles ?"
+      },
+      "À cause d'un problème de timing. Quand Jason et Lucia se séparent, l'option « Check In » (prendre des nouvelles) met environ 15 minutes réelles à apparaître. Or, c'est aussi le temps qu'il faut maintenant pour que la baisse commence. Tu peux donc perdre 5 points avant même d'avoir pu envoyer un message. Avant le changement, tu avais environ 15 minutes de marge en plus, explique VICE.",
+      {
+        "h2": "Comment empêcher la relation de baisser dans GTA 6 ?"
+      },
+      "Les réflexes utiles restent les mêmes, il faut juste les avoir plus souvent :",
+      {
+        "steps": [
+          {
+            "t": "Prends des nouvelles vite : ",
+            "d": "maintiens la flèche droite et choisis « Check In », pas « Meet Up ». Un message, un appel ou un selfie suffit, selon GameSpot."
+          },
+          {
+            "t": "Fais tes pauses à la planque : ",
+            "d": "le compteur ne tourne pas quand tu es à la maison. C'est le meilleur endroit pour poser la manette."
+          },
+          {
+            "t": "Joue à deux dès que tu peux : ",
+            "d": "braquages, salle de sport, basket, billard ou mini-golf font monter la relation, d'après GameRiv."
+          },
+          {
+            "t": "Réponds à ton partenaire : ",
+            "d": "ignorer ses messages ou démarrer sans lui fait baisser le niveau (GameSpot)."
+          },
+          {
+            "t": "Regroupe tes activités en solo : ",
+            "d": "prends des nouvelles avant et après une longue session seul, conseille GameRiv."
+          }
+        ]
+      },
+      {
+        "liens": [
+          [
+            "Les 4 niveaux de relation et tout ce qui les fait monter",
+            "guide-relation-jason-lucia-gta-6.html"
+          ],
+          [
+            "Les points de non-retour à connaître avant d'avancer dans l'histoire",
+            "guide-points-de-non-retour-gta-6.html"
+          ]
+        ]
+      },
+      {
+        "h2": "Quel patch de GTA 6 a changé la relation ?"
+      },
+      "On ne sait pas. Ni VICE, ni Dexerto, ni Beebom ne donnent de numéro de version ou de date. Le dernier gros correctif connu est celui du 8 décembre, et ses notes ne parlent pas de la relation, selon GameRiv.",
+      "Un détail laisse penser que le problème n'est pas tout neuf. Dès le 9 décembre, GameSpot citait un joueur de Reddit qui avait perdu un niveau après environ 18 minutes passées seul à ne rien faire. Et le 11 décembre, GameRiv signalait des joueurs surpris par des baisses rapides. Ça ne prouve pas que le changement était déjà en place, mais les plaintes ne datent pas d'hier.",
+      {
+        "h2": "Faut-il croire cette info ?"
+      },
+      "Elle est sérieuse, mais pas confirmée. Pour : les chiffres sont précis et collent avec ce que des joueurs décrivent. Contre : une seule source, reprise par tout le monde, et aucun mot de Rockstar. Sous l'article de GameRant, un lecteur conteste d'ailleurs que dormir fasse perdre des points et dit n'avoir perdu un niveau que deux fois.",
+      "Pas de panique en tout cas : un niveau perdu se rattrape en passant du temps ensemble. Si tu ne vises pas le niveau maximum, tu peux continuer à jouer comme avant.",
+      {
+        "h2": "Questions fréquentes"
+      },
+      "Au bout de combien de temps la relation de Jason et Lucia baisse-t-elle ? Après 3 heures dans le jeu passées séparés, soit environ 15 minutes réelles, selon le dataminer Tex2. Rockstar n'a pas confirmé ce chiffre.",
+      "Est-ce que dormir fait baisser la relation dans GTA 6 ? C'est possible : Tex2 parle de 5 points perdus quand on saute du temps. Mais un joueur dit le contraire, et les guides conseillent toujours de dormir à deux à la planque pour se rapprocher.",
+      "Rockstar va-t-il revenir en arrière ? Rien ne le dit. Au 30 décembre 2026, nous n'avons trouvé aucune réaction du studio."
+    ],
+    "sources": [
+      {
+        "t": "Dexerto, le système de relation rendu plus difficile (30 décembre)",
+        "u": "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/"
+      },
+      {
+        "t": "VICE, les changements et le délai de Check In (29 décembre)",
+        "u": "https://www.vice.com/en/article/gta-6-update-jason-lucia-relationship-changes/"
+      },
+      {
+        "t": "GameRant, les changements absents des notes de patch (29 décembre)",
+        "u": "https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/"
+      },
+      {
+        "t": "Beebom, la découverte de Tex2 (30 décembre)",
+        "u": "https://beebom.com/gta-6-jason-lucia-relationship-system-nerfed/"
+      },
+      {
+        "t": "GameSpot, garder la relation au maximum (9 décembre)",
+        "u": "https://www.gamespot.com/articles/gta-6-how-to-keep-max-relationship-level/"
+      },
+      {
+        "t": "GameRiv, relation qui baisse trop vite (11 décembre)",
+        "u": "https://gameriv.com/gta-6-relationship-dropping-too-fast-fix/"
+      }
+    ]
+  },
+  {
     "slug": "guide-operations-illegales-gangs-gta-6",
     "date": "2026-12-28T11:35:00+01:00",
     "cat": "guide",
@@ -6434,6 +6599,15 @@
         "h2": "Que se passe-t-il si la relation baisse ?"
       },
       "Le jeu te prévient, mais ne te bloque jamais. Selon VGC, tu perds des dialogues et des options de mission, et une fin devient inaccessible ; au niveau le plus bas, des cinématiques spécifiques se déclenchent. Un passage scénarisé peut aussi faire baisser le niveau d'un cran, facile à rattraper. Le couple ne peut pas se séparer complètement.",
+      "Depuis fin décembre, un dataminer affirme aussi que la relation baisse deux fois plus vite qu'avant quand Jason et Lucia sont séparés (environ 15 minutes réelles). Rockstar ne l'a pas confirmé.",
+      {
+        "liens": [
+          [
+            "Relation qui baisse plus vite : ce qui aurait changé et quoi faire",
+            "2026-12-30-relation-jason-lucia-baisse-plus-vite-patch-gta-6.html"
+          ]
+        ]
+      },
       {
         "h2": "Où se passent les scènes intimes ?"
       },
@@ -6456,7 +6630,8 @@
       }
     ],
     "credit": "Image : Rockstar Games (capture officielle)",
-    "seo": "Relation Jason et Lucia GTA 6 : les 4 niveaux"
+    "seo": "Relation Jason et Lucia GTA 6 : les 4 niveaux",
+    "updated": "2026-12-30T11:30:00+01:00"
   },
   {
     "slug": "guide-coffres-codes-braquage-gta-6",
