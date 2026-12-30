@@ -49,3 +49,7 @@
 
 ## Vignettes de la carte de Randy (27/12), dans assets/voitures/
 - randy-vitello, randy-jubilee, randy-dubsta (session du 24/11), randy-tempesta (26/11), randy-growler (13/12) : modèle vérifié avec le nom affiché par le jeu. Voir README, « Carte des voitures de Randy ».
+
+## Ajout du 30/12 (partie du 30/12 sur PS5, vidéo « Grand Theft Auto VI_20261230195742.mp4 » de Roméo)
+- thrax-andrew-node-enregistrer-70000-gta-6.jpg : Pay 'n' Spray de Balsero, Thrax d'Andrew Node, vitesse 9,3, « Enregistrer » 70 000 $
+- thrax-kit-tout-terrain-elite-9985-gta-6.jpg : Wasteland Off-Road, kit tout-terrain Élite 9 985 $ sur la Thrax (course hors route +431, route -54)
