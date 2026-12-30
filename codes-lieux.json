@@ -16,7 +16,17 @@
    "indice": "Plan au mur de Brooks Boatworks.",
    "x": 415.8,
    "y": 715.7,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Entre par la porte « Stockage », au nord-est du bowling abandonné.",
+    "Plus discret : échelle sur le côté est, puis trappe du toit. Tu tombes juste à côté du bureau.",
+    "Le grand coffre est près de l'étagère avec deux quilles."
+   ],
+   "repere": {
+    "nom": "Pearl House Hair Salon",
+    "x": 419.9,
+    "y": 709.8
+   }
   },
   {
    "id": "cascara",
@@ -34,7 +44,17 @@
    "gain": "Argent, pistolet-mitrailleur Scrapper VF5C et Dominator Firebug garée devant.",
    "x": 369.5,
    "y": 644.6,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Le motel brûlé est sur la plage, côté Gellhorn Avenue.",
+    "Prends l'escalier au nord du bâtiment jusqu'au dernier étage.",
+    "Passe les barils bleus : le coffre est dans la pièce grillagée, au nord-ouest. Garde une bombe collante si c'est bloqué."
+   ],
+   "repere": {
+    "nom": "Gellhorn Outfitters",
+    "x": 380,
+    "y": 638.6
+   }
   },
   {
    "id": "brooks",
@@ -53,7 +73,12 @@
    "note": "Commence par ici : le même plan donne aussi les codes du bowling et du motel.",
    "x": 397.7,
    "y": 612.1,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Entre par les portes à volet, au sud-est de l'entrepôt principal.",
+    "Regarde à gauche et monte l'escalier.",
+    "Le coffre est contre le mur, après le billard."
+   ]
   },
   {
    "id": "sunrise",
@@ -70,7 +95,12 @@
    "indice": "Bloc-notes dans une cabane du camp.",
    "x": 689.9,
    "y": 1453.7,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Traverse le camp vers le sud, jusqu'au bord de l'eau.",
+    "Entre dans le dernier bâtiment, près du quai.",
+    "Le bon coffre est le plus gros, tout au fond."
+   ]
   },
   {
    "id": "nova",
@@ -88,7 +118,17 @@
    "gain": "Argent et Albany Manana.",
    "x": 783.5,
    "y": 1343.9,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Va au bout de la casse, au sud-est, jusqu'au bus scolaire jaune.",
+    "Entre dans le garage au volet blanc.",
+    "Le coffre est juste après la porte, le code écrit sur le mur derrière."
+   ],
+   "repere": {
+    "nom": "Burger Shot",
+    "x": 777.1,
+    "y": 1341.5
+   }
   },
   {
    "id": "palmer",
@@ -106,7 +146,17 @@
    "note": "Quelques joueurs ont eu 1887 : si 1886 est refusé, lis l'ordinateur.",
    "x": 508.8,
    "y": 1316.5,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Passe le portail et prends le bâtiment de gauche.",
+    "Monte à l'étage : le coffre est dans le coin du bureau.",
+    "L'ordinateur est en bas, sous l'escalier."
+   ],
+   "repere": {
+    "nom": "The White Clam",
+    "x": 517.7,
+    "y": 1301.5
+   }
   },
   {
    "id": "watson",
@@ -123,7 +173,12 @@
    "indice": "Dernière ligne d'un e-mail, sur l'ordinateur de la cuisine.",
    "x": 585.8,
    "y": 1298.8,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Entre dans la maison au portail fermé, à l'est de Watson Bay.",
+    "Monte à la cuisine, à l'étage.",
+    "Coffre noir sous le micro-ondes, l'ordinateur est à sa gauche."
+   ]
   },
   {
    "id": "farmfix",
@@ -141,7 +196,12 @@
    "gain": "Argent et fusil à pompe.",
    "x": 907.7,
    "y": 667.6,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Le labo est à la ferme McKittrick, sur Chastity Avenue.",
+    "Monte à l'étage et suis la passerelle jusqu'au bureau, au sud-est.",
+    "Plus discret : grimpe sur la clim, côté nord, puis passe par la lucarne au-dessus du bureau."
+   ]
   },
   {
    "id": "thirsty",
@@ -158,7 +218,12 @@
    "indice": "Année de création du gang, sur le drapeau noir près de la sortie arrière.",
    "x": 827.3,
    "y": 650.8,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Le bar est sur la route SR-27.",
+    "Entre dans le bar et va à droite, ou force la porte arrière, au nord-ouest.",
+    "Par l'arrière, le grand coffre est à droite en entrant, près du canapé."
+   ]
   },
   {
    "id": "janjak",
@@ -176,7 +241,17 @@
    "gain": "Argent, KZ-59 et Tulip rose.",
    "x": 899.2,
    "y": 907.9,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Le garage est juste au nord de Del Rio Boulevard. Entre par le nord.",
+    "Plus discret : échelle côté ouest, puis l'ouverture du toit au-dessus du bureau.",
+    "Le coffre est dans la pièce voisine du bureau."
+   ],
+   "repere": {
+    "nom": "Pay 'n' Spray",
+    "x": 911.5,
+    "y": 907.2
+   }
   },
   {
    "id": "sneakers",
@@ -193,7 +268,17 @@
    "indice": "Mot dans l'arrière-boutique de Drip Drops.",
    "x": 924.2,
    "y": 881.0,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Passe derrière Drip Drops, sur Del Rio Boulevard, et traverse la ruelle.",
+    "Monte à l'étage de l'immeuble d'en face.",
+    "Prends la troisième porte en partant de la droite, appartement 12."
+   ],
+   "repere": {
+    "nom": "Vetiver Minimarket",
+    "x": 923,
+    "y": 876.3
+   }
   },
   {
    "id": "casa",
@@ -211,7 +296,17 @@
    "gain": "Argent, fusil des Guardia et montre Crowex.",
    "x": 911.1,
    "y": 985.8,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "La maison abandonnée est près de NW 3rd Avenue.",
+    "Monte par l'échelle, côté ouest, puis entre par le toit.",
+    "Le coffre est à l'étage, au sud-ouest, caché par le bureau."
+   ],
+   "repere": {
+    "nom": "Rosita's Cuban Cafe",
+    "x": 896.8,
+    "y": 983.7
+   }
   },
   {
    "id": "saber-yard",
@@ -229,7 +324,12 @@
    "gain": "Argent et pistolet des Guardia.",
    "x": 882.9,
    "y": 1004.8,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Le chantier est près de Northbrook Drive, au bord du canal.",
+    "Va derrière le bâtiment nord.",
+    "Grimpe par la fenêtre ouverte : tu arrives dans le bureau du coffre."
+   ]
   },
   {
    "id": "saber-complexe",
@@ -248,7 +348,17 @@
    "note": "Le plan du bureau donne les trois codes des Guardia.",
    "x": 871.0,
    "y": 965.3,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Arrive par l'ouest, près de Westbrook Drive.",
+    "Prends la nacelle jaune jusqu'au toit.",
+    "La porte du toit donne directement sur l'étage du bureau."
+   ],
+   "repere": {
+    "nom": "Vice Auto Customs",
+    "x": 866.5,
+    "y": 984.7
+   }
   },
   {
    "id": "carrier",
@@ -266,7 +376,12 @@
    "gain": "Argent et montre Crowex.",
    "x": 800.4,
    "y": 955.0,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Échelle extérieure au sud-est du bâtiment, puis trappe du toit.",
+    "Autre entrée : le garage, côté ouest.",
+    "Le coffre est derrière le bureau couvert de billets, dans la pièce aux murs verts."
+   ]
   },
   {
    "id": "chatfield",
@@ -285,7 +400,17 @@
    "note": "Un guide dit que ce code peut varier : en cas de refus, lis le portable.",
    "x": 1030.1,
    "y": 987.7,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Va au bâtiment « Site Office », au centre de la cour.",
+    "Monte à l'étage : le coffre est au fond à gauche.",
+    "Le portable est dans le conteneur ouvert, à gauche de la bâche verte."
+   ],
+   "repere": {
+    "nom": "Pay 'n' Spray",
+    "x": 1031.3,
+    "y": 994.2
+   }
   },
   {
    "id": "cigares",
@@ -303,7 +428,17 @@
    "gain": "Le coffre derrière n'a pas de code : il faut le forcer.",
    "x": 916.5,
    "y": 902.4,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Entre dans Palmis Liquor, près de Del Rio Boulevard.",
+    "La porte à clavier est derrière le comptoir.",
+    "Le coffre est dans la réserve."
+   ],
+   "repere": {
+    "nom": "Blessed Food Market",
+    "x": 915.4,
+    "y": 908
+   }
   },
   {
    "id": "vanessa",
@@ -323,7 +458,17 @@
    "lien": "actus/2026-11-23-laptop-vanessa-mot-de-passe-auntie-place-gta-6.html",
    "x": 926.0,
    "y": 891.1,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Va derrière le motel, sur Del Rio Boulevard.",
+    "Cherche le volet gris à côté d'Auntie's Place.",
+    "Le clavier est près du nœud rose."
+   ],
+   "repere": {
+    "nom": "Aline's Thrift Store",
+    "x": 922.6,
+    "y": 886.5
+   }
   },
   {
    "id": "1010",
@@ -342,7 +487,16 @@
    "note": "Il faut d'abord trouver les 5 fresques 1010.",
    "x": 885.5,
    "y": 1143.1,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Va au nord de Slater Towing, dans le sud de Salton.",
+    "Tape le code sur le clavier du volet roulant."
+   ],
+   "repere": {
+    "nom": "Frank's Waffles",
+    "x": 904.2,
+    "y": 1138
+   }
   },
   {
    "id": "coquette",
@@ -361,7 +515,17 @@
    "note": "Tape bien le 0 du début.",
    "x": 841.7,
    "y": 1526.8,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Repère la boîte aux lettres en forme de phoque, sur Dolphin Drive.",
+    "Prends l'escalier extérieur : la photo avec la date est dans le salon.",
+    "Redescends au garage, sous la maison, et tape la date."
+   ],
+   "repere": {
+    "nom": "24/7",
+    "x": 831.3,
+    "y": 1526.6
+   }
   },
   {
    "id": "stallion",
@@ -379,7 +543,11 @@
    "gain": "Emancipator Stallion.",
    "x": 679.0,
    "y": 643.5,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Prends la route en boucle à l'ouest d'Ambrosia.",
+    "Le garage en bois est derrière la maison en ruine."
+   ]
   },
   {
    "id": "bobcat",
@@ -397,7 +565,11 @@
    "gain": "Pick-up Bobcat « Applesauce ».",
    "x": 461.8,
    "y": 525.3,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Va au verger Red Apple, au stand de pommes.",
+    "Cherche la dépendance avec un volet blanc, derrière la grande grange."
+   ]
   },
   {
    "id": "crawler",
@@ -416,7 +588,11 @@
    "note": "La cabane de l'antenne peut être fermée : reviens environ deux jours de jeu plus tard.",
    "x": 588.5,
    "y": 308.5,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Suis la côte ouest de Moreau jusqu'au mobil-home de Nancy.",
+    "Le garage est juste à côté, au bord de l'eau."
+   ]
   },
   {
    "id": "vamos",
@@ -434,7 +610,12 @@
    "gain": "Declasse Vamos '74, demandée par Moses au chapitre 2.",
    "x": 538.7,
    "y": 352.4,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Prends le chemin qui part de Rockledge Road, à la limite est de Grayson.",
+    "Cherche la maison rouge et blanche couverte de panneaux.",
+    "Le clavier est sur la petite porte du garage, face à la maison."
+   ]
   },
   {
    "id": "infernus",
@@ -454,7 +635,17 @@
    "lien": "actus/guide-liste-de-randy-voitures-gta-6.html",
    "x": 937.3,
    "y": 947.8,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Va au commissariat, sur NW 9th Street.",
+    "La porte à clavier est à droite de la guérite du parking.",
+    "L'Infernus est garée au niveau 7."
+   ],
+   "repere": {
+    "nom": "Vargo's Gas",
+    "x": 935.4,
+    "y": 938
+   }
   },
   {
    "id": "noflushers",
@@ -473,7 +664,12 @@
    "note": "Il faut d'abord scanner 10 tags No Flusher.",
    "x": 1145.3,
    "y": 973.8,
-   "exact": true
+   "exact": true,
+   "repere": {
+    "nom": "Ocean West Poolside Bar",
+    "x": 1135.9,
+    "y": 978.6
+   }
   },
   {
    "id": "marbelle",
@@ -492,7 +688,17 @@
    "lien": "actus/2026-11-27-hotel-marbelle-crosstown-coffre-brouillard-gta-6.html",
    "x": 956.7,
    "y": 958.1,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "L'hôtel est sur NW 8th Street. Entre par l'arrière.",
+    "Le coffre est au rez-de-chaussée, sous l'escalier, à gauche.",
+    "La note est sur le toit, derrière la porte."
+   ],
+   "repere": {
+    "nom": "Pizza Pete",
+    "x": 961.9,
+    "y": 957.6
+   }
   },
   {
    "id": "blackeagle",
@@ -514,7 +720,17 @@
    "gain": "Pistolet Kalinga .50 et fusil M306 TMR « Black Eagle ».",
    "x": 771.4,
    "y": 889.8,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "L'entrepôt est juste derrière la boutique d'armes Black Eagle.",
+    "Tape 789987 sur la porte du bureau, à l'angle avant.",
+    "Le coffre est dans ce bureau : tape 031462."
+   ],
+   "repere": {
+    "nom": "Boutique Black Eagle",
+    "x": 775.6,
+    "y": 891.4
+   }
   },
   {
    "id": "laverie",
@@ -532,7 +748,12 @@
    "gain": "Un peu d'argent et une carte à collectionner.",
    "x": 824.3,
    "y": 662.8,
-   "exact": true
+   "exact": true,
+   "repere": {
+    "nom": "The Thirsty Wolf",
+    "x": 827.5,
+    "y": 652.1
+   }
   },
   {
    "id": "emerald",
@@ -550,7 +771,12 @@
    "gain": "Carte Quinton Allen en or.",
    "x": 632.1,
    "y": 828.4,
-   "exact": true
+   "exact": true,
+   "repere": {
+    "nom": "Country Store",
+    "x": 640.6,
+    "y": 820.3
+   }
   },
   {
    "id": "cottonmouth",
@@ -568,7 +794,12 @@
    "gain": "Argent et une carte à collectionner.",
    "x": 653.5,
    "y": 1490.6,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Le camp brûlé est sur la pointe sud-ouest du lac.",
+    "Entre dans la caravane, côté cuisine.",
+    "Le coffre est sous le micro-ondes."
+   ]
   },
   {
    "id": "crabe",
@@ -594,7 +825,12 @@
    "gain": "Pistolet-mitrailleur Crabshack VF5 et argent.",
    "x": 644.5,
    "y": 1409.0,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Rétablis le courant dehors et entre dans le bâtiment du milieu, à gauche de l'entrée.",
+    "Ordinateur : CLEAVES. Coffre juste à côté : 0072.",
+    "Va au bout du ponton : la cabane à bateaux s'ouvre avec 0212."
+   ]
   },
   {
    "id": "stormy",
@@ -612,7 +848,17 @@
    "gain": "Argent et une carte à collectionner.",
    "x": 980.5,
    "y": 902.2,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Le magasin est à l'angle de Velo Fino Drive et Catalan Boulevard.",
+    "Passe dans le bureau de l'arrière-boutique.",
+    "Le coffre est à côté de l'étagère à chaussures."
+   ],
+   "repere": {
+    "nom": "Archipelago Apartments",
+    "x": 975.8,
+    "y": 914.3
+   }
   },
   {
    "id": "motel115",
@@ -629,7 +875,12 @@
    "gain": "Argent et une carte à collectionner.",
    "x": 753.2,
    "y": 594.3,
-   "exact": true
+   "exact": true,
+   "repere": {
+    "nom": "Jackson's Tire Co.",
+    "x": 752.2,
+    "y": 596.7
+   }
   },
   {
    "id": "hailes",
@@ -647,7 +898,11 @@
    "gain": "Environ 9 000 $ selon une carte de joueurs.",
    "x": 909.4,
    "y": 516.1,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Entre dans le petit bâtiment, à droite du club-house.",
+    "L'indice est sur le mur aux deux certificats."
+   ]
   },
   {
    "id": "belpoint",
@@ -666,7 +921,12 @@
    "note": "Certaines listes donnent 4242 : c'est le code du Big Day Motel.",
    "x": 227.5,
    "y": 1050.4,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Nage jusqu'au yacht retourné, dans le lagon au sud de l'île.",
+    "Entre dans la cabine inondée.",
+    "Le coffre est sur le mur, près du tableau vert."
+   ]
   },
   {
    "id": "gabriella",
@@ -684,7 +944,11 @@
    "lien": "actus/guide-tresors-kenton-epaves-plongee-gta-6.html",
    "x": 390.3,
    "y": 1457.7,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Plonge jusqu'à l'épave.",
+    "Le coffre est dans la pièce du fond de la passerelle, là où on pilote."
+   ]
   },
   {
    "id": "burg",
@@ -703,7 +967,11 @@
    "lien": "actus/guide-tresors-kenton-epaves-plongee-gta-6.html",
    "x": 187.7,
    "y": 1660.6,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Trouve la plateforme jaune, à l'ouest de Mile Zero Air Station.",
+    "Plonge juste en dessous pour entrer dans le labo."
+   ]
   },
   {
    "id": "finfarm",
@@ -720,7 +988,12 @@
    "gain": "Carte Maleek Rivers en or.",
    "x": 1209.7,
    "y": 1068.6,
-   "exact": true
+   "exact": true,
+   "repere": {
+    "nom": "Acai Dreams",
+    "x": 1207.1,
+    "y": 1053
+   }
   },
   {
    "id": "247",
@@ -737,7 +1010,11 @@
    "gain": "Une carte à collectionner.",
    "x": 1187.8,
    "y": 992.2,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Va au fond du magasin et suis le couloir sombre.",
+    "Le coffre est dans la réserve : c'est le plus grand des deux."
+   ]
   },
   {
    "id": "caravane-pg",
@@ -775,7 +1052,11 @@
    "lien": "actus/guide-tank-gta-6.html",
    "x": 1033.3,
    "y": 520.5,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Tape 010317 à l'entrée du bunker.",
+    "Va jusqu'à la grande chambre : le coffre s'ouvre avec 2975."
+   ]
   },
   {
    "id": "iaa",
@@ -799,7 +1080,17 @@
    "lien": "actus/guide-tank-gta-6.html",
    "x": 479.0,
    "y": 1175.6,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Pars du magasin d'armes et descends dans les bois, vers le sud-ouest.",
+    "Le premier clavier est fixé à un arbre : 085355.",
+    "Le second est sur la porte au bout du couloir : 090607."
+   ],
+   "repere": {
+    "nom": "Richardson Hunting Supplies",
+    "x": 492,
+    "y": 1158
+   }
   },
   {
    "id": "evergreen",
@@ -818,7 +1109,12 @@
    "note": "Le code est refusé tant que tu n'as pas photographié les deux e-mails de l'énigme.",
    "x": 839.3,
    "y": 356.1,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Le chalet est sur la rive ouest du lac Tallaloko.",
+    "Monte à l'étage jusqu'à la porte fermée à clé.",
+    "L'ordre des monuments : or, bronze, cloche, vert."
+   ]
   },
   {
    "id": "firewatch",
@@ -836,7 +1132,11 @@
    "gain": "Un journal étrange, pas d'argent.",
    "x": 616.3,
    "y": 402.4,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Monte lire le post-it en haut de la tour, si tu veux vérifier le code.",
+    "Le clavier est sur le cabanon, au pied de la tour."
+   ]
   },
   {
    "id": "frampton",
@@ -853,7 +1153,11 @@
    "gain": "Rien à ramasser : juste pour la curiosité.",
    "x": 848.0,
    "y": 214.9,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Viens en bateau ou en hélico : il n'y a pas de route.",
+    "Cherche une porte verte en acier dans une pente d'herbe."
+   ]
   },
   {
    "id": "laptop",
@@ -870,7 +1174,14 @@
    "indice": "Photo du chien, dessin avec la couronne et mot « Class of '15 ».",
    "gain": "Le code du garage de Del Rio Boulevard.",
    "note": "Chapitre 3 seulement.",
-   "lien": "actus/2026-11-23-laptop-vanessa-mot-de-passe-auntie-place-gta-6.html"
+   "lien": "actus/2026-11-23-laptop-vanessa-mot-de-passe-auntie-place-gta-6.html",
+   "acces": [
+    "Va à l'appartement 201 des Bayside Apartments.",
+    "Le portable est dans la chambre."
+   ],
+   "x": 973.6,
+   "y": 906.3,
+   "exact": true
   },
   {
    "id": "m-labfees",
@@ -885,7 +1196,20 @@
    ],
    "ou": "Porte derrière le comptoir.",
    "indice": "Le vendeur, ou le post-it au dos de son carnet.",
-   "note": "Mission « Lab Fees »."
+   "note": "Mission « Lab Fees ».",
+   "acces": [
+    "Va au marché derrière le Wonder Whale, la boutique à la baleine géante.",
+    "Moonstone vend des carillons et des tentures.",
+    "La porte à clavier est dans le coin de la boutique."
+   ],
+   "x": 742.5,
+   "y": 1627.3,
+   "exact": false,
+   "repere": {
+    "nom": "The Wonder Whale",
+    "x": 740.8,
+    "y": 1628.2
+   }
   },
   {
    "id": "m-brian",
@@ -903,7 +1227,12 @@
    "note": "Mission « Lab Fees ». Le code marche encore après.",
    "x": 711.0,
    "y": 1641.9,
-   "exact": true
+   "exact": true,
+   "repere": {
+    "nom": "La Medusa",
+    "x": 705.6,
+    "y": 1645.8
+   }
   },
   {
    "id": "m-delights",
@@ -921,7 +1250,11 @@
    "note": "Mission « Afternoon Delight ».",
    "x": 414.4,
    "y": 681.1,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Passe par la cuisine ou par la porte à côté du bar.",
+    "Le coffre est dans le bureau de Frankie."
+   ]
   },
   {
    "id": "m-kitty",
@@ -939,7 +1272,12 @@
    "note": "Missions des labos de Tyrone.",
    "x": 831.5,
    "y": 942.6,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Traverse la rivière au sud de Ron's Car Wash.",
+    "Cherche la camionnette de blanchisserie.",
+    "Le clavier est à gauche du volet."
+   ]
   },
   {
    "id": "m-raul",
@@ -952,10 +1290,18 @@
      "2404"
     ]
    ],
-   "ou": "Clavier du volet.",
+   "ou": "Volet de livraison du restaurant The Savannah.",
    "indice": "Dans les notes du téléphone.",
    "gain": "La voiture de fuite.",
-   "note": "Mission « First Impressions »."
+   "note": "Mission « First Impressions ».",
+   "acces": [
+    "Va au restaurant The Savannah.",
+    "Longe le bâtiment jusqu'au volet « Loading Area ».",
+    "Le clavier est à côté du volet."
+   ],
+   "x": 1063.2,
+   "y": 1000.9,
+   "exact": true
   },
   {
    "id": "m-hangar",
@@ -974,7 +1320,11 @@
    "note": "Mission « Passing the Torch ».",
    "x": 946.1,
    "y": 607.7,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Entre dans le hangar.",
+    "Passe la porte rouge : le coffre est dans la pièce du fond."
+   ]
   },
   {
    "id": "m-mall",
@@ -989,7 +1339,19 @@
    ],
    "ou": "Arrière-boutique.",
    "indice": "Donné pendant la mission.",
-   "note": "Mission « Mall Rats ». Hors mission, le code change."
+   "note": "Mission « Mall Rats ». Hors mission, le code change.",
+   "acces": [
+    "Entre par l'arrière de la bijouterie.",
+    "Le coffre est à droite."
+   ],
+   "x": 1167.5,
+   "y": 1000.0,
+   "exact": true,
+   "repere": {
+    "nom": "Alpha Sports",
+    "x": 1169.5,
+    "y": 999.1
+   }
   },
   {
    "id": "m-empeno",
@@ -1005,7 +1367,19 @@
    "ou": "Petit bureau du fond.",
    "indice": "Fiche du contrat de Yasmani.",
    "gain": "Collier crâne de buffle.",
-   "note": "Contrat de Yasmani. Hors contrat, le code change."
+   "note": "Contrat de Yasmani. Hors contrat, le code change.",
+   "acces": [
+    "Entre par l'arrière.",
+    "Tourne à droite : le coffre est dans le petit bureau."
+   ],
+   "x": 1187.1,
+   "y": 925.4,
+   "exact": true,
+   "repere": {
+    "nom": "Black Spot Tattoo",
+    "x": 1188.9,
+    "y": 930.1
+   }
   },
   {
    "id": "m-richardson",
@@ -1024,7 +1398,11 @@
    "note": "Contrat de Yasmani. Hors contrat, le code change.",
    "x": 951.8,
    "y": 1031.2,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Entre par l'arrière.",
+    "Le coffre est à droite, dans le coin nord-est de la pièce centrale."
+   ]
   },
   {
    "id": "m-donovan",
@@ -1040,7 +1418,19 @@
    "ou": "Longue pièce du fond.",
    "indice": "Fiche du contrat de Yasmani, ou post-it.",
    "gain": "Collier en améthyste.",
-   "note": "Contrat de Yasmani. Hors contrat, le code change."
+   "note": "Contrat de Yasmani. Hors contrat, le code change.",
+   "acces": [
+    "Entre par l'arrière et regarde à droite.",
+    "Le post-it vert est sous l'étagère blanche, au-dessus du bureau."
+   ],
+   "x": 904.0,
+   "y": 1184.2,
+   "exact": true,
+   "repere": {
+    "nom": "Bodega De Mora",
+    "x": 907.2,
+    "y": 1185.8
+   }
   },
   {
    "id": "m-rococo",
@@ -1056,7 +1446,19 @@
    "ou": "Derrière la porte « Staff Only ».",
    "indice": "Yasmani te le donne.",
    "gain": "Montre Novak.",
-   "note": "Contrat de Yasmani. Hors contrat, le code change."
+   "note": "Contrat de Yasmani. Hors contrat, le code change.",
+   "acces": [
+    "Passe la porte « Staff Only ».",
+    "Le coffre est juste avant le bureau du fond."
+   ],
+   "x": 1186.5,
+   "y": 959.5,
+   "exact": true,
+   "repere": {
+    "nom": "Shore Court Garage",
+    "x": 1183.2,
+    "y": 955.5
+   }
   },
   {
    "id": "v-magasins",
@@ -1088,7 +1490,11 @@
    "indice": "Post-it jaune sur la table d'emballage, près des deux bols en métal.",
    "x": 651.0,
    "y": 208.8,
-   "exact": true
+   "exact": true,
+   "acces": [
+    "Entre par la porte principale, au sud-est.",
+    "Le coffre est tout de suite à gauche."
+   ]
   },
   {
    "id": "v-marina",
@@ -1113,7 +1519,12 @@
    "indice": "Note à côté de la porte arrière.",
    "x": 954.4,
    "y": 872.6,
-   "exact": true
+   "exact": true,
+   "repere": {
+    "nom": "La Perle Quick Buck",
+    "x": 960.5,
+    "y": 865.6
+   }
   },
   {
    "id": "v-catalan",
@@ -1137,7 +1548,12 @@
    "indice": "Note dans l'atelier, à côté du portable.",
    "x": 403.9,
    "y": 662.6,
-   "exact": true
+   "exact": true,
+   "repere": {
+    "nom": "Caravane de Dunk",
+    "x": 409.8,
+    "y": 671.2
+   }
   },
   {
    "id": "v-keyline",
@@ -1149,7 +1565,12 @@
    "indice": "Mot au fond de l'entrepôt.",
    "x": 806.8,
    "y": 1556.7,
-   "exact": true
+   "exact": true,
+   "repere": {
+    "nom": "Chuck's Tackle & Shot",
+    "x": 816.7,
+    "y": 1545.6
+   }
   },
   {
    "id": "v-alien",
@@ -1210,6 +1631,10 @@
   {
    "t": "Leonida Explorer (positions)",
    "u": "https://cartegta6.fr/"
+  },
+  {
+   "t": "allthings.how (First Impressions)",
+   "u": "https://allthings.how/gta-6-first-impressions-walkthrough/"
   }
  ]
 }

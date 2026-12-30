@@ -42,11 +42,26 @@
   document.querySelectorAll('[data-map]').forEach(function (fig) {
     var svg = fig.querySelector('svg'); if (!svg) return;
     var vb = svg.viewBox.baseVal, B = { x: 0, y: 0, w: vb.width || 400, h: vb.height || 500 }, v = { x: 0, y: 0, w: B.w, h: B.h }, TU = fig.hasAttribute('data-tuiles'), MIN = B.w * (+fig.dataset.min || (TU ? 1 / 4 : 0.4)), HD = svg.querySelector('image[data-hd]');
+    // Carte profonde (data-deep="dossier de tuiles") : tuiles de 64 unités à 8 px l'unité, cadre libre, zoom limité par la finesse du fond et non par un ratio fixe.
+    var DP = fig.dataset.deep, TG = svg.querySelector('.tuiles'), TS = {}, tt = 0, arme = false;
+    function A() { if (!DP) return B.h / B.w; var r = svg.getBoundingClientRect(); return r.width && r.height ? r.height / r.width : B.h / B.w; }
+    function WM() { return DP ? Math.max(B.w, B.h / A()) : B.w; }
+    function MN() { return DP ? Math.max(28, svg.getBoundingClientRect().width / 12) : MIN; }
+    function tuiles() {
+      var U = 64, x, y;
+      for (y = Math.max(0, Math.floor(v.y / U)); y <= Math.min(29, Math.floor((v.y + v.h) / U)); y++) for (x = Math.max(0, Math.floor(v.x / U)); x <= Math.min(21, Math.floor((v.x + v.w) / U)); x++) {
+        if (TS[x + '-' + y]) continue; TS[x + '-' + y] = 1;
+        var t = document.createElementNS('http://www.w3.org/2000/svg', 'image');
+        t.setAttribute('x', x * U); t.setAttribute('y', y * U); t.setAttribute('width', Math.min(U, B.w - x * U) + 0.1); t.setAttribute('height', Math.min(U, B.h - y * U) + 0.1);
+        t.setAttribute('preserveAspectRatio', 'none'); t.setAttribute('href', DP + x + '-' + y + '.webp'); TG.appendChild(t);
+      }
+    }
     var anim = null;
     function apply() {
+      if (DP) { v.w = Math.min(v.w, WM()); v.h = v.w * A(); borne(); }
       svg.setAttribute('viewBox', v.x + ' ' + v.y + ' ' + v.w + ' ' + v.h);
-      var k = B.w / v.w, R = svg.getBoundingClientRect(), ppu = Math.min(R.width / v.w, R.height / v.h) || 1;
-      var s = Math.max(0.25, Math.min(3, (fig.classList.contains('map-full') ? 13 : 11) / (17 * ppu))); // repères d'environ 11-13 px à l'écran, quel que soit le zoom
+      var k = WM() / v.w, R = svg.getBoundingClientRect(), ppu = Math.min(R.width / v.w, R.height / v.h) || 1;
+      var s = Math.max(DP ? 0.03 : 0.25, Math.min(3, (fig.classList.contains('map-full') ? 13 : 11) / (17 * ppu))); // repères d'environ 11-13 px à l'écran, quel que soit le zoom
       if (TU) s = Math.min(R.width / B.w, 72 / 92) / (R.width / B.w) * v.w / B.w; // vignettes photo : 72 px de large au plus, à tous les zooms
       svg.querySelectorAll('.pg').forEach(function (g) { g.setAttribute('transform', 'scale(' + s + ')'); });
       svg.querySelectorAll('.lbl text').forEach(function (t) { t.style.fontSize = (13 * Math.pow(1 / k, 0.75)) + 'px'; });
@@ -56,38 +71,44 @@
         im.onload = function () { var n = bas.cloneNode(); n.removeAttribute('data-hd'); n.setAttribute('href', im.src); bas.after(n); };
         im.src = bas.dataset.hd;
       }
+      if (DP) {
+        clearTimeout(tt); if (ppu * Math.min(2, window.devicePixelRatio || 1) > 3.4) tt = setTimeout(tuiles, 90);
+        fig.dispatchEvent(new CustomEvent('gtvmap', { detail: { ppu: ppu, v: v } }));
+      }
     }
-    function clamp() {
-      v.w = Math.min(B.w, Math.max(MIN, v.w)); v.h = v.w * B.h / B.w;
-      v.x = Math.min(B.x + B.w - v.w, Math.max(B.x, v.x)); v.y = Math.min(B.y + B.h - v.h, Math.max(B.y, v.y));
+    function borne() { // carte plus petite que le cadre : centrée
+      v.x = v.w > B.w ? (B.w - v.w) / 2 : Math.min(B.x + B.w - v.w, Math.max(B.x, v.x)); v.y = v.h > B.h ? (B.h - v.h) / 2 : Math.min(B.y + B.h - v.h, Math.max(B.y, v.y));
     }
+    function clamp() { v.w = Math.min(WM(), Math.max(MN(), v.w)); v.h = v.w * A(); borne(); }
     function to(t) { // transition douce vers t (sauf si les animations sont coupées)
       if (anim) cancelAnimationFrame(anim);
       var reduce = document.documentElement.classList.contains('no-motion') || matchMedia('(prefers-reduced-motion: reduce)').matches;
       var f = { x: v.x, y: v.y, w: v.w }, t0 = performance.now();
       (function step(now) {
         var p = reduce ? 1 : Math.min(1, (now - t0) / 280), e = 1 - Math.pow(1 - p, 3);
-        v.x = f.x + (t.x - f.x) * e; v.y = f.y + (t.y - f.y) * e; v.w = f.w + (t.w - f.w) * e; v.h = v.w * B.h / B.w; apply();
+        v.x = f.x + (t.x - f.x) * e; v.y = f.y + (t.y - f.y) * e; v.w = f.w + (t.w - f.w) * e; v.h = v.w * A(); apply();
         if (p < 1) anim = requestAnimationFrame(step);
       })(t0);
     }
     function zoomAt(factor, cx, cy, smooth) {
-      var w = Math.min(B.w, Math.max(MIN, v.w / factor)), h = w * B.h / B.w;
+      var w = Math.min(WM(), Math.max(MN(), v.w / factor)), h = w * A();
       var t = { x: cx - (cx - v.x) * (w / v.w), y: cy - (cy - v.y) * (h / v.h), w: w };
       var save = { x: v.x, y: v.y, w: v.w, h: v.h }; v.x = t.x; v.y = t.y; v.w = t.w; v.h = h; clamp(); t = { x: v.x, y: v.y, w: v.w };
       v.x = save.x; v.y = save.y; v.w = save.w; v.h = save.h;
-      if (smooth) to(t); else { v.x = t.x; v.y = t.y; v.w = t.w; v.h = t.w * B.h / B.w; apply(); }
+      if (smooth) to(t); else { v.x = t.x; v.y = t.y; v.w = t.w; v.h = t.w * A(); apply(); }
     }
     function pt(ev) { var r = svg.getBoundingClientRect(); return { x: v.x + (ev.clientX - r.left) / r.width * v.w, y: v.y + (ev.clientY - r.top) / r.height * v.h }; }
     fig.addEventListener('click', function (ev) {
       var b = ev.target.closest('[data-zoom]'); if (!b) return;
       if (b.dataset.zoom === 'full') { var on = !fig.classList.contains('map-full'); fig.classList.toggle('map-full', on); document.documentElement.classList.toggle('map-open', on);
-        b.textContent = on ? '✕' : '⛶'; b.setAttribute('aria-label', on ? 'Quitter le plein écran' : 'Plein écran'); if (on) svg.setAttribute('preserveAspectRatio', 'xMidYMid meet'); requestAnimationFrame(apply); return; }
-      if (b.dataset.zoom === 'reset') to({ x: 0, y: 0, w: B.w });
+        b.textContent = on ? '✕' : '⛶'; b.setAttribute('aria-label', on ? 'Quitter le plein écran' : 'Plein écran'); if (DP) { var mx = v.x + v.w / 2, my = v.y + v.h / 2; requestAnimationFrame(function () { v.h = v.w * A(); v.x = mx - v.w / 2; v.y = my - v.h / 2; clamp(); apply(); }); return; }
+        if (on) svg.setAttribute('preserveAspectRatio', 'xMidYMid meet'); requestAnimationFrame(apply); return; }
+      if (b.dataset.zoom === 'reset') fig.gtvReset();
       else zoomAt(b.dataset.zoom === 'in' ? 1.6 : 1 / 1.6, v.x + v.w / 2, v.y + v.h / 2, true);
     });
     svg.addEventListener('dblclick', function (ev) { ev.preventDefault(); var p = pt(ev); zoomAt(1.8, p.x, p.y, true); });
-    svg.addEventListener('wheel', function (ev) { if (!ev.ctrlKey && !ev.metaKey && !fig.classList.contains('map-full')) return; ev.preventDefault(); var p = pt(ev); zoomAt(ev.deltaY < 0 ? 1.25 : 0.8, p.x, p.y, false); }, { passive: false });
+    svg.addEventListener('wheel', function (ev) { if (!ev.ctrlKey && !ev.metaKey && !arme && !fig.classList.contains('map-full')) return; ev.preventDefault(); var p = pt(ev); zoomAt(ev.deltaY < 0 ? 1.25 : 0.8, p.x, p.y, false); }, { passive: false });
+    if (DP) { svg.addEventListener('click', function () { arme = true; }); svg.addEventListener('pointerleave', function () { arme = false; }); } // un clic sur la carte active la molette, en sortir la rend à la page
     var ptrs = {}, last = null, pinch = null, moved = 0;
     svg.addEventListener('pointerdown', function (ev) { ptrs[ev.pointerId] = { x: ev.clientX, y: ev.clientY }; moved = 0; last = { x: ev.clientX, y: ev.clientY }; });
     svg.addEventListener('pointermove', function (ev) {
@@ -98,7 +119,7 @@
         if (pinch) { var c = pt({ clientX: (a.x + b.x) / 2, clientY: (a.y + b.y) / 2 }); zoomAt(d / pinch, c.x, c.y, false); }
         pinch = d; ev.preventDefault(); return;
       }
-      if (v.w >= B.w) return; // pas de déplacement sans zoom : la page défile normalement
+      if (v.w >= WM() - 0.01) return; // pas de déplacement sans zoom : la page défile normalement
       var dx = ev.clientX - last.x, dy = ev.clientY - last.y; moved += Math.abs(dx) + Math.abs(dy);
       if (moved > 4) { if (!svg.hasPointerCapture(ev.pointerId)) svg.setPointerCapture(ev.pointerId); v.x -= dx / r.width * v.w; v.y -= dy / r.height * v.h; clamp(); apply(); }
       last = { x: ev.clientX, y: ev.clientY };
@@ -107,10 +128,11 @@
     svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
     svg.addEventListener('click', function (ev) { if (moved > 6) { ev.preventDefault(); ev.stopPropagation(); } }, true);
     fig.gtvZoomTo = function (x, y) { var w = Math.max(MIN, 150); var t = { x: x - w / 2, y: y - w * 1.25 / 2 + 20, w: w }; var s = { x: v.x, y: v.y, w: v.w, h: v.h }; v.x = t.x; v.y = t.y; v.w = w; v.h = w * 1.25; clamp(); t = { x: v.x, y: v.y, w: v.w }; v.x = s.x; v.y = s.y; v.w = s.w; v.h = s.h; to(t); };
-    fig.gtvVue = function (cx, cy, w) { w = Math.min(B.w, Math.max(MIN, w)); var h = w * B.h / B.w; to({ x: Math.min(B.w - w, Math.max(0, cx - w / 2)), y: Math.min(B.h - h, Math.max(0, cy - h / 2)), w: w }); }; // cadre une région (page des codes)
-    fig.gtvReset = function () { to({ x: 0, y: 0, w: B.w }); };
+    fig.gtvVue = function (cx, cy, w) { w = Math.min(WM(), Math.max(MN(), w)); var h = w * A(); to({ x: Math.min(B.w - w, Math.max(0, cx - w / 2)), y: Math.min(B.h - h, Math.max(0, cy - h / 2)), w: w }); }; // cadre une région (page des codes)
+    fig.gtvReset = function () { var w = WM(); to({ x: (B.w - w) / 2, y: 0, w: w }); };
     addEventListener('resize', apply);
     document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && fig.classList.contains('map-full')) { var b = fig.querySelector('[data-zoom="full"]'); if (b) b.click(); } });
+    if (DP) { v.w = WM(); clamp(); }
     apply();
   });
 })();
