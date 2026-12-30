@@ -1,0 +1,1215 @@
+{
+ "updated": "2026-12-30",
+ "lieux": [
+  {
+   "id": "kingpin",
+   "cat": "gang",
+   "nom": "Kingpin Bowling",
+   "zone": "Port Gellhorn",
+   "codes": [
+    [
+     "Coffre",
+     "0300"
+    ]
+   ],
+   "ou": "Bureau du fond, dans l'angle nord-est du bowling.",
+   "indice": "Plan au mur de Brooks Boatworks.",
+   "x": 415.8,
+   "y": 715.7,
+   "exact": true
+  },
+  {
+   "id": "cascara",
+   "cat": "gang",
+   "nom": "La Cascara Motel",
+   "zone": "Port Gellhorn",
+   "codes": [
+    [
+     "Coffre",
+     "6969"
+    ]
+   ],
+   "ou": "Dernier étage, dans la pièce grillagée, après les barils bleus.",
+   "indice": "Plan au mur de Brooks Boatworks.",
+   "gain": "Argent, pistolet-mitrailleur Scrapper VF5C et Dominator Firebug garée devant.",
+   "x": 369.5,
+   "y": 644.6,
+   "exact": true
+  },
+  {
+   "id": "brooks",
+   "cat": "gang",
+   "nom": "Brooks Boatworks",
+   "zone": "Port Gellhorn",
+   "codes": [
+    [
+     "Coffre",
+     "6823"
+    ]
+   ],
+   "ou": "À l'étage de l'entrepôt principal, à côté du billard.",
+   "indice": "Plan au mur du petit bâtiment à l'est de l'entrepôt.",
+   "gain": "Argent, fusil Clunker 556 et Smuggler Caracara.",
+   "note": "Commence par ici : le même plan donne aussi les codes du bowling et du motel.",
+   "x": 397.7,
+   "y": 612.1,
+   "exact": true
+  },
+  {
+   "id": "sunrise",
+   "cat": "gang",
+   "nom": "Sunrise RV Park",
+   "zone": "Cottonmouth Lake, Grassrivers",
+   "codes": [
+    [
+     "Coffre",
+     "6769"
+    ]
+   ],
+   "ou": "Entrepôt du quai, tout au bout.",
+   "indice": "Bloc-notes dans une cabane du camp.",
+   "x": 689.9,
+   "y": 1453.7,
+   "exact": true
+  },
+  {
+   "id": "nova",
+   "cat": "gang",
+   "nom": "Casse Nova Auto",
+   "zone": "Hamlet",
+   "codes": [
+    [
+     "Coffre",
+     "7777"
+    ]
+   ],
+   "ou": "Garage au fond de la casse, près du bus scolaire jaune.",
+   "indice": "Écrit sur le mur, à côté du coffre.",
+   "gain": "Argent et Albany Manana.",
+   "x": 783.5,
+   "y": 1343.9,
+   "exact": true
+  },
+  {
+   "id": "palmer",
+   "cat": "gang",
+   "nom": "Entrepôt de pêche Palmer",
+   "zone": "Bobcat Key",
+   "codes": [
+    [
+     "Coffre",
+     "1886"
+    ]
+   ],
+   "ou": "À l'étage, dans le salon du bâtiment de gauche.",
+   "indice": "Dernière ligne d'un e-mail, sur l'ordinateur du rez-de-chaussée.",
+   "note": "Quelques joueurs ont eu 1887 : si 1886 est refusé, lis l'ordinateur.",
+   "x": 508.8,
+   "y": 1316.5,
+   "exact": true
+  },
+  {
+   "id": "watson",
+   "cat": "gang",
+   "nom": "Planque de Watson Bay",
+   "zone": "Watson Bay",
+   "codes": [
+    [
+     "Coffre",
+     "1819"
+    ]
+   ],
+   "ou": "Cuisine de l'étage, sous le micro-ondes.",
+   "indice": "Dernière ligne d'un e-mail, sur l'ordinateur de la cuisine.",
+   "x": 585.8,
+   "y": 1298.8,
+   "exact": true
+  },
+  {
+   "id": "farmfix",
+   "cat": "gang",
+   "nom": "Labo Farm Fix",
+   "zone": "Nord de Belville",
+   "codes": [
+    [
+     "Coffre",
+     "2121"
+    ]
+   ],
+   "ou": "Bureau à l'étage, après la passerelle.",
+   "indice": "Bloc-notes dans l'arrière-salle du rez-de-chaussée.",
+   "gain": "Argent et fusil à pompe.",
+   "x": 907.7,
+   "y": 667.6,
+   "exact": true
+  },
+  {
+   "id": "thirsty",
+   "cat": "gang",
+   "nom": "Repaire du bar Thirsty Wolf",
+   "zone": "Est d'Ambrosia",
+   "codes": [
+    [
+     "Coffre",
+     "1982"
+    ]
+   ],
+   "ou": "Arrière-salle du club de motards, près du canapé.",
+   "indice": "Année de création du gang, sur le drapeau noir près de la sortie arrière.",
+   "x": 827.3,
+   "y": 650.8,
+   "exact": true
+  },
+  {
+   "id": "janjak",
+   "cat": "gang",
+   "nom": "JanJak's Garage",
+   "zone": "La Perle, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "4444"
+    ]
+   ],
+   "ou": "Pièce à côté du bureau du garage.",
+   "indice": "Post-it sur le frigo du bureau.",
+   "gain": "Argent, KZ-59 et Tulip rose.",
+   "x": 899.2,
+   "y": 907.9,
+   "exact": true
+  },
+  {
+   "id": "sneakers",
+   "cat": "gang",
+   "nom": "Trafic de sneakers (Drip Drops)",
+   "zone": "La Perle, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "4124"
+    ]
+   ],
+   "ou": "Pas dans la boutique : à l'étage de l'immeuble d'en face, de l'autre côté de la ruelle.",
+   "indice": "Mot dans l'arrière-boutique de Drip Drops.",
+   "x": 924.2,
+   "y": 881.0,
+   "exact": true
+  },
+  {
+   "id": "casa",
+   "cat": "gang",
+   "nom": "Casa Guardia",
+   "zone": "Little Cuba, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "1965"
+    ]
+   ],
+   "ou": "Bureau à l'étage, derrière la table.",
+   "indice": "Plan au mur du complexe de Saber Shipping.",
+   "gain": "Argent, fusil des Guardia et montre Crowex.",
+   "x": 911.1,
+   "y": 985.8,
+   "exact": true
+  },
+  {
+   "id": "saber-yard",
+   "cat": "gang",
+   "nom": "Chantier naval de Saber Shipping",
+   "zone": "Ouest de Little Cuba, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "8046"
+    ]
+   ],
+   "ou": "Bureau de l'entrepôt au bord du canal. On peut entrer par la fenêtre.",
+   "indice": "Plan au mur du complexe de Saber Shipping (ligne « Botas »).",
+   "gain": "Argent et pistolet des Guardia.",
+   "x": 882.9,
+   "y": 1004.8,
+   "exact": true
+  },
+  {
+   "id": "saber-complexe",
+   "cat": "gang",
+   "nom": "Complexe de Saber Shipping",
+   "zone": "Balsero, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "1122"
+    ]
+   ],
+   "ou": "Bureau à l'étage du bâtiment principal.",
+   "indice": "Plan au mur du même bureau (ligne « Oficina »).",
+   "gain": "Pistolet-mitrailleur des Guardia et montre B&G.",
+   "note": "Le plan du bureau donne les trois codes des Guardia.",
+   "x": 871.0,
+   "y": 965.3,
+   "exact": true
+  },
+  {
+   "id": "carrier",
+   "cat": "gang",
+   "nom": "Entrepôt Leonida Carrier",
+   "zone": "Balsero, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "9256"
+    ]
+   ],
+   "ou": "Bureau du fond. Entre par la trappe du toit.",
+   "indice": "Ordinateur portable dans la pièce voisine.",
+   "gain": "Argent et montre Crowex.",
+   "x": 800.4,
+   "y": 955.0,
+   "exact": true
+  },
+  {
+   "id": "chatfield",
+   "cat": "gang",
+   "nom": "Chatfield Storage & Logistics",
+   "zone": "Waxman Island, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "5800"
+    ]
+   ],
+   "ou": "Bureau à l'étage du bâtiment central.",
+   "indice": "E-mail sur un portable, dans un conteneur ouvert de la cour.",
+   "gain": "Environ 9 000 à 10 000 $ selon un guide.",
+   "note": "Un guide dit que ce code peut varier : en cas de refus, lis le portable.",
+   "x": 1030.1,
+   "y": 987.7,
+   "exact": true
+  },
+  {
+   "id": "cigares",
+   "cat": "gang",
+   "nom": "Façade d'import de cigares",
+   "zone": "La Perle, Vice City",
+   "codes": [
+    [
+     "Porte",
+     "1426"
+    ]
+   ],
+   "ou": "Porte de l'arrière-salle de Palmis Liquor.",
+   "indice": "Regarde l'employé taper le code, ou menace le caissier.",
+   "gain": "Le coffre derrière n'a pas de code : il faut le forcer.",
+   "x": 916.5,
+   "y": 902.4,
+   "exact": true
+  },
+  {
+   "id": "vanessa",
+   "cat": "garage",
+   "nom": "Garage de Del Rio Boulevard",
+   "zone": "La Perle, Vice City",
+   "codes": [
+    [
+     "Garage",
+     "92665"
+    ]
+   ],
+   "ou": "Volet à côté d'Auntie's Place, avec un nœud rose près du clavier.",
+   "indice": "Message sur l'ordinateur de Vanessa.",
+   "gain": "Growler rose, et le garage devient à toi.",
+   "note": "À faire avant la fin du chapitre 3 : après, c'est perdu.",
+   "lien": "actus/2026-11-23-laptop-vanessa-mot-de-passe-auntie-place-gta-6.html",
+   "x": 926.0,
+   "y": 891.1,
+   "exact": true
+  },
+  {
+   "id": "1010",
+   "cat": "garage",
+   "nom": "Southside Storage",
+   "zone": "Sud de Salton, Vice City",
+   "codes": [
+    [
+     "Garage",
+     "1010"
+    ]
+   ],
+   "ou": "Clavier du volet roulant.",
+   "indice": "Le numéro des fresques.",
+   "gain": "Grotti Cheetah « 1010 », et le garage devient à toi.",
+   "note": "Il faut d'abord trouver les 5 fresques 1010.",
+   "x": 885.5,
+   "y": 1143.1,
+   "exact": true
+  },
+  {
+   "id": "coquette",
+   "cat": "garage",
+   "nom": "Garage de la maison en fête",
+   "zone": "Dolphin Drive, Key Lento",
+   "codes": [
+    [
+     "Garage",
+     "092319"
+    ]
+   ],
+   "ou": "Porte latérale du garage.",
+   "indice": "Date écrite sur une photo, dans la maison près de la cuisine (mois, jour, année).",
+   "gain": "Coquette « Spiderweb ».",
+   "note": "Tape bien le 0 du début.",
+   "x": 841.7,
+   "y": 1526.8,
+   "exact": true
+  },
+  {
+   "id": "stallion",
+   "cat": "garage",
+   "nom": "Garage en bois de Frogswater",
+   "zone": "Ouest d'Ambrosia",
+   "codes": [
+    [
+     "Garage",
+     "120113"
+    ]
+   ],
+   "ou": "Garage isolé derrière une maison en ruine.",
+   "indice": "Carte « Anthony's Auto Repair », au bout du tunnel au nord de la prison.",
+   "gain": "Emancipator Stallion.",
+   "x": 679.0,
+   "y": 643.5,
+   "exact": true
+  },
+  {
+   "id": "bobcat",
+   "cat": "garage",
+   "nom": "Verger Red Apple Orchard",
+   "zone": "Manifest Canyon",
+   "codes": [
+    [
+     "Garage",
+     "360782"
+    ]
+   ],
+   "ou": "Garage près de la ferme, derrière la grande grange.",
+   "indice": "Couverture d'un magazine dans la grange. Grimpe sur le tracteur pour entrer par la fenêtre.",
+   "gain": "Pick-up Bobcat « Applesauce ».",
+   "x": 461.8,
+   "y": 525.3,
+   "exact": true
+  },
+  {
+   "id": "crawler",
+   "cat": "garage",
+   "nom": "Garage de Nancy",
+   "zone": "Nord-est de Grayson, vers Moreau",
+   "codes": [
+    [
+     "Garage",
+     "6156"
+    ]
+   ],
+   "ou": "Garage à côté d'un mobil-home, au bord de l'eau.",
+   "indice": "Écran dans la cabane de l'antenne radio de Manifest Canyon.",
+   "gain": "Canis Crawler de Nancy.",
+   "note": "La cabane de l'antenne peut être fermée : reviens environ deux jours de jeu plus tard.",
+   "x": 588.5,
+   "y": 308.5,
+   "exact": true
+  },
+  {
+   "id": "vamos",
+   "cat": "garage",
+   "nom": "Garage de la Vamos",
+   "zone": "Grayson",
+   "codes": [
+    [
+     "Garage",
+     "2727"
+    ]
+   ],
+   "ou": "Porte latérale du garage.",
+   "indice": "Même numéro dans la maison d'à côté.",
+   "gain": "Declasse Vamos '74, demandée par Moses au chapitre 2.",
+   "x": 538.7,
+   "y": 352.4,
+   "exact": true
+  },
+  {
+   "id": "infernus",
+   "cat": "garage",
+   "nom": "Garage du commissariat de Crosstown",
+   "zone": "Crosstown, Vice City",
+   "codes": [
+    [
+     "Porte",
+     "5270"
+    ]
+   ],
+   "ou": "Petite porte latérale, à droite de la guérite du parking.",
+   "indice": "Message de Randy.",
+   "gain": "Infernus '96 de la liste de Randy.",
+   "note": "Prépare ta fuite : tu repars avec deux étoiles.",
+   "lien": "actus/guide-liste-de-randy-voitures-gta-6.html",
+   "x": 937.3,
+   "y": 947.8,
+   "exact": true
+  },
+  {
+   "id": "noflushers",
+   "cat": "garage",
+   "nom": "Garage des No Flushers",
+   "zone": "Ocean Beach, Vice City",
+   "codes": [
+    [
+     "Garage",
+     "8554013"
+    ]
+   ],
+   "ou": "Près de Portside Lane.",
+   "indice": "Au dos du mot, à côté du clavier.",
+   "gain": "Des indices vers la Thrax.",
+   "note": "Il faut d'abord scanner 10 tags No Flusher.",
+   "x": 1145.3,
+   "y": 973.8,
+   "exact": true
+  },
+  {
+   "id": "marbelle",
+   "cat": "coffre",
+   "nom": "Hôtel Marbelle",
+   "zone": "Crosstown, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "955214"
+    ]
+   ],
+   "ou": "Rez-de-chaussée, à gauche de l'escalier.",
+   "indice": "Vieille note sur le toit.",
+   "gain": "Argent et montre Crowex Ambassador.",
+   "lien": "actus/2026-11-27-hotel-marbelle-crosstown-coffre-brouillard-gta-6.html",
+   "x": 956.7,
+   "y": 958.1,
+   "exact": true
+  },
+  {
+   "id": "blackeagle",
+   "cat": "coffre",
+   "nom": "Entrepôt Black Eagle",
+   "zone": "Nord-ouest de Balsero",
+   "codes": [
+    [
+     "Porte du bureau",
+     "789987"
+    ],
+    [
+     "Coffre",
+     "031462"
+    ]
+   ],
+   "ou": "Bureau de l'entrepôt, derrière la boutique d'armes.",
+   "indice": "Porte : la cible « 789x987 » dans la salle du personnel. Coffre : près de l'ordinateur du bureau.",
+   "gain": "Pistolet Kalinga .50 et fusil M306 TMR « Black Eagle ».",
+   "x": 771.4,
+   "y": 889.8,
+   "exact": true
+  },
+  {
+   "id": "laverie",
+   "cat": "coffre",
+   "nom": "Laverie abandonnée",
+   "zone": "Nord-ouest de Belville",
+   "codes": [
+    [
+     "Coffre",
+     "62412"
+    ]
+   ],
+   "ou": "Coffre mural. Entre par le trou du toit.",
+   "indice": "Sous la carte à collectionner, sur l'étagère.",
+   "gain": "Un peu d'argent et une carte à collectionner.",
+   "x": 824.3,
+   "y": 662.8,
+   "exact": true
+  },
+  {
+   "id": "emerald",
+   "cat": "coffre",
+   "nom": "Maison abandonnée",
+   "zone": "Emerald Springs",
+   "codes": [
+    [
+     "Coffre",
+     "23554"
+    ]
+   ],
+   "ou": "Dans la maison. Entre par le trou du toit.",
+   "indice": "Peint sur le toit des toilettes extérieures.",
+   "gain": "Carte Quinton Allen en or.",
+   "x": 632.1,
+   "y": 828.4,
+   "exact": true
+  },
+  {
+   "id": "cottonmouth",
+   "cat": "coffre",
+   "nom": "Caravane de Cottonmouth Lake",
+   "zone": "Grassrivers",
+   "codes": [
+    [
+     "Coffre",
+     "44017"
+    ]
+   ],
+   "ou": "Cuisine de la caravane, sous le micro-ondes.",
+   "indice": "Marques sur les photos et cartes postales de la chambre.",
+   "gain": "Argent et une carte à collectionner.",
+   "x": 653.5,
+   "y": 1490.6,
+   "exact": true
+  },
+  {
+   "id": "crabe",
+   "cat": "coffre",
+   "nom": "Avant-poste de recherche sur les crabes",
+   "zone": "Pelican Valley, Grassrivers",
+   "codes": [
+    [
+     "Ordinateur",
+     "CLEAVES"
+    ],
+    [
+     "Coffre",
+     "0072"
+    ],
+    [
+     "Porte du quai",
+     "0212"
+    ]
+   ],
+   "ou": "Rétablis le courant dehors, puis ouvre dans cet ordre : ordinateur, coffre, porte du quai.",
+   "indice": "Mot de passe gravé dans le sol de la chambre. Coffre : le double du spécimen 0036. Porte : la note dans le coffre.",
+   "gain": "Pistolet-mitrailleur Crabshack VF5 et argent.",
+   "x": 644.5,
+   "y": 1409.0,
+   "exact": true
+  },
+  {
+   "id": "stormy",
+   "cat": "coffre",
+   "nom": "Uncle Jack's Liquor (Stormy)",
+   "zone": "Bayside, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "7869"
+    ]
+   ],
+   "ou": "Bureau de l'arrière-boutique.",
+   "indice": "Message « Safe is 7869 ».",
+   "gain": "Argent et une carte à collectionner.",
+   "x": 980.5,
+   "y": 902.2,
+   "exact": true
+  },
+  {
+   "id": "motel115",
+   "cat": "coffre",
+   "nom": "Big Day Motel, chambre 115",
+   "zone": "Nord d'Ambrosia",
+   "codes": [
+    [
+     "Coffre",
+     "4242"
+    ]
+   ],
+   "ou": "Dans la chambre 115.",
+   "gain": "Argent et une carte à collectionner.",
+   "x": 753.2,
+   "y": 594.3,
+   "exact": true
+  },
+  {
+   "id": "hailes",
+   "cat": "coffre",
+   "nom": "Mount Hailes Country Club",
+   "zone": "Lake Leonida",
+   "codes": [
+    [
+     "Coffre",
+     "1818"
+    ]
+   ],
+   "ou": "Bureau du petit bâtiment, à droite du club-house.",
+   "indice": "Drapeaux de golf sur le mur.",
+   "gain": "Environ 9 000 $ selon une carte de joueurs.",
+   "x": 909.4,
+   "y": 516.1,
+   "exact": true
+  },
+  {
+   "id": "belpoint",
+   "cat": "coffre",
+   "nom": "Yacht retourné de Belpoint",
+   "zone": "Belpoint, à l'ouest de Capri",
+   "codes": [
+    [
+     "Coffre",
+     "731997"
+    ]
+   ],
+   "ou": "Dans la cabine inondée du yacht.",
+   "indice": "Écrit sur le mur, derrière le tableau vert.",
+   "gain": "Montre B&G et argent.",
+   "note": "Certaines listes donnent 4242 : c'est le code du Big Day Motel.",
+   "x": 227.5,
+   "y": 1050.4,
+   "exact": true
+  },
+  {
+   "id": "gabriella",
+   "cat": "coffre",
+   "nom": "Épave du Gabriella",
+   "zone": "Au large de Watson Bay",
+   "codes": [
+    [
+     "Coffre",
+     "0521"
+    ]
+   ],
+   "ou": "Coffre renforcé, au fond de la passerelle du cargo.",
+   "indice": "« 05 » à l'entrée de la cale et « 21 » à l'intérieur.",
+   "lien": "actus/guide-tresors-kenton-epaves-plongee-gta-6.html",
+   "x": 390.3,
+   "y": 1457.7,
+   "exact": true
+  },
+  {
+   "id": "burg",
+   "cat": "coffre",
+   "nom": "Labo sous-marin BURG #1",
+   "zone": "À l'ouest de Mile Zero Air Station",
+   "codes": [
+    [
+     "Coffre",
+     "80085"
+    ]
+   ],
+   "ou": "Sous l'eau, sous la bouée jaune.",
+   "indice": "E-mail sur l'ordinateur du labo.",
+   "gain": "Une météorite à revendre.",
+   "lien": "actus/guide-tresors-kenton-epaves-plongee-gta-6.html",
+   "x": 187.7,
+   "y": 1660.6,
+   "exact": true
+  },
+  {
+   "id": "finfarm",
+   "cat": "coffre",
+   "nom": "Garage près du Fin & Farm Bar",
+   "zone": "Ocean Beach, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "02605"
+    ]
+   ],
+   "ou": "Déplace les palettes avec le transpalette pour entrer dans le garage.",
+   "gain": "Carte Maleek Rivers en or.",
+   "x": 1209.7,
+   "y": 1068.6,
+   "exact": true
+  },
+  {
+   "id": "247",
+   "cat": "coffre",
+   "nom": "Supérette 24/7",
+   "zone": "Ocean Beach, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "1739"
+    ]
+   ],
+   "ou": "Réserve du magasin, le plus grand des deux coffres.",
+   "gain": "Une carte à collectionner.",
+   "x": 1187.8,
+   "y": 992.2,
+   "exact": true
+  },
+  {
+   "id": "caravane-pg",
+   "cat": "coffre",
+   "nom": "Caravane de Port Gellhorn",
+   "zone": "Port Gellhorn",
+   "codes": [
+    [
+     "Coffre",
+     "5710"
+    ]
+   ],
+   "ou": "Petit coffre dans la caravane.",
+   "indice": "Post-it vert sur l'établi.",
+   "gain": "Argent."
+  },
+  {
+   "id": "russo",
+   "cat": "porte",
+   "nom": "Bunker de Sharktooth Island",
+   "zone": "Île au nord de Waning Sands",
+   "codes": [
+    [
+     "Porte",
+     "010317"
+    ],
+    [
+     "Coffre",
+     "2975"
+    ]
+   ],
+   "ou": "Clavier à l'entrée, puis coffre dans la grande chambre.",
+   "indice": "Coffre : les chiffres de la radio, remis dans l'ordre du « Protocol 2 ».",
+   "gain": "Pistolet unique 1922.",
+   "lien": "actus/guide-tank-gta-6.html",
+   "x": 1033.3,
+   "y": 520.5,
+   "exact": true
+  },
+  {
+   "id": "iaa",
+   "cat": "porte",
+   "nom": "Bunker de Big Pine",
+   "zone": "Nord du comté de Mariana",
+   "codes": [
+    [
+     "Trappe",
+     "085355"
+    ],
+    [
+     "Accueil",
+     "090607"
+    ]
+   ],
+   "ou": "Clavier fixé à un arbre, puis porte de l'accueil.",
+   "indice": "Trappe : au dos de la photo trouvée à Sharktooth Island.",
+   "gain": "Char Ridgway et carabine Cold War 556.",
+   "note": "Sur l'ordinateur de la salle de contrôle : President, Russo, 0612.",
+   "lien": "actus/guide-tank-gta-6.html",
+   "x": 479.0,
+   "y": 1175.6,
+   "exact": true
+  },
+  {
+   "id": "evergreen",
+   "cat": "porte",
+   "nom": "Chalet Evergreen",
+   "zone": "Rive ouest du lac Tallaloko",
+   "codes": [
+    [
+     "Pièce de l'étage",
+     "7304"
+    ]
+   ],
+   "ou": "Clavier à l'étage du chalet.",
+   "indice": "Symboles sur quatre monuments.",
+   "gain": "Couteau Tallaloko et environ 67 200 $.",
+   "note": "Le code est refusé tant que tu n'as pas photographié les deux e-mails de l'énigme.",
+   "x": 839.3,
+   "y": 356.1,
+   "exact": true
+  },
+  {
+   "id": "firewatch",
+   "cat": "porte",
+   "nom": "Cabanon de la tour de guet",
+   "zone": "Mount Kalaga",
+   "codes": [
+    [
+     "Cabanon",
+     "69185"
+    ]
+   ],
+   "ou": "Au pied de la tour de guet.",
+   "indice": "Post-it violet en haut de la tour.",
+   "gain": "Un journal étrange, pas d'argent.",
+   "x": 616.3,
+   "y": 402.4,
+   "exact": true
+  },
+  {
+   "id": "frampton",
+   "cat": "porte",
+   "nom": "Bunker des îles Frampton",
+   "zone": "Côte nord-est",
+   "codes": [
+    [
+     "Porte verte",
+     "3612"
+    ]
+   ],
+   "ou": "À flanc de colline.",
+   "gain": "Rien à ramasser : juste pour la curiosité.",
+   "x": 848.0,
+   "y": 214.9,
+   "exact": true
+  },
+  {
+   "id": "laptop",
+   "cat": "porte",
+   "nom": "Ordinateur de Vanessa",
+   "zone": "Appartement de Bayside, Vice City",
+   "codes": [
+    [
+     "Mots de passe",
+     "MUFFINS, QUEEN, 15"
+    ]
+   ],
+   "ou": "L'ordinateur portable de l'appartement.",
+   "indice": "Photo du chien, dessin avec la couronne et mot « Class of '15 ».",
+   "gain": "Le code du garage de Del Rio Boulevard.",
+   "note": "Chapitre 3 seulement.",
+   "lien": "actus/2026-11-23-laptop-vanessa-mot-de-passe-auntie-place-gta-6.html"
+  },
+  {
+   "id": "m-labfees",
+   "cat": "mission",
+   "nom": "Labo de Moonstone Boutique",
+   "zone": "Key Lento",
+   "codes": [
+    [
+     "Porte",
+     "0420"
+    ]
+   ],
+   "ou": "Porte derrière le comptoir.",
+   "indice": "Le vendeur, ou le post-it au dos de son carnet.",
+   "note": "Mission « Lab Fees »."
+  },
+  {
+   "id": "m-brian",
+   "cat": "mission",
+   "nom": "Box de Brian",
+   "zone": "Sud-ouest de Key Lento",
+   "codes": [
+    [
+     "Porte",
+     "7700"
+    ]
+   ],
+   "ou": "À côté du club privé Isla Tropical.",
+   "indice": "Brian te le donne au téléphone.",
+   "note": "Mission « Lab Fees ». Le code marche encore après.",
+   "x": 711.0,
+   "y": 1641.9,
+   "exact": true
+  },
+  {
+   "id": "m-delights",
+   "cat": "mission",
+   "nom": "Bureau du Delights Cabaret",
+   "zone": "Port Gellhorn",
+   "codes": [
+    [
+     "Coffre",
+     "2008"
+    ]
+   ],
+   "ou": "Bureau du fond.",
+   "indice": "Vicki te l'envoie par message.",
+   "note": "Mission « Afternoon Delight ».",
+   "x": 414.4,
+   "y": 681.1,
+   "exact": true
+  },
+  {
+   "id": "m-kitty",
+   "cat": "mission",
+   "nom": "Labo de litière du nord de Balsero",
+   "zone": "Balsero, Vice City",
+   "codes": [
+    [
+     "Volet",
+     "1999"
+    ]
+   ],
+   "ou": "Clavier à gauche du volet, derrière la camionnette de blanchisserie.",
+   "indice": "Le nombre sur le panneau publicitaire, à droite.",
+   "note": "Missions des labos de Tyrone.",
+   "x": 831.5,
+   "y": 942.6,
+   "exact": true
+  },
+  {
+   "id": "m-raul",
+   "cat": "mission",
+   "nom": "Garage de Waxman Island",
+   "zone": "Waxman Island, Vice City",
+   "codes": [
+    [
+     "Volet",
+     "2404"
+    ]
+   ],
+   "ou": "Clavier du volet.",
+   "indice": "Dans les notes du téléphone.",
+   "gain": "La voiture de fuite.",
+   "note": "Mission « First Impressions »."
+  },
+  {
+   "id": "m-hangar",
+   "cat": "mission",
+   "nom": "Hangar de Sundown Private Airfield",
+   "zone": "Waning Sands",
+   "codes": [
+    [
+     "Coffre",
+     "3718"
+    ]
+   ],
+   "ou": "Pièce du fond, derrière la porte rouge.",
+   "indice": "Dans les notes du téléphone.",
+   "gain": "Argent.",
+   "note": "Mission « Passing the Torch ».",
+   "x": 946.1,
+   "y": 607.7,
+   "exact": true
+  },
+  {
+   "id": "m-mall",
+   "cat": "mission",
+   "nom": "Legendary Custom Jewelry",
+   "zone": "Centre commercial, Ocean Beach",
+   "codes": [
+    [
+     "Coffre",
+     "4207"
+    ]
+   ],
+   "ou": "Arrière-boutique.",
+   "indice": "Donné pendant la mission.",
+   "note": "Mission « Mall Rats ». Hors mission, le code change."
+  },
+  {
+   "id": "m-empeno",
+   "cat": "mission",
+   "nom": "Casa de Empeño",
+   "zone": "Ocean Beach, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "1680"
+    ]
+   ],
+   "ou": "Petit bureau du fond.",
+   "indice": "Fiche du contrat de Yasmani.",
+   "gain": "Collier crâne de buffle.",
+   "note": "Contrat de Yasmani. Hors contrat, le code change."
+  },
+  {
+   "id": "m-richardson",
+   "cat": "mission",
+   "nom": "Richardson Jewelry & Diamonds",
+   "zone": "Downtown, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "6815"
+    ]
+   ],
+   "ou": "Pièce centrale du fond.",
+   "indice": "Fiche du contrat de Yasmani.",
+   "gain": "Bague en diamant.",
+   "note": "Contrat de Yasmani. Hors contrat, le code change.",
+   "x": 951.8,
+   "y": 1031.2,
+   "exact": true
+  },
+  {
+   "id": "m-donovan",
+   "cat": "mission",
+   "nom": "Donovan Banks & Co.",
+   "zone": "Peacock Bay, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "0104"
+    ]
+   ],
+   "ou": "Longue pièce du fond.",
+   "indice": "Fiche du contrat de Yasmani, ou post-it.",
+   "gain": "Collier en améthyste.",
+   "note": "Contrat de Yasmani. Hors contrat, le code change."
+  },
+  {
+   "id": "m-rococo",
+   "cat": "mission",
+   "nom": "Rococo Rich",
+   "zone": "Ocean Beach, Vice City",
+   "codes": [
+    [
+     "Coffre",
+     "5853"
+    ]
+   ],
+   "ou": "Derrière la porte « Staff Only ».",
+   "indice": "Yasmani te le donne.",
+   "gain": "Montre Novak.",
+   "note": "Contrat de Yasmani. Hors contrat, le code change."
+  },
+  {
+   "id": "v-magasins",
+   "cat": "change",
+   "nom": "Magasins, prêteurs sur gages et bijouteries",
+   "zone": "Partout",
+   "codes": [],
+   "ou": "Coffre de l'arrière-boutique.",
+   "indice": "Vise un employé et choisis de lui demander le code. Sinon, cherche un post-it vert ou un tableau près du bureau.",
+   "note": "Ne l'assomme pas avant qu'il ait parlé."
+  },
+  {
+   "id": "v-banques",
+   "cat": "change",
+   "nom": "Banques",
+   "zone": "Partout",
+   "codes": [],
+   "ou": "Bureau du fond ou salle derrière la porte « Security ».",
+   "indice": "Ordinateur du bureau, tableau d'affichage ou employé menacé.",
+   "lien": "actus/guide-braquer-banque-gta-6.html"
+  },
+  {
+   "id": "v-carter",
+   "cat": "change",
+   "nom": "Hangar à bateaux Carter Mining",
+   "zone": "Nord de Bonanza",
+   "codes": [],
+   "ou": "Coffre du hangar, très bien gardé.",
+   "indice": "Post-it jaune sur la table d'emballage, près des deux bols en métal.",
+   "x": 651.0,
+   "y": 208.8,
+   "exact": true
+  },
+  {
+   "id": "v-marina",
+   "cat": "change",
+   "nom": "Marina de Royal Bay",
+   "zone": "Watson Bay",
+   "codes": [],
+   "ou": "Bureau à l'étage de l'entrepôt.",
+   "indice": "Les 4 derniers chiffres du téléphone sur l'enseigne de l'entrée.",
+   "note": "Plusieurs joueurs ont eu 0135 : essaie-le d'abord.",
+   "x": 585.7,
+   "y": 1326.4,
+   "exact": true
+  },
+  {
+   "id": "v-bidonville",
+   "cat": "change",
+   "nom": "Maison du bidonville",
+   "zone": "La Perle, Vice City",
+   "codes": [],
+   "ou": "Dans la maison.",
+   "indice": "Note à côté de la porte arrière.",
+   "x": 954.4,
+   "y": 872.6,
+   "exact": true
+  },
+  {
+   "id": "v-catalan",
+   "cat": "change",
+   "nom": "Maison gardée de Catalan Key",
+   "zone": "Catalan Key",
+   "codes": [],
+   "ou": "Bureau à l'étage.",
+   "indice": "Post-it sur un bureau du rez-de-chaussée, près de l'entrée.",
+   "x": 983.8,
+   "y": 1270.7,
+   "exact": true
+  },
+  {
+   "id": "v-prairie",
+   "cat": "change",
+   "nom": "Maison de Prairie Court",
+   "zone": "Port Gellhorn",
+   "codes": [],
+   "ou": "Dans la maison.",
+   "indice": "Note dans l'atelier, à côté du portable.",
+   "x": 403.9,
+   "y": 662.6,
+   "exact": true
+  },
+  {
+   "id": "v-keyline",
+   "cat": "change",
+   "nom": "Keyline Paint Shop",
+   "zone": "Key Lento",
+   "codes": [],
+   "ou": "Bureau de l'atelier de peinture.",
+   "indice": "Mot au fond de l'entrepôt.",
+   "x": 806.8,
+   "y": 1556.7,
+   "exact": true
+  },
+  {
+   "id": "v-alien",
+   "cat": "change",
+   "nom": "Labo de la quête OVNI",
+   "zone": "South Point Airfield, au sud de Hamlet",
+   "codes": [],
+   "ou": "Porte à clavier du labo.",
+   "indice": "Compte les barres au-dessus du clavier dans le rêve, de gauche à droite.",
+   "note": "Quatre chiffres entre 1 et 4, dans un ordre différent selon la partie.",
+   "lien": "actus/guide-quete-ovni-aliens-gta-6.html",
+   "x": 755.9,
+   "y": 1440.0,
+   "exact": false
+  }
+ ],
+ "sources": [
+  {
+   "t": "KeenGamer",
+   "u": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+  },
+  {
+   "t": "Dexerto",
+   "u": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/"
+  },
+  {
+   "t": "Dexerto France",
+   "u": "https://www.dexerto.fr/gta/tous-codes-coffres-garages-ordinateurs-gta-6-1667363/"
+  },
+  {
+   "t": "AllThings.How",
+   "u": "https://allthings.how/gta-6-robbery-safe-codes/"
+  },
+  {
+   "t": "GTA BOOM",
+   "u": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+  },
+  {
+   "t": "Conquest Capped",
+   "u": "https://conquestcapped.com/guides/de/gta-6/safe-codes/"
+  },
+  {
+   "t": "RankedBoost",
+   "u": "https://rankedboost.com/gta/safe-codes/"
+  },
+  {
+   "t": "GTA Scoop",
+   "u": "https://gtascoop.com/guides/gta-6-safe-codes/"
+  },
+  {
+   "t": "games.gg",
+   "u": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+  },
+  {
+   "t": "VGC",
+   "u": "https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/"
+  },
+  {
+   "t": "Leonida Explorer (positions)",
+   "u": "https://cartegta6.fr/"
+  }
+ ]
+}

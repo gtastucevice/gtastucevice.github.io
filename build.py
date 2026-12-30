@@ -186,6 +186,7 @@ def nav_html(prefix="", current=""):
             f'<a href="{prefix}index.html#guides">Guides</a>\n'
             f'<a class="tb-dup" href="{prefix}gta-6-carte.html"{cur("gta-6-carte.html")}>Carte</a>\n'
             f'<a class="tb-dup" href="{prefix}gta-6-easter-eggs.html"{cur("gta-6-easter-eggs.html")}>Secrets</a>\n'
+            f'<a href="{prefix}{LIEUX_SLUG}.html"{cur(LIEUX_SLUG + ".html")}>Codes</a>\n'
             f'<a href="{prefix}gta-6-codes-triche.html"{cur("gta-6-codes-triche.html")}>Triche</a>\n'
             f'<a href="{prefix}matos.html"{cur("matos.html")}>Matos</a>\n'
             f'<a class="nav-search tb-dup" href="{prefix}recherche.html" aria-label="Rechercher"{cur("recherche.html")}>{SEARCH_ICO}<span>Rechercher</span></a>\n'
@@ -465,6 +466,9 @@ def body_html(a):
             for _, u in b["liens"]:
                 assert os.path.exists(os.path.join(ROOT, "actus", u.split("#")[0])), ("liens : page introuvable", u)
             out.append('<ul class="liens">' + "".join(f'<li><a href="{e(u)}">{e(t)}</a></li>' for t, u in b["liens"]) + "</ul>")
+        elif b.get("codes") == "gangs":
+            out.append(codes_gangs_table())
+            since = 0
         elif b.get("carte") == "randy":
             out.append(randy_html())
         elif "controls" in b:
@@ -964,7 +968,7 @@ FONTS = """<link rel="preload" href="/assets/fonts/inter-latin-8143a9.woff2" as=
 
 
 def topics_html(prefix=""):
-    return (f'<a href="{prefix}gta-6-faq.html">FAQ</a><a href="{prefix}gta-6-codes-triche.html">Codes de triche</a>'
+    return (f'<a href="{prefix}gta-6-faq.html">FAQ</a><a href="{prefix}{LIEUX_SLUG}.html">Codes des coffres et garages</a><a href="{prefix}gta-6-codes-triche.html">Codes de triche</a>'
             + "".join(f'<a href="{prefix}{h["slug"]}.html">{e(h["nav"])}</a>' for h in HUBS))
 
 
@@ -1201,6 +1205,7 @@ def carte_html(secrets):
             'l\'emplacement exact est dans la fiche. Zoome avec + ou en pinçant, touche un repère pour voir où et comment.</figcaption></figure>'
             '<aside class="spot-info" id="spot-info" aria-live="polite"><p class="si-hint">Touche un repère sur la carte pour voir ce qu\'il cache.</p></aside></div>'
             '<h2>Les 22 voitures de Randy</h2><p>Elles ont leur propre carte, avec le lieu et la paie de chacune : <a href="actus/guide-liste-de-randy-voitures-gta-6.html">voir la carte des voitures de Randy</a>.</p>'
+            '<h2>Tous les codes à taper</h2><p>Coffres, garages, bunkers et portes : <a href="gta-6-codes-coffres.html">voir la carte des codes</a>.</p>'
             '<h2>Zoom sur Key Lento, sur la vraie carte du jeu</h2><p>Nos captures de la carte en jeu (PS5), autour de Key Lento, là où démarre l\'aventure (la boutique de Kenton et l\'épave Nuestra Señora de la Ética Laxa), puis l\'arrivée à Vice City par Little Cuba et Downtown.</p>'
             '<div class="cmaps">' + "".join(f'<figure><img src="assets/captures/{f}.jpg" alt="{e(a)}" loading="lazy" width="1280" height="715"><figcaption>{e(a)} · Capture en jeu : GTASTUCE VICE</figcaption></figure>'
             for f, a in [("carte-gta-6-key-lento-kenton", "Key Lento sur la carte du jeu, avec la fiche de Kenton (plongées au trésor)"),
@@ -1547,7 +1552,7 @@ def build_static_pages(arts, secrets):
         simple_page("mentions-legales.html", "Mentions légales et confidentialité", "Mentions légales, hébergeur, données personnelles, mesure d'audience et liens affiliés du site GTASTUCE VICE.",
                     "Mentions légales et confidentialité", "GTASTUCE VICE", LEGAL_BODY, topics=False))
     # ---------- Recherche ----------
-    hubs_js = json.dumps([{"slug": "gta-6-codes-triche", "nav": "Codes de triche cheats", "title": "Codes de triche GTA 6 : les 61 cheats PS5 et Xbox", "desc": "Les 61 cheats de GTA 6, les combinaisons rapportées (et celles vérifiées par nous) et comment les activer."}]
+    hubs_js = json.dumps([{"slug": LIEUX_SLUG, "nav": "Codes coffres portes garages code coffre", "title": LIEUX_TITLE, "desc": "Tous les codes à taper dans GTA 6 et leur position : coffres de gangs, garages, bunkers et portes."}, {"slug": "gta-6-codes-triche", "nav": "Codes de triche cheats", "title": "Codes de triche GTA 6 : les 61 cheats PS5 et Xbox", "desc": "Les 61 cheats de GTA 6, les combinaisons rapportées (et celles vérifiées par nous) et comment les activer."}]
                          + [{k: h[k] for k in ("slug", "nav", "title", "desc")} for h in HUBS], ensure_ascii=False)
     sp = simple_page("recherche.html", "Rechercher", "Cherche une astuce, un guide ou un secret de GTA 6 sur GTASTUCE VICE.",
                      "Rechercher", "GTASTUCE VICE", SEARCH_BODY.replace("__ICON__", SEARCH_ICO.replace('class="ico"', 'class="ico hs-ico"')) + legend_html())
@@ -1736,7 +1741,7 @@ def cheat_page():
                 '<figure class="capt"><img src="assets/captures/telephone-contacts-jason-gta-6.jpg" alt="Le téléphone de Jason en jeu, avec la liste des contacts" loading="lazy" width="1280" height="720">'
                 '<figcaption>Capture de notre partie : le téléphone de Jason, d\'où l\'on tape les codes une fois l\'histoire terminée. Nous n\'avons pas encore refait les combinaisons nous-mêmes.</figcaption></figure>'
                 '<ul><li><a href="gta-6-argent.html">Gagner de l\'argent dans GTA 6</a> : les vraies méthodes, sans code ni glitch.</li>'
-                '<li><a href="actus/guide-coffres-codes-braquage-gta-6.html">Codes de coffres-forts</a> : à ne pas confondre avec les codes de triche.</li>'
+                '<li><a href="gta-6-codes-coffres.html">Codes des coffres, portes et garages</a> : à ne pas confondre avec les codes de triche.</li>'
                 '<li><a href="actus/guide-trophees-succes-gta-6.html">Trophées et succès</a> : ce que la triche bloque.</li>'
                 '<li><a href="gta-6-debuter.html">Bien débuter dans GTA 6</a> et <a href="gta-6-police.html">la police</a>.</li></ul>')
     body.append('<h2 id="faq">Questions fréquentes</h2><div class="faq">'
@@ -1754,6 +1759,156 @@ def cheat_page():
     html_ = html_.replace("</body>", CHEAT_JS + "\n</body>", 1)
     open(os.path.join(ROOT, CHEAT_SLUG + ".html"), "w", encoding="utf-8").write(html_)
     return data["updated"]
+
+
+# ---------- Tous les codes à taper (coffres, portes, garages) : codes-lieux.json ----------
+LIEUX_SLUG = "gta-6-codes-coffres"
+LIEUX_TITLE = "Codes GTA 6 : coffres, portes et garages sur la carte"
+LIEUX_CATS = {  # nom long, nom court (filtre), couleur, icône
+    "gang": ("Repaires de gangs", "Gangs", "#FF7FA8", "🔒"),
+    "garage": ("Garages avec une voiture", "Garages", "#2EE6D6", "🚗"),
+    "coffre": ("Coffres cachés", "Coffres cachés", "#FFE45C", "💰"),
+    "porte": ("Portes, bunkers et ordinateurs", "Portes et bunkers", "#B9A7FF", "🚪"),
+    "mission": ("Codes de missions", "Missions", "#FF9A3D", "🎯"),
+    "change": ("Codes qui changent : où lire le bon", "Codes qui changent", "#FFFFFF", "🎲"),
+}
+LIEUX_VUES = [("Toute la carte", 0, 0, 0), ("Vice City", 945, 965, 400), ("Port Gellhorn", 395, 640, 270), ("Ambrosia et Belville", 830, 640, 340),
+              ("Key Lento", 755, 1590, 270), ("Hamlet et Grassrivers", 700, 1370, 420), ("Capri", 330, 1040, 330)]  # nom, centre x, centre y, largeur (repère 1354x1891)
+LIEUX_CSS = """
+.cl-tools{background:var(--night);padding:4px 0 10px}
+.cl-tools input[type=search]{width:100%;min-height:52px;padding:0 16px;border-radius:12px;border:2px solid var(--line);background:var(--night2);color:var(--white);font:500 17px Inter,sans-serif}
+.cl-row{display:flex;max-width:100%;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none;padding:3px}.cl-row::-webkit-scrollbar{display:none}
+.cl-row button{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--night2);color:var(--white);font:700 14px Inter,sans-serif;cursor:pointer}
+.cl-row button i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--cc);margin-right:7px}
+.cl-row button[aria-pressed=true]{background:var(--white);color:var(--night);border-color:var(--white)}
+.cl-etat{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:center;margin-top:8px;color:var(--soft);font-size:14px}.cl-etat p{margin:0}
+.cl-etat label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}.cl-etat input{width:20px;height:20px;accent-color:#2EE6D6}
+.cl .map{position:relative;padding:0;overflow:hidden}.cl .map svg{max-width:none;border-radius:0}.cl .map:not(.map-full) svg{aspect-ratio:var(--ar);height:auto}
+.cl .map figcaption{padding:0 12px 12px}.cl .spot.fait .dot{fill:#5A4A85}.cl .spot[hidden]{display:none}.cl .spot .dot{stroke:#170A33;stroke-width:3}.cl .spot.on .dot{stroke:#fff;stroke-width:6}
+.cl-vues{margin:0 0 10px}.cl .spot-info{scroll-margin:100px 0 90px}
+.cl-liste{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cl-g h2{display:flex;align-items:center;gap:10px;font-size:24px;scroll-margin-top:90px}.cl-g h2 i{flex:none;width:16px;height:16px;border-radius:50%;background:var(--cc)}
+.cl-g>p{color:var(--soft);margin:-6px 0 14px;max-width:760px}
+.lieu{background:var(--night2);border:1px solid var(--line);border-radius:16px;padding:16px;scroll-margin-top:90px;display:flex;flex-direction:column;gap:10px}
+.lieu h3{margin:0;font-size:18px;line-height:1.25}.lieu .z{margin:2px 0 0;color:var(--mute);font-size:14px}
+.lieu .cd{display:flex;flex-wrap:wrap;gap:12px 20px}.lieu .cd p{margin:0}.lieu .cd small{display:block;font-size:13px;font-weight:700;color:var(--soft);margin-bottom:4px}
+.lieu .nb{display:inline-flex;gap:4px}.lieu .nb b{min-width:32px;height:44px;padding:0 6px;border-radius:8px;background:var(--yel);color:var(--night);font:400 27px/44px 'Archivo Black',sans-serif;text-align:center}
+.lieu .nb.long b{min-width:0;font-size:18px;padding:0 12px}.lieu .varie{font-weight:800;color:var(--yel);margin:0}
+.lieu dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:0;font-size:15px;line-height:1.45}.lieu dt{color:var(--mute);font-weight:700}.lieu,.lieu dd{min-width:0;overflow-wrap:anywhere}.lieu dd{margin:0;color:#F2ECFF}
+.lieu .nt{margin:0;font-size:15px;color:#FFE9A6}
+.lieu .ac{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}.lieu .ac>*{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--teal);font:700 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.lieu .ac .fini[aria-pressed=true]{background:#2EE6D6;color:#170A33;border-color:#2EE6D6}.lieu.fait{opacity:.62}.spot-info .lieu{background:none;border:0;padding:0;opacity:1}
+.lieu[hidden],.cl-g[hidden]{display:none}.cl-vide{padding:18px;border:1px dashed var(--line);border-radius:14px;color:var(--soft)}
+@media (min-width:760px){.cl-liste{grid-template-columns:1fr 1fr}}@media (min-width:1040px){.cl-liste{grid-template-columns:repeat(3,1fr)}.cl .carte-grid{grid-template-columns:minmax(0,1fr) 360px}.cl-row{flex-wrap:wrap}}
+"""
+LIEUX_JS = r"""<script>
+addEventListener('DOMContentLoaded',function(){
+var R=document.querySelector('.cl'),q=document.getElementById('clq'),fig=R.querySelector('[data-map]'),box=document.getElementById('spot-info'),cache=document.getElementById('clh'),cnt=document.getElementById('cln'),cat='all',faits={};
+var all=function(s){return [].slice.call(R.querySelectorAll(s))},cards=all('.cl-liste .lieu'),spots=all('a.spot'),norm=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,' ')};
+try{faits=JSON.parse(localStorage.getItem('gtv_codes')||'{}')||{}}catch(e){}
+function marque(){cards.concat(all('.spot-info .lieu')).forEach(function(c){var f=!!faits[c.dataset.id],b=c.querySelector('.fini');c.classList.toggle('fait',f);b.setAttribute('aria-pressed',f);b.textContent=f?'✓ Fait':'Marquer fait'});spots.forEach(function(s){s.classList.toggle('fait',!!faits[s.dataset.id])})}
+function filtre(){var w=norm(q.value).split(/\s+/).filter(Boolean),ok={},n=0,f=0;
+cards.forEach(function(c){var o=(cat==='all'||c.dataset.cat===cat)&&w.every(function(x){return c.dataset.t.indexOf(x)>=0})&&!(cache.checked&&faits[c.dataset.id]);c.hidden=!o;if(o){ok[c.dataset.id]=1;n++}if(faits[c.dataset.id])f++});
+spots.forEach(function(s){s.toggleAttribute('hidden',!ok[s.dataset.id])});all('.cl-g').forEach(function(g){g.hidden=!g.querySelector('.lieu:not([hidden])')});
+cnt.textContent=n+(n>1?' lieux affichés':' lieu affiché')+(f?', '+f+(f>1?' faits':' fait'):'');R.querySelector('.cl-vide').hidden=n>0}
+function montre(id){var c=document.getElementById(id),k=c.cloneNode(true);k.removeAttribute('id');k.hidden=false;var v=k.querySelector('.voir');if(v)v.remove();box.innerHTML='';box.appendChild(k);
+spots.forEach(function(s){s.classList.toggle('on',s.dataset.id===id);if(s.dataset.id===id)s.parentNode.appendChild(s)});marque();if(!document.documentElement.classList.contains('map-open')&&innerWidth<900)box.scrollIntoView({block:'nearest',behavior:'smooth'})}
+spots.forEach(function(s){s.addEventListener('click',function(ev){ev.preventDefault();
+var r=s.getBoundingClientRect(),pr=spots.filter(function(o){if(o.hasAttribute('hidden'))return false;var b=o.getBoundingClientRect();return Math.hypot(b.left+b.width/2-r.left-r.width/2,b.top+b.height/2-r.top-r.height/2)<18});
+if(pr.length<2)return montre(s.dataset.id);
+box.innerHTML='<p class="si-cat">'+pr.length+' codes à cet endroit</p><h3>Lequel tu cherches ?</h3><div class="si-pick"></div>';pr.forEach(function(o){var b=document.createElement('button');b.type='button';b.textContent=o.getAttribute('aria-label');b.addEventListener('click',function(){montre(o.dataset.id)});box.lastChild.appendChild(b)});
+if(!document.documentElement.classList.contains('map-open')&&innerWidth<900)box.scrollIntoView({block:'nearest',behavior:'smooth'})})});
+R.addEventListener('click',function(ev){var b=ev.target.closest('button,.voir');if(!b)return;
+if(b.classList.contains('fini')){var id=b.closest('.lieu').dataset.id;if(faits[id])delete faits[id];else faits[id]=1;try{localStorage.setItem('gtv_codes',JSON.stringify(faits))}catch(e){}marque();filtre()}
+else if(b.dataset.c){cat=b.dataset.c;all('[data-c]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});filtre()}
+else if(b.dataset.vue){var v=b.dataset.vue.split(',').map(Number);v[2]?fig.gtvVue(v[0],v[1],v[2]):fig.gtvReset()}
+else if(b.classList.contains('voir')){var s=spots.filter(function(x){return x.dataset.id===b.dataset.id})[0];fig.gtvVue(+s.dataset.x,+s.dataset.y,300);montre(b.dataset.id);fig.scrollIntoView({block:'start',behavior:'smooth'})}});
+q.addEventListener('input',filtre);cache.addEventListener('change',filtre);
+try{var h=new URLSearchParams(location.search).get('q');if(h)q.value=h}catch(e){}
+marque();filtre()});
+</script>"""
+
+
+def lieux_codes():
+    d = json.load(open(os.path.join(ROOT, "codes-lieux.json"), encoding="utf-8"))
+    ids = [x["id"] for x in d["lieux"]]
+    assert len(ids) == len(set(ids)), "codes-lieux.json : id en double"
+    for x in d["lieux"]:
+        assert x["cat"] in LIEUX_CATS and bool(x["codes"]) == (x["cat"] != "change"), x["id"]
+        assert not x.get("lien") or os.path.exists(os.path.join(ROOT, x["lien"])), (x["id"], x["lien"])
+    return d
+
+
+def codes_gangs_table():
+    """Tableau des coffres de gangs pour l'article des opérations illégales : mêmes données que la page des codes."""
+    return table_html({"cols": ["Repaire", "Code", "Où est l'indice"],
+                       "rows": [[x["nom"], x["codes"][0][1], x["indice"]] for x in lieux_codes()["lieux"] if x["cat"] == "gang" and x["codes"][0][0] == "Coffre"],
+                       "note": "Codes donnés par au moins deux guides. On ne les a pas encore tapés nous-mêmes en jeu."})
+
+
+def lieux_page():
+    import unicodedata
+    d = lieux_codes()
+    L = d["lieux"]
+    fixes = [x for x in L if x["cat"] != "change"]
+    nb = sum(len(x["codes"]) for x in fixes)
+    plat = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("’", " ").replace("'", " ")) if unicodedata.category(c) != "Mn")
+
+    def fiche(x):
+        cd = "".join(f'<p><small>{e(n)}</small><span class="nb{" long" if not c.isdigit() else ""}" role="img" aria-label="{e(c)}">'
+                     + ("".join(f"<b>{k}</b>" for k in c) if c.isdigit() else "".join(f"<b>{e(k)}</b>" for k in c.split(", "))) + "</span></p>" for n, c in x["codes"])
+        cd = f'<div class="cd">{cd}</div>' if cd else '<p class="varie">Le code change : lis-le sur place.</p>'
+        dl = "".join(f"<dt>{n}</dt><dd>{e(x[k])}</dd>" for n, k in (("Où", "ou"), ("Indice", "indice"), ("Dedans", "gain")) if x.get(k))
+        voir = f'<a class="voir" href="#carte" data-id="{x["id"]}">Voir sur la carte</a>' if "x" in x else ""
+        lien = f'<a href="{e(x["lien"])}">Le guide</a>' if x.get("lien") else ""
+        t = plat(" ".join([x["nom"], x["zone"], x.get("ou", ""), x.get("gain", ""), x.get("note", ""), LIEUX_CATS[x["cat"]][0]] + [f"{a} {b}" for a, b in x["codes"]]))
+        return (f'<li class="lieu" id="{x["id"]}" data-id="{x["id"]}" data-cat="{x["cat"]}" data-t="{e(t)}"><div><h3>{e(x["nom"])}</h3><p class="z">{e(x["zone"])}</p></div>{cd}<dl>{dl}</dl>'
+                + (f'<p class="nt">{e(x["note"])}</p>' if x.get("note") else "") + f'<div class="ac"><button type="button" class="fini" aria-pressed="false">Marquer fait</button>{voir}{lien}</div></li>')
+
+    spots = "".join(f'<a class="spot" href="#{x["id"]}" data-id="{x["id"]}" data-x="{x["x"]}" data-y="{x["y"]}" transform="translate({x["x"]} {x["y"]})" aria-label="{e(x["nom"])}">'
+                    f'<g class="pg"><circle class="dot" r="17" fill="{LIEUX_CATS[x["cat"]][2]}"/><text class="ico" y="6.5" text-anchor="middle">{LIEUX_CATS[x["cat"]][3]}</text></g></a>' for x in L if "x" in x)
+    hors = sum("x" not in x and x["zone"] != "Partout" for x in L)
+    ctrl = ('<div class="map-ctrl" role="group" aria-label="Zoom de la carte"><button type="button" data-zoom="in" aria-label="Zoomer">+</button>'
+            '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button><button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button>'
+            '<button type="button" data-zoom="full" aria-label="Plein écran" title="Plein écran">⛶</button></div>')
+    intro = {"gang": "Le code est toujours le même : tape-le directement, sans chercher l'indice. Les 39 repaires et leur butin sont dans <a href=\"actus/guide-operations-illegales-gangs-gta-6.html\">le guide des opérations illégales</a>.",
+             "garage": "Des voitures uniques à prendre. Garde de la place dans un garage avant d'y aller.",
+             "coffre": "Des coffres hors mission, à ouvrir quand tu veux.",
+             "porte": "Certaines énigmes demandent une étape avant d'accepter le code : c'est noté dans la fiche.",
+             "mission": "Pas de spoiler ici, juste le code. Ceux des bijouteries ne marchent que pendant le contrat.",
+             "change": "Inutile de chercher un numéro sur Internet pour ceux-là. Voici où regarder."}
+    groupes = "".join(f'<section class="cl-g" style="--cc:{c}"><h2 id="cat-{k}"><i></i>{e(n)}</h2><p>{intro[k]}</p><ul class="cl-liste">' + "".join(fiche(x) for x in L if x["cat"] == k) + "</ul></section>"
+                      for k, (n, _, c, _i) in LIEUX_CATS.items())
+    faq = [("Les codes des coffres sont-ils les mêmes pour tout le monde ?", "Oui dans les repaires de gangs, les garages et les coffres cachés. Non dans les magasins et les banques : le code change à chaque braquage."),
+           ("Peut-on taper un code sans avoir trouvé l'indice ?", "Oui pour presque tous. Quelques énigmes font exception : le chalet Evergreen, par exemple, refuse le code tant que tu n'as pas photographié les deux e-mails."),
+           ("Comment ouvrir un coffre de magasin ou de banque ?", "Vise un employé et demande-lui le code, ou cherche un post-it, un tableau ou un ordinateur près du coffre. Une bombe collante marche aussi, mais elle attire la police."),
+           ("Quel code faire en premier ?", "Va à Brooks Boatworks, à Port Gellhorn. Avec 6823, 0300 et 6969, tu ouvres trois coffres du même gang dans la même ville."),
+           ("Est-ce que ce sont des codes de triche ?", "Non. Ces codes s'entrent sur les claviers du jeu et ne bloquent ni la sauvegarde ni les trophées. Les codes de triche ont leur propre page.")]
+    body = (f'<p class="lead">Les {nb} codes connus à taper dans le jeu, au même endroit : le numéro, où il se tape et ce qu\'il y a derrière. Cherche un lieu ou touche la carte.</p>'
+            '<div class="cl"><div class="cl-tools"><label class="sr" for="clq">Chercher un lieu ou un code</label><input id="clq" type="search" placeholder="Un lieu, une ville, une voiture, un code…" autocomplete="off">'
+            '<div class="cl-row" role="group" aria-label="Filtrer par type"><button type="button" data-c="all" aria-pressed="true">Tout</button>'
+            + "".join(f'<button type="button" data-c="{k}" aria-pressed="false" style="--cc:{c}"><i></i>{e(s)}</button>' for k, (_, s, c, _i) in LIEUX_CATS.items())
+            + '</div><div class="cl-etat"><p id="cln" role="status" aria-live="polite"></p><label><input type="checkbox" id="clh">Cacher ceux que j\'ai faits</label></div></div>'
+            '<div class="cl-row cl-vues" id="carte" role="group" aria-label="Aller à une région">' + "".join(f'<button type="button" data-vue="{x},{y},{w}">{e(n)}</button>' for n, x, y, w in LIEUX_VUES) + '</div>'
+            f'<div class="carte-grid"><figure class="map" data-map data-min="0.13" style="--ar:1354/1891">{ctrl}<svg viewBox="0 0 1354 1891" role="group" aria-label="Carte de Leonida avec les codes">'
+            f'<image data-hd="/assets/carte-leonida-hd.webp" href="/assets/carte-leonida-officielle.jpg" width="1354" height="1891" preserveAspectRatio="none"/>{spots}</svg>'
+            f'<figcaption>Carte officielle : Rockstar Games. Repères : GTASTUCE VICE. {hors} lieux de la liste ne sont pas encore placés.</figcaption></figure>'
+            '<aside class="spot-info" id="spot-info" aria-live="polite"><p class="si-hint">Touche un repère pour voir son code.</p></aside></div>'
+            f'<p class="cl-vide" hidden>Aucun code ne correspond. Essaie un nom de ville, comme Hamlet ou La Perle.</p>{groupes}</div>'
+            '<h2 id="faq">Questions fréquentes</h2><div class="faq">' + "".join(f"<details><summary>{e(a)}</summary><p>{e(b)}</p></details>" for a, b in faq) + '</div>'
+            '<h2>À lire aussi</h2><ul><li><a href="actus/guide-coffres-codes-braquage-gta-6.html">Ouvrir un coffre sans code : crochetage, explosifs</a></li>'
+            '<li><a href="actus/guide-operations-illegales-gangs-gta-6.html">Les 39 repaires de gangs et ce qu\'il faut y prendre</a></li><li><a href="gta-6-codes-triche.html">Les 61 codes de triche</a></li></ul>'
+            '<div class="box"><p>Chaque code vient d\'au moins deux guides ou relevés de joueurs, comparés entre eux. On ne les a pas encore tous tapés nous-mêmes. Un code ne marche pas chez toi ? <a href="contact.html">Dis-le-nous</a>, on corrige.</p></div>'
+            f'<p class="srcs">Mis à jour le {fr_date(d["updated"] + "T12:00:00")}. Sources : ' + " ".join(f'<a href="{e(s["u"])}" target="_blank" rel="noopener">{e(s["t"])}</a>' for s in d["sources"]) + "</p>")
+    desc = f"Les {nb} codes de GTA 6 à taper en jeu : coffres de gangs, garages, bunkers et portes, avec la position sur la carte, l'indice et le butin."
+    url = f"{BASE}/{LIEUX_SLUG}.html"
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": LIEUX_TITLE, "description": desc, "inLanguage": "fr-FR", "dateModified": d["updated"], "url": url, "image": SHARE_IMG,
+           "author": {"@type": "Organization", "name": "GTASTUCE VICE"}, "publisher": {"@type": "Organization", "name": "GTASTUCE VICE", "logo": {"@type": "ImageObject", "url": f"{BASE}/favicon-512.png"}}},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faq]}]
+    h = simple_page(LIEUX_SLUG + ".html", LIEUX_TITLE, desc, "Tous les codes de GTA 6", "Coffres, portes et garages", body, ld)
+    h = h.replace("</head>", f"<style>{LIEUX_CSS}.faq details{{background:var(--night2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 10px}}.faq summary{{cursor:pointer;font-weight:700}}.srcs a{{margin-right:10px}}</style>\n</head>", 1).replace("</body>", LIEUX_JS + "\n</body>", 1)
+    open(os.path.join(ROOT, LIEUX_SLUG + ".html"), "w", encoding="utf-8").write(h)
+    return d["updated"]
 
 
 # ---------- Ressources communes injectées dans toutes les pages ----------
@@ -1870,6 +2025,7 @@ def main():
             assert os.path.exists(os.path.join(ROOT, s["capture"])), (s["id"], s["capture"])
     hub_dates = build_static_pages(arts, secrets)
     cheat_date = cheat_page()
+    lieux_date = lieux_page()
     css = styles()
     out = os.path.join(ROOT, "actus")
     os.makedirs(out, exist_ok=True)
@@ -1894,8 +2050,8 @@ def main():
     build_faq()
     inject_assets()
     newest = max(a.get("updated", a["date"]) for a in arts)[:10]
-    static = ["index.html", "gta-6-codes-triche.html", "gta-6-faq.html", "actus.html", "matos.html", CADEAUX_SLUG] + [h["slug"] + ".html" for h in HUBS] + ["a-propos.html", "contact.html", "mentions-legales.html"]
-    lm = lastmods(static, {"index.html": newest, "actus.html": newest, "gta-6-codes-triche.html": cheat_date, **{h["slug"] + ".html": hub_dates.get(h["slug"]) for h in HUBS}})
+    static = ["index.html", LIEUX_SLUG + ".html", "gta-6-codes-triche.html", "gta-6-faq.html", "actus.html", "matos.html", CADEAUX_SLUG] + [h["slug"] + ".html" for h in HUBS] + ["a-propos.html", "contact.html", "mentions-legales.html"]
+    lm = lastmods(static, {"index.html": newest, "actus.html": newest, LIEUX_SLUG + ".html": lieux_date, "gta-6-codes-triche.html": cheat_date, **{h["slug"] + ".html": hub_dates.get(h["slug"]) for h in HUBS}})
     urls = [(f"{BASE}/" if p == "index.html" else f"{BASE}/{p}", lm[p]) for p in static]
     urls += [(f"{BASE}/actus/{a['slug']}.html", a.get("updated", a["date"])[:10]) for a in arts]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

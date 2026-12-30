@@ -218,96 +218,15 @@
       },
       "Bonne nouvelle : dans ces repaires, le code est le même à chaque visite, selon KeenGamer et AllThings.How. Tu peux le taper directement, sans avoir trouvé l'indice. C'est différent dans les magasins et les banques, où il change d'un braquage à l'autre.",
       {
-        "table": {
-          "cols": [
-            "Repaire",
-            "Code",
-            "Où est l'indice"
-          ],
-          "rows": [
-            [
-              "Kingpin Bowling",
-              "0300",
-              "Plan au mur de Brooks Boatworks"
-            ],
-            [
-              "La Cascara Motel",
-              "6969",
-              "Plan au mur de Brooks Boatworks"
-            ],
-            [
-              "Brooks Boatworks",
-              "6823",
-              "Plan au mur, sur place"
-            ],
-            [
-              "Sunrise RV Park",
-              "6769",
-              "Mot dans le camp"
-            ],
-            [
-              "Casse Nova Auto",
-              "7777",
-              "Écrit sur le mur face au coffre"
-            ],
-            [
-              "Entrepôt de pêche Palmer",
-              "1886",
-              "Ordinateur du rez-de-chaussée"
-            ],
-            [
-              "Planque de Watson Bay",
-              "1819",
-              "E-mail sur l'ordinateur de la cuisine"
-            ],
-            [
-              "Labo Farm Fix",
-              "2121",
-              "Bloc-notes dans le labo"
-            ],
-            [
-              "Repaire du Thirsty Wolf",
-              "1982",
-              "Drapeau noir du gang, près de la sortie arrière"
-            ],
-            [
-              "JanJak's Garage",
-              "4444",
-              "Post-it sur le frigo du bureau"
-            ],
-            [
-              "Trafic de sneakers",
-              "4124",
-              "Mot dans la boutique ; le coffre est dans l'immeuble d'en face"
-            ],
-            [
-              "Casa Guardia",
-              "1965",
-              "Note qui liste les trois codes des Guardia"
-            ],
-            [
-              "Complexe de Saber Shipping",
-              "1122",
-              "Même note"
-            ],
-            [
-              "Chantier naval de Saber Shipping",
-              "8046",
-              "Même note"
-            ],
-            [
-              "Entrepôt Leonida Carrier",
-              "9256",
-              "Coffre du bureau du fond"
-            ],
-            [
-              "Chatfield Storage",
-              "5800",
-              "E-mail sur un portable, dans un conteneur"
-            ]
-          ],
-          "note": "Codes donnés par au moins deux guides parmi AllThings.How, KeenGamer, Dexerto, MetaForge, Vandal et ActuGaming. On ne les a pas encore tapés nous-mêmes en jeu."
-        }
+        "codes": "gangs"
+      },
+      {
+        "liens": [
+          [
+            "Tous les codes du jeu sur une carte : coffres, garages, bunkers",
+            "../gta-6-codes-coffres.html"
+          ]
+        ]
       },
       "Trois cas à part. Pour Palmer, KeenGamer note 1886 ou 1887 : si le premier ne marche pas, lis l'ordinateur. Pour Chatfield, il précise que le code peut varier. Au hangar Carter Mining, Vandal donne 9525, mais KeenGamer dit que le code change : regarde le post-it jaune sur la table d'emballage. Enfin, le 1426 de la façade de cigares ouvre la porte, pas le coffre.",
       {
@@ -5715,7 +5634,7 @@
       {
         "h2": "Où est le coffre BURG et quel est son code ?"
       },
-      "Un seul guide en parle : Push Square situe un coffre sous la plateforme jaune BURG #1, à l'ouest de Mile Zero Air Station, avec un code 80085 donné par un e-mail sur un terminal. FinalBoss, ActuGaming et Dexerto ne le mentionnent pas, et nous ne l'avons pas ouvert : traite-le comme une info à tester.",
+      "Le coffre est dans un labo sous-marin, sous la bouée jaune BURG #1, à l'ouest de Mile Zero Air Station. Son code est 80085 : il est donné par un e-mail, sur l'ordinateur du labo. Plusieurs guides le confirment (Push Square, KeenGamer, GTA Scoop). Dedans, une météorite à revendre. On ne l'a pas encore ouvert nous-mêmes.",
       {
         "h2": "Quel ordre suivre pour tout faire ?"
       },
@@ -6579,7 +6498,11 @@
       {
         "liens": [
           [
-            "Les 16 codes fixes des repaires de gangs",
+            "Tous les codes fixes et leur position sur la carte",
+            "../gta-6-codes-coffres.html"
+          ],
+          [
+            "Les 39 repaires de gangs",
             "guide-operations-illegales-gangs-gta-6.html"
           ]
         ]
