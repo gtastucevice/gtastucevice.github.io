@@ -73,9 +73,16 @@ Jamais de cinématique d'histoire (spoilers) ni de capture d'un autre créateur.
 
 ## Vico, la mascotte (assets/vico/)
 - `tete.svg` : en-tête de toutes les pages ; `guide.svg`, `icone.svg`, `logo.svg` : fichiers vectoriels sources.
-- Accueil : Vico animé (SVG en ligne dans index.html, classes v-tail / v-arm / v-head / v-eyes / v-map) + bulle mot à mot.
+- Accueil : Vico pilote la soucoupe (tete.svg, dans assets/accueil/scene.js).
 - Article : champ `"vico": {"type": "secret|astuce|verifier", "text": "..."}` -> encadré animé au défilement.
 - Animations dans motion.css / motion.js, seulement si le mouvement est autorisé (prefers-reduced-motion et bouton du site respectés).
 
 ## Google Search Console
 Propriété https://gtastucevice.fr/ validée le 24/11/2026 (compte de Roméo) par le fichier `googlebecf404aa2a62f31.html` à la racine : NE JAMAIS LE SUPPRIMER. Sitemap soumis : sitemap.xml.
+
+## Accueil « espace » (depuis le 31/12/2026)
+- `index.html` : page écrite à la main avec des repères `<!--S:…-->` remplis par `build.py` (nouveautés, tutos, liste de recherche, nombres de codes). Elle n'utilise ni base.css, ni motion.css, ni la barre d'onglets : tout son style est dans `assets/accueil/`.
+- `assets/accueil/` : `style.css`, `app.js` (défilement, portes, carte, recherche, newsletter), `scene.js` (3D, three.js dans `lib/`), `ile.js` (contour et villes), `data.js` (GÉNÉRÉ par build.py, ne pas modifier). Le numéro `?v=` change tout seul au build.
+- Porte « Tutos » : liste `ACCUEIL_TUTOS` dans build.py ; les autres guides s'ajoutent tout seuls en dernier groupe. « Rapporté de Leonida » est écrit dans index.html.
+- Anciennes adresses gardées : `index.html#guides` ouvre les tutos, `#chasse` et `#proposer` renvoient vers `gta-6-easter-eggs.html`, où se trouve maintenant la chasse aux secrets (même progression enregistrée).
+- Ne pas retirer « Couper les animations » ni les images d'attente (`attente-*.webp`) : elles servent quand la 3D n'est pas disponible.

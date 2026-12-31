@@ -671,7 +671,7 @@ def page(a, arts, css, secrets_by_id):
         f'<a class="post" href="{e(x["slug"])}.html">{img_html(x["img"], "../")}<div class="b"><div class="meta"><span class="cat c-{e(x["cat"])}">{e(CATS.get(x["cat"], x["cat"]))}</span><span>{fr_date(x["date"])}</span></div><h3>{e(x["title"])}</h3></div></a>'
         for x in rel)
     if a["cat"] == "secret":
-        cta = '<div class="cta"><p><strong>Tu l\'as trouvé ?</strong> Coche-le dans la chasse aux secrets et monte en grade.</p><a class="btn" href="../index.html#chasse">La chasse aux secrets</a></div>'
+        cta = '<div class="cta"><p><strong>Tu l\'as trouvé ?</strong> Coche-le dans la chasse aux secrets et monte en grade.</p><a class="btn" href="../gta-6-easter-eggs.html#chasse">La chasse aux secrets</a></div>'
     else:
         cta = ('<div class="cta"><p><strong>Une astuce GTA 6 par jour</strong>, en français et sans spoiler, en vidéo sur YouTube (rangées en playlists : secrets, astuces, argent, guides complets).</p>'
                '<a class="btn" href="https://www.youtube.com/@gtastucevice/playlists" target="_blank" rel="noopener">Nos playlists YouTube</a>'
@@ -1070,7 +1070,7 @@ CONTACT_BODY = """<p class="lead">Une info, une correction, un secret trouvé en
 <p><a class="btn" href="mailto:gtastucevice@gmail.com">gtastucevice@gmail.com</a></p>
 <p>Pour une correction, indique l'adresse de la page et ce qui ne va pas. On corrige et on met la date de mise à jour sur l'article.</p></div>
 <div class="box legal"><h2 style="margin-top:0">Tu as trouvé un secret en jeu ?</h2>
-<p>Utilise le formulaire <a href="index.html#proposer">Proposer un secret</a> : on vérifie et on te crédite avec ton pseudo.</p></div>
+<p>Utilise le formulaire <a href="gta-6-easter-eggs.html#proposer">Proposer un secret</a> : on vérifie et on te crédite avec ton pseudo.</p></div>
 <div class="box legal"><h2 style="margin-top:0">Sur les réseaux</h2>
 <p><a href="https://www.tiktok.com/@gtastucevice" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/gtastucevice/" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@gtastucevice" rel="noopener">YouTube</a> : @gtastucevice</p></div>
 <div class="box legal"><h2 style="margin-top:0">La newsletter</h2>
@@ -1271,6 +1271,97 @@ def carte_html(secrets):
             'if(window.innerWidth<900)box.scrollIntoView({block:"nearest",behavior:"smooth"});});});'
 'document.querySelectorAll(".cchip").forEach(function(b){b.addEventListener("click",function(){var on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",String(on));'
             'document.querySelectorAll(\'.spot[data-cat="\'+b.dataset.cat+\'"]\').forEach(function(x){x.style.display=on?"":"none"});});});})();</script>')
+
+
+# ---------- Chasse aux secrets (page des secrets ; elle était sur l'accueil jusqu'au 31/12/2026) ----------
+CHASSE_CSS = """<style>
+.egg.found{border-color:var(--teal);background:#1C2A4A}
+.check{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--teal);background:transparent;color:var(--white);font:700 14px Inter,sans-serif;cursor:pointer}
+.egg.found .check{background:var(--teal);color:var(--night)}
+.score{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--night);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:20px}
+.score .big{font-family:'Archivo Black',sans-serif;font-size:34px;line-height:1;color:var(--yel);text-shadow:3px 3px 0 var(--pink)}
+.score .bar{flex:1 1 200px;height:12px;border-radius:6px;background:#2E1A57;overflow:hidden}
+.score .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--yel));transition:width .4s}
+.score .rank{font-weight:700;color:var(--teal)}
+.hint{margin-top:18px;color:var(--soft);font-size:14px}
+.msg{min-height:22px;font-weight:700;font-size:14px}
+.propose{margin-top:22px;padding:20px;border-radius:16px;background:linear-gradient(135deg,#2A0F4A,#4A1660);border:1px solid var(--line)}
+.propose summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none}
+.propose summary::-webkit-details-marker{display:none}
+.propose summary::after{content:' +';color:var(--yel)}
+.propose[open] summary::after{content:' −'}
+.propose form{display:grid;gap:10px;margin-top:14px}
+.propose label{font-size:13px;font-weight:700;color:var(--soft)}
+.propose input,.propose textarea{width:100%;border-radius:10px;border:2px solid var(--line);background:var(--night);color:var(--white);padding:10px 12px;font:15px Inter,sans-serif;box-sizing:border-box}
+.propose textarea{min-height:90px;resize:vertical}
+.propose .hp{position:absolute;left:-9999px}
+.propose .btn{justify-self:start;background:var(--yel)}
+</style>
+"""
+CHASSE_SCORE = """<div class="score" aria-live="polite">
+<span class="big" id="sc">0/__N__</span>
+<span class="bar"><i id="scbar"></i></span>
+<span class="rank" id="rank">Touriste à Vice City</span>
+</div>
+"""
+CHASSE_BAS = r"""<p class="hint">Coche ce que tu as trouvé en jeu : ta progression reste enregistrée sur ton appareil. Tu as découvert un secret qui n'est pas dans la liste ? Propose-le juste en dessous (ou en commentaire sur <a href="https://www.tiktok.com/@gtastucevice">TikTok</a>) : on vérifie et on t'ajoute avec ton pseudo.</p>
+<details class="propose" id="proposer">
+<summary>Proposer un secret</summary>
+<form id="sec-form" novalidate>
+<input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="s-pseudo">Ton pseudo (pour te créditer)</label>
+<input id="s-pseudo" aria-describedby="sec-msg" name="pseudo" maxlength="40" required>
+<label for="s-titre">Le secret, en une phrase</label>
+<input id="s-titre" aria-describedby="sec-msg" name="secret" maxlength="120" placeholder="Ex : un requin géant au large des Keys" required>
+<label for="s-ou">Où exactement ? Comment le déclencher ?</label>
+<textarea id="s-ou" aria-describedby="sec-msg" name="details" maxlength="1500" required></textarea>
+<label for="s-lien">Lien vers une capture ou un clip (optionnel)</label>
+<input id="s-lien" aria-describedby="sec-msg" name="lien" type="url" placeholder="https://…">
+<p style="margin:0;font-size:12px;color:var(--soft)">Pas de leak, pas de spoiler d'histoire, pas de glitch d'argent : ces propositions ne seront pas publiées.</p>
+<button class="btn" type="submit">Envoyer</button>
+<div class="msg" id="sec-msg" role="status" aria-live="polite"></div>
+</form>
+</details>
+<script>
+/* Chasse aux secrets : on coche sans réécrire la page (le focus reste sur le bouton). */
+(function(){
+ const KEY='gtv_secrets';let found={};
+ try{found=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(_){found={}}
+ const RANKS=[[0,'Touriste à Vice City'],[0.34,'Explorateur de Leonida'],[0.67,'Chasseur de secrets'],[1,'Légende de Vice City 🌴']];
+ const eggs=[...document.querySelectorAll('#eggs .egg')];
+ function paint(){
+  const n=eggs.filter(e=>found[e.id.slice(4)]).length,t=eggs.length,r=t?n/t:0;
+  document.getElementById('sc').textContent=n+'/'+t;
+  document.getElementById('scbar').style.width=(r*100)+'%';
+  document.getElementById('rank').textContent=RANKS.filter(x=>r>=x[0]).pop()[1];
+  eggs.forEach(e=>{const id=e.id.slice(4),b=e.querySelector('.check'),on=!!found[id];e.classList.toggle('found',on);
+   if(b){b.setAttribute('aria-pressed',String(on));b.textContent=on?'✓ Trouvé':'Je l\'ai trouvé';}});
+  document.querySelectorAll('[data-zone-count]').forEach(c=>{const z=c.dataset.zoneCount,in_=eggs.filter(e=>e.dataset.zone===z);
+   c.textContent=in_.filter(e=>found[e.id.slice(4)]).length+'/'+in_.length;});
+  document.querySelectorAll('.map .pin').forEach(p=>p.classList.toggle('found',!!found[p.dataset.id]));
+  if(window.gtvEggFilter)window.gtvEggFilter();
+ }
+ document.getElementById('eggs').addEventListener('click',ev=>{const b=ev.target.closest('.check');if(!b)return;const id=b.dataset.id;
+  if(found[id])delete found[id];else found[id]=1;try{localStorage.setItem(KEY,JSON.stringify(found))}catch(_){}paint();});
+ window.gtvIsFound=id=>!!found[id];
+ paint();
+})();
+
+/* Formulaires : message d'erreur relié au champ, focus sur le champ fautif */
+function fieldError(input,msgEl,text){msgEl.textContent=text;msgEl.style.color='var(--yel)';input.setAttribute('aria-invalid','true');input.focus();}
+function clearErrors(form){form.querySelectorAll('[aria-invalid]').forEach(i=>i.removeAttribute('aria-invalid'));}
+function sendForm(data){return fetch('https://formsubmit.co/ajax/gtastucevice@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({_template:'table',_captcha:'false'},data))}).then(r=>r.json()).then(j=>{if(String(j.success)!=='true')throw j;return j;});}
+document.getElementById('sec-form').addEventListener('submit',e=>{
+ e.preventDefault();const f=e.target,m=document.getElementById('sec-msg');clearErrors(f);
+ if(f._honey.value)return;
+ for(const [n,label] of [['pseudo','ton pseudo'],['secret','le secret en une phrase'],['details','l\'endroit et comment le déclencher']]){if(!f[n].value.trim())return fieldError(f[n],m,'Il manque '+label+'.');}
+ if(f.lien.value.trim()&&!f.lien.checkValidity())return fieldError(f.lien,m,'Le lien doit commencer par https://');
+ const b=f.querySelector('button');b.disabled=true;m.textContent='Envoi…';m.style.color='var(--soft)';
+ sendForm({pseudo:f.pseudo.value.trim(),secret:f.secret.value.trim(),details:f.details.value.trim(),lien:f.lien.value.trim(),_subject:'Secret proposé : '+f.secret.value.trim().slice(0,60),type:'secret'})
+ .then(()=>{m.textContent='Merci ! On vérifie en jeu et on te crédite si c\'est bon.';m.style.color='var(--teal)';f.reset();})
+ .catch(()=>{m.textContent='Oups, ça n\'a pas marché. Réessaie ou écris à gtastucevice@gmail.com.';m.style.color='var(--yel)';}).finally(()=>b.disabled=false);
+});
+</script>"""
 
 
 def hunt_html(secrets, check=True, link_prefix="", short=False):
@@ -1497,6 +1588,28 @@ def matos_html(m):
     return "\n".join(out)
 
 
+# ---------- Accueil « espace » (assets/accueil/) ----------
+# Porte « Tutos » de l'accueil : guides choisis par besoin, le reste va tout seul dans « Tous les autres guides ».
+ACCUEIL_TUTOS = [
+    ("Gagner de l'argent", ["guide-gagner-argent-rapidement-gta-6", "guide-choisir-braquage-carte-securite-butin-gta-6", "guide-receleurs-tyrone-dunk-vendre-butin-gta-6"]),
+    ("Avoir une voiture", ["guide-voler-voiture-cloner-cle-gta-6", "guide-voitures-plus-rapides-gta-6", "guide-liste-de-randy-voitures-gta-6", "guide-meilleures-modifs-voitures-gta-6"]),
+    ("Semer la police", ["guide-police-semer-les-flics-gta-6", "guide-profil-criminel-gta-6"]),
+    ("Réussir un braquage", ["guide-braquer-superette-gta-6", "guide-braquer-banque-gta-6", "guide-braquage-bijouterie-gta-6"]),
+    ("Trouver les secrets", ["guide-quete-ovni-aliens-gta-6", "2026-11-26-portail-vice-city-2002-tommy-chemise-velo-gta-6", "guide-armes-uniques-gta-6"]),
+    ("Finir à 100 %", ["guide-100-pourcent-gta-6", "guide-trophees-succes-gta-6", "guide-points-de-non-retour-gta-6"]),
+]
+
+
+def accueil_data(arts):
+    """assets/accueil/data.js : codes, triches et titres d'articles pour les portes de l'accueil."""
+    J = lambda n: json.load(open(os.path.join(ROOT, n), encoding="utf-8"))
+    lieux = [dict({k: x[k] for k in ("id", "cat", "nom", "zone", "codes", "ou", "gain", "x", "y", "exact") if x.get(k) is not None}, vu=bool(x.get("vu"))) for x in J("codes-lieux.json")["lieux"]]
+    triche = [{k: c[k] for k in ("id", "cat", "name", "effect", "code", "unlock") if k in c} for c in J("codes.json")["codes"]]
+    art = [{"s": a["slug"], "t": a["title"]} for a in arts]
+    js = "".join(f"const {n}={json.dumps(v, ensure_ascii=False)};\n" for n, v in (("LIEUX", lieux), ("TRICHE", triche), ("ARTICLES", art)))
+    open(os.path.join(ROOT, "assets/accueil/data.js"), "w", encoding="utf-8").write(js)
+
+
 def build_static_pages(arts, secrets):
     # Le plus récent d'abord, en comptant les mises à jour : une page refaite remonte en tête.
     arts = sorted(arts, key=lambda a: a.get("updated", a["date"]), reverse=True)
@@ -1507,37 +1620,32 @@ def build_static_pages(arts, secrets):
     p = os.path.join(ROOT, "index.html"); t = open(p, encoding="utf-8").read()
     t = fill(t, "head", head_block("", "GTAstuce Vice – Astuces, actus et secrets GTA 6 en français",
                                    "GTASTUCE VICE (GTAstuce) : astuces GTA 6, actus, guides, easter eggs et secrets de Leonida, en français, sourcés et sans spoiler."))
-    t = shared_chrome(t)
-    if home:
-        L = home[0]
-        t = fill(t, "lead", f'<a class="lead" href="actus/{e(L["slug"])}.html">{img_html(L["img"], "", "lead", priority=True)}<span class="ov"></span><div class="txt">{meta_html(L)}<h2>{e(L["title"])}</h2><p>{e(L["chapo"])}</p></div></a>')
-        t = fill(t, "side", "".join(f'<a class="mini" href="actus/{e(a["slug"])}.html">{img_html(a["img"], "", "mini")}<div>{meta_html(a)}<h3>{e(a["title"])}</h3></div></a>' for a in home[1:5]))
-        tk = "".join(f'<a href="actus/{e(a["slug"])}.html">{e(a["title"])}</a>' for a in home[:8])
-        dup = "".join(f'<a href="actus/{e(a["slug"])}.html" tabindex="-1">{e(a["title"])}</a>' for a in home[:8])
-        t = fill(t, "ticker", tk + f'<span aria-hidden="true" style="display:contents">{dup}</span>')
-        # Le fil : tous les articles sont dans la page ; le filtre ne fait qu'afficher/masquer (9 max)
-        cards = []
-        for i, a in enumerate(home):
-            vis = 5 <= i < 14
-            cards.append(post_card(a, attrs=f' data-cat="{e(a["cat"])}"' + (' data-top="1"' if i < 5 else "") + ("" if vis else " hidden")))
-        t = fill(t, "feed", "".join(cards))
-        cats = ["all"] + [c for c in CATS if any(a["cat"] == c for a in home)]
-        t = fill(t, "chips", chips_html(cats, "Filtrer les actus"))
-    # « Les guides » : on saute ceux déjà visibles plus haut (à la une + 9 premiers du fil), pour ne pas afficher deux fois la même carte.
-    seen = {a["slug"] for a in home[:14]}
-    gshow = [a for a in guides if a["slug"] not in seen][:6]
-    gshow += [a for a in guides if a not in gshow][: 6 - len(gshow)]
-    t = fill(t, "guides", "".join(post_card(a) for a in gshow))
-    t = fill(t, "topics", topics_html())
-    t = fill(t, "legend", legend_html())
-    t = fill(t, "hunt", hunt_html(secrets, check=True, short=True))
-    t = fill(t, "sc", f"0/{len(secrets)}")
-    t = fill(t, "css", MAP_CSS + SEARCH_CSS + MOBILE_CSS)
+    accueil_data(arts)
+    lieux = json.load(open(os.path.join(ROOT, "codes-lieux.json"), encoding="utf-8"))["lieux"]
+    t = fill(t, "ncodes", str(sum(len(x["codes"]) for x in lieux)))
+    t = fill(t, "ntriche", str(len(json.load(open(os.path.join(ROOT, "codes.json"), encoding="utf-8"))["codes"])))
+    t = fill(t, "nsecrets", f"Les {len(secrets)} secrets à cocher")
+    lien = lambda a: f'<a href="actus/{e(a["slug"])}.html">'
+    jour = lambda a: a.get("updated", a["date"])
+    t = fill(t, "news", "".join(f'<li>{lien(a)}<time datetime="{jour(a)[:10]}">{fr_date(jour(a)).rsplit(" ", 1)[0]}</time><span>{e(a["title"])}</span></a></li>' for a in home[:6]))
+    by = {a["slug"]: a for a in arts}
+    groupes = []
+    for i, (titre, slugs) in enumerate(ACCUEIL_TUTOS):
+        for x in slugs:
+            assert x in by, ("ACCUEIL_TUTOS : guide introuvable", x)
+        groupes.append((titre, [by[x] for x in slugs]))
+    choisis = {x for _, l in ACCUEIL_TUTOS for x in l}
+    groupes.append(("Tous les autres guides", [a for a in guides if a["slug"] not in choisis]))
+    t = fill(t, "tutos", "".join(f'<details class="g" name="tuto"{" open" if not i else ""}><summary>{e(n)}</summary>' + "".join(f'{lien(a)}{e(a["title"])}</a>' for a in l) + "</details>" for i, (n, l) in enumerate(groupes)))
+    t = fill(t, "tout", "".join(f'<div class="row"><a class="res" href="actus/{e(a["slug"])}.html"><span><b>{e(a["title"])}</b></span></a></div>' for a in home))
     t = fill(t, "ld", '<script type="application/ld+json">' + json.dumps([
         {"@context": "https://schema.org", "@type": "WebSite", "name": "GTASTUCE VICE", "alternateName": ["GTAstuce", "GTA Stuce", "GTAstuce Vice", "gtastucevice"], "url": BASE + "/", "inLanguage": "fr-FR",
          "potentialAction": {"@type": "SearchAction", "target": BASE + "/recherche.html?q={search_term_string}", "query-input": "required name=search_term_string"}},
         {"@context": "https://schema.org", "@type": "Organization", "name": "GTASTUCE VICE", "alternateName": "GTAstuce", "url": BASE + "/", "logo": BASE + "/favicon-512.png", "email": "gtastucevice@gmail.com",
          "sameAs": ["https://www.tiktok.com/@gtastucevice", "https://www.instagram.com/gtastucevice/", "https://www.youtube.com/@gtastucevice"]}], ensure_ascii=False) + "</script>")
+    # Version des fichiers de l'accueil : change dès qu'un fichier change (sinon le navigateur garde l'ancien)
+    v = hashlib.sha1(b"".join(open(os.path.join(ROOT, "assets/accueil", f), "rb").read() for f in ("style.css", "app.js", "scene.js", "ile.js", "data.js"))).hexdigest()[:8]
+    t = re.sub(r"(/assets/accueil/(?:style\.css|app\.js|data\.js))\?v=\w+", rf"\1?v={v}", t)
     open(p, "w", encoding="utf-8").write(t)
     # ---------- Liste des actus (statique + filtre) ----------
     p = os.path.join(ROOT, "actus.html"); t = open(p, encoding="utf-8").read()
@@ -1626,8 +1734,7 @@ def build_static_pages(arts, secrets):
         if h["slug"] == "gta-6-carte":
             body += carte_html(secrets)
         if h.get("eggs"):
-            body += ('<h2>La carte et la liste des secrets</h2>' + legend_html() + hunt_html(secrets, check=False)
-                     + '<p style="margin-top:16px"><a class="btn" href="index.html#chasse">Coche-les dans la chasse aux secrets</a></p>')
+            body += CHASSE_CSS + '<h2 id="chasse">La carte et la liste des secrets</h2>' + CHASSE_SCORE.replace("__N__", str(len(secrets))) + legend_html() + hunt_html(secrets, check=True) + CHASSE_BAS
         vids = hub_videos(h, arts)
         if vids:
             body += (f'{VGRID_CSS}<h2 id="videos">Les tutos en vidéo {e(h["sujet"])}</h2>{vgrid_html(vids)}'
@@ -2031,11 +2138,11 @@ ICO = {
     "secrets": '<circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/>',
     "search": '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>'}
 TABS = [("home", "Accueil", "/index.html"), ("actus", "Actus", "/actus.html"), ("carte", "Carte", "/gta-6-carte.html"),
-        ("secrets", "Secrets", "/index.html#chasse"), ("search", "Chercher", "/recherche.html")]
+        ("secrets", "Secrets", "/gta-6-easter-eggs.html"), ("search", "Chercher", "/recherche.html")]
 
 
 def tabbar_html(page):
-    cur = {"index.html": "home", "actus.html": "actus", "gta-6-carte.html": "carte", "recherche.html": "search"}.get(page, "actus" if "/actus/" in page else "")
+    cur = {"index.html": "home", "actus.html": "actus", "gta-6-carte.html": "carte", "gta-6-easter-eggs.html": "secrets", "recherche.html": "search"}.get(page, "actus" if "/actus/" in page else "")
     return ('<nav class="tabbar" aria-label="Navigation rapide">' + "".join(
         f'<a href="{h}"{" aria-current=\"page\"" if k == cur else ""}><svg viewBox="0 0 24 24" aria-hidden="true">{ICO[k]}</svg><span>{n}</span></a>'
         for k, n, h in TABS) + '</nav>')
@@ -2069,6 +2176,11 @@ def all_pages():
 def inject_assets():
     """Motion design + base.css + site.js + lien d'évitement, sur toutes les pages (idempotent)."""
     for f in all_pages():
+        if os.path.relpath(f, ROOT) == "index.html":  # l'accueil a son propre style et sa propre barre (assets/accueil/)
+            t = open(f, encoding="utf-8").read()
+            if 'rel="manifest"' not in t:
+                open(f, "w", encoding="utf-8").write(t.replace("</head>", HEAD_ASSETS.split('<link rel="stylesheet"')[0] + "</head>", 1))
+            continue
         t = open(f, encoding="utf-8").read()
         o = t
         t = re.sub(r'<link rel="manifest" href="/manifest\.webmanifest">\n(?:<meta name="[^"]*" content="[^"]*">\n)*', "", t)
