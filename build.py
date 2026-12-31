@@ -1591,7 +1591,7 @@ def build_static_pages(arts, secrets):
         simple_page("mentions-legales.html", "Mentions légales et confidentialité", "Mentions légales, hébergeur, données personnelles, mesure d'audience et liens affiliés du site GTASTUCE VICE.",
                     "Mentions légales et confidentialité", "GTASTUCE VICE", LEGAL_BODY, topics=False))
     # ---------- Recherche ----------
-    hubs_js = json.dumps([{"slug": LIEUX_SLUG, "nav": "Codes coffres portes garages code coffre", "title": LIEUX_TITLE, "desc": "Tous les codes à taper dans GTA 6 et leur position : coffres de gangs, garages, bunkers et portes."}, {"slug": "gta-6-codes-triche", "nav": "Codes de triche cheats", "title": "Codes de triche GTA 6 : les 61 cheats PS5 et Xbox", "desc": "Les 61 cheats de GTA 6, les combinaisons rapportées (et celles vérifiées par nous) et comment les activer."}]
+    hubs_js = json.dumps([{"slug": LIEUX_SLUG, "nav": "Codes coffres portes garages code coffre", "title": LIEUX_TITLE, "desc": "Tous les codes à taper dans GTA 6 et leur position : coffres de gangs, garages, bunkers et portes."}, {"slug": "gta-6-codes-triche", "nav": "Codes de triche cheats", "title": "Codes de triche GTA 6 : les 61 cheats PS5 et Xbox", "desc": "Les 61 combinaisons de GTA 6 : argent, tank, munitions, véhicules, météo, filtres, et comment les débloquer."}]
                          + [{k: h[k] for k in ("slug", "nav", "title", "desc")} for h in HUBS], ensure_ascii=False)
     sp = simple_page("recherche.html", "Rechercher", "Cherche une astuce, un guide ou un secret de GTA 6 sur GTASTUCE VICE.",
                      "Rechercher", "GTASTUCE VICE", SEARCH_BODY.replace("__ICON__", SEARCH_ICO.replace('class="ico"', 'class="ico hs-ico"')) + legend_html())
@@ -1647,8 +1647,8 @@ def build_static_pages(arts, secrets):
 
 # ---------- Codes de triche (piloté par codes.json) ----------
 CHEAT_SLUG = "gta-6-codes-triche"
-CHEAT_TITLE = "Codes de triche GTA 6 : les 61 cheats PS5 et Xbox, codes rapportés et vérifiés"
-CHEAT_DESC = "Tous les codes de triche de GTA 6 sur PS5 et Xbox Series : les 61 cheats, les combinaisons rapportées et vérifiées, comment les taper sur le téléphone et comment les débloquer."
+CHEAT_TITLE = "Tous les codes de triche GTA 6 : les 61 combinaisons PS5 et Xbox"
+CHEAT_DESC = "Tous les codes de triche de GTA 6 sur PS5 et Xbox Series : les 61 combinaisons de flèches (argent, tank, munitions, météo, filtres), comment les taper et comment débloquer chacun."
 CHEAT_ICO = {'argent': '💵', 'ivre': '🍺', 'chaleur': '🌡️', 'recherche': '⭐', 'concentration': '🎯', 'chute': '🦘', 'parachute': '🪂', 'armure': '🛡️', 'reparer': '🔧', 'nitro': '⚡', 'munitions-max': '📦', 'munitions-infinies': '♾️', 'sans-recharge': '🔁', 'explosifs': '💥', 'incendiaire': '🔥', 'bouteilles': '🍾', 'fusil-explosif': '💣', 'lance-roquettes': '🚀', 'force-attaque': '💪', 'ballons': '🎈', 'force-vehicule': '💨', 'ambulance': '🚑', 'hydroglisseur': '🚤', 'banshee': '🏎️', 'bmx': '🚲', 'boomazoom': '🚗', 'carbon-rs': '🏍️', 'dominator': '🏎️', 'emerus': '🏎️', 'flamant': '🦩', 'pompiers': '🚒', 'taxi': '🚕', 'lazer': '✈️', 'bulldozer': '🚜', 'mallard': '🛩️', 'golfette': '⛳', 'tank': '🪖', 'sanchez': '🏍️', 'sea-sparrow': '🚁', 'speeder': '🚤', 'thrax': '🏎️', 'zombie-bobber': '🧟', 'avancer-heure': '⏩', 'figer-heure': '⏸️', 'meteo': '🌦️', 'golden-hour': '🌅', 'powdered-sugar': '❄️', 'pinhole': '📷', 'neon-jungle': '🌴', 'yesteryear': '🎞️', 'cataclysm': '🌋', 'videotape': '📼', 'dark-mirror': '🪞', 'migraine': '🌀', 'dollhouse': '🏠', 'bubblegum': '🍬', 'fast-forward': '⏭️', 'fisheye': '🐟', 'faded-glory': '🖼️', 'pixel-art': '👾', 'hellscape': '😈'}
 CHEAT_CAT_ICO = {"joueur": ("🧍", "#FF3D7F"), "combat": ("💥", "#FF9A3D"), "vehicule": ("🚗", "#2EE6D6"), "monde": ("🌦️", "#FFE45C"), "filtre": ("🎨", "#B98CFF")}
 CHEAT_CATS = {"joueur": "Joueur", "combat": "Armes et combat", "vehicule": "Véhicules", "monde": "Heure et météo", "filtre": "Filtres d'écran"}
@@ -1704,8 +1704,10 @@ CHEAT_FAQ = [
     ("Y a-t-il des codes de triche dans GTA 6 ?", "Oui. GTA 6 compte 61 codes de triche en mode histoire, sur PS5 et Xbox Series X|S. Mais ils ne sont pas tous disponibles tout de suite : il faut finir l'histoire principale, puis relever des défis pour débloquer chaque code."),
     ("Comment activer un code de triche dans GTA 6 ?", "Appuie sur la flèche du haut pour sortir le téléphone. Maintiens L1 + R1 sur PS5 (LB + RB sur Xbox), puis tape la suite de flèches de la croix directionnelle. Les codes sont les mêmes sur PS5 et Xbox."),
     ("Est-ce qu'il y a des numéros de téléphone à composer comme dans GTA 5 ?", "Non. D'après Red Bull et Beebom, les numéros de triche façon GTA 5 ne marchent pas dans GTA 6 : tout passe par les combinaisons de flèches."),
-    ("Est-ce que les codes désactivent les trophées et la sauvegarde ?", "Oui, pour la session en cours : tant qu'un code est actif, tu ne peux plus sauvegarder ni débloquer de trophées ou de succès. Fais une sauvegarde manuelle avant, puis relance-la pour tout retrouver. Ce que tu fais pendant la triche ne sera pas sauvegardé."),
-    ("Y a-t-il un code d'argent infini dans GTA 6 ?", "Il existe un code qui donne 250 000 $, débloqué à la fin de l'histoire. Mais selon Vice, cet argent n'est pas conservé dans ta sauvegarde. Méfie-toi des vidéos qui promettent de l'argent infini avec un glitch : ça ne marche pas ou ça peut abîmer ta partie."),
+    ("Est-ce que les codes désactivent les trophées et la sauvegarde ?", "Oui, pour la session en cours : dès le premier code tapé, tu ne peux plus sauvegarder ni débloquer de trophées ou de succès, même si tu désactives le code. Fais une sauvegarde manuelle avant. Pour revenir à la normale, quitte le jeu, relance-le et charge cette sauvegarde : ce que tu as fait pendant la triche est perdu."),
+    ("Y a-t-il un code d'argent infini dans GTA 6 ?", "Il existe un code qui donne 250 000 $, à taper après la fin de l'histoire, autant de fois que tu veux : haut, droite, bas, gauche, haut, gauche, bas, droite. Mais cet argent n'est pas conservé dans ta sauvegarde. Méfie-toi des vidéos qui promettent de l'argent infini avec un glitch : ça ne marche pas ou ça peut abîmer ta partie."),
+    ("Pourquoi mon code de triche ne marche pas ?", "Regarde d'abord dans Progression, page Triches, si le code est débloqué : sans son défi, il ne fait rien. Vérifie ensuite que tu as sorti le téléphone, que tu gardes L1 + R1 (ou LB + RB) appuyés du début à la fin, et que tu utilises la croix directionnelle et pas le joystick."),
+    ("Comment désactiver un code de triche ?", "Retape la même combinaison pour les codes qui restent actifs, comme la force d'attaque ou les filtres. Les trophées et la sauvegarde restent bloqués jusqu'à ce que tu relances le jeu et charges une sauvegarde faite avant la triche."),
     ("Les codes de triche marchent-ils sur PC ou dans GTA Online ?", "GTA 6 n'est sorti que sur PS5 et Xbox Series X|S, et il n'a pas encore de mode en ligne. Les codes sont réservés au mode histoire."),
 ]
 
@@ -1724,7 +1726,7 @@ def cheat_page():
     body = ['<div class="cheat-alert" role="note"><p class="ca-t">⚠️ Avant de chercher un code : les 3 choses à savoir</p><ol>'
             '<li><strong>Il faut finir les 91 missions de l\'histoire.</strong> Avant le générique de fin, aucun code ne marche : le menu « Triches » n\'apparaît même pas dans Progression (<a href="https://pcgamer.com/games/grand-theft-auto/gta-6-cheats-list" target="_blank" rel="noopener">PC Gamer</a> et <a href="https://www.tweaktown.com/news/114769/gta-6-has-61-cheats-but-youll-have-to-beat-the-story-before-using-any-of-them/index.html" target="_blank" rel="noopener">TweakTown</a> le confirment : les 61 codes se débloquent après l\'histoire).</li>'
             '<li><strong>Chaque code se gagne ensuite avec un défi</strong> (stand de tir, survies, cascades…) : finir l\'histoire ne débloque pas tout d\'un coup.</li>'
-            '<li><strong>Méfie-toi des « numéros de téléphone de triche »</strong> qui circulent : ce sont les codes de GTA 5 recyclés, ils ne font rien dans GTA 6. Et un code actif bloque la sauvegarde et les trophées jusqu\'à ce que tu quittes.</li>'
+            '<li><strong>Méfie-toi des « numéros de téléphone de triche »</strong> qui circulent : ce sont les codes de GTA 5 recyclés, ils ne font rien dans GTA 6. Et un seul code tapé bloque la sauvegarde et les trophées jusqu\'à ce que tu relances le jeu.</li>'
             '</ol></div>',
             f'<p class="updated">Mis à jour le {fr_date(data["updated"] + "T12:00:00")}</p>',
             '<nav class="toc" aria-label="Sommaire"><h2>Sommaire</h2><ol>'
@@ -1734,30 +1736,30 @@ def cheat_page():
             '<div class="hubtop"><table><thead><tr><th>Ta question</th><th>La réponse</th></tr></thead><tbody>'
             '<tr><td>Quand peut-on tricher ?</td><td>Après les 91 missions de l\'histoire ; chaque code se gagne ensuite avec un défi.</td></tr>'
             '<tr><td>Comment taper un code ?</td><td>Téléphone (flèche haut), puis L1 + R1 (PS5) ou LB + RB (Xbox) et la suite de flèches.</td></tr>'
-            '<tr><td>Que perd-on en trichant ?</td><td>Sauvegarde et trophées sont bloqués tant qu\'un code est actif : sauvegarde avant.</td></tr>'
-            '<tr><td>Y a-t-il un code d\'argent ?</td><td>Oui, 250 000 $, mais cet argent ne reste pas dans ta sauvegarde (Vice).</td></tr>'
+            '<tr><td>Que perd-on en trichant ?</td><td>Sauvegarde et trophées sont bloqués pour toute la session, même code désactivé : sauvegarde avant.</td></tr>'
+            '<tr><td>Y a-t-il un code d\'argent ?</td><td>Oui, 250 000 $, autant de fois que tu veux, mais cet argent ne reste pas dans ta sauvegarde.</td></tr>'
             '<tr><td>Les numéros de téléphone de GTA 5 ?</td><td>Non, ils ne font rien : tout passe par les flèches.</td></tr>'
             '</tbody></table></div>',
             f'<p class="lead">Les codes de triche sont bien dans GTA 6 : <strong>{len(codes)} cheats</strong> en mode histoire, sur PS5 et Xbox Series. '
-            f'Voici la liste des 61 cheats, les <strong>{len(known)} combinaisons rapportées</strong> par les sites spécialisés et comment débloquer les autres.</p>'
-            f'<div class="cstat"><p><span class="cs cs-r">{len(known) - len(verified)} rapportés</span> combinaisons relayées par plusieurs sites, pas encore refaites par nous.</p>'
+            f'Voici <strong>les {len(known)} combinaisons</strong>, ce que fait chaque code et le défi qui le débloque.</p>'
+            f'<div class="cstat"><p><span class="cs cs-r">{len(known) - len(verified)} rapportés</span> combinaisons identiques sur plusieurs sites spécialisés, pas encore refaites par nous.</p>'
             f'<p><span class="cs cs-v">{len(verified)} vérifiés</span> codes testés par la rédaction en jeu sur PS5.</p></div>',
             '<div class="quickans"><p><strong>En bref :</strong> finis l\'histoire principale, sors le téléphone (flèche haut), maintiens <strong>L1 + R1</strong> (PS5) ou <strong>LB + RB</strong> (Xbox) et tape la suite de flèches.</p>'
-            '<p>Chaque code se débloque avec un défi (stand de tir, cascades, courses…). Tant qu\'un code est actif : pas de sauvegarde, pas de trophées.</p></div>',
+            '<p>Chaque code se débloque avec un défi (stand de tir, cascades, courses…). Dès le premier code tapé : plus de sauvegarde ni de trophées jusqu\'au redémarrage du jeu.</p></div>',
             '<h2 id="activer">Comment taper un code de triche</h2><ol class="steps">'
             '<li><strong>Finis l\'histoire principale.</strong> Avant ça, les codes ne marchent pas. Ensuite, une page « Triches » apparaît dans le menu Progression : elle te dit quels codes tu as débloqués.</li>'
-            '<li><strong>Fais une sauvegarde manuelle.</strong> Les codes bloquent la sauvegarde et les trophées pour la session : tu pourras relancer ta partie propre après.</li>'
+            '<li><strong>Fais une sauvegarde manuelle.</strong> Les codes bloquent la sauvegarde et les trophées pour la session : pour retrouver ta partie, il faudra relancer le jeu et charger cette sauvegarde.</li>'
             '<li><strong>Sors le téléphone</strong> avec la flèche du haut de la croix directionnelle.</li>'
             '<li><strong>Maintiens les deux gâchettes hautes</strong> et tape la suite de flèches du code.</li></ol>'
             '<div class="pads"><div><strong>PS5</strong>Flèche haut, puis maintiens L1 + R1 et tape les flèches</div><div><strong>Xbox Series X|S</strong>Flèche haut, puis maintiens LB + RB et tape les flèches</div></div>'
-            '<p>Pour annuler un code, tape-le une deuxième fois. Pas de numéro de téléphone à composer comme dans GTA 5 : tout se fait avec les flèches.</p>',
+            '<p>Pour arrêter un code qui reste actif (force d\'attaque, filtre…), tape-le une deuxième fois. Pas de numéro de téléphone à composer comme dans GTA 5 : tout se fait avec les flèches.</p>',
             '<div class="cats" aria-label="Aller à une catégorie">' + "".join(f'<a href="#cat-{k}" style="--cc:{CHEAT_CAT_ICO[k][1]}"><span aria-hidden="true">{CHEAT_CAT_ICO[k][0]}</span>{e(v)}<small>{sum(c["cat"] == k for c in codes)} codes</small></a>' for k, v in CHEAT_CATS.items()) + '</div>',
             '<h2 id="liste">La liste des 61 codes</h2>'
-            '<p>Les codes avec des flèches sont ceux déjà relayés par plusieurs sites spécialisés (mêmes combinaisons partout). Ils restent <strong>à tester en jeu</strong> : si l\'un ne marche pas chez toi, dis-le-nous. Les autres n\'ont pas encore été trouvés : on complète la liste dès qu\'ils sortent.</p>'
+            '<p>Chaque combinaison a été comparée entre plusieurs sites spécialisés, et elles concordent. Quand nous l\'avons tapée nous-mêmes en jeu, la fiche le dit. Astuce : tous les codes d\'une même famille commencent pareil (gauche, haut, droite, bas pour les véhicules), seule la fin change.</p>'
+            '<p>Un 62e code, le <strong>super saut</strong>, circule aussi, mais un seul site le donne et les autres listes s\'arrêtent à 61 : on ne l\'ajoute pas tant qu\'il n\'est pas confirmé.</p>'
             '<div class="ctools"><label class="sr" for="cq">Chercher un code</label><input id="cq" type="search" placeholder="Cherche : argent, tank, munitions, parachute…" autocomplete="off">'
             '<div class="chips" role="group" aria-label="Filtrer les codes">'
             '<button class="chip" type="button" data-c="all" aria-pressed="true">Tout</button>'
-            f'<button class="chip" type="button" data-c="known" aria-pressed="false">Codes rapportés ({len(known)})</button>'
             + "".join(f'<button class="chip" type="button" data-c="{k}" aria-pressed="false">{e(v)}</button>' for k, v in CHEAT_CATS.items())
             + '</div><p class="ccount" id="ccount" role="status" aria-live="polite"></p></div>']
     for k, label in CHEAT_CATS.items():
@@ -1776,7 +1778,7 @@ def cheat_page():
                 seq = '<span class="nocode">Combinaison pas encore trouvée</span>'
             body.append(f'<article class="code{" known" if c["code"] else ""}" id="code-{e(c["id"])}" data-cat="{k}" data-t="{e(t)}">'
                         f'<div class="chead"><span class="cico" aria-hidden="true">{CHEAT_ICO.get(c["id"], CHEAT_CAT_ICO[k][0])}</span><div><h3>{e(c["name"])}</h3><span class="en">En anglais : {e(c["en"])}</span></div></div>'
-                        + (f'<span class="cs cs-v">Vérifié par nous le {fr_date(c["teste"])}</span>' if c.get("teste") else ('<span class="cs cs-r">Rapporté, à tester</span>' if c["code"] else ""))
+                        + (f'<span class="cs cs-v">Vérifié par nous le {fr_date(c["teste"])}</span>' if c.get("teste") else ('<span class="cs cs-r">Recoupé sur plusieurs sites</span>' if c["code"] else ""))
                         + f'{seq}'
                         f'<p>{e(c["effect"])}</p><p class="unl"><strong>Déblocage :</strong> {e(c["unlock"])}</p></article>')
         body.append("</div></section>")

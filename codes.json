@@ -1,25 +1,33 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-31",
  "sources": [
+  {
+   "t": "GTA Boom",
+   "u": "https://www.gtaboom.com/gta-6-cheats-ps5-5f3d"
+  },
+  {
+   "t": "Dexerto",
+   "u": "https://www.dexerto.fr/gta/codes-de-triche-gta-6-1664312/"
+  },
+  {
+   "t": "Xboxygen",
+   "u": "https://www.xboxygen.com/en/news-en/377153-gta-6-cheat-codes"
+  },
+  {
+   "t": "Tracker.gg",
+   "u": "https://tracker.gg/gta6/cheats"
+  },
+  {
+   "t": "GTACheat.codes",
+   "u": "https://gtacheat.codes/"
+  },
+  {
+   "t": "Games.gg (sauvegarde et trophées)",
+   "u": "https://games.gg/grand-theft-auto-vi/guides/do-gta-6-cheats-turn-off-trophies-and-achievements/"
+  },
   {
    "t": "Red Bull",
    "u": "https://www.redbull.com/us-en/gta-6-cheat-codes"
-  },
-  {
-   "t": "Vice",
-   "u": "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
-  },
-  {
-   "t": "Beebom",
-   "u": "https://beebom.com/gta-6-cheat-codes/"
-  },
-  {
-   "t": "HappyGamer",
-   "u": "https://happygamer.com/gta-6-cheats-codes-176352/"
-  },
-  {
-   "t": "Presse-citron",
-   "u": "https://www.presse-citron.net/gta-6-codes-triche-rockstar-liste-conditions-ps5-xbox-pc/"
   }
  ],
  "codes": [
@@ -28,7 +36,7 @@
    "cat": "joueur",
    "name": "250 000 $",
    "en": "$250,000 Money",
-   "effect": "Ajoute 250 000 $ (l'argent ne reste pas dans ta sauvegarde).",
+   "effect": "Ajoute 250 000 $ à chaque fois que tu le tapes. Cet argent disparaît quand tu recharges ta partie.",
    "code": [
     "haut",
     "droite",
@@ -39,7 +47,7 @@
     "bas",
     "droite"
    ],
-   "unlock": "Finir l'histoire principale."
+   "unlock": "Finir l'histoire principale. D'autres guides : gagner 250 000 $ en revendant des objets volés."
   },
   {
    "id": "ivre",
@@ -47,7 +55,18 @@
    "name": "Ivresse",
    "en": "Get Drunk",
    "effect": "Toi et ton partenaire êtes ivres.",
-   "code": null,
+   "code": [
+    "haut",
+    "gauche",
+    "droite",
+    "haut",
+    "haut",
+    "gauche",
+    "droite",
+    "haut",
+    "gauche",
+    "droite"
+   ],
    "unlock": "Dépenser 2 500 $ en alcool."
   },
   {
@@ -102,7 +121,7 @@
     "haut",
     "droite"
    ],
-   "unlock": "Finir l'histoire principale."
+   "unlock": "Finir l'histoire principale. D'autres guides : 100 éliminations par tir à la tête."
   },
   {
    "id": "chute",
@@ -110,7 +129,17 @@
    "name": "Pas de dégâts de chute",
    "en": "No Fall Damage",
    "effect": "Tu ne prends plus de dégâts en tombant.",
-   "code": null,
+   "code": [
+    "bas",
+    "haut",
+    "haut",
+    "haut",
+    "haut",
+    "haut",
+    "haut",
+    "haut",
+    "bas"
+   ],
    "unlock": "Survivre à 20 chutes de plus de 12 m (40 pieds)."
   },
   {
@@ -119,7 +148,17 @@
    "name": "Parachute",
    "en": "Get a Parachute",
    "effect": "Te donne un parachute.",
-   "code": null,
+   "code": [
+    "droite",
+    "haut",
+    "gauche",
+    "haut",
+    "droite",
+    "haut",
+    "gauche",
+    "haut",
+    "droite"
+   ],
    "unlock": "Faire 50 sauts en parachute ou BASE jumps de plus de 90 m."
   },
   {
@@ -148,7 +187,16 @@
    "name": "Réparer le véhicule",
    "en": "Repair Vehicle",
    "effect": "Répare ton véhicule.",
-   "code": null,
+   "code": [
+    "droite",
+    "bas",
+    "bas",
+    "droite",
+    "bas",
+    "droite",
+    "droite",
+    "bas"
+   ],
    "unlock": "Gagner 10 courses à Gellhorn Raceway, au Thrillbilly Mud Club ou à Boone Speedway."
   },
   {
@@ -157,7 +205,16 @@
    "name": "Nitro illimitée",
    "en": "Unlimited Nitrous",
    "effect": "Nitro (et carburant) infinis.",
-   "code": null,
+   "code": [
+    "droite",
+    "bas",
+    "bas",
+    "droite",
+    "bas",
+    "droite",
+    "droite",
+    "gauche"
+   ],
    "unlock": "Réussir 50 cascades."
   },
   {
@@ -225,8 +282,18 @@
    "cat": "combat",
    "name": "Toutes les armes explosives",
    "en": "All Explosive Weapons",
-   "effect": "Te donne les armes explosives avec toutes les munitions.",
-   "code": null,
+   "effect": "Te donne les armes explosives avec toutes les munitions. Attention : terminée par droite au lieu de gauche, c'est la combinaison du parachute.",
+   "code": [
+    "droite",
+    "haut",
+    "gauche",
+    "haut",
+    "droite",
+    "haut",
+    "gauche",
+    "haut",
+    "gauche"
+   ],
    "unlock": "Lancer 100 grenades."
   },
   {
@@ -235,7 +302,18 @@
    "name": "Munitions incendiaires",
    "en": "Incendiary Ammo",
    "effect": "Tes balles mettent le feu.",
-   "code": null,
+   "code": [
+    "bas",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "bas",
+    "haut",
+    "droite",
+    "bas",
+    "bas"
+   ],
    "unlock": "Éliminer 100 ennemis par le feu."
   },
   {
@@ -244,7 +322,17 @@
    "name": "Bouteilles explosives",
    "en": "Exploding Bottles",
    "effect": "Les bouteilles lancées explosent.",
-   "code": null,
+   "code": [
+    "bas",
+    "haut",
+    "gauche",
+    "gauche",
+    "droite",
+    "bas",
+    "bas",
+    "haut",
+    "gauche"
+   ],
    "unlock": "Lancer 100 cocktails Molotov."
   },
   {
@@ -253,7 +341,18 @@
    "name": "Fusil à pompe explosif",
    "en": "Explosive Shotgun",
    "effect": "Te donne le Mason & Keen Shortstraw avec des cartouches explosives.",
-   "code": null,
+   "code": [
+    "bas",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "bas",
+    "haut",
+    "droite",
+    "bas",
+    "gauche"
+   ],
    "unlock": "Toucher 100 ennemis avec des explosifs."
   },
   {
@@ -262,7 +361,17 @@
    "name": "Lance-roquettes Hauners H-AT",
    "en": "Hauners H-AT",
    "effect": "Te donne le lance-roquettes H-AT.",
-   "code": null,
+   "code": [
+    "droite",
+    "haut",
+    "gauche",
+    "haut",
+    "droite",
+    "haut",
+    "gauche",
+    "haut",
+    "haut"
+   ],
    "unlock": "Détruire 100 véhicules."
   },
   {
@@ -282,7 +391,7 @@
     "haut",
     "bas"
    ],
-   "unlock": "Finir l'histoire principale."
+   "unlock": "Finir l'histoire principale. D'autres guides : mettre 100 personnes au sol à mains nues."
   },
   {
    "id": "ballons",
@@ -328,7 +437,16 @@
    "name": "Ambulance (Interstate)",
    "en": "Interstate Ambulance",
    "effect": "Fait apparaître une ambulance.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "droite",
+    "droite",
+    "droite"
+   ],
    "unlock": "À découvrir dans le menu Progression."
   },
   {
@@ -337,7 +455,16 @@
    "name": "Hydroglisseur Airboat 09",
    "en": "Airboat 09",
    "effect": "Fait apparaître un hydroglisseur.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "bas",
+    "haut",
+    "droite"
+   ],
    "unlock": "5 défis de survie."
   },
   {
@@ -346,7 +473,16 @@
    "name": "Bravado Banshee",
    "en": "Bravado Banshee",
    "effect": "Fait apparaître une Banshee.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "droite",
+    "haut",
+    "gauche"
+   ],
    "unlock": "Tous les défis de combat."
   },
   {
@@ -355,7 +491,16 @@
    "name": "BMX (Tuff)",
    "en": "Tuff BMX",
    "effect": "Fait apparaître un BMX.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "gauche",
+    "haut",
+    "droite"
+   ],
    "unlock": "5 défis de fitness."
   },
   {
@@ -382,7 +527,16 @@
    "name": "Moto Nagasaki Carbon RS",
    "en": "Nagasaki Carbon RS",
    "effect": "Fait apparaître une Carbon RS.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "gauche",
+    "haut",
+    "haut"
+   ],
    "unlock": "Tous les défis d'exploration."
   },
   {
@@ -391,7 +545,16 @@
    "name": "Vapid Dominator 1965",
    "en": "'65 Vapid Dominator",
    "effect": "Fait apparaître une Dominator de 1965.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "droite",
+    "gauche",
+    "droite"
+   ],
    "unlock": "Tous les défis de fitness."
   },
   {
@@ -400,7 +563,16 @@
    "name": "Progen Emerus",
    "en": "Progen Emerus",
    "effect": "Fait apparaître une supercar Emerus.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "droite",
+    "haut",
+    "droite"
+   ],
    "unlock": "Tous les défis de véhicule."
   },
   {
@@ -409,8 +581,17 @@
    "name": "Flamant gonflable",
    "en": "Inflatable Flamingo",
    "effect": "Fait apparaître une bouée flamant rose.",
-   "code": null,
-   "unlock": "Détruire 50 flamants roses (décorations)."
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "bas",
+    "haut",
+    "bas"
+   ],
+   "unlock": "Détruire 50 flamants roses remplis de cocaïne."
   },
   {
    "id": "pompiers",
@@ -436,7 +617,16 @@
    "name": "Taxi Vapid Stanier G2",
    "en": "Vapid Stanier G2 Taxi",
    "effect": "Fait apparaître un taxi.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "droite",
+    "droite",
+    "gauche"
+   ],
    "unlock": "5 défis sportifs."
   },
   {
@@ -445,7 +635,16 @@
    "name": "Avion de chasse Hauners P-996 Lazer",
    "en": "Hauners P-996 Lazer",
    "effect": "Fait apparaître le jet Lazer.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "haut",
+    "haut",
+    "bas"
+   ],
    "unlock": "Tous les défis du jeu."
   },
   {
@@ -472,7 +671,16 @@
    "name": "Avion Lapwing Mallard",
    "en": "Lapwing Mallard",
    "effect": "Fait apparaître un petit avion Mallard.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "haut",
+    "haut",
+    "haut"
+   ],
    "unlock": "5 défis de véhicule."
   },
   {
@@ -481,7 +689,16 @@
    "name": "Voiturette de golf Brimstone Golfer",
    "en": "Brimstone Golfer",
    "effect": "Fait apparaître une voiturette de golf.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "droite",
+    "haut",
+    "bas"
+   ],
    "unlock": "Tous les défis sportifs."
   },
   {
@@ -490,7 +707,16 @@
    "name": "Tank Hauners Rhino",
    "en": "Hauners Rhino Tank",
    "effect": "Fait apparaître le tank Rhino.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "droite",
+    "gauche",
+    "haut"
+   ],
    "unlock": "Tous les défis de survie."
   },
   {
@@ -499,7 +725,16 @@
    "name": "Moto cross Maibatsu Sanchez",
    "en": "Maibatsu Sanchez",
    "effect": "Fait apparaître une Sanchez.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "gauche",
+    "droite",
+    "haut"
+   ],
    "unlock": "5 défis criminels."
   },
   {
@@ -508,7 +743,16 @@
    "name": "Hélicoptère Nagasaki Sea Sparrow",
    "en": "Nagasaki Sea Sparrow",
    "effect": "Fait apparaître un hélicoptère Sea Sparrow.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "haut",
+    "haut",
+    "droite"
+   ],
    "unlock": "5 défis d'exploration."
   },
   {
@@ -517,7 +761,16 @@
    "name": "Bateau Speeder 700 GT",
    "en": "Speeder 700 GT",
    "effect": "Fait apparaître un bateau rapide.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "bas",
+    "haut",
+    "haut"
+   ],
    "unlock": "5 défis de combat."
   },
   {
@@ -526,7 +779,16 @@
    "name": "Truffade Thrax",
    "en": "Truffade Thrax",
    "effect": "Fait apparaître une supercar Thrax.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "droite",
+    "haut",
+    "haut"
+   ],
    "unlock": "Tous les défis shopping."
   },
   {
@@ -535,7 +797,16 @@
    "name": "Moto Western Zombie Bobber",
    "en": "Western Zombie Bobber",
    "effect": "Fait apparaître une Zombie Bobber.",
-   "code": null,
+   "code": [
+    "gauche",
+    "haut",
+    "droite",
+    "bas",
+    "gauche",
+    "gauche",
+    "haut",
+    "bas"
+   ],
    "unlock": "Tous les défis criminels."
   },
   {
@@ -544,7 +815,15 @@
    "name": "Avancer l'heure",
    "en": "Move Time Forward",
    "effect": "Fait avancer l'heure de la journée.",
-   "code": null,
+   "code": [
+    "bas",
+    "droite",
+    "haut",
+    "bas",
+    "droite",
+    "haut",
+    "haut"
+   ],
    "unlock": "Trouver 10 montres de collection."
   },
   {
@@ -553,7 +832,15 @@
    "name": "Figer l'heure",
    "en": "Pause Time of Day",
    "effect": "Bloque l'heure de la journée.",
-   "code": null,
+   "code": [
+    "bas",
+    "droite",
+    "haut",
+    "bas",
+    "droite",
+    "haut",
+    "gauche"
+   ],
    "unlock": "Trouver 20 montres de collection."
   },
   {
@@ -571,7 +858,7 @@
     "haut",
     "droite"
    ],
-   "unlock": "Finir l'histoire principale."
+   "unlock": "Finir l'histoire principale. D'autres guides : révéler toute la carte."
   },
   {
    "id": "golden-hour",
@@ -579,7 +866,18 @@
    "name": "Golden Hour",
    "en": "Golden Hour",
    "effect": "Filtre doré.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "haut",
+    "haut"
+   ],
    "unlock": "Passer 4 heures main dans la main avec ton partenaire."
   },
   {
@@ -588,7 +886,18 @@
    "name": "Powdered Sugar",
    "en": "Powdered Sugar",
    "effect": "Filtre blanc pailleté.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "haut",
+    "droite"
+   ],
    "unlock": "Scanner tous les débris spatiaux avec WAiNK."
   },
   {
@@ -597,7 +906,18 @@
    "name": "Pinhole",
    "en": "Pinhole Camera",
    "effect": "Effet appareil sténopé.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "haut",
+    "bas"
+   ],
    "unlock": "Faire 25 opérations de gang avec ton partenaire."
   },
   {
@@ -606,7 +926,18 @@
    "name": "Neon Jungle",
    "en": "Neon Jungle",
    "effect": "Filtre néon.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "haut",
+    "gauche"
+   ],
    "unlock": "Trouver les 16 véhicules Girlypop."
   },
   {
@@ -615,7 +946,18 @@
    "name": "Yesteryear",
    "en": "Yesteryear",
    "effect": "Noir et blanc façon vieille télé.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "droite",
+    "haut"
+   ],
    "unlock": "Découvrir la Ridgeway."
   },
   {
@@ -644,7 +986,18 @@
    "name": "Videotape",
    "en": "Videotape",
    "effect": "Effet cassette VHS.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "droite",
+    "bas"
+   ],
    "unlock": "Faire 50 activités avec ton partenaire."
   },
   {
@@ -653,7 +1006,18 @@
    "name": "Dark Mirror",
    "en": "Dark Mirror",
    "effect": "Couleurs inversées et sombres.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "droite",
+    "gauche"
+   ],
    "unlock": "Gagner 500 000 $ en vendant des véhicules."
   },
   {
@@ -662,7 +1026,18 @@
    "name": "Migraine",
    "en": "Migraine",
    "effect": "Image floue et déformée.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "bas",
+    "haut"
+   ],
    "unlock": "Tenir 6 minutes avec 6 étoiles de recherche."
   },
   {
@@ -691,7 +1066,18 @@
    "name": "Bubblegum",
    "en": "Bubblegum",
    "effect": "Paillettes violettes et jaunes.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "bas",
+    "bas"
+   ],
    "unlock": "Trouver les 24 cartes Vice City Flamingos."
   },
   {
@@ -700,7 +1086,18 @@
    "name": "Fast Forward",
    "en": "Fast Forward",
    "effect": "Flou de mouvement.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "bas",
+    "gauche"
+   ],
    "unlock": "Faire 50 méditations."
   },
   {
@@ -709,7 +1106,18 @@
    "name": "Fisheye",
    "en": "Fisheye",
    "effect": "Effet fish-eye.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "gauche",
+    "haut"
+   ],
    "unlock": "Attraper 100 poissons."
   },
   {
@@ -738,7 +1146,18 @@
    "name": "Pixel Art",
    "en": "Pixel Art",
    "effect": "Image pixelisée.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "gauche",
+    "bas"
+   ],
    "unlock": "Gagner 250 000 $ en vendant des objets de collection."
   },
   {
@@ -747,7 +1166,18 @@
    "name": "Hellscape",
    "en": "Hellscape",
    "effect": "Brume de chaleur rouge et orange.",
-   "code": null,
+   "code": [
+    "bas",
+    "bas",
+    "haut",
+    "droite",
+    "droite",
+    "haut",
+    "gauche",
+    "gauche",
+    "gauche",
+    "gauche"
+   ],
    "unlock": "Voler 100 véhicules de police."
   }
  ]
