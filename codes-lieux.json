@@ -39,17 +39,22 @@
      "6969"
     ]
    ],
-   "ou": "Dernier étage, dans la pièce grillagée, après les barils bleus.",
+   "ou": "Dernier étage, dans la pièce jaune fermée par une porte grillagée, après les barils bleus.",
    "indice": "Plan au mur de Brooks Boatworks.",
-   "gain": "Argent, pistolet-mitrailleur Scrapper VF5C et Dominator Firebug garée devant.",
-   "vu": "Après la carte de Brooks Boatworks, le jeu affiche « Code du coffre-fort : 6969 » sur la fiche du motel.",
+   "gain": "12 784 $ dans le coffre dans notre partie (9 084 $ + 3 700 $), mitraillette VF5C Tas de ferraille et Dominator Firebug garée devant.",
+   "vu": "Code tapé dans notre partie le 31/12 : le coffre s'ouvre.",
+   "note": "Poches pleines à 20 000 $ ? Change de perso devant le coffre : Jason et Lucia ont chacun leur limite.",
+   "captures": [
+    ["assets/captures/la-cascara-porte-grillagee-gta-6.jpg", "La porte grillagée, à gauche du mur « Keep out »."],
+    ["assets/captures/la-cascara-coffre-code-6969-gta-6.jpg", "Le coffre ouvert avec le code 6969."]
+   ],
    "x": 369.5,
    "y": 644.6,
    "exact": true,
    "acces": [
     "Le motel brûlé est sur la plage, côté Gellhorn Avenue.",
-    "Prends l'escalier au nord du bâtiment jusqu'au dernier étage.",
-    "Passe les barils bleus : le coffre est dans la pièce grillagée, au nord-ouest. Garde une bombe collante si c'est bloqué."
+    "Prends l'escalier au bout sud du bâtiment (fenêtre ronde) et monte jusqu'au dernier étage, à ciel ouvert.",
+    "Avance vers le nord et passe les barils bleus : le coffre est derrière la porte grillagée, à côté du mur « Keep out »."
    ],
    "repere": {
     "nom": "Gellhorn Outfitters",
@@ -71,7 +76,7 @@
    "ou": "À l'étage de l'entrepôt principal, à côté du billard.",
    "indice": "Carte au mur du bureau, à l'étage du préfabriqué gris. Vise-la et appuie sur L2 (PS5).",
    "gain": "18 782 $ dans le coffre dans notre partie (13 191 $ + 5 591 $), fusil Clunker 556 et Caracara Trafiquant.",
-   "note": "Commence par ici : la même carte donne aussi les codes du bowling et du motel. Tu ne peux pas porter plus de 20 000 $ sur toi : passe à un distributeur avant le coffre suivant.",
+   "note": "Commence par ici : la même carte donne aussi les codes du bowling et du motel. Chaque perso ne peut pas porter plus de 20 000 $ : passe à un distributeur, ou prends l'autre perso pour le coffre suivant.",
    "vu": "Code tapé dans notre partie le 31/12 : le coffre s'ouvre.",
    "captures": [
     ["assets/captures/brooks-boatworks-carte-murale-3-codes-gta-6.jpg", "La carte au mur : 6823, 6969 et 0300."],

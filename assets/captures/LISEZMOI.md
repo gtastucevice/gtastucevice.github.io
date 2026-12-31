@@ -57,3 +57,7 @@
 ## Ajout du 31/12 (partie du 31/12 sur PS5, vidéo « Grand Theft Auto VI_20261231110809.mp4 » de Roméo)
 - brooks-boatworks-carte-murale-3-codes-gta-6.jpg : carte au mur du préfabriqué de Brooks Boatworks, codes 6823, 6969 et 0300
 - brooks-boatworks-coffre-code-6823-gta-6.jpg : clavier du coffre de Brooks Boatworks, note « 6823 », coffre ouvert juste après
+
+## Ajout du 31/12 (2e partie du jour, vidéo « Grand Theft Auto VI_20261231114201.mp4 » de Roméo)
+- la-cascara-porte-grillagee-gta-6.jpg : dernier étage de La Cascara Motel, porte grillagée à gauche du mur « Keep out »
+- la-cascara-coffre-code-6969-gta-6.jpg : coffre de La Cascara ouvert avec le code 6969
