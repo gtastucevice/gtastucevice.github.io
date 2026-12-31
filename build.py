@@ -1805,7 +1805,8 @@ LIEUX_CSS = """
 .lieu .nb{display:inline-flex;gap:4px}.lieu .nb b{min-width:32px;height:44px;padding:0 6px;border-radius:8px;background:var(--yel);color:var(--night);font:400 27px/44px 'Archivo Black',sans-serif;text-align:center}
 .lieu .nb.long b{min-width:0;font-size:18px;padding:0 12px}.lieu .varie{font-weight:800;color:var(--yel);margin:0}
 .lieu dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:0;font-size:15px;line-height:1.45}.lieu dt{color:var(--mute);font-weight:700}.lieu,.lieu dd{min-width:0;overflow-wrap:anywhere}.lieu dd{margin:0;color:#F2ECFF}
-.lieu .nt{margin:0;font-size:15px;color:#FFE9A6}
+.lieu .nt{margin:0;font-size:15px;color:#FFE9A6}.lieu .vu{margin:0;font-size:15px;font-weight:700;color:var(--teal)}
+.lieu .caps{display:grid;grid-template-columns:1fr 1fr;gap:10px}.lieu .caps figure{margin:0}.lieu .caps img{width:100%;height:auto;display:block;border-radius:10px}.lieu .caps figcaption{margin-top:5px;font-size:13px;line-height:1.35;color:var(--mute)}
 .lieu .ac{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}.lieu .ac>*{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--teal);font:700 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
 .lieu .ac .fini[aria-pressed=true]{background:#2EE6D6;color:#170A33;border-color:#2EE6D6}.lieu.fait{opacity:.62}.spot-info .lieu{background:none;border:0;padding:0;opacity:1}
 .lieu[hidden],.cl-g[hidden]{display:none}.cl-vide{padding:18px;border:1px dashed var(--line);border-radius:14px;color:var(--soft)}
@@ -1911,6 +1912,8 @@ def lieux_page():
         lien = f'<a href="{e(x["lien"])}">Le guide</a>' if x.get("lien") else ""
         t = plat(" ".join([x["nom"], x["zone"], x.get("ou", ""), " ".join(x.get("acces", [])), x.get("repere", {}).get("nom", ""), x.get("gain", ""), x.get("note", ""), LIEUX_CATS[x["cat"]][0]] + [f"{a} {b}" for a, b in x["codes"]]))
         return (f'<li class="lieu" id="{x["id"]}" data-id="{x["id"]}" data-cat="{x["cat"]}" data-t="{e(t)}"><div><h3>{e(x["nom"])}</h3><p class="z">{e(x["zone"])}</p></div>{cd}{mini}{pas}<dl>{dl}</dl>'
+                + (f'<p class="vu">✓ {e(x["vu"])}</p>' if x.get("vu") else "")
+                + (f'<div class="caps">' + "".join(f'<figure><img src="{e(s)}" alt="{e(x["nom"])}, GTA 6. {e(l)}" width="1240" height="930" loading="lazy" decoding="async"><figcaption>{e(l)}</figcaption></figure>' for s, l in x["captures"]) + "</div>" if x.get("captures") else "")
                 + (f'<p class="nt">{e(x["note"])}</p>' if x.get("note") else "") + f'<div class="ac"><button type="button" class="fini" aria-pressed="false">Marquer fait</button>{voir}{lien}</div></li>')
 
     def sur_carte(x):  # code écrit à côté du repère

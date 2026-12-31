@@ -53,3 +53,7 @@
 ## Ajout du 30/12 (partie du 30/12 sur PS5, vidéo « Grand Theft Auto VI_20261230195742.mp4 » de Roméo)
 - thrax-andrew-node-enregistrer-70000-gta-6.jpg : Pay 'n' Spray de Balsero, Thrax d'Andrew Node, vitesse 9,3, « Enregistrer » 70 000 $
 - thrax-kit-tout-terrain-elite-9985-gta-6.jpg : Wasteland Off-Road, kit tout-terrain Élite 9 985 $ sur la Thrax (course hors route +431, route -54)
+
+## Ajout du 31/12 (partie du 31/12 sur PS5, vidéo « Grand Theft Auto VI_20261231110809.mp4 » de Roméo)
+- brooks-boatworks-carte-murale-3-codes-gta-6.jpg : carte au mur du préfabriqué de Brooks Boatworks, codes 6823, 6969 et 0300
+- brooks-boatworks-coffre-code-6823-gta-6.jpg : clavier du coffre de Brooks Boatworks, note « 6823 », coffre ouvert juste après
