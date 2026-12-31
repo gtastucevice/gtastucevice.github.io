@@ -26,6 +26,7 @@ h1{font-weight:800;font-stretch:118%;font-size:clamp(24px,7.4vw,31px);line-heigh
 .etat,.barre{display:none}
 .maison{position:absolute;inset:0;display:flex;flex-direction:column;gap:clamp(11px,2vh,20px);padding:calc(max(16px,env(safe-area-inset-top)) + 88px) 18px 44px;transition:transform .42s cubic-bezier(.3,.8,.2,1),opacity .3s}
 .cher{display:flex;align-items:center;gap:10px;flex:none;height:48px;padding:0 16px;border-radius:15px;background:var(--creme);color:#574E6E;font-size:16px;font-weight:600;text-decoration:none}
+.cher span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cher svg{width:20px;flex:none;stroke-width:2.8;color:#1A1030}.cher input{flex:1;border:0;background:none;outline:0;height:100%;font:600 16px Archivo;color:#1A1030;color-scheme:light}.cher input::placeholder,.ch2::placeholder{color:#645B78;opacity:1}
 .wid{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1 1 104px;min-height:96px;max-height:176px}
 .wid a{position:relative;border-radius:22px;overflow:hidden;background:#222;text-decoration:none}.wid img.f{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:12% 50%}
