@@ -144,5 +144,5 @@ export async function creer(canvas,lieux,onScan){
   R.render(sc,cam);
   if(a<.05){tmp.copy(haut0).project(cam);return[(tmp.x*.5+.5)*W,(.5-tmp.y*.5)*H]}return null},
  detail(){if(!u.det.value)ld('/assets/accueil/img/brooks-detail.webp',1).then(t=>{u.det.value=t})}};
- u.det.value=carte;ld('/assets/accueil/img/brooks-detail.webp',1).then(t=>{u.det.value=t});
+ u.det.value=carte;
  return api}
