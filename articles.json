@@ -1,5 +1,588 @@
 [
   {
+    "slug": "guide-thrax-andrew-node-antichasse-tags-gta-6",
+    "date": "2026-12-31T15:00:00+01:00",
+    "teste": "2026-12-30",
+    "cat": "guide",
+    "title": "Thrax d'Andrew Node dans GTA 6 : les 10 tags sur la carte, le code du box et l'adresse",
+    "chapo": "Scanne 10 tags No Flusher à Vice Beach, tape 8554013 au box de Portside Lane, puis va à Sabal Circle, sur Starfish Island, 2e maison à droite. J'ai fait la quête Antichasse en entier : voici mes 10 tags sur la carte et ce que la Thrax m'a vraiment coûté.",
+    "img": "assets/captures/thrax-andrew-node-rue-vice-city-gta-6.jpg",
+    "img_alt": "La Thrax d'Andrew Node, bleue et noire, dans une rue de Vice City dans GTA 6",
+    "topics": [
+      "gta-6-carte",
+      "gta-6-argent"
+    ],
+    "credit": "Capture en jeu : GTASTUCE VICE",
+    "illus": false,
+    "seo": "Thrax d'Andrew Node GTA 6 : 10 tags, code, adresse",
+    "quick": "Scanne 10 tags No Flusher avec WAiNK à Vice Beach (il y en a 15, 10 suffisent). Un repère mène au box de Portside Lane : code 8554013. L'ordinateur donne l'adresse : Sabal Circle, Starfish Island, 2e maison à droite. La Thrax est dans le garage. Pour la garder, le Pay 'n' Spray m'a demandé 70 000 $.",
+    "vico": {
+      "type": "astuce",
+      "text": "Les tags sont peints au sol. Prends une trottinette (10 $ la location) : tu t'arrêtes pile devant le logo."
+    },
+    "sources": [
+      {
+        "t": "HoldToReset, les 15 tags No Flusher",
+        "u": "https://holdtoreset.com/gta-6-no-flusher-tags-all-15-locations/"
+      },
+      {
+        "t": "GTA BOSS, tags No Flusher",
+        "u": "https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags"
+      }
+    ],
+    "body": [
+      {
+        "retenir": [
+          [
+            "Quête",
+            "Antichasse (No Flusher), à Vice Beach. À partir du chapitre 3 selon GTA BOSS"
+          ],
+          [
+            "Tags",
+            "10 à scanner sur 15"
+          ],
+          [
+            "Code du box",
+            "8554013"
+          ],
+          [
+            "Adresse",
+            "Sabal Circle, Starfish Island, 2e maison à droite"
+          ],
+          [
+            "Vitesse",
+            "9,3 sur 10"
+          ],
+          [
+            "La garder",
+            "70 000 $ au Pay 'n' Spray"
+          ]
+        ]
+      },
+      {
+        "h2": "Où sont les 10 tags No Flusher ?"
+      },
+      "Voici ceux que j'ai scannés dans ma partie du 30 décembre, numérotés du sud au nord. Touche un numéro pour lire l'endroit exact.",
+      {
+        "points": [
+          {
+            "n": "1",
+            "nom": "Shore Drive (sud)",
+            "ou": "Tout en bas d'Ocean Beach, sur le trottoir devant les Positano Towers.",
+            "x": 1198.7,
+            "y": 1047.2
+          },
+          {
+            "n": "2",
+            "nom": "Shore Drive",
+            "ou": "Un peu plus haut, à l'angle de Seaview Boulevard, devant les Hathaway Apartments.",
+            "x": 1198.9,
+            "y": 1011.0
+          },
+          {
+            "n": "3",
+            "nom": "Koko Boulevard",
+            "ou": "Côté ouest, à l'angle d'Admiral Causeway, autour d'une plaque d'égout.",
+            "x": 1162.6,
+            "y": 1008.7
+          },
+          {
+            "n": "4",
+            "nom": "Huevo Street (centre)",
+            "ou": "Devant le café Bean Machine, sur une plaque d'égout.",
+            "x": 1172.7,
+            "y": 976.0
+          },
+          {
+            "n": "5",
+            "nom": "Huevo Street (plage)",
+            "ou": "À l'angle de Shore Drive, sur le trottoir à l'est du bar The Banana Hole.",
+            "x": 1203.2,
+            "y": 977.0
+          },
+          {
+            "n": "6",
+            "nom": "Portside Lane",
+            "ou": "Côté baie, dans la courbe de la rue. Le box est juste à côté.",
+            "x": 1141.5,
+            "y": 961.2
+          },
+          {
+            "n": "7",
+            "nom": "Nord-ouest du parc",
+            "ou": "Près du rond-point en impasse au bout d'Harborside Avenue (Maritime Court).",
+            "x": 1146.0,
+            "y": 901.3
+          },
+          {
+            "n": "8",
+            "nom": "D Street",
+            "ou": "À l'est du parc, à l'angle d'Atlantic Avenue, près du restaurant Fuji Kitchen.",
+            "x": 1193.6,
+            "y": 915.2
+          },
+          {
+            "n": "9",
+            "nom": "Barlow Street",
+            "ou": "Plus au nord, près de la plage, devant l'entrée du Sea Scoop Cafe.",
+            "x": 1210.2,
+            "y": 886.1
+          },
+          {
+            "n": "10",
+            "nom": "Oleander Boulevard",
+            "ou": "Tout en haut, sur Oldby Island, près des palmiers de l'Hotel Sapphire.",
+            "x": 1172.1,
+            "y": 852.2
+          },
+          {
+            "n": "B",
+            "nom": "Le box (code 8554013)",
+            "ou": "Volet métallique près de Portside Lane. Il s'ouvre après le 10e tag.",
+            "x": 1145.3,
+            "y": 973.8,
+            "c": "#2EE6D6"
+          },
+          {
+            "n": "T",
+            "nom": "La Thrax",
+            "ou": "Sabal Circle, Starfish Island, 2e maison à droite. Position à quelques maisons près.",
+            "x": 1095.5,
+            "y": 982.2,
+            "c": "#FF7FA8"
+          }
+        ],
+        "cadre": [
+          1062,
+          838,
+          172,
+          226
+        ],
+        "fond": "assets/carte-vice-beach-tags.webp",
+        "titre": "Carte de Vice Beach avec les 10 tags No Flusher, le box et la maison d'Andrew Node",
+        "legende": "Carte officielle : Rockstar Games. Repères de notre partie : GTASTUCE VICE."
+      },
+      "Les noms des commerces viennent de HoldToReset et de GTA BOSS, les positions de ma partie. Si l'un des dix t'échappe, HoldToReset en cite cinq autres : Grape Street (Jollies), Cabega Street (Tootsie Katz), Shorebeach Road (High Tide Hotel), Mariposa Avenue et Northside Avenue (Wash Haus).",
+      {
+        "h2": "Comment scanner un tag ?"
+      },
+      "Cherche au sol un logo rond barré, peint à la bombe. Sors ton téléphone, vise le logo avec WAiNK et scanne. Quand « Marquage » s'affiche, le tag est compté.",
+      {
+        "capture": "assets/captures/tag-no-flusher-trottoir-gta-6.jpg",
+        "legende": "Un tag No Flusher : le rond barré vert, peint sur le trottoir."
+      },
+      {
+        "h2": "Où est le box et quel est son code ?"
+      },
+      "Après le dixième tag, un repère apparaît sur la carte. Il mène à un volet métallique près de Portside Lane, à côté du tag numéro 6. Le code est au dos du mot scotché à droite de la porte : 8554013.",
+      {
+        "capture": "assets/captures/box-no-flusher-mot-examiner-gta-6.jpg",
+        "legende": "Le mot est à droite du volet. Appuie sur Triangle pour l'examiner."
+      },
+      {
+        "capture": "assets/captures/box-no-flusher-code-8554013-gta-6.jpg",
+        "legende": "Retourne le mot avec Carré : le code 8554013 est derrière."
+      },
+      "À l'intérieur, va droit à l'ordinateur portable. Affiche le texte et descends tout en bas pour lire l'adresse.",
+      {
+        "capture": "assets/captures/ordinateur-adresse-andrew-node-gta-6.jpg",
+        "legende": "L'adresse d'Andrew Node : Sabal Circle, Starfish Island, 2e maison à droite."
+      },
+      {
+        "h2": "Comment voler la Thrax sans se faire repérer ?"
+      },
+      {
+        "steps": [
+          {
+            "t": "Va sur Starfish Island : ",
+            "d": "j'y suis allé en RydeMe, par le pont. HoldToReset conseille le bateau pour éviter la sécurité de l'île."
+          },
+          {
+            "t": "Passe par la haie : ",
+            "d": "puis avance accroupi jusqu'au garage. HoldToReset compte deux gardes."
+          },
+          {
+            "t": "Ouvre la porte du garage : ",
+            "d": "la Thrax est juste derrière."
+          },
+          {
+            "t": "Pars tout de suite : ",
+            "d": "le crime a été signalé quelques secondes plus tard. J'ai eu 2 étoiles, semées sur l'autoroute."
+          }
+        ]
+      },
+      {
+        "capture": "assets/captures/garage-starfish-island-thrax-gta-6.jpg",
+        "legende": "La Thrax dans le garage de Starfish Island. Monte et sors sans traîner."
+      },
+      {
+        "h2": "Combien coûte la Thrax si tu veux la garder ?"
+      },
+      "Tant qu'elle n'est pas enregistrée, elle n'est pas à toi. Au Pay 'n' Spray de Balsero, l'enregistrement coûte 70 000 $. Juste après, sa fiche affichait 49 745 $ à la revente : si tu changes d'avis, tu perds plus de 20 000 $.",
+      {
+        "capture": "assets/captures/thrax-andrew-node-enregistrer-70000-gta-6.jpg",
+        "legende": "70 000 $ pour enregistrer la Thrax. Sa fiche : vitesse 9,3, accélération 8,9."
+      },
+      {
+        "table": {
+          "cols": [
+            "Dépense",
+            "Prix vu en jeu"
+          ],
+          "rows": [
+            [
+              "Enregistrement",
+              "70 000 $"
+            ],
+            [
+              "Réparation au Pay 'n' Spray",
+              "3 100 $"
+            ],
+            [
+              "Réparation obligatoire à l'atelier",
+              "2 515 $"
+            ],
+            [
+              "Kit tout-terrain Élite",
+              "9 985 $"
+            ],
+            [
+              "Options (nitro, pneus, peinture...)",
+              "16 800 $"
+            ],
+            [
+              "Total",
+              "102 400 $"
+            ]
+          ],
+          "note": "Sans les options et sans la réparation à l'atelier, la note tombe à 83 085 $."
+        }
+      },
+      "Avant de payer, regarde si Moses te doit encore ta première immatriculation gratuite : HoldToReset conseille de la garder pour cette voiture. Je n'ai pas testé cette piste, mais elle peut t'éviter la facture.",
+      {
+        "h2": "L'erreur à éviter avant de la modifier"
+      },
+      "Je suis arrivé à l'atelier avec la voiture cabossée, et il m'a imposé une réparation à 2 515 $. Il me restait pourtant une réparation gratuite dans l'appli Scooter Bros Premium. Répare toujours avant d'entrer.",
+      {
+        "liens": [
+          [
+            "Scooter Bros : les réparations gratuites",
+            "2026-11-23-scooterbros-remorquage-livraison-gta-6.html"
+          ],
+          [
+            "Quel kit monter dessus",
+            "guide-meilleures-modifs-voitures-gta-6.html"
+          ],
+          [
+            "Les voitures les plus rapides de GTA 6",
+            "guide-voitures-plus-rapides-gta-6.html"
+          ],
+          [
+            "Tous les codes de coffres et de garages",
+            "../gta-6-codes-coffres.html"
+          ]
+        ]
+      },
+      {
+        "h2": "Questions fréquentes"
+      },
+      "Faut-il scanner les 15 tags ? Non, 10 suffisent pour la Thrax. Selon GTA BOSS, les 15 comptent dans les lieux à scanner pour le trophée « You WAiNKer! ».",
+      "Peut-on taper le code sans les tags ? Non testé. Dans ma partie, le repère du box est apparu après le dixième tag.",
+      "La Thrax de Randy est-elle la même ? Non, c'est une autre voiture. Celle d'Andrew Node se trouve sur Starfish Island."
+    ]
+  },
+  {
+    "slug": "guide-brooks-boatworks-code-coffre-gta-6",
+    "date": "2026-12-31T14:50:00+01:00",
+    "teste": "2026-12-31",
+    "cat": "guide",
+    "title": "Brooks Boatworks dans GTA 6 : le code du coffre et la carte qui donne trois codes",
+    "chapo": "Le code du coffre de Brooks Boatworks est 6823. Dans ma partie, il contenait 18 782 $. Et dans le préfabriqué d'à côté, une carte au mur donne aussi les codes de deux autres repaires de Port Gellhorn.",
+    "img": "assets/captures/brooks-boatworks-carte-murale-3-codes-gta-6.jpg",
+    "img_alt": "Carte au mur du préfabriqué de Brooks Boatworks dans GTA 6, avec les codes 6823, 6969 et 0300",
+    "topics": [
+      "gta-6-argent",
+      "gta-6-carte"
+    ],
+    "credit": "Capture en jeu : GTASTUCE VICE",
+    "illus": false,
+    "seo": "Brooks Boatworks GTA 6 : code du coffre 6823",
+    "quick": "Code du coffre : 6823. Il est à l'étage de l'entrepôt principal, tout de suite à gauche en haut de l'escalier. J'y ai pris 18 782 $ le 31 décembre. La carte au mur du préfabriqué donne aussi 6969 (La Cascara Motel) et 0300 (Kingpin Bowling).",
+    "vico": {
+      "type": "astuce",
+      "text": "Passe à un distributeur avant d'y aller : au-delà de 20 000 $ sur toi, tu ne peux plus ramasser de liquide."
+    },
+    "sources": [
+      {
+        "t": "KeenGamer, tous les codes de coffres",
+        "u": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "body": [
+      {
+        "retenir": [
+          [
+            "Code du coffre",
+            "6823"
+          ],
+          [
+            "Où",
+            "Port Gellhorn, au bord de l'eau"
+          ],
+          [
+            "Dans le coffre",
+            "18 782 $ (13 191 $ + 5 591 $)"
+          ],
+          [
+            "Butin annoncé",
+            "30 100 à 39 500 $, sécurité élevée"
+          ],
+          [
+            "Le sac de médicaments",
+            "7 900 $ chez Tyrone"
+          ],
+          [
+            "Bonus",
+            "Les codes 6969 et 0300 sur la carte au mur"
+          ]
+        ]
+      },
+      {
+        "h2": "Où est Brooks Boatworks ?"
+      },
+      "C'est un chantier naval de Port Gellhorn, tenu par les Kolt & Associates. Passe le curseur dessus sur la carte : la fiche annonce une sécurité élevée et des médicaments à voler.",
+      {
+        "capture": "assets/captures/brooks-boatworks-fiche-butin-39500-gta-6.jpg",
+        "legende": "La fiche du repaire : 30 100 à 39 500 $ de butin annoncé."
+      },
+      {
+        "h2": "Où trouver le coffre ?"
+      },
+      {
+        "steps": [
+          {
+            "t": "Entre dans l'entrepôt principal : ",
+            "d": "par les portes à volet, au sud-est."
+          },
+          {
+            "t": "Monte l'escalier : ",
+            "d": "il est à gauche en entrant."
+          },
+          {
+            "t": "Regarde à gauche en haut : ",
+            "d": "le coffre est contre le mur, juste avant le billard."
+          },
+          {
+            "t": "Tape 6823 : ",
+            "d": "pas besoin d'avoir trouvé l'indice avant, selon les guides."
+          }
+        ]
+      },
+      {
+        "capture": "assets/captures/brooks-boatworks-coffre-code-6823-gta-6.jpg",
+        "legende": "Le clavier du coffre et la note 6823 affichée par le jeu."
+      },
+      {
+        "capture": "assets/captures/brooks-boatworks-coffre-gains-18782-gta-6.jpg",
+        "legende": "13 191 $ + 5 591 $ : les gains s'affichent à droite."
+      },
+      "J'ai aussi trouvé un second coffre, un classeur vert dans le bureau du bâtiment voisin. Il s'ouvre sans code.",
+      {
+        "h2": "La carte au mur qui donne trois codes"
+      },
+      "Monte à l'étage du préfabriqué gris. Vise la carte accrochée au mur et appuie sur L2 (PS5). Elle montre trois codes de Port Gellhorn, et le jeu ajoute les lieux à ta carte.",
+      {
+        "table": {
+          "cols": [
+            "Code",
+            "Repaire",
+            "Vérifié"
+          ],
+          "rows": [
+            [
+              "6823",
+              "Brooks Boatworks",
+              "Oui, tapé en jeu"
+            ],
+            [
+              "6969",
+              "La Cascara Motel",
+              "Oui, tapé en jeu"
+            ],
+            [
+              "0300",
+              "Kingpin Bowling",
+              "Pas encore tapé par nous"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Combien j'ai gagné en tout ?"
+      },
+      "18 782 $ dans le coffre, plus 7 900 $ pour le sac de médicaments chez Tyrone : 26 682 $. J'aurais pu faire mieux : mes poches étaient pleines, donc une partie du liquide est restée sur place.",
+      "Il y a aussi un pick-up, le Caracara Trafiquant. Sa fiche affiche 5 660 $ à la revente et 5 550 $ d'immatriculation, sans traceur.",
+      {
+        "capture": "assets/captures/caracara-trafiquant-revente-5660-gta-6.jpg",
+        "legende": "Le Caracara Trafiquant : 5 660 $ de revente, 5 550 $ d'immatriculation."
+      },
+      {
+        "liens": [
+          [
+            "La suite logique : La Cascara Motel (code 6969)",
+            "guide-la-cascara-motel-code-coffre-gta-6.html"
+          ],
+          [
+            "Tous les codes sur la carte",
+            "../gta-6-codes-coffres.html"
+          ],
+          [
+            "À qui vendre ton butin",
+            "guide-receleurs-tyrone-dunk-vendre-butin-gta-6.html"
+          ],
+          [
+            "Les 39 repaires de gangs",
+            "guide-operations-illegales-gangs-gta-6.html"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "guide-la-cascara-motel-code-coffre-gta-6",
+    "date": "2026-12-31T14:40:00+01:00",
+    "teste": "2026-12-31",
+    "cat": "guide",
+    "title": "La Cascara Motel dans GTA 6 : le code du coffre et l'astuce quand tes poches sont pleines",
+    "chapo": "Le code du coffre de La Cascara Motel est 6969. J'y ai pris 12 784 $ alors que Jason était déjà à la limite de 20 000 $ : il suffit de passer sur Lucia, qui a sa propre limite.",
+    "img": "assets/captures/la-cascara-lucia-vide-coffre-gta-6.jpg",
+    "img_alt": "Lucia vide le coffre de La Cascara Motel dans GTA 6 : + 9 084 $ et + 3 700 $",
+    "topics": [
+      "gta-6-argent",
+      "gta-6-carte"
+    ],
+    "credit": "Capture en jeu : GTASTUCE VICE",
+    "illus": false,
+    "seo": "La Cascara Motel GTA 6 : code du coffre 6969",
+    "quick": "Code du coffre : 6969. Il est au dernier étage du motel, derrière une porte grillagée à côté du mur « Keep out ». J'y ai pris 12 784 $ le 31 décembre. Si le jeu affiche « Argent (plein) », change de personnage devant le coffre : Jason et Lucia portent chacun 20 000 $.",
+    "vico": {
+      "type": "astuce",
+      "text": "Viens à deux. Si l'un a les poches pleines, l'autre vide le coffre."
+    },
+    "sources": [
+      {
+        "t": "KeenGamer, tous les codes de coffres",
+        "u": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+      }
+    ],
+    "body": [
+      {
+        "retenir": [
+          [
+            "Code du coffre",
+            "6969"
+          ],
+          [
+            "Où",
+            "Port Gellhorn, sur la plage, côté Gellhorn Avenue"
+          ],
+          [
+            "Dans le coffre",
+            "12 784 $ (9 084 $ + 3 700 $)"
+          ],
+          [
+            "Butin annoncé",
+            "21 600 à 39 100 $, sécurité élevée"
+          ],
+          [
+            "La drogue",
+            "20 630 $ chez Tyrone pour nos deux sacs"
+          ],
+          [
+            "L'astuce",
+            "Changer de personnage quand les poches sont pleines"
+          ]
+        ]
+      },
+      {
+        "h2": "Où est La Cascara Motel ?"
+      },
+      "C'est le motel brûlé sur la plage de Port Gellhorn. Les Kolt & Associates y stockent des pilules et du cannabis. Si tu as lu la carte au mur de Brooks Boatworks, la fiche affiche déjà le code.",
+      {
+        "capture": "assets/captures/la-cascara-fiche-code-6969-gta-6.jpg",
+        "legende": "La fiche du motel, avec « Code du coffre-fort : 6969 »."
+      },
+      {
+        "h2": "Comment atteindre le coffre ?"
+      },
+      {
+        "steps": [
+          {
+            "t": "Prends l'escalier au bout sud : ",
+            "d": "celui de la fenêtre ronde."
+          },
+          {
+            "t": "Monte au dernier étage : ",
+            "d": "il est à ciel ouvert."
+          },
+          {
+            "t": "Avance vers le nord : ",
+            "d": "passe les barils bleus."
+          },
+          {
+            "t": "Ouvre la porte grillagée : ",
+            "d": "elle est à gauche du mur « Keep out ». Le coffre est derrière."
+          },
+          {
+            "t": "Tape 6969.",
+            "d": ""
+          }
+        ]
+      },
+      {
+        "capture": "assets/captures/la-cascara-porte-grillagee-gta-6.jpg",
+        "legende": "La porte grillagée, à gauche du mur « Keep out »."
+      },
+      {
+        "h2": "« Argent (plein) » : que faire ?"
+      },
+      "Chaque personnage ne peut pas porter plus de 20 000 $ en liquide. Jason y était déjà, et le jeu refusait de ramasser les billets. Je suis passé sur Lucia, sans quitter la pièce, et elle a vidé le coffre.",
+      {
+        "capture": "assets/captures/la-cascara-argent-plein-jason-gta-6.jpg",
+        "legende": "Jason est à 20 000 $ : le jeu affiche « Argent (plein) »."
+      },
+      {
+        "capture": "assets/captures/la-cascara-lucia-vide-coffre-gta-6.jpg",
+        "legende": "Lucia prend tout : + 9 084 $ et + 3 700 $."
+      },
+      "Dépose ensuite l'argent des deux à un distributeur. Tu repars à zéro pour le repaire suivant.",
+      {
+        "h2": "Combien j'ai gagné en tout ?"
+      },
+      "12 784 $ dans le coffre et 20 630 $ de drogue vendue à Tyrone, soit 33 414 $ pour la sortie. C'est mieux que Brooks Boatworks dans ma partie, surtout parce que nous étions deux à porter un sac.",
+      {
+        "capture": "assets/captures/tyrone-vendre-butin-20630-gta-6.jpg",
+        "legende": "Tyrone propose 20 630 $ pour les deux sacs."
+      },
+      {
+        "liens": [
+          [
+            "D'abord Brooks Boatworks (code 6823)",
+            "guide-brooks-boatworks-code-coffre-gta-6.html"
+          ],
+          [
+            "Tous les codes sur la carte",
+            "../gta-6-codes-coffres.html"
+          ],
+          [
+            "À qui vendre ton butin",
+            "guide-receleurs-tyrone-dunk-vendre-butin-gta-6.html"
+          ]
+        ]
+      }
+    ]
+  },
+  {
     "slug": "2026-12-30-relation-jason-lucia-baisse-plus-vite-patch-gta-6",
     "date": "2026-12-30T11:30:00+01:00",
     "cat": "actu",
@@ -429,6 +1012,14 @@
       {
         "liens": [
           [
+            "Brooks Boatworks pas à pas",
+            "guide-brooks-boatworks-code-coffre-gta-6.html"
+          ],
+          [
+            "La Cascara Motel pas à pas",
+            "guide-la-cascara-motel-code-coffre-gta-6.html"
+          ],
+          [
             "Comment choisir ta cible avec la fiche de la carte",
             "guide-choisir-braquage-carte-securite-butin-gta-6.html"
           ],
@@ -490,7 +1081,8 @@
         "t": "FinalBoss, les 39 emplacements (en anglais)",
         "u": "https://finalboss.io/gta-6-gang-operations"
       }
-    ]
+    ],
+    "updated": "2026-12-31T13:30:00+01:00"
   },
   {
     "slug": "guide-meilleures-modifs-voitures-gta-6",
@@ -644,6 +1236,15 @@
         "legende": "Notre partie (30/12) : le kit tout-terrain Élite sur la Thrax, 9 985 $, avec ses gains et ses pertes avant l'achat."
       },
       "Attention aux options, elles s'ajoutent vite. Prix vus sur cette Thrax : pneus Atomic 1 080 $, phares de toit 1 325 $, diffuseur 1 230 $, sièges carbone 1 000 $, peinture de 400 à 825 $. Kit compris, nous avons dépensé 26 785 $.",
+      "Répare ta voiture avant d'arriver. Chez Wasteland Off-Road, une Thrax cabossée m'a coûté 2 515 $ de réparation obligatoire avant toute modif, alors que l'appli Scooter Bros Premium me l'aurait faite gratuitement.",
+      {
+        "liens": [
+          [
+            "Scooter Bros : comment réparer gratuitement",
+            "2026-11-23-scooterbros-remorquage-livraison-gta-6.html"
+          ]
+        ]
+      },
       {
         "h2": "Quelles modifs éviter ?"
       },
@@ -1487,10 +2088,10 @@
   {
     "slug": "guide-receleurs-tyrone-dunk-vendre-butin-gta-6",
     "date": "2026-12-21T10:45:00+01:00",
-    "teste": "2026-12-17",
+    "teste": "2026-12-31",
     "cat": "guide",
-    "title": "Receleurs GTA 6 : Tyrone ou Dunk, à qui vendre ton butin ? J'ai comparé leurs fiches",
-    "chapo": "Dans ma partie, Dunk ne proposait que 1 300 $ pour mes stupéfiants, avec des « profits bas », alors que Tyrone annonçait des « profits élevés » sur la même marchandise. Le bon choix : vends la drogue à Tyrone, et ne passe chez Dunk que s'il est sur ta route.",
+    "title": "Receleurs GTA 6 : Tyrone ou Dunk, à qui vendre ton butin ? 28 530 $ en deux ventes chez Tyrone",
+    "chapo": "Tyrone m'a payé 7 900 $ pour un sac de médicaments, puis 20 630 $ pour deux sacs de drogue. Dunk, lui, ne proposait que 1 300 $ pour mes stupéfiants. Le bon choix : vends la drogue à Tyrone, et ne passe chez Dunk que s'il est sur ta route.",
     "img": "assets/captures/receleur-tyrone-profits-gta-6.jpg",
     "img_alt": "Fiche du receleur Tyrone sur la carte de GTA 6 : profits élevés sur les stupéfiants",
     "topics": [
@@ -1498,7 +2099,7 @@
     ],
     "credit": "Capture en jeu : GTASTUCE VICE",
     "seo": "Receleurs GTA 6 : Tyrone ou Dunk ? (testé)",
-    "quick": "Tyrone paie mieux : profits élevés sur les stupéfiants, moyens sur les bijoux et les billets marqués, et il peut faire récupérer ton butin à ton garage via Dook. Dunk, dans son mobil-home, n'offre que des profits bas (stupéfiants, bijoux) et minimes (billets marqués). Dans ma partie, il m'en proposait 1 300 $.",
+    "quick": "Tyrone paie mieux : profits élevés sur les stupéfiants, moyens sur les bijoux et les billets marqués, et il peut faire récupérer ton butin à ton garage via Dook. Dunk, dans son mobil-home, n'offre que des profits bas (stupéfiants, bijoux) et minimes (billets marqués). Dans mes parties, Tyrone m'a payé 7 900 $ puis 20 630 $, et Dunk m'offrait 1 300 $.",
     "vico": {
       "type": "astuce",
       "text": "Avant de vendre, ouvre la carte et passe le curseur sur le receleur : sa fiche affiche ce qu'il paie bien et ce qu'il paie mal."
@@ -1525,8 +2126,8 @@
             "Mobil-home dans Kelly County. Stupéfiants et bijoux : profits bas. Billets marqués : profits minimes"
           ],
           [
-            "Mon cas",
-            "Dunk m'offrait 1 300 $ pour mes stupéfiants"
+            "Mes ventes",
+            "7 900 $ puis 20 630 $ chez Tyrone. Dunk m'offrait 1 300 $"
           ],
           [
             "Où est le butin",
@@ -1554,6 +2155,11 @@
       {
         "capture": "assets/captures/receleur-tyrone-profits-gta-6.jpg",
         "legende": "La fiche de Tyrone : profits élevés sur les stupéfiants, moyens sur le reste, et le service de récupération via Dook."
+      },
+      "Le 31 décembre, j'ai vérifié en vrai. Un sac de médicaments pris à Brooks Boatworks : 7 900 $. Puis deux sacs après La Cascara Motel, celui de Jason et celui de Lucia : 20 630 $ en une seule visite. Le montant s'affiche avant de vendre, donc tu peux comparer sans risque.",
+      {
+        "capture": "assets/captures/tyrone-vendre-butin-20630-gta-6.jpg",
+        "legende": "« Vendre butin (+20 630 $) » : Tyrone reprend aussi le sac resté dans la voiture."
       },
       "Dunk, lui, « vous paiera du mieux qu'il peut lorsque vous déposerez des biens volés à son mobil-home ». Traduction : pas beaucoup. Stupéfiants profits bas, bijoux profits bas, billets marqués profits minimes. Pour mes stupéfiants, sa fiche annonçait un butin total de 1 300 $. Je n'ai pas vendu.",
       {
@@ -1592,15 +2198,16 @@
         "h2": "Ce que j'aurais fait autrement"
       },
       "Je serais allé directement chez Tyrone avec le sac, au lieu de faire un détour par Dunk. Et je n'aurais pas laissé le sac dormir dans le coffre d'une voiture volée que je comptais revendre : vide le coffre avant de passer au Pay 'n' Spray (voir notre test sur les voitures volées)."
-    ]
+    ],
+    "updated": "2026-12-31T13:50:00+01:00"
   },
   {
     "slug": "guide-choisir-braquage-carte-securite-butin-gta-6",
     "date": "2026-12-21T10:40:00+01:00",
-    "teste": "2026-12-17",
+    "teste": "2026-12-31",
     "cat": "guide",
-    "title": "Braquages sur la carte de GTA 6 : comment choisir ta cible (sécurité et butin, de 9 000 à 32 100 $)",
-    "chapo": "Chaque planque à braquer de GTA 6 a une fiche sur la carte : sécurité, valeur du butin et type de marchandise. Dans ma partie, la fourchette allait de 9 000 à 18 000 $ (chantier naval de Saber Shipping) jusqu'à 14 600 à 32 100 $ (La Cascara Motel), toutes en sécurité élevée. Voici comment les lire pour bien choisir.",
+    "title": "Braquages sur la carte de GTA 6 : comment choisir ta cible (sécurité et butin, de 9 000 à 39 500 $)",
+    "chapo": "Chaque planque à braquer de GTA 6 a une fiche sur la carte : sécurité, valeur du butin et type de marchandise. Dans mes parties, la fourchette allait de 9 000 à 18 000 $ (Saber Shipping) jusqu'à 30 100 à 39 500 $ (Brooks Boatworks). Voici comment les lire, et ce que j'ai vraiment touché.",
     "img": "assets/captures/braquage-casa-guardia-butin-securite-gta-6.jpg",
     "img_alt": "Fiche de la planque Casa Guardia sur la carte de GTA 6 : sécurité élevée, butin de 12 400 à 20 000 $",
     "topics": [
@@ -1619,7 +2226,7 @@
       }
     ],
     "seo": "Braquages GTA 6 : choisir sa cible sur la carte (testé)",
-    "quick": "Passe le curseur sur une icône de planque sur la carte : la fiche donne le gang, la sécurité, la fourchette de butin et les types de marchandise. Dans ma partie : La Cascara Motel 14 600 à 32 100 $, Casa Guardia 12 400 à 20 000 $, chantier naval de Saber Shipping 9 000 à 18 000 $, toutes en sécurité élevée. Vise la fourchette haute, puis pense au receleur.",
+    "quick": "Passe le curseur sur une icône de planque sur la carte : la fiche donne le gang, la sécurité, la fourchette de butin et les types de marchandise. Dans mes parties : Brooks Boatworks 30 100 à 39 500 $, La Cascara Motel 21 600 à 39 100 $, Casa Guardia 12 400 à 20 000 $, chantier naval de Saber Shipping 9 000 à 18 000 $. Vise la fourchette haute, puis pense au receleur.",
     "vico": {
       "type": "verifier",
       "text": "Les fourchettes viennent des fiches du jeu dans une seule partie : ce que tu ramènes vraiment dépend de ce que tu ramasses."
@@ -1628,8 +2235,12 @@
       {
         "retenir": [
           [
+            "Brooks Boatworks",
+            "Kolt & Associates, médicaments. Sécurité élevée. Butin 30 100 à 39 500 $"
+          ],
+          [
             "La Cascara Motel",
-            "Kolt & Associates, pilules et cannabis. Sécurité élevée. Butin 14 600 à 32 100 $"
+            "Kolt & Associates, pilules et cannabis. Sécurité élevée. Butin 21 600 à 39 100 $ le 31/12 (14 600 à 32 100 $ le 17/12)"
           ],
           [
             "Casa Guardia",
@@ -1653,7 +2264,7 @@
           ]
         ]
       },
-      "En finissant GTA 6, je me suis rendu compte que je choisissais mes braquages au hasard, juste parce qu'une icône était proche. Erreur : la carte te donne presque tout ce qu'il faut pour décider. Voici les fiches que j'ai relevées dans ma partie du 17 décembre (PS5, Lucia). Pas de spoiler d'histoire : ce sont des activités libres.",
+      "En finissant GTA 6, je me suis rendu compte que je choisissais mes braquages au hasard, juste parce qu'une icône était proche. Erreur : la carte te donne presque tout ce qu'il faut pour décider. Voici les fiches que j'ai relevées dans mes parties des 17 et 31 décembre (PS5). Pas de spoiler d'histoire : ce sont des activités libres.",
       {
         "h2": "Comment lire la fiche d'un braquage sur la carte ?"
       },
@@ -1665,16 +2276,63 @@
       {
         "h2": "Quelle planque rapporte le plus ?"
       },
-      "Parmi celles que j'ai vues, La Cascara Motel a la fourchette la plus haute : 14 600 à 32 100 $. Selon sa fiche, les Kolt & Associates utilisent ce motel abandonné comme base pour un trafic de pilules et de cannabis à grande échelle. Casa Guardia (12 400 à 20 000 $) est un point de transit des Guardia Brothers pour leurs cambriolages. Le chantier naval de Saber Shipping (9 000 à 18 000 $) sert de passage à leur cocaïne.",
+      "Parmi celles que j'ai vues, Brooks Boatworks a la fourchette la plus haute : 30 100 à 39 500 $. La Cascara Motel suit de près : 21 600 à 39 100 $ le 31 décembre, contre 14 600 à 32 100 $ deux semaines plus tôt. La fiche bouge donc d'un passage à l'autre : relis-la avant d'y aller. Selon sa fiche, les Kolt & Associates utilisent ce motel abandonné comme base pour un trafic de pilules et de cannabis à grande échelle. Casa Guardia (12 400 à 20 000 $) est un point de transit des Guardia Brothers pour leurs cambriolages. Le chantier naval de Saber Shipping (9 000 à 18 000 $) sert de passage à leur cocaïne.",
       {
         "capture": "assets/captures/cascara-motel-kolt-associates-gta-6.jpg",
-        "legende": "La Cascara Motel : jusqu'à 32 100 $ de butin annoncé, sécurité élevée."
+        "legende": "La Cascara Motel le 17 décembre : 14 600 à 32 100 $ de butin annoncé, sécurité élevée."
       },
       {
         "capture": "assets/captures/braquage-saber-shipping-butin-gta-6.jpg",
         "legende": "Le chantier naval de Saber Shipping : 9 000 à 18 000 $, la fourchette la plus basse des trois."
       },
-      "Les trois sont en sécurité élevée : aucune n'est une promenade. À risque égal, autant viser la fourchette la plus haute.",
+      "Toutes sont en sécurité élevée : aucune n'est une promenade. À risque égal, autant viser la fourchette la plus haute.",
+      {
+        "capture": "assets/captures/brooks-boatworks-fiche-butin-39500-gta-6.jpg",
+        "legende": "Brooks Boatworks : 30 100 à 39 500 $, la fourchette la plus haute que j'ai vue."
+      },
+      {
+        "h2": "Combien touche-t-on vraiment ?"
+      },
+      {
+        "table": {
+          "cols": [
+            "Repaire",
+            "Annoncé",
+            "Coffre",
+            "Revente chez Tyrone",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Brooks Boatworks",
+              "30 100 à 39 500 $",
+              "18 782 $",
+              "7 900 $",
+              "26 682 $"
+            ],
+            [
+              "La Cascara Motel",
+              "21 600 à 39 100 $",
+              "12 784 $",
+              "20 630 $",
+              "33 414 $"
+            ]
+          ],
+          "note": "Parties du 31 décembre. À Brooks, mes poches étaient pleines et une partie du liquide est restée sur place."
+        }
+      },
+      {
+        "liens": [
+          [
+            "Brooks Boatworks : le code et le chemin",
+            "guide-brooks-boatworks-code-coffre-gta-6.html"
+          ],
+          [
+            "La Cascara Motel : le code et le chemin",
+            "guide-la-cascara-motel-code-coffre-gta-6.html"
+          ]
+        ]
+      },
       {
         "h2": "Pourquoi le type de butin compte autant que le montant ?"
       },
@@ -1711,7 +2369,8 @@
         ]
       },
       "Pour les braquages « classiques » (supérette, bijouterie, banque), nos guides détaillés donnent les gains et la méthode, dont la supérette testée en jeu."
-    ]
+    ],
+    "updated": "2026-12-31T13:45:00+01:00"
   },
   {
     "slug": "guide-chasse-animaux-uniques-gta-6",
@@ -4904,6 +5563,14 @@
       },
       "Dans cette liste, seule la Thrax d'Andrew Node est liée à une quête : « Antichasse » (« No Flusher » en anglais), à Vice Beach. Scanne 10 tags avec WAiNK, ouvre le box d'Ocean Beach avec le code 8554013, puis lis l'adresse sur l'ordinateur : Sabal Circle, Starfish Island, 2e maison à droite. La voiture est dans le garage. L'enregistrer au Pay 'n' Spray nous a coûté 70 000 $.",
       {
+        "liens": [
+          [
+            "La Thrax pas à pas : les 10 tags sur la carte",
+            "guide-thrax-andrew-node-antichasse-tags-gta-6.html"
+          ]
+        ]
+      },
+      {
         "capture": "assets/captures/thrax-andrew-node-enregistrer-70000-gta-6.jpg",
         "legende": "Notre partie (30/12) : la Thrax d'Andrew Node au Pay 'n' Spray de Balsero, vitesse 9,3, enregistrement à 70 000 $."
       },
@@ -5137,6 +5804,23 @@
         "h2": "Quelles erreurs éviter pour ne pas perdre son argent ?"
       },
       "Ne te promène pas avec une grosse liasse : le liquide est plafonné à 20 000 $ par personnage et tu en perds tout ou partie si tu meurs ou te fais arrêter (GTABase, Actugaming). Avant une action risquée, dépose ton argent sur BuckMe à un distributeur. Évite aussi de braquer les passants et les petites boutiques : ça rapporte peu et la police arrive vite. Enfin, ne vends pas tout ton butin au même receleur : chacun paie différemment selon le type de marchandise (Actugaming).",
+      "Les 20 000 $ comptent pour chaque personnage. Quand Jason affiche « Argent (plein) » devant un coffre, passe sur Lucia : elle a sa propre limite. C'est comme ça que j'ai vidé celui de La Cascara Motel, 12 784 $, sans rien laisser.",
+      {
+        "capture": "assets/captures/la-cascara-argent-plein-jason-gta-6.jpg",
+        "legende": "Notre partie : Jason est à 20 000 $, le jeu refuse les billets du coffre."
+      },
+      {
+        "liens": [
+          [
+            "La Cascara Motel, étape par étape",
+            "guide-la-cascara-motel-code-coffre-gta-6.html"
+          ],
+          [
+            "Tous les codes de coffres sur la carte",
+            "../gta-6-codes-coffres.html"
+          ]
+        ]
+      },
       {
         "h2": "Questions fréquentes"
       },
@@ -5176,7 +5860,7 @@
     ],
     "credit": "Image : Rockstar Games (capture officielle)",
     "seo": "Gagner de l'argent vite dans GTA 6 : 8 méthodes classées",
-    "updated": "2026-12-26T08:35:00+01:00"
+    "updated": "2026-12-31T13:40:00+01:00"
   },
   {
     "slug": "2026-11-26-portail-vice-city-2002-tommy-chemise-velo-gta-6",
@@ -5365,7 +6049,7 @@
           },
           {
             "t": "Tags No Flusher : ",
-            "d": "des graffitis à repérer."
+            "d": "15 logos peints au sol à Vice Beach. Dix suffisent pour la Thrax d'Andrew Node : voir notre carte des tags."
           },
           {
             "t": "Magazines, livres et BD : ",
@@ -6649,7 +7333,7 @@
     "slug": "guide-coffres-codes-braquage-gta-6",
     "date": "2026-11-25T12:45:00+01:00",
     "cat": "guide",
-    "title": "Codes de coffres-forts dans GTA 6 : où les trouver et que faire sans code",
+    "title": "Coffres des magasins et des banques dans GTA 6 : où trouver le code qui change à chaque braquage",
     "chapo": "Dans GTA 6, les codes des magasins et des banques changent à chaque braquage : inutile de chercher une liste. Fouille les gardes neutralisés, les post-it et les écrans d'ordinateur, sinon crochète le coffre ou fais-le sauter aux explosifs. Exception : les repaires de gangs, où les codes sont fixes et connus.",
     "img": "assets/rs_jason_lucia_coffre.jpg",
     "topics": [
@@ -6685,8 +7369,16 @@
       {
         "liens": [
           [
-            "Tous les codes fixes et leur position sur la carte",
+            "Tu es dans un repaire de gang ? Tous les codes fixes sur la carte",
             "../gta-6-codes-coffres.html"
+          ],
+          [
+            "Brooks Boatworks, code 6823, testé en jeu",
+            "guide-brooks-boatworks-code-coffre-gta-6.html"
+          ],
+          [
+            "La Cascara Motel, code 6969, testé en jeu",
+            "guide-la-cascara-motel-code-coffre-gta-6.html"
           ],
           [
             "Les 39 repaires de gangs",
@@ -6756,8 +7448,8 @@
       }
     ],
     "credit": "Image : Rockstar Games (capture officielle)",
-    "seo": "Codes de coffres-forts GTA 6 : où les trouver",
-    "updated": "2026-12-28T11:35:00+01:00"
+    "seo": "Coffre de magasin ou de banque GTA 6 : trouver le code",
+    "updated": "2026-12-31T13:35:00+01:00"
   },
   {
     "slug": "2026-11-25-mini-jeux-simplifies-option-cachee-gta-6",
@@ -8170,62 +8862,135 @@
   {
     "slug": "2026-11-23-scooterbros-remorquage-livraison-gta-6",
     "date": "2026-11-23T08:50:00+01:00",
-    "cat": "astuce",
-    "title": "Scooterbros dans GTA 6 : comment faire livrer ou remorquer ta voiture presque partout",
-    "chapo": "Scooterbros est un service payant de GTA 6 qui remorque et livre un véhicule presque n'importe où. Selon ActuGaming, il est inutilisable quand tu es recherché par la police.",
-    "img": "assets/rs_kalaga_canyon_motos.jpg",
+    "cat": "guide",
+    "title": "Scooter Bros dans GTA 6 : faire réparer et livrer ta voiture, gratuitement avec Premium",
+    "chapo": "J'ai détruit deux fois ma Thrax sur l'autoroute, et l'appli Scooter Bros me l'a rendue réparée sans débiter un dollar. En version Premium, le compteur affiche trois réparations, rechargées chaque jour. Voici comment ça marche et quand t'en servir.",
+    "img": "assets/captures/scooter-bros-vehicule-livre-thrax-gta-6.jpg",
     "topics": [
       "gta-6-debuter",
       "gta-6-police"
     ],
     "body": [
-      "Ta voiture est restée à l'autre bout de Leonida ? Scooterbros peut te la ramener. D'après ActuGaming, c'est un service de remorquage et de livraison, payant, qui marche presque partout.",
       {
-        "h2": "À quoi sert Scooterbros dans GTA 6 ?"
+        "retenir": [
+          [
+            "À quoi ça sert",
+            "Réparer, livrer ou récupérer une voiture enregistrée"
+          ],
+          [
+            "Réparations gratuites",
+            "3 dans ma partie, avec Premium, rechargées chaque jour"
+          ],
+          [
+            "Premium",
+            "12 500 $ une seule fois (AllThings.How, GTABase)"
+          ],
+          [
+            "Déblocage",
+            "Au chapitre 2, quand Moses enregistre ta première voiture (AllThings.How)"
+          ],
+          [
+            "Recherché par la police",
+            "Pas disponible selon ActuGaming"
+          ]
+        ]
       },
-      "Scooterbros remorque et livre un véhicule presque partout sur la carte. C'est pratique quand tu as laissé une voiture loin ou abîmée, ou quand tu veux la récupérer sans refaire le trajet.",
       {
-        "h2": "Est-ce gratuit ?"
-      },
-      "Non, le service est payant. Le tarif exact n'est pas donné par ActuGaming : à vérifier en jeu avant de l'utiliser sans compter.",
-      {
-        "h2": "Peut-on l'utiliser quand la police te cherche ?"
-      },
-      "Non, Scooterbros est inutilisable pendant une recherche. Sème d'abord les flics, c'est expliqué dans notre guide.",
-      {
-        "h2": "Quelles autres astuces de déplacement ?"
+        "h2": "Comment réparer sa voiture avec Scooter Bros ?"
       },
       {
         "steps": [
           {
-            "t": "Voyage rapide : ",
-            "d": "Paradise Taxi au début, puis RydeMe à partir du chapitre 2 d'après ActuGaming."
+            "t": "Sors ton téléphone : ",
+            "d": "et ouvre l'appli Scooter Bros."
           },
           {
-            "t": "Plusieurs garages : ",
-            "d": "le nombre de véhicules que tu peux garder dépend de tes garages."
+            "t": "Choisis la voiture : ",
+            "d": "celles que tu as enregistrées sont dans « Mes véhicules »."
           },
           {
-            "t": "Une voiture par usage : ",
-            "d": "asphalte, tout-terrain, course, deux-roues."
+            "t": "Appuie sur Réparer : ",
+            "d": "regarde d'abord le compteur ou le prix affiché à droite."
+          },
+          {
+            "t": "Attends quelques secondes : ",
+            "d": "un livreur te la ramène réparée, juste à côté."
           }
+        ]
+      },
+      {
+        "capture": "assets/captures/scooter-bros-reparer-3-3-gta-6.jpg",
+        "legende": "L'appli en version Premium : « Réparer 3/3 », avec réinitialisation quotidienne des crédits."
+      },
+      {
+        "h2": "Est-ce vraiment gratuit ?"
+      },
+      "Dans ma partie, oui. Moteur détruit sur la 404, j'ai utilisé un crédit : le compteur est passé de 3/3 à 2/3. J'ai recommencé après un deuxième accident, et mon compte est resté à 92 117 $. Mon appli était en version Premium.",
+      "Les guides ne donnent pas tous le même nombre de crédits par jour, et un testeur de GTABase a été facturé 925 $ malgré Premium. Lis donc toujours la ligne « Réparer » avant de valider.",
+      {
+        "capture": "assets/captures/scooter-bros-vehicule-livre-thrax-gta-6.jpg",
+        "legende": "« Véhicule livré : Thrax » : la voiture revient réparée au bord de la 404."
+      },
+      {
+        "h2": "L'erreur qui m'a coûté 2 515 $"
+      },
+      "Je suis arrivé chez Wasteland Off-Road avec une voiture cabossée. L'atelier a exigé 2 515 $ de réparation avant de me laisser poser un kit. Il me restait un crédit gratuit dans l'appli. Répare avant d'entrer, pas après.",
+      {
+        "h2": "Que faire pendant une poursuite ?"
+      },
+      "Selon ActuGaming, l'appli ne marche pas quand tu es recherché. Sème d'abord la police : c'est expliqué dans notre guide.",
+      {
+        "liens": [
+          [
+            "Semer la police",
+            "guide-police-semer-les-flics-gta-6.html"
+          ],
+          [
+            "Les meilleures modifs et où les faire",
+            "guide-meilleures-modifs-voitures-gta-6.html"
+          ],
+          [
+            "Avoir la Thrax d'Andrew Node",
+            "guide-thrax-andrew-node-antichasse-tags-gta-6.html"
+          ]
         ]
       },
       {
         "h2": "Questions fréquentes"
       },
-      "Scooterbros livre-t-il partout ? Presque partout, selon ActuGaming.",
-      "Combien ça coûte ? Le prix n'est pas précisé dans la source : à tester en jeu.",
-      "Ça marche en fuite ? Non, pas quand tu es recherché."
+      "Combien coûte Scooter Bros sans Premium ? À partir de 100 $ environ, plus la distance et les dégâts, selon AllThings.How.",
+      "Premium vaut-il le coup ? Oui si tu casses souvent des voitures chères : au Pay 'n' Spray, une seule réparation de ma Thrax coûtait 3 100 $.",
+      "Et une voiture à la fourrière ? Elle apparaît dans l'appli, dans « Véhicules en fourrière ». La récupérer coûte 600 $ de plus selon le GTA Wiki."
     ],
     "sources": [
       {
         "t": "ActuGaming",
         "u": "https://www.actugaming.net/gta-6-guide-debutant-conseils-834089/"
+      },
+      {
+        "t": "AllThings.How, l'appli Scooter Bros",
+        "u": "https://allthings.how/gta-6-scooter-bros-app/"
+      },
+      {
+        "t": "GTABase, réparer sa voiture gratuitement",
+        "u": "https://www.gtabase.com/gta-6/articles/how-to-repair-your-car-for-free-in-gta-6"
+      },
+      {
+        "t": "GTA Wiki, Scooter Bros",
+        "u": "https://gta.wiki/wiki/Scooter_Bros"
       }
     ],
-    "credit": "Image : Rockstar Games (capture officielle)",
-    "seo": "Scooterbros GTA 6 : livrer ou remorquer ta voiture"
+    "credit": "Capture en jeu : GTASTUCE VICE",
+    "seo": "Scooter Bros GTA 6 : réparer sa voiture gratuitement",
+    "updated": "2026-12-31T14:30:00+01:00",
+    "teste": "2026-12-30",
+    "img_alt": "Scooter Bros livre la Thrax réparée au bord de l'autoroute 404 dans GTA 6",
+    "illus": false,
+    "quick": "Ouvre l'appli Scooter Bros sur ton téléphone, choisis ta voiture et appuie sur Réparer. Elle revient réparée à côté de toi. Avec la version Premium, j'avais trois réparations gratuites, rechargées chaque jour. Sans Premium, chaque service est payant, à partir de 100 $ environ selon AllThings.How.",
+    "vico": {
+      "type": "astuce",
+      "text": "Répare avec l'appli juste avant d'entrer dans un atelier : sinon il t'impose sa réparation avant toute modif."
+    }
   },
   {
     "slug": "2026-11-22-oeufs-sommet-tour-gta-6",
@@ -11576,6 +12341,7 @@
       "3. Revends des voitures volées. Selon Vice, c'est une méthode rapide dès le chapitre 1, puis auprès d'un receleur au chapitre 2.",
       "4. Supérettes : prends la caisse et file. IGGM conseille de ne pas t'acharner sur le coffre, la police arrive trop vite.",
       "5. Pense au dépôt : on ne peut pas déposer du cash par téléphone, il faut passer à un distributeur. Prévois ton trajet.",
+      "Retiens aussi la limite : 20 000 $ en liquide par personnage. Au-delà, le jeu affiche « Argent (plein) » et tu ne ramasses plus rien. Dépose, ou passe sur l'autre personnage.",
       "Ces astuces viennent des premiers guides publiés. On les teste en jeu et on te fait les vidéos."
     ],
     "sources": [

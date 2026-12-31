@@ -61,3 +61,11 @@
 ## Ajout du 31/12 (2e partie du jour, vidéo « Grand Theft Auto VI_20261231114201.mp4 » de Roméo)
 - la-cascara-porte-grillagee-gta-6.jpg : dernier étage de La Cascara Motel, porte grillagée à gauche du mur « Keep out »
 - la-cascara-coffre-code-6969-gta-6.jpg : coffre de La Cascara ouvert avec le code 6969
+
+## Ajout du 31/12, 2e lot (rushs Thrax du 30/12, Brooks et La Cascara du 31/12)
+- tag-no-flusher-trottoir, box-no-flusher-mot-examiner, box-no-flusher-code-8554013, ordinateur-adresse-andrew-node, garage-starfish-island-thrax, thrax-andrew-node-rue-vice-city : quête Antichasse, étape par étape
+- box-no-flusher-porte-fiche, box-no-flusher-code-8554013-fiche : mêmes images en 1240x930 pour la page des codes
+- scooter-bros-reparer-3-3, scooter-bros-vehicule-livre-thrax : appli Scooter Bros Premium, crédits « Réparer 3/3 », voiture livrée
+- brooks-boatworks-fiche-butin-39500, brooks-boatworks-coffre-gains-18782, caracara-trafiquant-revente-5660 : Brooks Boatworks
+- la-cascara-fiche-code-6969, la-cascara-argent-plein-jason, la-cascara-lucia-vide-coffre : La Cascara, « Argent (plein) » puis changement de perso
+- tyrone-vendre-butin-20630 : « Vendre butin (+20 630 $) » chez Tyrone

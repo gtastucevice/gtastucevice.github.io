@@ -22,7 +22,7 @@ Laisser `zone` vide si le secret est « partout » ou si le lieu est inconnu : i
 
 ## Garages de modification et blocs d'article
 Les 14 garages sont dans `lieux.json` (cat `garage` : n, ou, spec, pour, et rx/ry = position sur la carte officielle 1354x1891). Ils alimentent la carte interactive et le guide `guide-meilleures-modifs-voitures-gta-6`.
-Blocs utilisables dans `body` : `{"table": {"cols": [...], "rows": [[...]], "note": "..."}}`, `{"liens": [["Texte", "page.html"]]}` (liens internes, relatifs à `actus/`), `{"garages": true}` (carte + tableau des garages). `"illus": false` sur un article coupe les images d'illustration automatiques.
+Blocs utilisables dans `body` : `{"table": {"cols": [...], "rows": [[...]], "note": "..."}}`, `{"liens": [["Texte", "page.html"]]}` (liens internes, relatifs à `actus/`), `{"garages": true}` (carte + tableau des garages), `{"points": [{n, nom, ou, x, y, c}], "cadre": [x, y, l, h], "fond": "assets/….webp", "titre": "…", "legende": "…"}` (carte zoomable d'un quartier avec points numérotés, repère 1354x1891 ; fond découpé par `outils/fond_quartier.py`, toujours aux couleurs d'origine). `"illus": false` sur un article coupe les images d'illustration automatiques.
 
 ## Carte des voitures de Randy (actus/guide-liste-de-randy-voitures-gta-6.html)
 `voitures-randy.json` : les 22 voitures {n, nom, court (nom sur la vignette), x, y (repère 1354x1891 de la carte officielle), exact (false = à quelques rues près, point en pointillés), dx, dy (centre de la vignette par rapport au point), forme (silhouette : super, coupe, suv), photo, quartier, ou, alt (lieu de secours), paie, fixe, note}. Un repère n'est placé que si au moins 2 guides donnent le même lieu. Le bloc `{"carte": "randy"}` dans `body` affiche la carte et la liste.
@@ -30,7 +30,7 @@ Blocs utilisables dans `body` : `{"table": {"cols": [...], "rows": [[...]], "not
 Fond : `assets/carte-leonida-est-hd.webp` (affiché d'abord) et `assets/carte-leonida-est-zoom.webp` (2223x4484, chargé au premier zoom ou en plein écran via `data-hd`). Les deux viennent de la carte à imprimer de Rockstar (5775x7900), zone x 690 à 1250, y 290 à 1420 du repère 1354x1891.
 
 ## Tous les codes (gta-6-codes-coffres.html)
-`codes-lieux.json` est la seule liste des codes à taper en jeu : {id, cat (gang|garage|coffre|porte|mission|change), nom, zone, codes [["Coffre","0300"], …], ou, indice, gain, note, lien, x, y (repère 1354x1891), exact (false = position approximative), acces [étapes courtes : entrée, étage, pièce], repere {nom, x, y : commerce voisin affiché au zoom}, vu (seulement si c'est visible dans une partie de Roméo), captures [[fichier 1240x930, légende], …]}. Ajouter ou corriger un code ICI, puis `python3 build.py` : la page, la carte et le tableau de l'article des opérations illégales (bloc `{"codes": "gangs"}`) se mettent à jour. Un code n'entre dans la liste qu'avec 2 sources. `change` = code aléatoire : pas de numéro, seulement où le lire. Sans x/y, le lieu est listé mais pas placé.
+`codes-lieux.json` est la seule liste des codes à taper en jeu : {id, cat (gang|garage|coffre|porte|mission|change), nom, zone, codes [["Coffre","0300"], …], ou, indice, gain, note, lien, x, y (repère 1354x1891), exact (false = position approximative), acces [étapes courtes : entrée, étage, pièce], repere {nom, x, y : commerce voisin affiché au zoom}, vu (seulement si c'est visible dans une partie de Roméo), captures [[fichier 1240x930, légende], …], video (id d'un Short de `videos.json` : lien « La vidéo » dans la fiche)}. Ajouter ou corriger un code ICI, puis `python3 build.py` : la page, la carte et le tableau de l'article des opérations illégales (bloc `{"codes": "gangs"}`) se mettent à jour. Un code n'entre dans la liste qu'avec 2 sources. `change` = code aléatoire : pas de numéro, seulement où le lire. Sans x/y, le lieu est listé mais pas placé.
 Fond détaillé : `assets/carte-leonida-hd.webp` (4062x5673) au premier zoom, puis `assets/carte-tuiles/<colonne>-<ligne>.webp` (tuiles de 512 px = 64 unités, 22 x 30), chargées seulement là où on regarde. Fabrication : `outils/carte_tuiles.py` (carte à imprimer de Rockstar, profil CMYK converti, agrandie 2x). Côté page : `<figure data-map data-deep="/assets/carte-tuiles/">` dans `assets/site.js`.
 
 ## FAQ (gta-6-faq.html)
@@ -40,7 +40,9 @@ Fond détaillé : `assets/carte-leonida-hd.webp` (4062x5673) au premier zoom, pu
 Depuis le 23/11, les extraits de gameplay sont en plein écran vertical par défaut (plus immersif que la bande 16:9 au centre). "fx" (0 à 1) déplace le cadrage ; "band": true remet l'ancien format.
 
 ## Vidéos YouTube dans les articles (videos.json)
-`videos.json` relie chaque Short YouTube à une page du site : {id, date, title, page, embed (facultatif)}.
+`videos.json` relie chaque Short YouTube à une page du site : {id, date, title, page, embed (facultatif), publie (facultatif)}.
+- `publie` : date et heure ISO d'une vidéo programmée (`2027-01-05T18:00:00+01:00`). Avant cette heure la vidéo n'apparaît nulle part ; après, il faut relancer `python3 build.py` et pousser pour que les liens s'affichent.
+- Les pages sujets (`gta-6-argent.html`…) affichent aussi les tutos de leurs articles, 6 au plus.
 - `page` : la page vers laquelle renvoie la description YouTube (« 👉 Tout le détail : https://gtastucevice.fr/<page> »).
 - La vidéo est intégrée en haut de cet article (bloc « En vidéo », 3 max, la plus récente d'abord) avec le schéma VideoObject. `embed` : liste de slugs pour l'intégrer ailleurs (ex. quand `page` est un dossier).
 - Le lecteur YouTube (youtube-nocookie) ne se charge qu'au clic : la page reste légère.

@@ -1,12 +1,35 @@
 [
  {
+  "id": "d_yVwWGP76Y",
+  "date": "2027-01-05",
+  "publie": "2027-01-05T18:00:00+01:00",
+  "title": "GTA 6 : une carte au mur donne 3 codes de coffres (Brooks Boatworks)",
+  "page": "actus/guide-brooks-boatworks-code-coffre-gta-6.html",
+  "embed": [
+   "guide-brooks-boatworks-code-coffre-gta-6",
+   "guide-operations-illegales-gangs-gta-6"
+  ]
+ },
+ {
+  "id": "Q6RmkSW3Xdg",
+  "date": "2026-12-31",
+  "publie": "2026-12-31T18:00:00+01:00",
+  "title": "Les 10 tags sur la carte pour avoir cette Thrax dans GTA 6",
+  "page": "actus/guide-thrax-andrew-node-antichasse-tags-gta-6.html",
+  "embed": [
+   "guide-thrax-andrew-node-antichasse-tags-gta-6",
+   "guide-voitures-plus-rapides-gta-6"
+  ]
+ },
+ {
   "id": "U7Moccet5rI",
   "date": "2026-12-20",
   "title": "GTA 6 : pas de maison à acheter, poissons invendables… 1 seule rumeur est vraie",
   "page": "actus/guide-peche-gta-6.html",
   "embed": [
    "guide-peche-gta-6",
-   "2026-11-23-reparer-maison-jason-gta-6"
+   "2026-11-23-reparer-maison-jason-gta-6",
+   "guide-garages-proprietes-gta-6"
   ]
  },
  {
@@ -25,7 +48,11 @@
   "id": "_PA4SFiz_q0",
   "date": "2026-12-18",
   "title": "GTA 6 : après un crash, le jeu te livre ta voiture presque partout",
-  "page": "actus/2026-11-23-scooterbros-remorquage-livraison-gta-6.html"
+  "page": "actus/2026-11-23-scooterbros-remorquage-livraison-gta-6.html",
+  "embed": [
+   "2026-11-23-scooterbros-remorquage-livraison-gta-6",
+   "2026-11-22-emplacements-vehicules-gta-6"
+  ]
  },
  {
   "id": "ojJHCC3n2Ls",
@@ -37,7 +64,12 @@
   "id": "KE9PViIg3NM",
   "date": "2026-12-16",
   "title": "GTA 6 : le jeu affiche le prix de chaque voiture AVANT que tu la voles",
-  "page": "actus/guide-voler-voiture-cloner-cle-gta-6.html"
+  "page": "actus/guide-voler-voiture-cloner-cle-gta-6.html",
+  "embed": [
+   "guide-voler-voiture-cloner-cle-gta-6",
+   "guide-voiture-volee-tuner-vendre-garder-gta-6",
+   "guide-liste-de-randy-voitures-gta-6"
+  ]
  },
  {
   "id": "NlnG4OaCvYs",
@@ -232,7 +264,11 @@
   "id": "JTTWQsKPT4g",
   "date": "2026-11-22",
   "title": "GTA 6 cache des jeux vidéo jouables dans le jeu",
-  "page": "actus/2026-11-20-jeux-video-arcade-jouables-gta-6.html"
+  "page": "actus/2026-11-20-jeux-video-arcade-jouables-gta-6.html",
+  "embed": [
+   "2026-11-20-jeux-video-arcade-jouables-gta-6",
+   "2026-11-21-jeux-video-caches-jouables-gta-6"
+  ]
  },
  {
   "id": "c_etp3I2hXw",

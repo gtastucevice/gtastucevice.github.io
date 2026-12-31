@@ -61,7 +61,7 @@
       if (DP) { v.w = Math.min(v.w, WM()); v.h = v.w * A(); borne(); }
       svg.setAttribute('viewBox', v.x + ' ' + v.y + ' ' + v.w + ' ' + v.h);
       var k = WM() / v.w, R = svg.getBoundingClientRect(), ppu = Math.min(R.width / v.w, R.height / v.h) || 1;
-      var s = Math.max(DP ? 0.03 : 0.25, Math.min(3, (fig.classList.contains('map-full') ? 13 : 11) / (17 * ppu))); // repères d'environ 11-13 px à l'écran, quel que soit le zoom
+      var s = Math.max(DP || fig.dataset.fin ? 0.03 : 0.25, Math.min(3, (fig.classList.contains('map-full') ? 13 : 11) / (17 * ppu))); // repères d'environ 11-13 px à l'écran, quel que soit le zoom
       if (TU) s = Math.min(R.width / B.w, 72 / 92) / (R.width / B.w) * v.w / B.w; // vignettes photo : 72 px de large au plus, à tous les zooms
       svg.querySelectorAll('.pg').forEach(function (g) { g.setAttribute('transform', 'scale(' + s + ')'); });
       svg.querySelectorAll('.lbl text').forEach(function (t) { t.style.fontSize = (13 * Math.pow(1 / k, 0.75)) + 'px'; });

@@ -225,7 +225,15 @@ def header_html(prefix="", current=""):
 def footer_html(prefix=""):
     return f"<footer>\n{footer_inner(prefix)}\n</footer>"
 
-EXTRA_CSS = """<style>
+# Vignettes YouTube : articles (EXTRA_CSS) et pages sujets
+VGRID_CSS = """<style>
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,200px));gap:14px}
+.yt{margin:0}.yt-play,.yt iframe{display:block;position:relative;width:100%;aspect-ratio:9/16;border:0;border-radius:12px;overflow:hidden;background:#000;padding:0;cursor:pointer}
+.yt-play img{width:100%;height:100%;object-fit:cover}
+.yt-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:#FF3EA5;color:#fff;font-size:24px;line-height:58px;text-align:center}
+.yt figcaption{margin-top:6px;font-size:13px;line-height:1.3}.yt figcaption a{color:var(--white,#fff)}
+</style>"""
+EXTRA_CSS = VGRID_CSS + """<style>
 .vcomp{background:#3a2a66;color:#EDE6FF}.vingame{display:inline-block;background:#FFD23F;color:#1A0F33;font-weight:700;font-size:12px;padding:2px 9px;border-radius:999px;margin-left:8px}
 .related{margin-top:40px}
 .related h2{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:24px;margin:0 0 14px}
@@ -247,17 +255,16 @@ EXTRA_CSS = """<style>
 .vids{margin:0 0 26px;padding:18px;border-radius:16px;background:var(--night2,#21104A);border:1px solid var(--line)}
 .vids h2{margin:0 0 4px;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:20px}
 .vids-intro,.vids-more{margin:0 0 12px;font-size:15px}.vids-more{margin:12px 0 0}.vids-more a{color:var(--teal,#2EE6D6);font-weight:700}
-.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,200px));gap:14px}
-.yt{margin:0}.yt-play,.yt iframe{display:block;position:relative;width:100%;aspect-ratio:9/16;border:0;border-radius:12px;overflow:hidden;background:#000;padding:0;cursor:pointer}
-.yt-play img{width:100%;height:100%;object-fit:cover}
-.yt-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:#FF3EA5;color:#fff;font-size:24px;line-height:58px;text-align:center}
-.yt figcaption{margin-top:6px;font-size:13px;line-height:1.3}.yt figcaption a{color:var(--white,#fff)}
 </style>"""
 
 # Style des blocs « garages » et « liens », ajouté seulement aux articles qui les utilisent
 BLOC_CSS = """<style>
 .gmaps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 6px}.gmaps figure{margin:0}.gmaps svg{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
 .gmaps figcaption{margin-top:6px;font-size:13px;line-height:1.35;color:var(--soft,#C9BFE8)}@media(max-width:640px){.gmaps{grid-template-columns:1fr}}
+.pmap .map{position:relative;height:auto;margin:0 0 14px;background:#170A33;border:1px solid var(--line);border-radius:18px;padding:0 0 10px;overflow:hidden}.pmap .map svg{display:block;width:100%;max-width:none;height:auto;background:#08B0CC}
+.pmap .map figcaption{margin-top:10px;padding:0 12px;font-size:13px;color:#A99BD6;text-align:center}.pmap .map-ctrl{position:static;flex-direction:row;justify-content:center;padding:10px}.pmap .ppt circle{stroke:#170A33;stroke-width:4}.pmap .ppt text{font:800 22px Inter,sans-serif;fill:#170A33}.pmap .ppt:hover circle,.pmap .ppt:focus-visible circle{stroke:#fff}
+.pliste{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px 22px}.pliste li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;margin:0;padding:8px;border-radius:12px;scroll-margin-top:90px}.pliste li:target{background:#33185F}
+.pliste b{width:36px;height:36px;border-radius:50%;color:#170A33;font:800 16px/36px Inter,sans-serif;text-align:center}.pliste strong{display:block}.pliste span{font-size:15px;line-height:1.45}@media(min-width:760px){.pliste{grid-template-columns:1fr 1fr}}
 .liens{margin:0 0 18px;padding-left:20px}.liens li{padding:6px 0}.liens a{color:var(--teal,#2EE6D6);font-weight:700}
 </style>"""
 
@@ -356,6 +363,24 @@ def garages_html():
             + '</div><p class="hubnote">Carte officielle : Rockstar Games. Repères ajoutés par GTASTUCE VICE, placés dans le bon quartier (pas à la rue près).</p>')
     return maps + table_html({"cols": ["Garage", "Où", "Spécialité", "Vas-y pour"],
                               "rows": [[f'{g["n"]}. {g["title"]}', g["ou"], g["spec"], g["pour"]] for g in gs]})
+
+
+def points_html(b):
+    """Carte zoomable d'un quartier avec des points numérotés et leur liste : {"points": [{n, nom, ou, x, y, c}], "cadre": [x, y, l, h] (repère 1354x1891), "fond": "assets/....webp", "titre", "legende"}.
+    Fond découpé dans assets/carte-tuiles/ par outils/fond_quartier.py, couleurs d'origine."""
+    X0, Y0, W, H = b["cadre"]
+    ctrl = ('<div class="map-ctrl" role="group" aria-label="Zoom de la carte"><button type="button" data-zoom="in" aria-label="Zoomer">+</button>'
+            '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button><button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button>'
+            '<button type="button" data-zoom="full" aria-label="Plein écran" title="Plein écran">⛶</button></div>')
+    pins, items = [], []
+    for q in b["points"]:
+        c, i = q.get("c", "#FFE45C"), "pt-" + str(q["n"]).lower()
+        pins.append(f'<a class="ppt" href="#{i}" transform="translate({q["x"] - X0:.1f} {q["y"] - Y0:.1f})" aria-label="{e(str(q["n"]))}, {e(q["nom"])}"><title>{e(q["nom"])}</title>'
+                    f'<g class="pg"><circle r="21" fill="{c}"/><text y="8" text-anchor="middle">{e(str(q["n"]))}</text></g></a>')
+        items.append(f'<li id="{i}"><b style="background:{c}">{e(str(q["n"]))}</b><span><strong>{e(q["nom"])}</strong>{e(q["ou"])}</span></li>')
+    return (f'<div class="pmap"><figure class="map" data-map data-fin="1" data-min="0.35">{ctrl}<svg viewBox="0 0 {W} {H}" role="group" aria-label="{e(b["titre"])}">'
+            f'<image href="/{b["fond"]}" width="{W}" height="{H}" preserveAspectRatio="none"/>{"".join(pins)}</svg>'
+            f'<figcaption>{e(b["legende"])}</figcaption></figure><ol class="pliste">{"".join(items)}</ol></div>')
 
 
 RV_FORMES = {  # silhouettes (92 x 60) pour les voitures sans capture
@@ -469,6 +494,9 @@ def body_html(a):
         elif b.get("codes") == "gangs":
             out.append(codes_gangs_table())
             since = 0
+        elif "points" in b:  # carte d'un quartier avec points numérotés
+            out.append(points_html(b))
+            since = 0
         elif b.get("carte") == "randy":
             out.append(randy_html())
         elif "controls" in b:
@@ -541,6 +569,7 @@ def aff_box(a, prefix="../"):
 def load_videos():
     p = os.path.join(ROOT, "videos.json")
     vids = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else []
+    vids = [v for v in vids if not v.get("publie") or datetime.fromisoformat(v["publie"]) <= datetime.now(timezone.utc)]  # vidéo programmée : pas de lien avant sa sortie
     by_slug = {}
     for v in vids:
         assert re.fullmatch(r"[A-Za-z0-9_-]{11}", v["id"]), v["id"]
@@ -558,18 +587,28 @@ def load_videos():
 VIDEOS, VIDEOS_BY_SLUG = load_videos()
 
 
+def vgrid_html(vids):
+    return '<div class="vgrid">' + "".join(
+        f'<figure class="yt"><button type="button" class="yt-play" data-yt="{v["id"]}" aria-label="Lire la vidéo : {e(v["title"])}">'
+        f'<img src="https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="yt-btn" aria-hidden="true">▶</span></button>'
+        f'<figcaption><a href="https://www.youtube.com/shorts/{v["id"]}" target="_blank" rel="noopener">{e(v["title"])}</a></figcaption></figure>'
+        for v in vids) + "</div>"
+
+
+def hub_videos(h, arts, n=6):
+    """Tutos en vidéo d'une page sujet : les plus récents dont l'article porte ce sujet (ou qui pointent vers la page)."""
+    slugs = {a["slug"] for a in arts if h["slug"] in a.get("topics", [])[:1]}
+    vids = [v for v in VIDEOS if v["page"] == h["slug"] + ".html" or v["page"][6:-5] in slugs]
+    return sorted(vids, key=lambda v: v["date"], reverse=True)[:n]
+
+
 def videos_html(a):
     vids = VIDEOS_BY_SLUG.get(a["slug"], [])[:3]
     if not vids:
         return ""
-    items = "".join(
-        f'<figure class="yt"><button type="button" class="yt-play" data-yt="{v["id"]}" aria-label="Lire la vidéo : {e(v["title"])}">'
-        f'<img src="https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="yt-btn" aria-hidden="true">▶</span></button>'
-        f'<figcaption><a href="https://www.youtube.com/shorts/{v["id"]}" target="_blank" rel="noopener">{e(v["title"])}</a></figcaption></figure>'
-        for v in vids)
     titre = "En vidéo" if len(vids) == 1 else "En vidéo (Shorts)"
     return (f'<section class="vids" aria-labelledby="vid-t"><h2 id="vid-t" class="h3">{titre}</h2>'
-            f'<p class="vids-intro">L\'essentiel en moins d\'une minute, puis tout le détail juste en dessous :</p><div class="vgrid">{items}</div>'
+            f'<p class="vids-intro">L\'essentiel en moins d\'une minute, puis tout le détail juste en dessous :</p>{vgrid_html(vids)}'
             f'<p class="vids-more"><a href="https://www.youtube.com/@gtastucevice?sub_confirmation=1" target="_blank" rel="noopener">Abonne-toi à la chaîne YouTube</a> : une astuce par jour.</p></section>')
 
 
@@ -591,7 +630,7 @@ def page(a, arts, css, secrets_by_id):
     cat = CATS.get(a["cat"], a["cat"])
     desc = a.get("desc") or trim(a["chapo"])
     toc_html, body = body_html(a)
-    bloc_css = "\n" + BLOC_CSS if any(isinstance(b, dict) and ("garages" in b or "liens" in b) for b in a["body"]) else ""
+    bloc_css = "\n" + BLOC_CSS if any(isinstance(b, dict) and ("garages" in b or "liens" in b or "points" in b) for b in a["body"]) else ""
     quick = f'<section class="quick" aria-labelledby="q-t"><h2 id="q-t">Réponse rapide</h2><p>{e(a["quick"])}</p></section>' if a.get("quick") else ""
     srcs = "".join(f'<li><a href="{e(s["u"])}" target="_blank" rel="noopener">{e(s["t"])}</a></li>' for s in a["sources"])
     verif = ""
@@ -795,7 +834,7 @@ HUB_TOP = {
             ("Animaux uniques de la chasse (Bret)", "11 250 à 28 250 $ par animal intact (9 en tout)", "chapitre 2, avec Jason", "guide-chasse-animaux-uniques-gta-6"),
             ("Les 25 base jumps (prime Berserker)", "20 000 $ une seule fois, selon Vandal et GTAVice.net", "dès le début, avec un parachute", "guide-base-jump-parachute-gta-6"),
             ("Bijouteries", "9 000 à 25 000 $ par casse", "chapitre 3", "guide-braquage-bijouterie-gta-6"),
-            ("Repaires de gangs (39 opérations illégales)", "9 000 à 32 100 $ de butin annoncé, sur trois fiches relevées dans notre partie", "dès le début, selon le repaire", "guide-operations-illegales-gangs-gta-6"),
+            ("Repaires de gangs (39 opérations illégales)", "9 000 à 39 500 $ de butin annoncé, sur quatre fiches relevées dans notre partie", "dès le début, selon le repaire", "guide-operations-illegales-gangs-gta-6"),
             ("Voitures avec traceur (Pay 'n' Spray)", "environ 4 000 $ ou plus par voiture", "début du chapitre 3", "guide-gagner-argent-rapidement-gta-6"),
             ("Voitures sans traceur pour Moses", "un peu plus de 1 000 $ par voiture", "chapitre 2", "guide-gagner-argent-rapidement-gta-6"),
         ],
@@ -1589,6 +1628,10 @@ def build_static_pages(arts, secrets):
         if h.get("eggs"):
             body += ('<h2>La carte et la liste des secrets</h2>' + legend_html() + hunt_html(secrets, check=False)
                      + '<p style="margin-top:16px"><a class="btn" href="index.html#chasse">Coche-les dans la chasse aux secrets</a></p>')
+        vids = hub_videos(h, arts)
+        if vids:
+            body += (f'{VGRID_CSS}<h2 id="videos">Les tutos en vidéo {e(h["sujet"])}</h2>{vgrid_html(vids)}'
+                     '<p style="margin:14px 0 26px"><a href="https://www.youtube.com/@gtastucevice/shorts" target="_blank" rel="noopener">Toutes nos vidéos sur YouTube</a></p>')
         if main_:
             body += f"<h2 id=\"guides\">Nos guides complets {e(h['sujet'])}</h2><div class=\"feed\">" + "".join(post_card(a) for a in main_) + "</div>"
         if side:
@@ -1887,7 +1930,7 @@ def codes_gangs_table():
     """Tableau des coffres de gangs pour l'article des opérations illégales : mêmes données que la page des codes."""
     return table_html({"cols": ["Repaire", "Code", "Où est l'indice"],
                        "rows": [[x["nom"], x["codes"][0][1], x["indice"]] for x in lieux_codes()["lieux"] if x["cat"] == "gang" and x["codes"][0][0] == "Coffre"],
-                       "note": "Codes donnés par au moins deux guides. On ne les a pas encore tapés nous-mêmes en jeu."})
+                       "note": "Codes donnés par au moins deux guides. Tapés par nous en jeu : " + ", ".join(f'{x["codes"][0][1]} ({x["nom"]})' for x in lieux_codes()["lieux"] if x["cat"] == "gang" and x.get("vu")) + "."})
 
 
 def lieux_page():
@@ -1910,6 +1953,8 @@ def lieux_page():
                 f'<span>{"Agrandir" if x.get("exact") else "Position approximative"}</span></button>') if "x" in x else ""
         voir = f'<a class="voir" href="#carte" data-id="{x["id"]}">Voir sur la carte</a>' if "x" in x else ""
         lien = f'<a href="{e(x["lien"])}">Le guide</a>' if x.get("lien") else ""
+        if any(v["id"] == x.get("video") for v in VIDEOS):  # seulement une fois la vidéo sortie
+            lien += f'<a href="https://www.youtube.com/shorts/{e(x["video"])}" target="_blank" rel="noopener">▶ La vidéo</a>'
         t = plat(" ".join([x["nom"], x["zone"], x.get("ou", ""), " ".join(x.get("acces", [])), x.get("repere", {}).get("nom", ""), x.get("gain", ""), x.get("note", ""), LIEUX_CATS[x["cat"]][0]] + [f"{a} {b}" for a, b in x["codes"]]))
         return (f'<li class="lieu" id="{x["id"]}" data-id="{x["id"]}" data-cat="{x["cat"]}" data-t="{e(t)}"><div><h3>{e(x["nom"])}</h3><p class="z">{e(x["zone"])}</p></div>{cd}{mini}{pas}<dl>{dl}</dl>'
                 + (f'<p class="vu">✓ {e(x["vu"])}</p>' if x.get("vu") else "")
@@ -1965,7 +2010,7 @@ def lieux_page():
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": LIEUX_TITLE, "description": desc, "inLanguage": "fr-FR", "dateModified": d["updated"], "url": url, "image": SHARE_IMG,
            "author": {"@type": "Organization", "name": "GTASTUCE VICE"}, "publisher": {"@type": "Organization", "name": "GTASTUCE VICE", "logo": {"@type": "ImageObject", "url": f"{BASE}/favicon-512.png"}}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faq]}]
-    h = simple_page(LIEUX_SLUG + ".html", LIEUX_TITLE, desc, "Tous les codes de GTA 6", "Coffres, portes et garages", body, ld)
+    h = simple_page(LIEUX_SLUG + ".html", LIEUX_TITLE, desc, "Tous les codes de coffres de GTA 6", "Avec les portes et les garages", body, ld)
     h = h.replace("</head>", f"<style>{LIEUX_CSS}.faq details{{background:var(--night2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 10px}}.faq summary{{cursor:pointer;font-weight:700}}.srcs a{{margin-right:10px}}</style>\n</head>", 1).replace("</body>", LIEUX_JS + "\n</body>", 1)
     open(os.path.join(ROOT, LIEUX_SLUG + ".html"), "w", encoding="utf-8").write(h)
     return d["updated"]
