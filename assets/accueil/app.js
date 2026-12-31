@@ -12,13 +12,15 @@ const FICHE=SITE+'gta-6-codes-coffres.html';
 /* ---- le voyage en 3D ---- */
 const EX=['brooks','semer la police','thrax','tank','gagner de l\'argent'];let ei=0,ec=0;
 const type=()=>{const w=EX[ei%EX.length];ec++;if(ec>w.length+16){ec=0;ei++}else $('.ex').textContent=w.slice(0,ec)||'\u00a0'};
-const voy=$('.voyage'),st=$('.stage'),etiq=$('#etiq'),cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),ez=t=>t*t*(3-2*t);
+const voy=$('.voyage'),st=$('.stage'),cap=$$('.cap p'),clip=$('.hublot video'),etiq=$('#etiq'),cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),ez=t=>t*t*(3-2*t);
 let sc3=null,p=0,pl=0,vis=true,cibleId=null;
-setInterval(()=>{if(!calme&&vis&&!document.hidden&&!$('dialog[open]'))type()},110);
-const lire=()=>{const r=voy.getBoundingClientRect();p=calme?0:cl(-r.top,0,r.height)*.13}; // léger plongeon vers l'île quand on descend
+setInterval(()=>{if(!calme&&vis&&p<.05&&!document.hidden&&!$('dialog[open]'))type()},110);
+const lire=()=>{const r=voy.getBoundingClientRect();p=cl(-r.top,0,r.height-innerHeight);if(calme)p=[0,.27,.6,.76,1][Math.min(4,Math.round(p*4))]};
+const pose=()=>{const s=p<.06?0:p<.36?1:p<.64?2:p<.84?3:4;if(st.dataset.step!=s)st.dataset.step=s;const h=ez(cl(p,.86,.97));st.style.setProperty('--h',h);st.style.setProperty('--hero',1-cl(p,.015,.06));
+ if(h>.02&&!$('dialog[open]')&&!calme){if(clip.paused)clip.play().catch(()=>{})}else if(!clip.paused)clip.pause();$('.giga').textContent='6823'.slice(0,Math.floor(cl(p,.47,.585)*3.99+(p>=.47)))};
 const T0=performance.now();let dernier=0,sale=true;
-const boucle=now=>{requestAnimationFrame(boucle);if(!vis||document.hidden||$('dialog[open]'))return;lire();if(calme){if(!sale&&p===pl)return}pl=p;sale=false;if(!sc3){etiq.hidden=true;return}
- const q=sc3.dessin(p,(now-T0)/1000,calme);if(q&&cibleId){etiq.hidden=false;const W=st.clientWidth;etiq.style.transform=`translate(${Math.min(W-etiq.offsetWidth-12,q[0]+16)}px,${q[1]-etiq.offsetHeight/2}px)`}else etiq.hidden=true};
+const boucle=now=>{requestAnimationFrame(boucle);if(!vis||document.hidden||$('dialog[open]'))return;lire();if(calme){if(!sale&&p===pl)return}pl=p;sale=false;pose();if(!sc3||p>.98){etiq.hidden=true;return}
+ const q=sc3.dessin(p,(now-T0)/1000,calme);if(q&&cibleId&&p<.3){etiq.hidden=false;const W=st.clientWidth;etiq.style.transform=`translate(${Math.min(W-etiq.offsetWidth-12,q[0]+16)}px,${q[1]-etiq.offsetHeight/2}px)`}else etiq.hidden=true};
 requestAnimationFrame(boucle);
 new IntersectionObserver(([e])=>{vis=e.isIntersecting},{rootMargin:'60px'}).observe(voy);
 const dockVoir=()=>$('.dock').classList.toggle('on',scrollY>innerHeight*.35);addEventListener('scroll',dockVoir,{passive:true});dockVoir();
@@ -26,11 +28,11 @@ addEventListener('resize',()=>{sc3&&sc3.taille();sale=true});
 addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&sc3)sc3.souris(e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1)},{passive:true});
 const lance=()=>import('./scene.js'+new URL(import.meta.url).search).then(m=>m.creer($('#ciel'),['noflushers','brooks','casa','cascara','sunrise','hailes','evergreen','burg','1010','kingpin'].map(i=>LIEUX.find(l=>l.id===i)).concat(LIEUX.filter(l=>l.x!=null&&l.codes.length&&!['noflushers','brooks','casa','cascara','sunrise','hailes','evergreen','burg','1010','kingpin'].includes(l.id))),l=>{cibleId=l.id;$('span',etiq).textContent=l.nom;$('b',etiq).textContent=l.codes[l.codes.length-1][1];if(!calme)etiq.animate({opacity:[0,0,1]},{duration:1500})})).then(s=>{sc3=s;sale=true;html.classList.add('pret')}).catch(e=>{console.warn('3D indisponible',e);html.classList.add('sans3d')});
 if(navigator.connection&&navigator.connection.saveData)html.classList.add('sans3d');else{const pret=()=>(window.requestIdleCallback||(f=>setTimeout(f,200)))(lance,{timeout:1500});document.readyState==='complete'?pret():addEventListener('load',pret)}
-const ouvreCode=(id,de)=>{$('#q-codes').value='';zone='';drawCodes();open('codes',de);const b=$(`[data-l="${id}"]`,$('#l-codes'));if(b){if(b.nextElementSibling.hidden)b.click();b.scrollIntoView({block:'center'})}};etiq.addEventListener('click',()=>ouvreCode(cibleId,etiq));
-$$('[data-code]').forEach(a=>a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();ouvreCode(a.dataset.code,a)}));
+etiq.addEventListener('click',()=>{open('codes',etiq);const b=$(`[data-l="${cibleId}"]`,$('#l-codes'));if(b){if(b.nextElementSibling.hidden)b.click();b.scrollIntoView({block:'center'})}});
 
-/* ---- vidéo des tests : joue quand on la voit ---- */
-new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&!calme?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.4}).observe($('.tests video'));
+/* ---- pile, nouveautés, plan ---- */
+{const vues=$$('.vue');const voir=k=>vues.forEach((v,i)=>{v.classList.toggle('on',i===k);v.classList.toggle('av',i<k);const m=$('video',v);if(m)i===k&&!calme?m.play().catch(()=>{}):m.pause()});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&voir($$('#prises li').indexOf(e.target))),{rootMargin:'-55% 0px -44% 0px'});$$('#prises li').forEach(l=>io.observe(l));new IntersectionObserver(([e])=>{if(!e.isIntersecting)$$('.vue video').forEach(m=>m.pause())}).observe($('.butin'))}
 const lien=a=>SITE+'actus/'+a.s+'.html';
 
 /* ---- ouverture des portes ---- */
@@ -52,9 +54,7 @@ const rang={gang:0,garage:1,coffre:2,porte:3,mission:4,change:5};
 const tuiles=(x0,y0,x1,y1,k,vues)=>{let h='';for(let y=Math.max(0,Math.floor(y0/64));y<=Math.min(29,Math.floor(y1/64));y++)for(let x=Math.max(0,Math.floor(x0/64));x<=Math.min(21,Math.floor(x1/64));x++){const c=x+'-'+y;if(vues){if(vues.has(c))continue;vues.add(c)}h+=`<img src="/assets/carte-tuiles/${c}.webp" alt="" draggable="false" style="position:absolute;max-width:none;left:${x*64*k}px;top:${y*64*k}px;width:${Math.min(64,1354-x*64)*k+.4}px;height:${Math.min(64,1891-y*64)*k+.4}px">`}return h};
 const mini=l=>{if(l.x==null)return'<p>Emplacement exact pas encore confirmé.</p>';const k=3.2;return`<div class="mini" data-x="${l.x}" data-y="${l.y}"><div class="tu" style="left:calc(50% - ${l.x*k}px);top:calc(50% - ${l.y*k}px)">${tuiles(l.x-95,l.y-45,l.x+95,l.y+45,k)}</div><i class="pin"></i></div>`};
 const fiche=l=>`${mini(l)}<div>${l.codes.length>1?`<p>${l.codes.map(c=>esc(c[0])+' : <b style="display:inline">'+esc(c[1])+'</b>').join('<br>')}</p>`:''}<p>${esc(l.ou||'')}</p>${l.gain?`<p>${esc(l.gain)}</p>`:''}${l.vu?'<p>Code tapé dans notre partie.</p>':''}<p><a href="${FICHE}">La fiche complète</a></p></div>`;
-const OBJ=i=>`<img class="ob" src="/assets/objets/${i}.webp" alt="" width="480" height="360" loading="lazy">`;
-const vign=l=>l.x==null?OBJ('question'):`<i class="vi" style="background-position:${32-l.x*.9}px ${26-l.y*.9}px"></i>`;
-const rowsCodes=L=>L.map(l=>`<div class="row"><button data-l="${l.id}" aria-expanded="false">${vign(l)}<span><b>${esc(l.nom)}</b><small>${esc(l.zone)}</small></span>${num(l)}</button><div class="more-in" hidden></div></div>`).join('');
+const rowsCodes=L=>L.map(l=>`<div class="row"><button data-l="${l.id}" aria-expanded="false"><span><b>${esc(l.nom)}</b><small>${esc(l.zone)}</small></span>${num(l)}</button><div class="more-in" hidden></div></div>`).join('');
 const drawCodes=()=>{const q=norm($('#q-codes').value.trim()),L=LIEUX.filter(l=>(!zone||zoneDe(l)===zone)&&norm(l.nom+' '+l.zone+' '+l.codes.flat().join(' ')).includes(q)).sort((a,b)=>b.vu-a.vu||rang[a.cat]-rang[b.cat]);
  $('#l-codes').innerHTML=L.length?rowsCodes(L):'<p>Aucun lieu avec ce nom. Essaie le quartier, ou touche « Tout Leonida ».</p>'};
 $('#q-codes').addEventListener('input',drawCodes);
@@ -64,20 +64,20 @@ drawCodes();
 
 /* ---- triche ---- */
 let timer=0;const stop=()=>{clearInterval(timer);$('#play').hidden=true};
-const rowT=t=>`<div class="row"><button data-t="${t.id}">${OBJ(t.id)}<span><b>${esc(t.name)}</b><small>Code de triche</small></span><span class="arrows">${t.code.map(key).join('')}</span></button></div>`;
+const rowT=t=>`<div class="row"><button data-t="${t.id}"><span><b>${esc(t.name)}</b><small>Code de triche</small></span><span class="arrows">${t.code.map(key).join('')}</span></button></div>`;
 const drawT=()=>{const q=norm($('#q-triche').value.trim()),L=TRICHE.filter(t=>norm(t.name+' '+(t.effect||'')).includes(q));$('#l-triche').innerHTML=L.length?L.map(rowT).join(''):'<p>Aucun code avec ce mot.</p>'};
 $('#q-triche').addEventListener('input',drawT);drawT();
-const joue=t=>{const P=$('#play');P.hidden=false;P.innerHTML=`${OBJ(t.id)}<h3>${esc(t.name)}</h3><div class="seq" role="img" aria-label="${t.code.join(', ')}">${t.code.map(key).join('')}</div><p>${esc(t.effect||'')}${t.unlock?' À débloquer : '+esc(t.unlock):''}</p><div class="act"><button>Rejouer</button><button>Fermer</button></div>`;
+const joue=t=>{const P=$('#play');P.hidden=false;P.innerHTML=`<h3>${esc(t.name)}</h3><div class="seq" role="img" aria-label="${t.code.join(', ')}">${t.code.map(key).join('')}</div><p>${esc(t.effect||'')}${t.unlock?' À débloquer : '+esc(t.unlock):''}</p><div class="act"><button>Rejouer</button><button>Fermer</button></div>`;
  const K=$$('.seq .k',P),[a,b]=$$('.act button',P);const go=()=>{clearInterval(timer);if(calme){K.forEach(k=>k.classList.add('done'));return}let i=-1;const f=()=>{i++;K.forEach((k,j)=>{k.classList.toggle('on',j===i);k.classList.toggle('done',j<i)});if(i>=K.length)clearInterval(timer)};f();timer=setInterval(f,620)};
  a.onclick=go;b.onclick=stop;go()};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b&&!e.ctrlKey&&!e.metaKey){e.preventDefault();if(!$('#triche').open)open('triche',b);joue(TRICHE.find(t=>t.id===b.dataset.t))}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){if(!$('#triche').open)open('triche',b);joue(TRICHE.find(t=>t.id===b.dataset.t))}});
 
 /* ---- recherche ---- */
 const tout=$('#l-q').innerHTML;
 const cherche=()=>{const q=norm($('#q').value.trim()),B=$('#l-q');if(q.length<2){B.innerHTML=tout;return}
  const W=q.split(/\s+/).filter(w=>w.length>1&&!['de','la','le','les','du','des','un','une'].includes(w)),ok=s=>{s=norm(s);return W.length&&W.every(w=>s.includes(w))};
  const c=LIEUX.filter(l=>ok(l.nom+' '+l.zone+' '+(l.gain||'')+' '+l.codes.flat().join(' '))).sort((a,b)=>b.vu-a.vu).slice(0,6),t=TRICHE.filter(t=>ok(t.name)).slice(0,4),a=ARTICLES.filter(a=>ok(a.t+' '+a.s.replace(/-/g,' '))).slice(0,8);
- B.innerHTML=rowsCodes(c)+t.map(rowT).join('')+a.map(x=>`<a class="la" href="${lien(x)}"><img src="${x.i}" alt="" width="480" height="270" loading="lazy"><span>${esc(x.t)}</span></a>`).join('')||'<p>Rien pour ces mots. Essaie plus court, par exemple « coffre » ou « argent ».</p>'};
+ B.innerHTML=rowsCodes(c)+t.map(rowT).join('')+a.map(x=>`<div class="row"><a class="res" href="${lien(x)}"><span><b>${esc(x.t)}</b></span></a></div>`).join('')||'<p>Rien pour ces mots. Essaie plus court, par exemple « coffre » ou « argent ».</p>'};
 $('#q').addEventListener('input',cherche);
 
 /* ---- carte ---- */
@@ -100,7 +100,7 @@ const map={ok:0,s:1,x:0,y:0,init(){const B=$('#mapbox'),w=B.clientWidth,h=B.clie
  show(id){const l=LIEUX.find(l=>l.id===id),C=$('#mcard');$$('.mp').forEach(m=>m.classList.toggle('on',m.dataset.m===id));C.hidden=false;C.innerHTML=`<b>${esc(l.nom)}</b><div>${num(l)}</div><p>${esc(l.ou||l.zone)}${l.exact===false?' Position approximative.':''}</p>`;this.fly(Math.max(3.6,this.s),l.x,l.y+18)}};
 
 /* ---- couper les animations ---- */
-const setCalme=v=>{calme=v;if(v)$$('video').forEach(m=>m.pause());html.classList.toggle('calme',v);$('#calme').setAttribute('aria-pressed',v);$('#calme').textContent=v?'Remettre les animations':'Couper les animations';if(v)$('.ex').textContent='Un lieu, une voiture, un problème';const vt=$('.tests video');if(!v&&vt)vt.play().catch(()=>{});sale=true};
+const setCalme=v=>{calme=v;if(v)$$('video').forEach(m=>m.pause());html.classList.toggle('calme',v);$('#calme').setAttribute('aria-pressed',v);$('#calme').textContent=v?'Remettre les animations':'Couper les animations';if(v)$('.ex').textContent='Un lieu, une voiture, un problème';sale=true};
 $('#calme').addEventListener('click',()=>{setCalme(!calme);try{localStorage.setItem('gtv_motion',calme?'off':'on')}catch(e){}});mq.addEventListener('change',e=>setCalme(e.matches||coupe()));if(calme)setCalme(true);
 
 /* ---- secrets cochés (même mémoire que la page des secrets) ---- */

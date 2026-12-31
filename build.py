@@ -1591,29 +1591,13 @@ def matos_html(m):
 # ---------- Accueil « espace » (assets/accueil/) ----------
 # Porte « Tutos » de l'accueil : guides choisis par besoin, le reste va tout seul dans « Tous les autres guides ».
 ACCUEIL_TUTOS = [
-    ("Gagner de l'argent", "sac", ["guide-gagner-argent-rapidement-gta-6", "guide-choisir-braquage-carte-securite-butin-gta-6", "guide-receleurs-tyrone-dunk-vendre-butin-gta-6"]),
-    ("Avoir une voiture", "garage", ["guide-voler-voiture-cloner-cle-gta-6", "guide-voitures-plus-rapides-gta-6", "guide-liste-de-randy-voitures-gta-6", "guide-meilleures-modifs-voitures-gta-6"]),
-    ("Semer la police", "recherche", ["guide-police-semer-les-flics-gta-6", "guide-profil-criminel-gta-6"]),
-    ("Réussir un braquage", "masque", ["guide-braquer-superette-gta-6", "guide-braquer-banque-gta-6", "guide-braquage-bijouterie-gta-6"]),
-    ("Trouver les secrets", "loupe", ["guide-quete-ovni-aliens-gta-6", "2026-11-26-portail-vice-city-2002-tommy-chemise-velo-gta-6", "guide-armes-uniques-gta-6"]),
-    ("Finir à 100 %", "trophee", ["guide-100-pourcent-gta-6", "guide-trophees-succes-gta-6", "guide-points-de-non-retour-gta-6"]),
+    ("Gagner de l'argent", ["guide-gagner-argent-rapidement-gta-6", "guide-choisir-braquage-carte-securite-butin-gta-6", "guide-receleurs-tyrone-dunk-vendre-butin-gta-6"]),
+    ("Avoir une voiture", ["guide-voler-voiture-cloner-cle-gta-6", "guide-voitures-plus-rapides-gta-6", "guide-liste-de-randy-voitures-gta-6", "guide-meilleures-modifs-voitures-gta-6"]),
+    ("Semer la police", ["guide-police-semer-les-flics-gta-6", "guide-profil-criminel-gta-6"]),
+    ("Réussir un braquage", ["guide-braquer-superette-gta-6", "guide-braquer-banque-gta-6", "guide-braquage-bijouterie-gta-6"]),
+    ("Trouver les secrets", ["guide-quete-ovni-aliens-gta-6", "2026-11-26-portail-vice-city-2002-tommy-chemise-velo-gta-6", "guide-armes-uniques-gta-6"]),
+    ("Finir à 100 %", ["guide-100-pourcent-gta-6", "guide-trophees-succes-gta-6", "guide-points-de-non-retour-gta-6"]),
 ]
-
-
-ACCUEIL_CODES = [  # id de codes-lieux.json, capture où l'on voit le code ou le coffre
-    ("brooks", "brooks-boatworks-coffre-code-6823-gta-6"), ("cascara", "la-cascara-coffre-code-6969-gta-6"),
-    ("kingpin", "brooks-boatworks-carte-murale-3-codes-gta-6"), ("noflushers", "box-no-flusher-code-8554013-fiche-gta-6")]
-ACCUEIL_TRICHE = ["argent", "armure", "munitions-infinies", "reparer", "tank", "lazer", "thrax", "parachute"]
-
-
-def vignette(a):
-    """Petite image d'un article (480 px si elle existe)."""
-    tl, _ = thumbs(a["img"])
-    return tl[0][0] if tl else a["img"]
-
-
-def ligne_article(a):
-    return (f'<a class="la" href="actus/{e(a["slug"])}.html"><img src="{e(vignette(a))}" alt="" width="480" height="270" loading="lazy" decoding="async"><span>{e(a["title"])}</span></a>')
 
 
 def accueil_data(arts):
@@ -1621,7 +1605,7 @@ def accueil_data(arts):
     J = lambda n: json.load(open(os.path.join(ROOT, n), encoding="utf-8"))
     lieux = [dict({k: x[k] for k in ("id", "cat", "nom", "zone", "codes", "ou", "gain", "x", "y", "exact") if x.get(k) is not None}, vu=bool(x.get("vu"))) for x in J("codes-lieux.json")["lieux"]]
     triche = [{k: c[k] for k in ("id", "cat", "name", "effect", "code", "unlock") if k in c} for c in J("codes.json")["codes"]]
-    art = [{"s": a["slug"], "t": a["title"], "i": vignette(a)} for a in arts]
+    art = [{"s": a["slug"], "t": a["title"]} for a in arts]
     js = "".join(f"const {n}={json.dumps(v, ensure_ascii=False)};\n" for n, v in (("LIEUX", lieux), ("TRICHE", triche), ("ARTICLES", art)))
     open(os.path.join(ROOT, "assets/accueil/data.js"), "w", encoding="utf-8").write(js)
 
@@ -1641,25 +1625,19 @@ def build_static_pages(arts, secrets):
     t = fill(t, "ncodes", str(sum(len(x["codes"]) for x in lieux)))
     t = fill(t, "ntriche", str(len(json.load(open(os.path.join(ROOT, "codes.json"), encoding="utf-8"))["codes"])))
     t = fill(t, "nsecrets", f"Les {len(secrets)} secrets à cocher")
-    par_id = {x["id"]: x for x in lieux}
-    t = fill(t, "hcodes", "".join(
-        f'<a href="gta-6-codes-coffres.html#{i}" data-code="{i}"><img src="{e(thumbs(f"assets/captures/{im}.jpg")[0][0][0])}" alt="" width="480" height="360" loading="lazy" decoding="async">'
-        f'<strong>{e(par_id[i]["codes"][-1][1])}</strong><b>{e(par_id[i]["nom"])}</b><small>{e(par_id[i]["zone"])}</small></a>' for i, im in ACCUEIL_CODES))
-    triche = {c["id"]: c for c in json.load(open(os.path.join(ROOT, "codes.json"), encoding="utf-8"))["codes"]}
-    t = fill(t, "htriche", "".join(
-        f'<a href="gta-6-codes-triche.html#code-{i}" data-t="{i}"><img src="/assets/objets/{i}.webp" alt="" width="480" height="360" loading="lazy" decoding="async"><b>{e(triche[i]["name"])}</b></a>' for i in ACCUEIL_TRICHE))
+    lien = lambda a: f'<a href="actus/{e(a["slug"])}.html">'
     jour = lambda a: a.get("updated", a["date"])
-    t = fill(t, "news", "".join(f'<li><a href="actus/{e(a["slug"])}.html"><img src="{e(vignette(a))}" alt="" width="480" height="270" loading="lazy" decoding="async"><span>{e(a["title"])}</span><time datetime="{jour(a)[:10]}">{fr_date(jour(a)).rsplit(" ", 1)[0]}</time></a></li>' for a in home[:6]))
+    t = fill(t, "news", "".join(f'<li>{lien(a)}<time datetime="{jour(a)[:10]}">{fr_date(jour(a)).rsplit(" ", 1)[0]}</time><span>{e(a["title"])}</span></a></li>' for a in home[:6]))
     by = {a["slug"]: a for a in arts}
     groupes = []
-    for titre, objet, slugs in ACCUEIL_TUTOS:
+    for i, (titre, slugs) in enumerate(ACCUEIL_TUTOS):
         for x in slugs:
             assert x in by, ("ACCUEIL_TUTOS : guide introuvable", x)
-        groupes.append((titre, objet, [by[x] for x in slugs]))
-    choisis = {x for *_, l in ACCUEIL_TUTOS for x in l}
-    groupes.append(("Tous les autres guides", "telephone", [a for a in guides if a["slug"] not in choisis]))
-    t = fill(t, "tutos", "".join(f'<details class="g" name="tuto"{" open" if not i else ""}><summary><img src="/assets/objets/{o}.webp" alt="" width="480" height="360" loading="lazy">{e(n)}</summary>' + "".join(map(ligne_article, l)) + "</details>" for i, (n, o, l) in enumerate(groupes)))
-    t = fill(t, "tout", "".join(map(ligne_article, home)))
+        groupes.append((titre, [by[x] for x in slugs]))
+    choisis = {x for _, l in ACCUEIL_TUTOS for x in l}
+    groupes.append(("Tous les autres guides", [a for a in guides if a["slug"] not in choisis]))
+    t = fill(t, "tutos", "".join(f'<details class="g" name="tuto"{" open" if not i else ""}><summary>{e(n)}</summary>' + "".join(f'{lien(a)}{e(a["title"])}</a>' for a in l) + "</details>" for i, (n, l) in enumerate(groupes)))
+    t = fill(t, "tout", "".join(f'<div class="row"><a class="res" href="actus/{e(a["slug"])}.html"><span><b>{e(a["title"])}</b></span></a></div>' for a in home))
     t = fill(t, "ld", '<script type="application/ld+json">' + json.dumps([
         {"@context": "https://schema.org", "@type": "WebSite", "name": "GTASTUCE VICE", "alternateName": ["GTAstuce", "GTA Stuce", "GTAstuce Vice", "gtastucevice"], "url": BASE + "/", "inLanguage": "fr-FR",
          "potentialAction": {"@type": "SearchAction", "target": BASE + "/recherche.html?q={search_term_string}", "query-input": "required name=search_term_string"}},
