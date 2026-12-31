@@ -1755,7 +1755,7 @@ def cheat_page():
             '<p>Pour arrêter un code qui reste actif (force d\'attaque, filtre…), tape-le une deuxième fois. Pas de numéro de téléphone à composer comme dans GTA 5 : tout se fait avec les flèches.</p>',
             '<div class="cats" aria-label="Aller à une catégorie">' + "".join(f'<a href="#cat-{k}" style="--cc:{CHEAT_CAT_ICO[k][1]}"><span aria-hidden="true">{CHEAT_CAT_ICO[k][0]}</span>{e(v)}<small>{sum(c["cat"] == k for c in codes)} codes</small></a>' for k, v in CHEAT_CATS.items()) + '</div>',
             '<h2 id="liste">La liste des 61 codes</h2>'
-            '<p>Chaque combinaison a été comparée entre plusieurs sites spécialisés, et elles concordent. Quand nous l\'avons tapée nous-mêmes en jeu, la fiche le dit. Astuce : tous les codes d\'une même famille commencent pareil (gauche, haut, droite, bas pour les véhicules), seule la fin change.</p>'
+            '<p>Chaque combinaison a été comparée entre plusieurs sites spécialisés, et elles concordent. Quand nous l\'avons tapée nous-mêmes en jeu, la fiche le dit. Astuce : les codes de véhicules commencent tous par gauche, haut, droite, bas, gauche : seules les 3 dernières flèches changent. Même principe pour les filtres et pour la météo.</p>'
             '<p>Un 62e code, le <strong>super saut</strong>, circule aussi, mais un seul site le donne et les autres listes s\'arrêtent à 61 : on ne l\'ajoute pas tant qu\'il n\'est pas confirmé.</p>'
             '<div class="ctools"><label class="sr" for="cq">Chercher un code</label><input id="cq" type="search" placeholder="Cherche : argent, tank, munitions, parachute…" autocomplete="off">'
             '<div class="chips" role="group" aria-label="Filtrer les codes">'
