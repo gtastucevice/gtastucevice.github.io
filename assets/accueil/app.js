@@ -3,47 +3,40 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const esc=s=>String(s??'').replace(/(\d) (?=\d{3})/g,'$1\u00a0').replace(/ (?=[$?!:;»%])/g,'\u00a0').replace(/« /g,'«\u00a0').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const mq=matchMedia('(prefers-reduced-motion:reduce)');const coupe=()=>{try{return localStorage.getItem('gtv_motion')==='off'}catch(e){return false}};let calme=mq.matches||coupe();
 const html=document.documentElement;html.classList.add('js');
-const ROT={haut:0,droite:90,bas:180,gauche:270};
-const key=d=>`<span class="k" title="${d}"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(${ROT[d]}deg)"><path d="M12 20V4M5 11l7-7 7 7"/></svg></span>`;
 const num=l=>l.codes.length?`<span class="num ${l.codes.map(c=>c[1]).join('').length>9?'l':''}">${l.codes.map(c=>esc(c[1])).join('<br>')}</span>`:'<span class="num none">Change à chaque partie</span>';
+const cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),ez=t=>t*t*(3-2*t);
 const FICHE=SITE+'gta-6-codes-coffres.html';
-
-
-/* ---- le voyage en 3D ---- */
-const EX=['brooks','semer la police','thrax','tank','gagner de l\'argent'];let ei=0,ec=0;
-const type=()=>{const w=EX[ei%EX.length];ec++;if(ec>w.length+16){ec=0;ei++}else $('.ex').textContent=w.slice(0,ec)||'\u00a0'};
-const voy=$('.voyage'),st=$('.stage'),cap=$$('.cap p'),clip=$('.hublot video'),etiq=$('#etiq'),cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),ez=t=>t*t*(3-2*t);
-let sc3=null,p=0,pl=0,vis=true,cibleId=null;
-setInterval(()=>{if(!calme&&vis&&p<.05&&!document.hidden&&!$('dialog[open]'))type()},110);
-const lire=()=>{const r=voy.getBoundingClientRect();p=cl(-r.top,0,r.height-innerHeight);if(calme)p=[0,.27,.6,.76,1][Math.min(4,Math.round(p*4))]};
-const pose=()=>{const s=p<.06?0:p<.36?1:p<.64?2:p<.84?3:4;if(st.dataset.step!=s)st.dataset.step=s;const h=ez(cl(p,.86,.97));st.style.setProperty('--h',h);st.style.setProperty('--hero',1-cl(p,.015,.06));
- if(h>.02&&!$('dialog[open]')&&!calme){if(clip.paused)clip.play().catch(()=>{})}else if(!clip.paused)clip.pause();$('.giga').textContent='6823'.slice(0,Math.floor(cl(p,.47,.585)*3.99+(p>=.47)))};
-const T0=performance.now();let dernier=0,sale=true;
-const boucle=now=>{requestAnimationFrame(boucle);if(!vis||document.hidden||$('dialog[open]'))return;lire();if(calme){if(!sale&&p===pl)return}pl=p;sale=false;pose();if(!sc3||p>.98){etiq.hidden=true;return}
- const q=sc3.dessin(p,(now-T0)/1000,calme);if(q&&cibleId&&p<.3){etiq.hidden=false;const W=st.clientWidth;etiq.style.transform=`translate(${Math.min(W-etiq.offsetWidth-12,q[0]+16)}px,${q[1]-etiq.offsetHeight/2}px)`}else etiq.hidden=true};
-requestAnimationFrame(boucle);
-new IntersectionObserver(([e])=>{vis=e.isIntersecting},{rootMargin:'60px'}).observe(voy);
-const dockVoir=()=>$('.dock').classList.toggle('on',scrollY>innerHeight*.35);addEventListener('scroll',dockVoir,{passive:true});dockVoir();
-addEventListener('resize',()=>{sc3&&sc3.taille();sale=true});
+/* ---- l'île derrière le téléphone (ordinateur seulement) ---- */
+const scene=$('#scene'),tel=$('#tel'),large=matchMedia('(min-width:820px)');let sc3=null,vis=true,sale=true,cours=false;
+const T0=performance.now();
+const boucle=now=>{requestAnimationFrame(boucle);if(!sc3||!vis||document.hidden||!large.matches||calme&&!sale)return;sale=false;sc3.dessin(0,(now-T0)/1000,calme)};
+const VED=['noflushers','brooks','casa','cascara','sunrise','hailes','evergreen','burg','1010','kingpin'];
+const lance=()=>{if(cours||!large.matches||navigator.connection?.saveData)return;cours=true;import('./scene.js'+new URL(import.meta.url).search).then(m=>m.creer($('#ciel'),VED.map(i=>LIEUX.find(l=>l.id===i)).filter(Boolean).concat(LIEUX.filter(l=>l.x!=null&&l.codes.length&&!VED.includes(l.id))),()=>{})).then(s=>{sc3=s;sale=true;html.classList.add('pret');requestAnimationFrame(boucle)}).catch(()=>{})};
+{const pret=()=>(window.requestIdleCallback||(f=>setTimeout(f,200)))(lance,{timeout:1500});document.readyState==='complete'?pret():addEventListener('load',pret)}
+large.addEventListener('change',lance);new IntersectionObserver(([e])=>{vis=e.isIntersecting},{rootMargin:'60px'}).observe(scene);
+addEventListener('resize',()=>{sc3&&large.matches&&sc3.taille();sale=true});
 addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&sc3)sc3.souris(e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1)},{passive:true});
-const lance=()=>import('./scene.js'+new URL(import.meta.url).search).then(m=>m.creer($('#ciel'),['noflushers','brooks','casa','cascara','sunrise','hailes','evergreen','burg','1010','kingpin'].map(i=>LIEUX.find(l=>l.id===i)).concat(LIEUX.filter(l=>l.x!=null&&l.codes.length&&!['noflushers','brooks','casa','cascara','sunrise','hailes','evergreen','burg','1010','kingpin'].includes(l.id))),l=>{cibleId=l.id;$('span',etiq).textContent=l.nom;$('b',etiq).textContent=l.codes[l.codes.length-1][1];if(!calme)etiq.animate({opacity:[0,0,1]},{duration:1500})})).then(s=>{sc3=s;sale=true;html.classList.add('pret')}).catch(e=>{console.warn('3D indisponible',e);html.classList.add('sans3d')});
-if(navigator.connection&&navigator.connection.saveData)html.classList.add('sans3d');else{const pret=()=>(window.requestIdleCallback||(f=>setTimeout(f,200)))(lance,{timeout:1500});document.readyState==='complete'?pret():addEventListener('load',pret)}
-etiq.addEventListener('click',()=>{open('codes',etiq);const b=$(`[data-l="${cibleId}"]`,$('#l-codes'));if(b){if(b.nextElementSibling.hidden)b.click();b.scrollIntoView({block:'center'})}});
+{const h=()=>{$('#heure').textContent=new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})};h();setInterval(h,20000)}
 
-/* ---- pile, nouveautés, plan ---- */
-{const vues=$$('.vue');const voir=k=>vues.forEach((v,i)=>{v.classList.toggle('on',i===k);v.classList.toggle('av',i<k);const m=$('video',v);if(m)i===k&&!calme?m.play().catch(()=>{}):m.pause()});
-const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&voir($$('#prises li').indexOf(e.target))),{rootMargin:'-55% 0px -44% 0px'});$$('#prises li').forEach(l=>io.observe(l));new IntersectionObserver(([e])=>{if(!e.isIntersecting)$$('.vue video').forEach(m=>m.pause())}).observe($('.butin'))}
-const lien=a=>SITE+'actus/'+a.s+'.html';
+/* ---- ouvrir et fermer une appli ; le bouton retour du navigateur la referme ---- */
+let cur=null,src=null;const fond=[$('.maison'),$('.gauche'),$('.brief'),$('.who'),$('footer')];
+const montre=(k,de)=>{const e=k&&document.getElementById('e-'+k);if(e===cur)return;
+ if(cur){const c=cur;if(e||calme)c.hidden=true;else{c.classList.add('ferme');setTimeout(()=>{if(c.classList.contains('ferme')){c.hidden=true;c.classList.remove('ferme')}},210)}}
+ tel.classList.toggle('ouvert',!!e);html.classList.toggle('verrou',!!e);fond.forEach(f=>{f.inert=!!e});$('.barre').hidden=!e;cur=e||null;
+ if(!e){if(src)src.focus({preventScroll:true});src=null;return}
+ src=de||$(`.app[data-app="${k}"]`)||$('#q0');e.classList.remove('ferme');e.hidden=false;
+ const p=large.matches?tel.getBoundingClientRect():{left:0,top:0},b=($('.ic',src)||src).getBoundingClientRect();e.style.setProperty('--ox',b.left+b.width/2-p.left+'px');e.style.setProperty('--oy',b.top+b.height/2-p.top+'px');
+ const c=$('.cont',e);if(c)c.scrollTop=0;if(k==='carte')map.init();if(k==='chercher'){$('#q').value='';cherche();$('#q').focus({preventScroll:true})}else $('h2',e).focus({preventScroll:true})};
+const ouvre=(k,de)=>{history[cur||history.state?.appli?'replaceState':'pushState']({appli:k},'','#'+k);montre(k,de)};
+const retour=()=>{if(!cur)return;if(history.state?.appli)history.back();else montre(null)};
+const simple=e=>!(e.ctrlKey||e.metaKey||e.shiftKey);
+$$('[data-app]').forEach(a=>a.addEventListener('click',e=>{if(!simple(e))return;e.preventDefault();ouvre(a.dataset.app,a)}));
+$('#q0').addEventListener('click',e=>{if(!simple(e))return;e.preventDefault();ouvre('chercher',e.currentTarget)});
+$$('.ret,.ret2,.barre').forEach(b=>b.addEventListener('click',retour));addEventListener('keydown',e=>{if(e.key==='Escape')retour()});
+addEventListener('popstate',()=>montre(history.state?.appli||null));
 
-/* ---- ouverture des portes ---- */
-const PORTES=['codes','carte','triche','tutos','chercher'];
-const open=(id,from,pop)=>{const d=$('#'+id);if(d.open)return;const cur=$('dialog[open]');if(cur)cur.close();d.showModal();d.scrollTop=0;
- if(!pop)history[cur||history.state?.porte?'replaceState':'pushState']({porte:id},'','#'+id); // le bouton retour du téléphone referme la porte
- if(!calme&&from){const r=from.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,q=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));d.animate({clipPath:[`ellipse(0px 0px at ${x}px ${y}px)`,`ellipse(${q*1.45}px ${q*1.2}px at ${x}px ${y}px)`]},{duration:620,easing:'cubic-bezier(.6,0,.1,1)'})}
- if(id==='carte')map.init();if(id==='chercher')$('#q').focus();else $('.x',d).focus({preventScroll:true})};
-$$('[data-open]').forEach(b=>b.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();open(b.dataset.open,b)}));
-$$('dialog').forEach(d=>{$('.x',d).addEventListener('click',()=>d.close());d.addEventListener('close',()=>{stop();sale=true;if(!$('dialog[open]')&&history.state?.porte===d.id)history.back()})});
-addEventListener('popstate',()=>{const s=history.state?.porte,cur=$('dialog[open]');if(s){if(!cur||cur.id!==s)open(s,null,true)}else if(cur)cur.close()});
+/* ---- pastille des actus : articles sortis aujourd'hui ---- */
+{const d=new Date(),j=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-'),n=$$(`#e-actus [data-jour="${j}"]`).length;if(n)$('.app[data-app=actus]').insertAdjacentHTML('beforeend',`<em class="bulle" style="font-style:normal">${n}<span class="sr"> ${n>1?'nouvelles':'nouvelle'}</span></em>`)}
 
 /* ---- codes ---- */
 const zoneDe=l=>['Port Gellhorn','Vice City','Grassrivers','Ambrosia','Key Lento'].find(z=>l.zone.includes(z))||'Ailleurs';let zone='';
@@ -59,26 +52,22 @@ const drawCodes=()=>{const q=norm($('#q-codes').value.trim()),L=LIEUX.filter(l=>
  $('#l-codes').innerHTML=L.length?rowsCodes(L):'<p>Aucun lieu avec ce nom. Essaie le quartier, ou touche « Tout Leonida ».</p>'};
 $('#q-codes').addEventListener('input',drawCodes);
 $('#zones').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;zone=b.dataset.z;$$('button',$('#zones')).forEach(x=>x.setAttribute('aria-pressed',x===b));drawCodes()});
-document.addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;const m=b.nextElementSibling,o=m.hidden;if(o&&!m.innerHTML)m.innerHTML=fiche(LIEUX.find(l=>l.id===b.dataset.l));m.hidden=!o;b.setAttribute('aria-expanded',o);if(o&&!calme)m.animate({opacity:[0,1],transform:['translateY(-14px)','none']},{duration:260,easing:'ease-out'})});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;const m=b.nextElementSibling,o=m.hidden;if(o&&!m.innerHTML)m.innerHTML=fiche(LIEUX.find(l=>l.id===b.dataset.l));m.hidden=!o;b.setAttribute('aria-expanded',o);if(o&&!calme)m.animate({opacity:[0,1]},{duration:200})});
 drawCodes();
 
+
 /* ---- triche ---- */
-let timer=0;const stop=()=>{clearInterval(timer);$('#play').hidden=true};
-const rowT=t=>`<div class="row"><button data-t="${t.id}"><span><b>${esc(t.name)}</b><small>Code de triche</small></span><span class="arrows">${t.code.map(key).join('')}</span></button></div>`;
-const drawT=()=>{const q=norm($('#q-triche').value.trim()),L=TRICHE.filter(t=>norm(t.name+' '+(t.effect||'')).includes(q));$('#l-triche').innerHTML=L.length?L.map(rowT).join(''):'<p>Aucun code avec ce mot.</p>'};
-$('#q-triche').addEventListener('input',drawT);drawT();
-const joue=t=>{const P=$('#play');P.hidden=false;P.innerHTML=`<h3>${esc(t.name)}</h3><div class="seq" role="img" aria-label="${t.code.join(', ')}">${t.code.map(key).join('')}</div><p>${esc(t.effect||'')}${t.unlock?' À débloquer : '+esc(t.unlock):''}</p><div class="act"><button>Rejouer</button><button>Fermer</button></div>`;
- const K=$$('.seq .k',P),[a,b]=$$('.act button',P);const go=()=>{clearInterval(timer);if(calme){K.forEach(k=>k.classList.add('done'));return}let i=-1;const f=()=>{i++;K.forEach((k,j)=>{k.classList.toggle('on',j===i);k.classList.toggle('done',j<i)});if(i>=K.length)clearInterval(timer)};f();timer=setInterval(f,620)};
- a.onclick=go;b.onclick=stop;go()};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){if(!$('#triche').open)open('triche',b);joue(TRICHE.find(t=>t.id===b.dataset.t))}});
+const cat=c=>{$$('#cats button').forEach(b=>{const o=b.dataset.c===c;b.setAttribute('aria-pressed',o);if(o)b.parentNode.scrollLeft=b.offsetLeft-60});$$('.pan').forEach(p=>{p.hidden=p.dataset.p!==c})};
+$$('#cats button').forEach(b=>b.addEventListener('click',()=>cat(b.dataset.c)));
 
 /* ---- recherche ---- */
-const tout=$('#l-q').innerHTML;
+const lien=a=>SITE+'actus/'+a.s+'.html',tout=$('#l-q').innerHTML;
 const cherche=()=>{const q=norm($('#q').value.trim()),B=$('#l-q');if(q.length<2){B.innerHTML=tout;return}
  const W=q.split(/\s+/).filter(w=>w.length>1&&!['de','la','le','les','du','des','un','une'].includes(w)),ok=s=>{s=norm(s);return W.length&&W.every(w=>s.includes(w))};
- const c=LIEUX.filter(l=>ok(l.nom+' '+l.zone+' '+(l.gain||'')+' '+l.codes.flat().join(' '))).sort((a,b)=>b.vu-a.vu).slice(0,6),t=TRICHE.filter(t=>ok(t.name)).slice(0,4),a=ARTICLES.filter(a=>ok(a.t+' '+a.s.replace(/-/g,' '))).slice(0,8);
- B.innerHTML=rowsCodes(c)+t.map(rowT).join('')+a.map(x=>`<div class="row"><a class="res" href="${lien(x)}"><span><b>${esc(x.t)}</b></span></a></div>`).join('')||'<p>Rien pour ces mots. Essaie plus court, par exemple « coffre » ou « argent ».</p>'};
+ const c=LIEUX.filter(l=>ok(l.nom+' '+l.zone+' '+(l.gain||'')+' '+l.codes.flat().join(' '))).sort((a,b)=>b.vu-a.vu).slice(0,6),t=TRICHE.filter(t=>ok(t.name)).slice(0,4),a=ARTICLES.filter(a=>ok(a.t+' '+a.s.replace(/-/g,' '))).slice(0,10);
+ B.innerHTML=rowsCodes(c)+t.map(t=>`<div class="row"><button type="button" data-t="${t.id}"><span><b>${esc(t.name)}</b><small>Code de triche</small></span></button></div>`).join('')+a.map(x=>`<div class="row"><a href="${lien(x)}"><span><b>${esc(x.t)}</b></span></a></div>`).join('')||'<p class="note">Rien pour ces mots. Essaie plus court, par exemple « coffre » ou « argent ».</p>'};
 $('#q').addEventListener('input',cherche);
+$('#l-q').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;const t=TRICHE.find(t=>t.id===b.dataset.t);ouvre('triche');cat(t.cat);$$('.tr.vu').forEach(x=>x.classList.remove('vu'));const f=$('#t-'+t.id);f.classList.add('vu');f.parentNode.parentNode.scrollTop=f.offsetTop-90});
 
 /* ---- carte ---- */
 const map={ok:0,s:1,x:0,y:0,init(){const B=$('#mapbox'),w=B.clientWidth,h=B.clientHeight;if(!this.ok){this.ok=1;const M=$('.mw');
@@ -99,12 +88,10 @@ const map={ok:0,s:1,x:0,y:0,init(){const B=$('#mapbox'),w=B.clientWidth,h=B.clie
   const st=t=>{const k=calme?1:ez(cl(t-t0,0,650));this.s=o[0]*Math.pow(s/o[0],k);const a=ox+(cx-ox)*k,b=oy+(cy-oy)*k;this.x=w/2-a*this.s;this.y=h/2-b*this.s;this.p();if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)},
  show(id){const l=LIEUX.find(l=>l.id===id),C=$('#mcard');$$('.mp').forEach(m=>m.classList.toggle('on',m.dataset.m===id));C.hidden=false;C.innerHTML=`<b>${esc(l.nom)}</b><div>${num(l)}</div><p>${esc(l.ou||l.zone)}${l.exact===false?' Position approximative.':''}</p>`;this.fly(Math.max(3.6,this.s),l.x,l.y+18)}};
 
-/* ---- couper les animations ---- */
-const setCalme=v=>{calme=v;if(v)$$('video').forEach(m=>m.pause());html.classList.toggle('calme',v);$('#calme').setAttribute('aria-pressed',v);$('#calme').textContent=v?'Remettre les animations':'Couper les animations';if(v)$('.ex').textContent='Un lieu, une voiture, un problème';sale=true};
-$('#calme').addEventListener('click',()=>{setCalme(!calme);try{localStorage.setItem('gtv_motion',calme?'off':'on')}catch(e){}});mq.addEventListener('change',e=>setCalme(e.matches||coupe()));if(calme)setCalme(true);
 
-/* ---- secrets cochés (même mémoire que la page des secrets) ---- */
-try{const n=Object.keys(JSON.parse(localStorage.getItem('gtv_secrets')||'{}')||{}).length,a=$('#n-secrets');if(n)a.textContent+=`, ${n} déjà ${n>1?'trouvés':'trouvé'}`}catch(e){}
+/* ---- couper les animations ---- */
+const setCalme=v=>{calme=v;html.classList.toggle('calme',v);$('#calme').setAttribute('aria-pressed',v);$('#calme').textContent=v?'Remettre les animations':'Couper les animations';sale=true};
+$('#calme').addEventListener('click',()=>{setCalme(!calme);try{localStorage.setItem('gtv_motion',calme?'off':'on')}catch(e){}});mq.addEventListener('change',e=>setCalme(e.matches||coupe()));if(calme)setCalme(true);
 
 /* ---- newsletter ---- */
 $('#nl-form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=$('#nl-msg'),i=$('#email'),c=$('#consent'),b=$('button',f),mal=(x,t)=>{m.textContent=t;x.setAttribute('aria-invalid','true');x.focus()};
@@ -114,8 +101,10 @@ $('#nl-form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,
  b.disabled=true;m.textContent='Inscription…';
  fetch('https://formsubmit.co/ajax/gtastucevice@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_template:'table',_captcha:'false',email:i.value.trim(),_subject:'Inscription au Brief de Vice',type:'newsletter'})}).then(r=>r.json()).then(j=>{if(String(j.success)!=='true')throw j;m.textContent='C\'est noté ! Premier Brief de Vice vendredi.';f.reset()}).catch(()=>{m.textContent='Oups, ça n\'a pas marché. Réessaie dans un instant.'}).finally(()=>b.disabled=false)});
 
-/* ---- anciennes adresses de l'accueil : index.html#guides, #chasse, #codes… ---- */
-{const h=location.hash.slice(1),porte=h==='guides'?'tutos':h;
+
+/* ---- adresses avec # : #codes, #carte… ouvrent l'appli ; les anciennes sont redirigées ---- */
+{const h=location.hash.slice(1),k=h==='rechercher'?'chercher':h;
 if(h==='chasse'||h==='proposer'||h.startsWith('egg-'))location.replace('/gta-6-easter-eggs.html#'+h);
-else if(PORTES.includes(porte)){history.replaceState(null,'',location.pathname+location.search);open(porte)}}
+else if(h==='guides'||h==='tutos')location.replace('/actus.html?c=guide');
+else if(k&&document.getElementById('e-'+k)){history.replaceState(null,'',location.pathname+location.search);ouvre(k)}}
 }

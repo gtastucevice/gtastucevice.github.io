@@ -5,6 +5,8 @@ Usage : python3 build.py   (à lancer après chaque modification de articles.jso
 La mise en forme reprend les styles de actus.html : une seule source de style.
 """
 import hashlib, html, json, os, re, struct
+import sys; sys.dont_write_bytecode = True
+import accueil_tel
 from datetime import datetime, timezone
 try:
     from PIL import Image  # facultatif : sert à créer les vignettes
@@ -1588,18 +1590,7 @@ def matos_html(m):
     return "\n".join(out)
 
 
-# ---------- Accueil « espace » (assets/accueil/) ----------
-# Porte « Tutos » de l'accueil : guides choisis par besoin, le reste va tout seul dans « Tous les autres guides ».
-ACCUEIL_TUTOS = [
-    ("Gagner de l'argent", ["guide-gagner-argent-rapidement-gta-6", "guide-choisir-braquage-carte-securite-butin-gta-6", "guide-receleurs-tyrone-dunk-vendre-butin-gta-6"]),
-    ("Avoir une voiture", ["guide-voler-voiture-cloner-cle-gta-6", "guide-voitures-plus-rapides-gta-6", "guide-liste-de-randy-voitures-gta-6", "guide-meilleures-modifs-voitures-gta-6"]),
-    ("Semer la police", ["guide-police-semer-les-flics-gta-6", "guide-profil-criminel-gta-6"]),
-    ("Réussir un braquage", ["guide-braquer-superette-gta-6", "guide-braquer-banque-gta-6", "guide-braquage-bijouterie-gta-6"]),
-    ("Trouver les secrets", ["guide-quete-ovni-aliens-gta-6", "2026-11-26-portail-vice-city-2002-tommy-chemise-velo-gta-6", "guide-armes-uniques-gta-6"]),
-    ("Finir à 100 %", ["guide-100-pourcent-gta-6", "guide-trophees-succes-gta-6", "guide-points-de-non-retour-gta-6"]),
-]
-
-
+# ---------- Accueil « téléphone » (assets/accueil/, écrans des applis dans accueil_tel.py) ----------
 def accueil_data(arts):
     """assets/accueil/data.js : codes, triches et titres d'articles pour les portes de l'accueil."""
     J = lambda n: json.load(open(os.path.join(ROOT, n), encoding="utf-8"))
@@ -1622,21 +1613,8 @@ def build_static_pages(arts, secrets):
                                    "GTASTUCE VICE (GTAstuce) : astuces GTA 6, actus, guides, easter eggs et secrets de Leonida, en français, sourcés et sans spoiler."))
     accueil_data(arts)
     lieux = json.load(open(os.path.join(ROOT, "codes-lieux.json"), encoding="utf-8"))["lieux"]
-    t = fill(t, "ncodes", str(sum(len(x["codes"]) for x in lieux)))
-    t = fill(t, "ntriche", str(len(json.load(open(os.path.join(ROOT, "codes.json"), encoding="utf-8"))["codes"])))
-    t = fill(t, "nsecrets", f"Les {len(secrets)} secrets à cocher")
-    lien = lambda a: f'<a href="actus/{e(a["slug"])}.html">'
-    jour = lambda a: a.get("updated", a["date"])
-    t = fill(t, "news", "".join(f'<li>{lien(a)}<time datetime="{jour(a)[:10]}">{fr_date(jour(a)).rsplit(" ", 1)[0]}</time><span>{e(a["title"])}</span></a></li>' for a in home[:6]))
-    by = {a["slug"]: a for a in arts}
-    groupes = []
-    for i, (titre, slugs) in enumerate(ACCUEIL_TUTOS):
-        for x in slugs:
-            assert x in by, ("ACCUEIL_TUTOS : guide introuvable", x)
-        groupes.append((titre, [by[x] for x in slugs]))
-    choisis = {x for _, l in ACCUEIL_TUTOS for x in l}
-    groupes.append(("Tous les autres guides", [a for a in guides if a["slug"] not in choisis]))
-    t = fill(t, "tutos", "".join(f'<details class="g" name="tuto"{" open" if not i else ""}><summary>{e(n)}</summary>' + "".join(f'{lien(a)}{e(a["title"])}</a>' for a in l) + "</details>" for i, (n, l) in enumerate(groupes)))
+    for k, v in accueil_tel.blocs(home, secrets, sorted(VIDEOS, key=lambda v: v.get("publie", v["date"]), reverse=True)).items():
+        t = fill(t, k, v)
     t = fill(t, "tout", "".join(f'<div class="row"><a class="res" href="actus/{e(a["slug"])}.html"><span><b>{e(a["title"])}</b></span></a></div>' for a in home))
     t = fill(t, "ld", '<script type="application/ld+json">' + json.dumps([
         {"@context": "https://schema.org", "@type": "WebSite", "name": "GTASTUCE VICE", "alternateName": ["GTAstuce", "GTA Stuce", "GTAstuce Vice", "gtastucevice"], "url": BASE + "/", "inLanguage": "fr-FR",
