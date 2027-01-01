@@ -1,5 +1,270 @@
 [
   {
+    "slug": "guide-meditation-gta-6",
+    "illus": false,
+    "date": "2027-01-01T11:35:00+01:00",
+    "cat": "guide",
+    "title": "Méditation dans GTA 6 : les 10 lieux, les 18 séances et le rattrapage si tu as raté Lucia",
+    "chapo": "Tu as ignoré Lucia sur le balcon au chapitre 1 ? Le trophée n'est pas perdu : une séance de remplacement existe au chapitre 2. Voici où méditer, comment réussir le mini-jeu et ce que ça rapporte.",
+    "img": "assets/rs_kalaga_kayak.jpg",
+    "img_alt": "Kayak sur une rivière bordée d'arbres, sous un pont de chemin de fer, près du mont Kalaga dans GTA 6",
+    "topics": [
+      "gta-6-carte",
+      "gta-6-debuter"
+    ],
+    "credit": "Image : Rockstar Games (capture officielle)",
+    "seo": "Méditation GTA 6 : les 10 lieux et les 18 séances",
+    "quick": "Il y a 18 séances dans 10 lieux : 1 au début avec Lucia, 8 lieux à faire une fois avec Jason et une fois avec Lucia, puis 1 dernière au sommet du mont Kalaga. Il en faut 15 pour le 100 %. Si tu as raté la séance du balcon au chapitre 1, attends le message de Lucia au chapitre 2 : il lance une séance de remplacement à l'est de Port Gellhorn.",
+    "vico": {
+      "type": "verifier",
+      "text": "Les lieux viennent de guides français et anglais : on ne les a pas encore refaits en jeu. Sur la séance ratée du chapitre 1, les guides se contredisent, on te dit qui dit quoi."
+    },
+    "body": [
+      {
+        "retenir": [
+          [
+            "Combien",
+            "18 séances dans 10 lieux. 15 suffisent pour le 100 %."
+          ],
+          [
+            "Quand",
+            "Au chapitre 1 avec Lucia, puis librement après « Pause café » (Coffee Break), au chapitre 2."
+          ],
+          [
+            "Le gain de temps",
+            "À chaque lieu, fais la séance avec Jason ET avec Lucia avant de repartir : ça compte deux fois."
+          ],
+          [
+            "Balcon raté",
+            "Pas grave : Lucia t'écrit au chapitre 2 pour une séance de remplacement."
+          ],
+          [
+            "Récompenses",
+            "Plus de concentration et un trophée. Pas d'argent."
+          ]
+        ]
+      },
+      "La méditation est un petit mini-jeu de respiration caché dans la nature de Leonida. Elle compte pour le 100 % et pour un trophée, mais le jeu l'explique peu. On a croisé les guides de Gameblog, PowerPyx, KeenGamer, Magic Game World, DTGRE et Sortiraparis pour te donner la liste complète.",
+      {
+        "h2": "Comment débloquer la méditation dans GTA 6 ?"
+      },
+      "Au chapitre 1, après la mission « Terre à terre » (Down to Earth), retourne chez Jason le matin. Lucia est dans la cuisine, puis elle part vers le balcon. Suis-la, maintiens L2 (LT sur Xbox) en la regardant et accepte. C'est facultatif, et la scène disparaît à la fin du chapitre.",
+      "Les autres lieux s'ouvrent au chapitre 2, après « Pause café », quand tu peux passer librement de Jason à Lucia.",
+      {
+        "h2": "J'ai raté la méditation avec Lucia : le trophée est-il perdu ?"
+      },
+      "Non, d'après les guides les plus précis. PowerPyx, mis à jour le 29 novembre, indique qu'une séance de remplacement apparaît au chapitre 2 ou après, et que celle du balcon n'est pas nécessaire pour le trophée. Magic Game World et DTGRE décrivent la même chose.",
+      {
+        "steps": [
+          {
+            "t": "Termine « Pause café » : ",
+            "d": "c'est la mission du chapitre 2 qui rend Lucia jouable."
+          },
+          {
+            "t": "Continue avec Jason : ",
+            "d": "Lucia lui envoie un message. Il peut arriver plus tard, pas tout de suite (DTGRE)."
+          },
+          {
+            "t": "Va à l'est de Port Gellhorn : ",
+            "d": "choisis « Learn to Meditate Together » (nom anglais) et rejoins Lucia en haut d'une colline (Magic Game World)."
+          },
+          {
+            "t": "Finis cette séance : ",
+            "d": "si tu as sauté le balcon, c'est elle qui débloque les autres lieux, selon PowerPyx."
+          }
+        ]
+      },
+      "Attention, tout le monde n'est pas d'accord : Mobalytics et Sortiraparis écrivent encore que rater le balcon bloque le trophée. Si tu es toujours au chapitre 1, fais donc la séance du balcon : ça prend peu de temps et ça règle la question.",
+      {
+        "h2": "Où sont les 10 lieux de méditation ?"
+      },
+      "Une icône violette apparaît sur la carte quand tu t'approches d'un lieu. Les noms sont ceux de la version anglaise du jeu : ils peuvent être un peu différents chez toi. La liste suit un trajet logique, du sud-ouest vers le nord, puis l'est.",
+      {
+        "table": {
+          "cols": [
+            "Lieu",
+            "Comté",
+            "Où exactement",
+            "Séances"
+          ],
+          "rows": [
+            [
+              "1. Chez Jason",
+              "Mariana",
+              "Le balcon de la maison, à Key Lento. Chapitre 1 seulement",
+              "1"
+            ],
+            [
+              "2. Smooth Sand",
+              "Mariana",
+              "Le banc de sable le plus au nord de Belpoint, à l'ouest de Capri. Viens en bateau ou à la nage",
+              "2"
+            ],
+            [
+              "3. Swamp",
+              "Kelly",
+              "Au bout du ponton en bois, au pied de la tour d'observation de Buckskin Swamp",
+              "2"
+            ],
+            [
+              "4. Worn Stone",
+              "Kelly",
+              "Au bord de l'Emerald River, au Camp Moonflower",
+              "2"
+            ],
+            [
+              "5. Red Rocks",
+              "Kelly",
+              "Manifest Canyon, là où la voie ferrée croise la route",
+              "2"
+            ],
+            [
+              "6. Water Wheel",
+              "Lummox",
+              "Près de la roue à eau de la papeterie en ruine, sur la rivière au sud de Moreau",
+              "2"
+            ],
+            [
+              "7. Jutting Cliff",
+              "Lummox",
+              "Parc national du mont Kalaga, au pied de la tour qui domine une mine",
+              "2"
+            ],
+            [
+              "8. Waterfall",
+              "Lummox",
+              "Au nord-ouest de Tallaloko, au-dessus de la cascade",
+              "2"
+            ],
+            [
+              "9. Seaside",
+              "Leonard",
+              "Sur les rochers de la plage, à l'est de Waning Sands",
+              "2"
+            ],
+            [
+              "10. Ascent Mountain",
+              "Lummox",
+              "Le cercle de pierres au sommet du mont Kalaga. N'apparaît qu'après les autres",
+              "1"
+            ]
+          ],
+          "note": "Lieux donnés par Gameblog, PowerPyx et KeenGamer, qui concordent. 2 séances = une avec Jason, une avec Lucia."
+        }
+      },
+      "Pour le marais de Buckskin Swamp, KeenGamer conseille l'hydroglisseur, le plus rapide sur place. Pour le sommet du mont Kalaga, Mobalytics conseille l'hélicoptère.",
+      {
+        "h2": "Comment réussir le mini-jeu de méditation ?"
+      },
+      {
+        "steps": [
+          {
+            "t": "Installe-toi : ",
+            "d": "approche-toi du tapis et des bougies pour lancer la séance (Gameblog)."
+          },
+          {
+            "t": "Inspire : ",
+            "d": "maintiens L2 + R2 (LT + RT sur Xbox)."
+          },
+          {
+            "t": "Expire : ",
+            "d": "relâche les deux gâchettes quand le jeu te le demande."
+          },
+          {
+            "t": "Concentre-toi : ",
+            "d": "pousse les deux sticks dans la direction affichée en rose et garde-les en place."
+          }
+        ]
+      },
+      "Ça bloque alors que tu appuies bien ? DTGRE conseille d'aller dans Paramètres > Gameplay et d'activer les mini-jeux simplifiés, puis de réessayer. Ça aide certains joueurs, mais ce n'est pas garanti.",
+      {
+        "h2": "Comment savoir quelles séances il te reste ?"
+      },
+      "Ouvre le menu Progression > Collections > Exploration > Méditations. Sur la carte, le filtre Exploration permet aussi d'afficher les lieux déjà repérés. Si une séance ne compte pas, tu l'as sans doute déjà faite avec ce personnage : change et recommence.",
+      "Le dernier lieu n'apparaît qu'une fois tous les autres terminés avec Jason et avec Lucia. Un nouveau repère violet s'affiche alors au sommet du mont Kalaga, et il faut y aller à deux (Gameblog, Mobalytics).",
+      {
+        "h2": "Que rapporte la méditation dans GTA 6 ?"
+      },
+      {
+        "steps": [
+          {
+            "t": "De la concentration : ",
+            "d": "chaque séance fait monter cette barre, qui allonge le ralenti en combat (Gameblog, KeenGamer)."
+          },
+          {
+            "t": "Le 100 % : ",
+            "d": "15 séances sur 18 suffisent. Gameblog précise que celle du balcon n'entre pas dans ce compte."
+          },
+          {
+            "t": "Un trophée de bronze : ",
+            "d": "« Faut rester positifs » (Positive Mental Attitude), pour avoir médité dans tous les lieux."
+          },
+          {
+            "t": "Un code de triche : ",
+            "d": "le filtre « Avance rapide » (Fast Forward) après 50 séances, selon Gameblog et Sortiraparis. Avec 18 séances au total, il faut donc en refaire."
+          }
+        ]
+      },
+      "Il n'y a pas d'argent à gagner (Gameblog). Si tu vises seulement la concentration, d'autres activités la font monter aussi, comme le stand de tir, le golf ou la pêche.",
+      {
+        "liens": [
+          [
+            "Monter la force, le cardio et la concentration",
+            "guide-entrainer-force-cardio-concentration-gta-6.html"
+          ],
+          [
+            "Les 35 objectifs du 100 %",
+            "guide-100-pourcent-gta-6.html"
+          ],
+          [
+            "Ce que tu peux rater pour de bon",
+            "guide-points-de-non-retour-gta-6.html"
+          ],
+          [
+            "Tous les codes de triche",
+            "../gta-6-codes-triche.html"
+          ]
+        ]
+      },
+      {
+        "h2": "Questions fréquentes"
+      },
+      "Combien y a-t-il de méditations dans GTA 6 ? 18 séances réparties dans 10 lieux. Huit lieux se font deux fois : une fois avec Jason, une fois avec Lucia.",
+      "Peut-on rater le trophée de la méditation ? Probablement pas : PowerPyx, Magic Game World et DTGRE décrivent une séance de remplacement au chapitre 2. Mobalytics et Sortiraparis disent le contraire, donc fais celle du balcon si tu es encore au chapitre 1.",
+      "Pourquoi le dernier lieu de méditation n'apparaît pas ? Il te manque au moins une séance. Vérifie le compteur, puis passe dans chaque lieu avec Jason et avec Lucia."
+    ],
+    "sources": [
+      {
+        "t": "Gameblog, méditation et emplacements",
+        "u": "https://www.gameblog.fr/jeu-video/ed/astuces/gta-6-meditation-emplacement-727989"
+      },
+      {
+        "t": "PowerPyx, tous les lieux de méditation (en anglais)",
+        "u": "https://powerpyx.com/gta-6-all-meditation-spot-locations"
+      },
+      {
+        "t": "KeenGamer, les 18 méditations (en anglais)",
+        "u": "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/"
+      },
+      {
+        "t": "Magic Game World, lieux et séance de remplacement (en anglais)",
+        "u": "https://www.magicgameworld.com/?p=150425"
+      },
+      {
+        "t": "DTGRE, commandes et séance ratée (en anglais)",
+        "u": "https://www.dtgre.com/2026/11/gta-6-meditation-not-working-l2-r2-missed-lucia-fix.html"
+      },
+      {
+        "t": "Mobalytics, trophée Positive Mental Attitude (en anglais)",
+        "u": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-positive-mental-attitude-trophy"
+      },
+      {
+        "t": "Sortiraparis, lieux de méditation (en anglais)",
+        "u": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/359177-gta-6-all-the-meditation-spots-to-find-on-the-map"
+      }
+    ]
+  },
+  {
     "slug": "guide-thrax-andrew-node-antichasse-tags-gta-6",
     "date": "2026-12-31T15:00:00+01:00",
     "teste": "2026-12-30",
@@ -2611,7 +2876,7 @@
           },
           {
             "t": "Le trophée de méditation : ",
-            "d": "accepte la proposition de méditation de Lucia peu après son retour. L'ignorer peut bloquer le trophée qui demande de méditer partout dans Leonida (Gameblog)."
+            "d": "accepte la proposition de méditation de Lucia peu après son retour. L'ignorer peut bloquer le trophée qui demande de méditer partout dans Leonida, selon Gameblog. PowerPyx, lui, signale une séance de remplacement au chapitre 2."
           }
         ]
       },
@@ -2637,6 +2902,14 @@
       },
       "Garde trois sauvegardes en rotation, et une « intouchable » avant chaque mission de cette liste. Fais les quêtes secondaires dès qu'elles apparaissent plutôt que de les garder pour plus tard : c'est la meilleure assurance contre les oublis. Et si tu vises le 100 %, notre guide 100 % GTA 6 liste tous les objectifs.",
       {
+        "liens": [
+          [
+            "Les 18 séances de méditation",
+            "guide-meditation-gta-6.html"
+          ]
+        ]
+      },
+      {
         "h2": "Questions fréquentes"
       },
       "Peut-on rejouer une mission dans GTA 6 ? Pas à la sortie du jeu, selon Mobalytics. Seule une sauvegarde manuelle permet de revenir en arrière.",
@@ -2655,8 +2928,13 @@
       {
         "t": "Gameblog, objets et missions manquables du chapitre 1",
         "u": "https://www.gameblog.fr/jeu-video/ed/astuces/guide-gta-6-objets-missions-manquables-chapitre-1-727220"
+      },
+      {
+        "t": "PowerPyx, tous les lieux de méditation (en anglais)",
+        "u": "https://powerpyx.com/gta-6-all-meditation-spot-locations"
       }
-    ]
+    ],
+    "updated": "2027-01-01T11:35:00+01:00"
   },
   {
     "slug": "2026-12-18-gta-6-pc-ports-non-officiels-danger",
@@ -4060,7 +4338,7 @@
           ],
           [
             "Ratable ?",
-            "Non pour le 100 % (GTABase). Seule la méditation de Lucia, côté trophée « Positive Mental Attitude », est à faire tôt (à tester)"
+            "Non pour le 100 % (GTABase). Seule la méditation de Lucia, côté trophée « Positive Mental Attitude », est à faire tôt (rattrapage possible au chapitre 2 selon PowerPyx)"
           ],
           [
             "Cheats",
@@ -4293,7 +4571,15 @@
       {
         "h2": "Quelles erreurs éviter pendant le 100 % ?"
       },
-      "Ne pas activer de cheat : [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/) précise que les codes désactivent sauvegardes et trophées pendant la session (notre page des codes détaille quand ils s'ouvrent). Ne pas compter sur un replay de mission : il n'y en a pas, donc fais des sauvegardes manuelles avant les moments importants (15 emplacements d'après KeenGamer). Et ne pas courir après la méditation de Lucia trop tard : KeenGamer conseille de la faire à la maison de Jason pendant le chapitre 1, car elle devient inaccessible ensuite (à tester). C'est le seul point ratable signalé, et il concerne le trophée « Positive Mental Attitude », pas le 100 %.",
+      "Ne pas activer de cheat : [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/) précise que les codes désactivent sauvegardes et trophées pendant la session (notre page des codes détaille quand ils s'ouvrent). Ne pas compter sur un replay de mission : il n'y en a pas, donc fais des sauvegardes manuelles avant les moments importants (15 emplacements d'après KeenGamer). Et ne pas courir après la méditation de Lucia trop tard : KeenGamer conseille de la faire à la maison de Jason pendant le chapitre 1, car elle devient inaccessible ensuite. Selon PowerPyx, une séance de remplacement existe au chapitre 2. C'est le seul point ratable signalé, et il concerne le trophée « Positive Mental Attitude », pas le 100 %.",
+      {
+        "liens": [
+          [
+            "Les 18 séances de méditation",
+            "guide-meditation-gta-6.html"
+          ]
+        ]
+      },
       {
         "h2": "Questions fréquentes"
       },
@@ -4308,7 +4594,7 @@
       {
         "h2": "Peut-on rater le 100 % de GTA 6 ?"
       },
-      "Selon GTABase, rien n'est ratable pour le 100 %. Le seul point à surveiller, la méditation de Lucia, concerne un trophée et reste à tester."
+      "Selon GTABase, rien n'est ratable pour le 100 %. Le seul point à surveiller, la méditation de Lucia, concerne un trophée, et se rattrape au chapitre 2 selon PowerPyx."
     ],
     "sources": [
       {
@@ -4326,11 +4612,15 @@
       {
         "t": "KeenGamer : guide des trophées (platine)",
         "u": "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+      },
+      {
+        "t": "PowerPyx, tous les lieux de méditation (en anglais)",
+        "u": "https://powerpyx.com/gta-6-all-meditation-spot-locations"
       }
     ],
     "credit": "Image : Rockstar Games (capture officielle)",
     "seo": "100 % GTA 6 : les 35 objectifs chiffrés et l'ordre à suivre",
-    "updated": "2026-12-28T18:45:00+01:00"
+    "updated": "2027-01-01T11:35:00+01:00"
   },
   {
     "slug": "guide-lieux-evenements-caches-gta-6",
@@ -9863,7 +10153,7 @@
     "date": "2026-11-21T07:30:00+01:00",
     "cat": "guide",
     "title": "Trophées GTA 6 : liste des 55 succès, trophées ratables et ordre conseillé pour le platine",
-    "chapo": "GTA 6 compte 55 trophées (1 platine, 2 or, 6 argent, 46 bronze), tous solo, et le platine exige le 100 %. Un seul se rate vraiment au chapitre 1 : la méditation avec Lucia. Voici quoi faire dans quel ordre, ce qui est long, et où les sources divergent.",
+    "chapo": "GTA 6 compte 55 trophées (1 platine, 2 or, 6 argent, 46 bronze), tous solo, et le platine exige le 100 %. Le plus cité parmi les ratables, la méditation avec Lucia au chapitre 1, se rattrape au chapitre 2 selon PowerPyx. Voici quoi faire dans quel ordre, ce qui est long, et où les sources divergent.",
     "img": "assets/rs_jason_lucia.jpg",
     "body": [
       {
@@ -9902,7 +10192,7 @@
       {
         "h2": "Quels trophées peut-on rater définitivement ?"
       },
-      "Le seul consensus, c'est « Positive Mental Attitude » (méditer à tous les spots). Au chapitre 1, après la mission « Down to Earth », Lucia propose une séance de méditation sur le balcon le matin chez Jason. Elle disparaît à la fin du chapitre. Les guides ne savent pas si elle est obligatoire pour le trophée, donc fais-la quand même, avant de lancer « Home Sweet Home ».",
+      "Le plus souvent cité, c'est « Positive Mental Attitude » (méditer à tous les spots). Au chapitre 1, après la mission « Down to Earth », Lucia propose une séance de méditation sur le balcon le matin chez Jason. Elle disparaît à la fin du chapitre. Selon PowerPyx, une séance de remplacement existe au chapitre 2 et celle du balcon n'est pas obligatoire pour le trophée. D'autres guides disent encore l'inverse, donc fais-la quand même si tu peux, avant de lancer « Home Sweet Home ».",
       "Les sources divergent sur le reste. KeenGamer ne cite que la méditation. GTABase ajoute « Actions Speak Louder » (500 actions de ton profil criminel : évite de tomber dans l'état permanent « Irrécupérable ») et « Let's Go Bowling », un braquage qui démarre au chapitre 2 et demande une montre, un fusil à pompe et un coffre, récupérables en plusieurs passages. Bloxodes signale enfin « Race Against Yago », une mission chronométrée du chapitre 3 : la louper pourrait bloquer la suite des missions de Yago et mettre « Strangers & Freaks » en danger. Ces trois points viennent d'une seule source chacun, donc à tester en jeu.",
       {
         "capture": "assets/captures/peche-gta-6-prise-poisson-perroquet.jpg",
@@ -10019,6 +10309,14 @@
       },
       "Fais une sauvegarde manuelle au début et à la fin de chaque chapitre : il n'y a pas de rejouabilité de mission, et deux sources recommandent plus de dix emplacements. Évite les codes de triche pendant ta chasse aux trophées : ils coupent les trophées et la sauvegarde pour la session. Pour nous, c'est un platine abordable mais long ; ce qui peut vraiment t'agacer, c'est le 100 %, pas les trophées d'histoire. Nous n'avons pas encore testé tous les cas ratables : on les met à jour dès qu'un joueur les confirme.",
       {
+        "liens": [
+          [
+            "Les 18 séances de méditation",
+            "guide-meditation-gta-6.html"
+          ]
+        ]
+      },
+      {
         "h2": "Questions fréquentes"
       },
       "Y a-t-il des trophées en ligne dans GTA 6 ? Non, les 55 trophées sont solo à ce jour, sans DLC.",
@@ -10050,13 +10348,17 @@
       {
         "t": "Timesaver.gg",
         "u": "https://timesaver.gg/blog/gta-6-trophy-list"
+      },
+      {
+        "t": "PowerPyx, tous les lieux de méditation (en anglais)",
+        "u": "https://powerpyx.com/gta-6-all-meditation-spot-locations"
       }
     ],
     "credit": "Image : Rockstar Games (capture officielle)",
     "topics": [
       "gta-6-debuter"
     ],
-    "updated": "2026-12-11T08:40:00+01:00",
+    "updated": "2027-01-01T11:35:00+01:00",
     "seo": "Trophées GTA 6 : les 55 succès et le platine"
   },
   {

@@ -34,7 +34,7 @@ RUBRIQUES = {
          ("Enlever le brouillard de la carte", "guide-enlever-brouillard-carte-gta-6")]),
     "cent": ("100 %", "actus/guide-100-pourcent-gta-6.html", "Finir le jeu à 100 %", [
         ("peche", "La pêche", "guide-peche-gta-6"), ("basket", "Golf, basket : tous les défis", "guide-defis-gta-6"), ("epave", "Les épaves de Key Lento", KE), ("helico", "Avions et hélicoptères", "guide-avion-helicoptere-gta-6")],
-        [("Tous les objets à collectionner", "guide-tous-les-collectibles-gta-6"), ("Les 25 sauts en parachute", "guide-base-jump-parachute-gta-6"), ("Les trophées", "guide-trophees-succes-gta-6")]),
+        [("Tous les objets à collectionner", "guide-tous-les-collectibles-gta-6"), ("Les 25 sauts en parachute", "guide-base-jump-parachute-gta-6"), ("Les 18 séances de méditation", "guide-meditation-gta-6"), ("Les trophées", "guide-trophees-succes-gta-6")]),
 }
 # Actus et vidéos se remplissent seules. Ici : une plus belle image ou un titre plus court pour certains.
 ACTUS = {TH: ("thraxrue", "Thrax d'Andrew Node : les 10 tags et le code du box"), BR: ("mur3", "Brooks Boatworks : la carte qui donne trois codes"), CA: ("cascara", "La Cascara : l'astuce quand tes poches sont pleines"),
