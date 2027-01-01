@@ -37,7 +37,7 @@ def scene(k):
     m.resize((2560, 1440), 3).save(R + f"scenes/{k}.webp", quality=74, method=5)
     m.resize((960, 540), 3).save(R + f"scenes/{k}-v.webp", quality=76, method=5)
     if k == "accueil":  # mobile : les deux visages et la moto, en haut de l'écran
-        m.crop((round(w * .3), 0, round(w * .3) + 2000, h)).resize((1200, 1296), 3).save(R + "scenes/accueil-m.webp", quality=76, method=5)
+        m.crop((round(w * .3), 0, round(w * .3) + 2000, h)).resize((1500, 1620), 3).save(R + "scenes/accueil-m.webp", quality=72, method=5)
         return
     cw = h * 9 / 17
     a = min(max(x * w - cw / 2, 0), w - cw)
