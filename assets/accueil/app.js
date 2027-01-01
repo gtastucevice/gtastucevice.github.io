@@ -14,7 +14,16 @@ const decor=k=>{if(!large.matches||k===sc)return;sc=k;const im=new Image;im.src=
 const vise=(k,d)=>{clearTimeout(tsc);tsc=setTimeout(()=>decor(k),d)};
 $$('.app').forEach(a=>{a.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!cur)vise(a.dataset.app,110)});a.addEventListener('focus',()=>{if(!cur)vise(a.dataset.app,110)})});
 $('.maison').addEventListener('pointerleave',()=>{if(!cur)clearTimeout(tsc)});
-addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&large.matches&&!calme){F.style.setProperty('--px',(.5-e.clientX/innerWidth)*22+'px');F.style.setProperty('--py',(.5-e.clientY/innerHeight)*14+'px')}},{passive:true});
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&large.matches&&!calme){F.style.setProperty('--px',(.5-e.clientX/innerWidth)*22+'px');tel.style.setProperty('--ry',(e.clientX/innerWidth-.83)*7+'deg');tel.style.setProperty('--rx',(.5-e.clientY/innerHeight)*5+'deg');F.style.setProperty('--py',(.5-e.clientY/innerHeight)*14+'px')}},{passive:true});
+/* ---- le téléphone est cliquable : un doigt tape sur trois applis, jusqu'au premier geste ---- */
+{const D=$('#doigt'),M=$('.maison'),Q=['codes','triche','carte'];let n=0,t=0,stop=false;
+ const arret=()=>{if(stop)return;stop=true;clearTimeout(t);D.hidden=true;$$('.app.tape').forEach(a=>a.classList.remove('tape'))};
+ const pas=()=>{if(stop)return;if(cur||document.hidden||scrollY>innerHeight/2){t=setTimeout(pas,1500);return}
+  if(n>=6){arret();return}const k=Q[n++%3],a=$(`.app[data-app="${k}"]`),b=$('.ic',a).getBoundingClientRect(),R=M.getBoundingClientRect();
+  D.hidden=false;D.style.transform=`translate(${b.left-R.left+b.width*.5}px,${b.top-R.top+b.height*.5}px)`;
+  t=setTimeout(()=>{D.classList.add('appuie');a.classList.add('tape');vise(k,0);t=setTimeout(()=>{D.classList.remove('appuie');a.classList.remove('tape');t=setTimeout(pas,1500)},420)},800)};
+ if(!calme)t=setTimeout(pas,html.classList.contains('arr')?4200:1400);
+ $('.scene').addEventListener('pointerdown',arret);$$('.app,.cher,.wid a').forEach(x=>x.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')arret()}));addEventListener('keydown',arret,{once:true})}
 /* ---- l'ouverture : des volets comme une jaquette, puis la scène ---- */
 if(html.classList.contains('arr')){const fin=()=>{html.classList.remove('arr','go');$('#volets')?.remove()},go=()=>{if(html.classList.contains('go'))return;html.classList.add('go');setTimeout(fin,2300)};
  const f=large.matches?'':'-m',L=[1,2,3,4,5].map(i=>{const m=new Image;m.src=`/assets/scenes/v${i}${f}.webp`;return m.decode().catch(()=>{})});L.push($('#fonds img').decode().catch(()=>{}));
