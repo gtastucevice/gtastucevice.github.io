@@ -2,27 +2,30 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],SITE='/',IMG='/assets/accueil/img/';
 const esc=s=>String(s??'').replace(/(\d) (?=\d{3})/g,'$1\u00a0').replace(/ (?=[$?!:;»%])/g,'\u00a0').replace(/« /g,'«\u00a0').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const mq=matchMedia('(prefers-reduced-motion:reduce)');const coupe=()=>{try{return localStorage.getItem('gtv_motion')==='off'}catch(e){return false}};let calme=mq.matches||coupe();
-const html=document.documentElement;html.classList.add('js');
+const html=document.documentElement;let cur=null;html.classList.add('js');
 const num=l=>l.codes.length?`<span class="num ${l.codes.map(c=>c[1]).join('').length>9?'l':''}">${l.codes.map(c=>esc(c[1])).join('<br>')}</span>`:'<span class="num none">Change à chaque partie</span>';
 const cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),ez=t=>t*t*(3-2*t);
 const FICHE=SITE+'gta-6-codes-coffres.html';
-/* ---- l'île derrière le téléphone (ordinateur seulement) ---- */
-const scene=$('#scene'),tel=$('#tel'),large=matchMedia('(min-width:820px)');let sc3=null,vis=true,sale=true,cours=false;
-const T0=performance.now();
-const boucle=now=>{requestAnimationFrame(boucle);if(!sc3||!vis||document.hidden||!large.matches||calme&&!sale)return;sale=false;sc3.dessin(0,(now-T0)/1000,calme)};
-const VED=['noflushers','brooks','casa','cascara','sunrise','hailes','evergreen','burg','1010','kingpin'];
-const lance=()=>{if(cours||!large.matches||navigator.connection?.saveData)return;cours=true;import('./scene.js'+new URL(import.meta.url).search).then(m=>m.creer($('#ciel'),VED.map(i=>LIEUX.find(l=>l.id===i)).filter(Boolean).concat(LIEUX.filter(l=>l.x!=null&&l.codes.length&&!VED.includes(l.id))),()=>{})).then(s=>{sc3=s;sale=true;html.classList.add('pret');requestAnimationFrame(boucle)}).catch(()=>{})};
-{const pret=()=>(window.requestIdleCallback||(f=>setTimeout(f,200)))(lance,{timeout:1500});document.readyState==='complete'?pret():addEventListener('load',pret)}
-large.addEventListener('change',lance);new IntersectionObserver(([e])=>{vis=e.isIntersecting},{rootMargin:'60px'}).observe(scene);
-addEventListener('resize',()=>{sc3&&large.matches&&sc3.taille();sale=true});
-addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&sc3)sc3.souris(e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1)},{passive:true});
+/* ---- le décor : chaque appli a sa scène du jeu, en grand derrière le téléphone ---- */
+const tel=$('#tel'),large=matchMedia('(min-width:820px)'),F=$('#fonds');let sc='accueil',tsc=0;
+const CAD={argent:'50% 30%',voitures:'0 40%',police:'0 30%',braquages:'0 20%',codes:'10% 30%',triche:'0 30%',videos:'0 20%'};
+const decor=k=>{if(!large.matches||k===sc)return;sc=k;const im=new Image;im.src='/assets/scenes/'+k+'.webp';im.alt='';im.style.objectPosition=CAD[k]||'50% 50%';im.className='s-'+k;
+ im.decode().then(()=>{if(sc!==k)return;F.append(im);if(!calme)im.animate([{clipPath:'polygon(0 0,0 0,-24% 100%,-24% 100%)'},{clipPath:'polygon(0 0,124% 0,100% 100%,-24% 100%)'}],{duration:620,easing:'cubic-bezier(.7,0,.15,1)'});setTimeout(()=>{while(F.children.length>2)F.children[1].remove()},640)}).catch(()=>{})};
+const vise=(k,d)=>{clearTimeout(tsc);tsc=setTimeout(()=>decor(k),d)};
+$$('.app').forEach(a=>{a.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!cur)vise(a.dataset.app,110)});a.addEventListener('focus',()=>{if(!cur)vise(a.dataset.app,110)})});
+$('.maison').addEventListener('pointerleave',()=>{if(!cur)clearTimeout(tsc)});
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&large.matches&&!calme){F.style.setProperty('--px',(.5-e.clientX/innerWidth)*22+'px');F.style.setProperty('--py',(.5-e.clientY/innerHeight)*14+'px')}},{passive:true});
+/* ---- l'ouverture : des volets comme une jaquette, puis la scène ---- */
+if(html.classList.contains('arr')){const fin=()=>{html.classList.remove('arr','go');$('#volets')?.remove()},go=()=>{if(html.classList.contains('go'))return;html.classList.add('go');setTimeout(fin,2300)};
+ const f=large.matches?'':'-m',L=[1,2,3,4,5].map(i=>{const m=new Image;m.src=`/assets/scenes/v${i}${f}.webp`;return m.decode().catch(()=>{})});L.push($('#fonds img').decode().catch(()=>{}));
+ Promise.race([Promise.all(L),new Promise(r=>setTimeout(r,1400))]).then(go);['pointerdown','keydown','wheel','touchstart'].forEach(t=>addEventListener(t,fin,{once:true,passive:true}))}else $('#volets')?.remove();
 {const h=()=>{$('#heure').textContent=new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})};h();setInterval(h,20000)}
 
 /* ---- ouvrir et fermer une appli ; le bouton retour du navigateur la referme ---- */
-let cur=null,src=null;const fond=[$('.maison'),$('.gauche'),$('.brief'),$('.who'),$('footer')];
+let src=null;const fond=[$('.maison'),$('.gauche'),$('.brief'),$('.who'),$('footer')];
 const montre=(k,de)=>{const e=k&&document.getElementById('e-'+k);if(e===cur)return;
  if(cur){const c=cur;if(e||calme)c.hidden=true;else{c.classList.add('ferme');setTimeout(()=>{if(c.classList.contains('ferme')){c.hidden=true;c.classList.remove('ferme')}},210)}}
- tel.classList.toggle('ouvert',!!e);html.classList.toggle('verrou',!!e);fond.forEach(f=>{f.inert=!!e});$('.barre').hidden=!e;cur=e||null;
+ tel.classList.toggle('ouvert',!!e);html.classList.toggle('verrou',!!e);fond.forEach(f=>{f.inert=!!e});$('.barre').hidden=!e;cur=e||null;if(e&&k!=='chercher')vise(k,0);
  if(!e){if(src)src.focus({preventScroll:true});src=null;return}
  src=de||$(`.app[data-app="${k}"]`)||$('#q0');e.classList.remove('ferme');e.hidden=false;
  const p=large.matches?tel.getBoundingClientRect():{left:0,top:0},b=($('.ic',src)||src).getBoundingClientRect();e.style.setProperty('--ox',b.left+b.width/2-p.left+'px');e.style.setProperty('--oy',b.top+b.height/2-p.top+'px');
@@ -90,7 +93,7 @@ const map={ok:0,s:1,x:0,y:0,init(){const B=$('#mapbox'),w=B.clientWidth,h=B.clie
 
 
 /* ---- couper les animations ---- */
-const setCalme=v=>{calme=v;html.classList.toggle('calme',v);$('#calme').setAttribute('aria-pressed',v);$('#calme').textContent=v?'Remettre les animations':'Couper les animations';sale=true};
+const setCalme=v=>{calme=v;html.classList.toggle('calme',v);$('#calme').setAttribute('aria-pressed',v);$('#calme').textContent=v?'Remettre les animations':'Couper les animations'};
 $('#calme').addEventListener('click',()=>{setCalme(!calme);try{localStorage.setItem('gtv_motion',calme?'off':'on')}catch(e){}});mq.addEventListener('change',e=>setCalme(e.matches||coupe()));if(calme)setCalme(true);
 
 /* ---- newsletter ---- */
