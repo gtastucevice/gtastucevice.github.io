@@ -208,7 +208,7 @@
     var d = egg.querySelector('details'), found = egg.classList.contains('found');
     body.innerHTML = '<div class="egg-top">' + egg.querySelector('.egg-top').innerHTML + '</div><h3>' + egg.querySelector('h4').innerHTML + '</h3>'
       + (d ? [].slice.call(d.children).filter(function (x) { return x.tagName !== 'SUMMARY'; }).map(function (x) { return x.outerHTML; }).join('') : '')
-      + (H.dataset.check === '1' ? '<button type="button" class="h2check' + (found ? ' on' : '') + '" data-id="' + id + '">' + (found ? '✓ Trouvé' : '✅ Je l\'ai trouvé') + '</button>' : '');
+      + (H.dataset.check === '1' ? '<button type="button" class="h2check' + (found ? ' on' : '') + '" data-id="' + id + '">' + (found ? 'Trouvé' : 'Je l\'ai trouvé') + '</button>' : '');
     sheet.hidden = false;
     H.querySelectorAll('.map .pin').forEach(function (p) { p.classList.toggle('sel', p.dataset.id === id); });
     var fig = H.querySelector('[data-map]'), pin = H.querySelector('.map .pin[data-id="' + id + '"]');

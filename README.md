@@ -73,7 +73,7 @@ Jamais de cinématique d'histoire (spoilers) ni de capture d'un autre créateur.
 
 ## Vico, la mascotte (assets/vico/)
 - `tete.svg` : en-tête de toutes les pages ; `guide.svg`, `icone.svg`, `logo.svg` : fichiers vectoriels sources.
-- Accueil : Vico pilote la soucoupe derrière le téléphone (tete.svg, dans assets/accueil/scene.js).
+- Dans la barre du haut de chaque page et sur l'icône « Accueil » du menu du bas.
 - Article : champ `"vico": {"type": "secret|astuce|verifier", "text": "..."}` -> encadré animé au défilement.
 - Animations dans motion.css / motion.js, seulement si le mouvement est autorisé (prefers-reduced-motion et bouton du site respectés).
 
@@ -86,8 +86,16 @@ Demande de Roméo : « organise-le plutôt comme le téléphone, ça parle à to
 - Actus et Vidéos se remplissent seules (6 plus récentes). `ACTUS` et `VIDEOS` donnent une meilleure image ou un titre plus court.
 - Images : `assets/accueil/tel/*.webp` (720 x 450), vraies captures ou images Rockstar seulement, claires, sans affichage du jeu au bord. Pas d'image juste : une ligne sans image. Jamais d'objet 3D ni d'icône à la place.
 - Triche : `TRICHE_IMG` relie un code à sa vraie image. Les `f-*.webp` sont des aperçus de filtres fabriqués par nous, c'est écrit sur la page : les remplacer par les captures de la vidéo de Roméo.
-- `assets/accueil/app.js` ouvre les applis (adresses #codes, #carte… et bouton retour), `style.css` le style, `scene.js` l'île 3D derrière le téléphone (ordinateur seulement), `data.js` est fabriqué par build.py.
+- `assets/accueil/app.js` ouvre les applis (adresses #codes, #carte… et bouton retour), `style.css` le style, `data.js` est fabriqué par build.py.
 - Tous les articles restent liés depuis l'accueil (écran de recherche) : ne pas retirer `S:tout`.
 - Les anciennes adresses (#guides, #chasse, #egg-…) sont redirigées dans app.js.
 - Icônes : Phosphor (licence MIT, dans `assets/accueil/tel/ic/`).
 
+## Style « téléphone » de toutes les pages (depuis le 01/01/2027)
+Validé par Roméo : « Oui, tout le site ».
+- `habillage.py` : barre du haut (icône et nom de l'appli), grande photo en biais (`affiche`), menu du bas (`dock`), pied de page. `PAGES`, `SLUGS`, `SUJETS` disent quelle appli et quelle photo va avec quelle page ou quel article.
+- `assets/tel.css` : tout le style des pages sauf l'accueil, chargé en dernier par build.py. C'est le seul fichier à modifier pour changer l'apparence. `base.css` et les styles anciens restent dessous.
+- `outils/scenes.py` : recadre les images 4K officielles vers `assets/scenes/` (grandes photos) et `assets/regions/` (carte). Ne jamais agrandir une petite image.
+- Guide d'un seul code : la bande jaune avec le code en grand vient de `codes-lieux.json` (`bande_code`).
+- Codes : tuiles avec photo ou petit bout de carte, jaune = code tapé en jeu par Roméo. Triche : bouton « Suivre en grand », une flèche à la fois.
+- Dessins du matos (`assets/matos_*.svg`) : fond crème uni, pas de coucher de soleil néon.

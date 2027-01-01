@@ -7,6 +7,7 @@ La mise en forme reprend les styles de actus.html : une seule source de style.
 import hashlib, html, json, os, re, struct
 import sys; sys.dont_write_bytecode = True
 import accueil_tel
+import habillage as hab
 from datetime import datetime, timezone
 try:
     from PIL import Image  # facultatif : sert à créer les vignettes
@@ -80,8 +81,8 @@ def thumbs(src):
     return out, size
 
 
-SIZES = {"post": "(max-width:640px) 104px, 360px", "mini": "120px", "lead": "(max-width:860px) 100vw, 720px",
-         "hero": "(max-width:800px) 100vw, 760px", "search": "(max-width:640px) 104px, 180px", "egg": "(max-width:640px) 100vw, 420px"}
+SIZES = {"post": "(max-width:640px) 48vw, 360px", "mini": "120px", "lead": "(max-width:860px) 100vw, 720px",
+         "hero": "(max-width:800px) 100vw, 760px", "aff": "(max-width:760px) 160vw, 100vw", "search": "(max-width:640px) 104px, 180px", "egg": "(max-width:640px) 100vw, 420px"}
 
 
 def img_html(src, prefix="", kind="post", alt="", lazy=True, priority=False, extra=""):
@@ -181,32 +182,7 @@ def tested_html(x):
 SEARCH_ICO = '<svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>'
 
 
-def nav_html(prefix="", current=""):
-    cur = lambda h: ' aria-current="page"' if h == current else ""
-    return (f'<nav class="mainnav" aria-label="Navigation principale">\n'
-            f'<a class="tb-dup" href="{prefix}actus.html"{cur("actus.html")}>Actus</a>\n'
-            f'<a href="{prefix}index.html#guides">Guides</a>\n'
-            f'<a class="tb-dup" href="{prefix}gta-6-carte.html"{cur("gta-6-carte.html")}>Carte</a>\n'
-            f'<a class="tb-dup" href="{prefix}gta-6-easter-eggs.html"{cur("gta-6-easter-eggs.html")}>Secrets</a>\n'
-            f'<a href="{prefix}{LIEUX_SLUG}.html"{cur(LIEUX_SLUG + ".html")}>Codes</a>\n'
-            f'<a href="{prefix}gta-6-codes-triche.html"{cur("gta-6-codes-triche.html")}>Triche</a>\n'
-            f'<a href="{prefix}matos.html"{cur("matos.html")}>Matos</a>\n'
-            f'<a class="nav-search tb-dup" href="{prefix}recherche.html" aria-label="Rechercher"{cur("recherche.html")}>{SEARCH_ICO}<span>Rechercher</span></a>\n'
-            f'<a class="btn" href="{prefix}index.html#newsletter">Newsletter</a>\n</nav>')
-
-
-def footer_inner(prefix=""):
-    return (f'<div class="wrap">\n<div>\n<a class="brand" href="{prefix}index.html"><b>GTASTUCE</b><i>Vice</i></a>\n'
-            '<p class="f-social">Suis GTASTUCE VICE : <a href="https://www.youtube.com/@gtastucevice" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@gtastucevice" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/gtastucevice/" rel="noopener">Instagram</a></p>\n'
-            '<small>Site de fans non officiel. Non affilié à Rockstar Games ni à Take-Two Interactive. Grand Theft Auto et les éléments associés sont des marques de Take-Two Interactive. Images : Rockstar Games (captures officielles), sauf mention contraire.</small>\n'
-            '</div>\n<nav aria-label="Liens légaux">\n'
-            f'<a href="{prefix}gta-6-faq.html">FAQ</a>\n<a href="{prefix}a-propos.html">Qui sommes-nous</a>\n<a href="{prefix}contact.html">Contact</a>\n'
-            f'<a href="{prefix}mentions-legales.html">Mentions légales</a>\n<a href="{prefix}mentions-legales.html#confidentialite">Confidentialité</a>\n'
-            '<button class="motion-toggle" type="button" aria-pressed="false">Couper les animations</button>\n'
-            '</nav>\n</div>')
-
-
-VICO_TAGS = {"secret": "LE SECRET DE VICO", "astuce": "L'ASTUCE DE VICO", "verifier": "VICO VÉRIFIE"}
+VICO_TAGS = {"secret": "Le secret de Vico", "astuce": "L'astuce de Vico", "verifier": "Vico vérifie"}
 
 
 def vico_box(a):
@@ -219,13 +195,14 @@ def vico_box(a):
             f'<div><span class="tag">{VICO_TAGS[t]}</span><p>{e(v["text"])}</p></div></div>')
 
 
-def header_html(prefix="", current=""):
-    return (f'<header>\n<div class="wrap">\n<a class="brand" href="{prefix}index.html" aria-label="GTASTUCE VICE, accueil"><img class="vico" src="{prefix}assets/vico/tete.svg" alt="" width="46" height="40"><b>GTASTUCE</b><i>Vice</i></a>\n'
-            f'{nav_html(prefix, current)}\n</div>\n</header>')
+def header_html(prefix="", page=""):
+    ico, nom, _ = hab.PAGES[page]
+    return hab.barre(prefix, ico, nom)
 
 
 def footer_html(prefix=""):
-    return f"<footer>\n{footer_inner(prefix)}\n</footer>"
+    return f"<footer>{hab.pied(prefix)}</footer>"
+
 
 # Vignettes YouTube : articles (EXTRA_CSS) et pages sujets
 VGRID_CSS = """<style>
@@ -625,6 +602,18 @@ def videos_ld(a, url):
             for v in VIDEOS_BY_SLUG.get(a["slug"], [])[:3]]
 
 
+def bande_code(a):
+    """Le code en très grand sous le titre, quand l'article est le guide d'un seul lieu (codes-lieux.json)."""
+    if "randy" in a["slug"]:
+        return ""
+    ls = [x for x in lieux_codes()["lieux"] if x.get("lien") == f"actus/{a['slug']}.html"]
+    if len(ls) != 1 or len(ls[0]["codes"]) != 1 or not ls[0]["codes"][0][1].isdigit():
+        return ""
+    x = ls[0]; nom, code = x["codes"][0]
+    return (f'<div class="bande"><div><span>Code du {e(nom.lower())}</span><strong{' class="lng"' if len(code) > 5 else ''}>{e(code)}</strong></div><p>{e(x["nom"])}, {e(x["zone"])}. {e(x["ou"])}'
+            + (" Code tapé en jeu par Roméo." if x.get("vu") else "") + "</p></div>")
+
+
 def page(a, arts, css, secrets_by_id):
     url = f"{BASE}/actus/{a['slug']}.html"
     img_abs = f"{BASE}/{a['img']}"
@@ -649,9 +638,9 @@ def page(a, arts, css, secrets_by_id):
     badge = ""
     if a["cat"] in GAMEPLAY:
         if a.get("teste"):
-            badge = '<span class="vingame" title="Preuve de Roméo : captures ou extraits de ses parties sur PS5">📸 Testé en jeu</span>'
+            badge = '<span class="vingame" title="Preuve de Roméo : captures ou extraits de ses parties sur PS5">Testé en jeu</span>'
         else:
-            badge = '<span class="vingame vcomp" title="Page construite à partir de sources citées, pas encore testée en jeu par Roméo">📚 Compilé depuis les sources</span>'
+            badge = '<span class="vingame vcomp" title="Page construite à partir de sources citées, pas encore testée en jeu par Roméo">Compilé depuis les sources</span>'
     sbox = ""
     ids = [i for i in a.get("secrets", []) if i in secrets_by_id]
     if ids:
@@ -713,6 +702,11 @@ def page(a, arts, css, secrets_by_id):
                         faq_q.append({"@type": "Question", "name": _q.strip(), "acceptedAnswer": {"@type": "Answer", "text": _r.strip()}})
             break
     ld_all = [ld, crumbs] + videos_ld(a, url) + ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_q}] if faq_q else [])
+    scene = hab.scene_article(a)
+    app = hab.app_article(a)
+    grande = "" if scene else img_html(a["img"], "../", "aff", a.get("img_alt", ""), priority=True)
+    capture = f'<figure class="capt">{img_html(a["img"], "../", "hero", a.get("img_alt", ""))}<figcaption>{e(a.get("img_alt", ""))} · <span>{e(a.get("credit", ""))}</span></figcaption></figure>' if scene else ""
+    credit = "" if scene else f'<p class="credit">{e(a.get("credit", ""))}</p>'
     dims = f'<meta property="og:image:width" content="{size[0]}">\n<meta property="og:image:height" content="{size[1]}">' if size else ""
     return f"""<!DOCTYPE html>
 <html lang="fr">
@@ -740,24 +734,23 @@ def page(a, arts, css, secrets_by_id):
 <script type="application/ld+json">{json.dumps(ld_all, ensure_ascii=False)}</script>
 </head>
 <body>
-{header_html("../")}
-<main class="page" id="contenu"><div class="wrap">
+{hab.barre("../", app, hab.NOMS[app])}
+<main class="page" id="contenu">
+{hab.affiche(e(a['title']), scene, grande)}{bande_code(a)}
+<div class="wrap">
 <article class="full">
-<a class="back" href="../actus.html">← Toutes les actus</a>
 <div class="meta"><span class="cat c-{e(a['cat'])}">{e(cat)}</span><time datetime="{e(a['date'])}">{fr_date(a['date'])}</time><span class="by">Par <a href="../a-propos.html#romeo">Roméo</a></span>{badge}</div>
-<h1>{e(a['title'])}</h1>
 <p class="chapo">{e(a['chapo'])}</p>
-{upd}
+{upd}{credit}
 {quick}
-{img_html(a["img"], "../", "hero", a.get("img_alt", ""), priority=True, extra=' style="margin-bottom:6px"')}
-<p style="font-size:13px;color:#8F84B8;margin:0 0 22px">{e(a.get('credit', ''))}</p>
+{capture}
 {videos_html(a)}
 {vico_box(a)}
 {toc_html}
 {sbox}
 {body}
 {aff_box(a)}
-{(f'<div class="srcs"><h2 class="h3">Sources</h2><ul>{srcs}</ul>{verif}</div>' if srcs else (f'<div class="srcs"><h2 class="h3">Vérification</h2>{verif}</div>' if verif else ""))}
+{(f'<details class="srcs"><summary>Sources et vérification</summary><ul>{srcs}</ul>{verif}</details>' if srcs else (f'<details class="srcs"><summary>Vérification</summary>{verif}</details>' if verif else ""))}
 <aside class="authorbox"><img src="../assets/romeo.jpg" alt="Roméo, fondateur de GTASTUCE VICE" width="64" height="64" loading="lazy"><div><p class="an"><a href="../a-propos.html#romeo">Roméo</a> · fondateur de GTASTUCE VICE</p><p>{e(AUTHOR_BIO)}</p><p class="aidea"><a href="../contact.html">Une idée pour le site ? Écris-moi</a></p></div></aside>
 {cta}
 </article>
@@ -773,7 +766,7 @@ ICONS = """<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#170A33">
+<meta name="theme-color" content="#1B0D3C">
 <meta name="robots" content="max-image-preview:large">
 <script data-goatcounter="https://gtastucevice.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"4e9f3088e0b1aaa130a3f08644ec4fe8"})});</script>"""
@@ -901,6 +894,8 @@ HUB_TOP = {
     },
 }
 
+REGIONS = {"Leonida Keys": "keys", "Vice City": "vice-city", "Grassrivers": "grassrivers", "Port Gellhorn": "gellhorn", "Ambrosia": "ambrosia", "Mount Kalaga": "kalaga"}
+
 # Pages « sujet » : chacune regroupe automatiquement les articles qui en parlent.
 HUBS = [
     {"slug": "gta-6-argent", "sujet": "pour gagner de l'argent", "nav": "Argent", "title": "GTA 6 argent : comment gagner de l'argent vite (sans glitch)",
@@ -1004,8 +999,7 @@ h2{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:26px;margin:
 footer{border-top:4px solid var(--teal);background:#12062A;padding:36px 0;margin-top:56px}footer small{display:block;max-width:640px;color:var(--mute);font-size:13px;margin-top:8px}
 </style>"""
 
-FONTS = """<link rel="preload" href="/assets/fonts/inter-latin-8143a9.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/fonts/fonts.css">"""
+FONTS = '<link rel="preload" href="/assets/accueil/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>'
 
 
 def topics_html(prefix=""):
@@ -1013,9 +1007,12 @@ def topics_html(prefix=""):
             + "".join(f'<a href="{prefix}{h["slug"]}.html">{e(h["nav"])}</a>' for h in HUBS))
 
 
-def simple_page(path, title, desc, h1, kicker, body, ld=None, topics=True):
+def simple_page(path, title, desc, h1, kicker, body, ld=None, topics=True, avant="", texte=""):
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
     title, desc = title_tag(title), trim(desc)
+    scene = hab.PAGES[path][2]
+    tete = avant or (hab.affiche(e(h1), scene, texte=texte, petit=path in ("contact.html", "gta-6-faq.html", "a-propos.html")) if scene else "")
+    titre = "" if scene else f"<h1>{e(h1)}</h1>\n"
     more = f'<h2>Les autres dossiers GTA 6</h2>\n<div class="topics">{topics_html()}</div>' if topics else ""
     return f"""<!DOCTYPE html>
 <html lang="fr">
@@ -1032,10 +1029,8 @@ def simple_page(path, title, desc, h1, kicker, body, ld=None, topics=True):
 </head>
 <body>
 {header_html("", path)}
-<main id="contenu"><div class="wrap">
-<div class="kicker">{e(kicker)}</div>
-<h1>{e(h1)}</h1>
-{body}
+<main id="contenu">{tete}<div class="wrap">
+{titre}{body}
 {more}
 </div></main>
 {footer_html()}
@@ -1088,7 +1083,7 @@ LEGAL_BODY = """<div class="box legal"><h2 style="margin-top:0" id="editeur">Éd
 <p><strong>Proposer un secret :</strong> ton pseudo et ta proposition sont transmis par FormSubmit à la boîte mail du projet, uniquement pour vérifier le secret et te créditer. Ne mets pas d'information personnelle.</p>
 <p><strong>Chasse aux secrets :</strong> ta progression est enregistrée uniquement dans ton navigateur (stockage local). Rien n'est envoyé. Le choix « Couper les animations » est enregistré de la même façon.</p>
 <p><strong>Mesure d'audience :</strong> le site utilise GoatCounter (gtastucevice.goatcounter.com), qui compte les visites de façon agrégée sans déposer de cookie, et Metricool pour compter les visites de façon agrégée. D'après la <a href="https://help.metricool.com/fr/utilisation-des-cookies-dans-metricool-v5dg7" rel="noopener">documentation de Metricool</a>, ce traceur n'utilise aucun cookie, ne stocke rien sur l'appareil du visiteur et n'enregistre pas l'adresse IP ; nous n'avons pas vérifié son code nous-mêmes, d'où ce renvoi à la source. Aucun bandeau de consentement n'est donc affiché.</p>
-<p><strong>Polices de caractères :</strong> elles sont hébergées sur ce site (dossier /assets/fonts/) : ton navigateur ne contacte pas les serveurs de Google pour les afficher.</p></div>
+<p><strong>Polices de caractères :</strong> elles sont hébergées sur ce site : ton navigateur ne contacte pas les serveurs de Google pour les afficher.</p></div>
 <div class="box legal"><h2 style="margin-top:0" id="rgpd">Tes données et tes droits</h2>
 <p><strong>Responsable du traitement :</strong> Roméo Clément, éditeur du site (gtastucevice@gmail.com).</p>
 <p><strong>Base légale :</strong> ton consentement pour la newsletter et les propositions de secrets (tu remplis le formulaire toi-même) ; l'intérêt légitime de l'éditeur pour la mesure d'audience agrégée.</p>
@@ -1167,7 +1162,7 @@ def map_svg(secrets, link_prefix=""):
                     pts[a][1] -= dx * f; pts[a][2] -= dy * f; pts[b][1] += dx * f; pts[b][2] += dy * f
         if not moved: break
     pins = [f'<a class="pin" data-id="{e(s["id"])}" data-zone="{e(s["zone"])}" href="{link_prefix}#egg-{e(s["id"])}" aria-label="{e(s["title"])}" transform="translate({x:.1f} {y:.1f})">'
-            f'<title>{e(s["title"])}</title><g class="pg"><circle class="halo" r="32"/><circle class="dot" r="18"/><text class="ico" y="6.5" text-anchor="middle">🔍</text></g></a>' for s, x, y in pts]
+            f'<title>{e(s["title"])}</title><g class="pg"><circle class="halo" r="32"/><circle class="dot" r="18"/></g></a>' for s, x, y in pts]
     ctrl = ('<div class="map-ctrl" role="group" aria-label="Zoom de la carte">'
             '<button type="button" data-zoom="in" aria-label="Zoomer">+</button>'
             '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button>'
@@ -1180,7 +1175,6 @@ def map_svg(secrets, link_prefix=""):
 
 MAP_W, MAP_H = 1354, 1891
 
-CARTE_ICO = {"secret": "🔍", "arme": "🎯", "plongee": "🤿", "peche": "🎣", "activite": "⭐", "garage": "🔧"}
 CARTE_CATS = {"secret": ("Secrets", "#FF3D7F"), "arme": ("Armes gratuites", "#FFE45C"), "plongee": ("Plongée et épaves", "#2EE6D6"),
               "peche": ("Pêche", "#7FB2FF"), "activite": ("Activités", "#FF9A3D"), "garage": ("Garages de modification", "#B98CFF")}
 
@@ -1221,13 +1215,13 @@ def carte_html(secrets):
     for q in pts: q["x"], q["y"] = round(q["x"], 1), round(q["y"], 1)
     spots = "".join(
         f'<a class="spot" href="{e(p["link"])}" data-i="{i}" data-cat="{p["cat"]}" transform="translate({p["x"]} {p["y"]})" aria-label="{e(p["title"])}">'
-        f'<title>{e(p["title"])}</title><g class="pg"><circle class="halo" r="30" fill="{CARTE_CATS[p["cat"]][1]}"/><circle class="dot" r="17" fill="{CARTE_CATS[p["cat"]][1]}"/><text class="ico" y="6.5" text-anchor="middle">{CARTE_ICO[p["cat"]]}</text></g></a>'
+        f'<title>{e(p["title"])}</title><g class="pg"><circle class="halo" r="30" fill="{CARTE_CATS[p["cat"]][1]}"/><circle class="dot" r="17" fill="{CARTE_CATS[p["cat"]][1]}"/></g></a>'
         for i, p in enumerate(pts))
     LBL = {"keys": (150, 488)}
     labels = "".join(f'<text x="{LBL.get(k, (x, y))[0]}" y="{LBL.get(k, (x, y))[1]}" text-anchor="middle">{e(n)}</text>' for k, (n, x, y) in ZONES.items())
     ctrl = ('<div class="map-ctrl" role="group" aria-label="Zoom de la carte"><button type="button" data-zoom="in" aria-label="Zoomer">+</button>'
             '<button type="button" data-zoom="out" aria-label="Dézoomer">−</button><button type="button" data-zoom="reset" aria-label="Voir toute la carte">⟲</button><button type="button" data-zoom="full" aria-label="Plein écran" title="Plein écran">⛶</button></div>')
-    chips = "".join(f'<button type="button" class="chip cchip" data-cat="{k}" aria-pressed="true"><i style="background:{c}"></i>{CARTE_ICO[k]} {e(n)} '
+    chips = "".join(f'<button type="button" class="chip cchip" data-cat="{k}" aria-pressed="true"><i style="background:{c}"></i>{e(n)} '
                     f'<b>{sum(p["cat"] == k for p in pts)}</b></button>' for k, (n, c) in CARTE_CATS.items())
     lists = ""
     for k, (n, c) in CARTE_CATS.items():
@@ -1237,14 +1231,12 @@ def carte_html(secrets):
                       + "".join(f'<li><a href="{e(p["link"])}"><strong>{e(p["title"])}</strong></a> <span class="cz">{e(p.get("zn") or ZONES[p["zone"]][0])}</span><br>{e(p["where"])}</li>' for p in items)
                       + "</ul></section>")
     data = json.dumps([{k: p[k] for k in ("title", "where", "link", "cat", "x", "y")} | {"zone": p.get("zn") or ZONES[p["zone"]][0]} for p in pts], ensure_ascii=False).replace("</", "<\\/")
-    return ('<h2>La carte interactive de Leonida</h2>'
-            f'<div class="carte-tools" role="group" aria-label="Afficher sur la carte">{chips}</div>'
-            f'<div class="carte-grid"><figure class="map map-big" data-map>{ctrl}<svg viewBox="0 0 1354 1891" role="img" aria-label="Carte officielle de Leonida (Rockstar Games) avec les secrets et les lieux utiles">'
-            '<image href="assets/carte-leonida-officielle.jpg" x="0" y="0" width="1354" height="1891"/>'
-            f'{spots}</svg>'
-            '<figcaption>Carte officielle de Leonida : Rockstar Games (carte imprimable offerte sur rockstargames.com). Repères ajoutés par GTASTUCE VICE, placés dans la bonne région : '
-            'l\'emplacement exact est dans la fiche. Zoome avec + ou en pinçant, touche un repère pour voir où et comment.</figcaption></figure>'
-            '<aside class="spot-info" id="spot-info" aria-live="polite"><p class="si-hint">Touche un repère sur la carte pour voir ce qu\'il cache.</p></aside></div>'
+    plan = (f'<div class="cm"><div class="carte-tools" role="group" aria-label="Afficher sur la carte">{chips}</div>'
+            f'<figure class="map map-big" data-map data-deep="/assets/carte-tuiles/">{ctrl}<svg viewBox="0 0 1354 1891" role="group" aria-label="Carte officielle de Leonida (Rockstar Games) avec les secrets et les lieux utiles">'
+            '<image data-hd="/assets/carte-leonida-hd.webp" href="/assets/carte-leonida-officielle.jpg" width="1354" height="1891" preserveAspectRatio="none"/><g class="tuiles"></g>'
+            f'{spots}</svg></figure><aside class="spot-info" id="spot-info" aria-live="polite"><p class="si-hint">Touche un repère sur la carte pour voir ce qu\'il cache.</p></aside></div>')
+    return plan, ('<h2>La carte interactive de Leonida</h2><p>Carte officielle de Leonida : Rockstar Games (carte imprimable offerte sur rockstargames.com). Repères ajoutés par GTASTUCE VICE, placés dans la bonne région : '
+            'l\'emplacement exact est dans la fiche. Zoome avec + ou en pinçant, touche un repère pour voir où et comment.</p>'
             '<h2>Les 22 voitures de Randy</h2><p>Elles ont leur propre carte, avec le lieu et la paie de chacune : <a href="actus/guide-liste-de-randy-voitures-gta-6.html">voir la carte des voitures de Randy</a>.</p>'
             '<h2>Tous les codes à taper</h2><p>Coffres, garages, bunkers et portes : <a href="gta-6-codes-coffres.html">voir la carte des codes</a>.</p>'
             '<h2>Zoom sur Key Lento, sur la vraie carte du jeu</h2><p>Nos captures de la carte en jeu (PS5), autour de Key Lento, là où démarre l\'aventure (la boutique de Kenton et l\'épave Nuestra Señora de la Ética Laxa), puis l\'arrivée à Vice City par Little Cuba et Downtown.</p>'
@@ -1270,9 +1262,10 @@ def carte_html(secrets):
             'document.querySelectorAll(".spot").forEach(function(x){if(x.style.display==="none")return;var q=D[+x.dataset.i];if(Math.hypot(q.x-p.x,q.y-p.y)<24)near.push(x);});'
             'if(near.length>1){box.innerHTML="<p class=\\"si-cat\\">"+near.length+" lieux à cet endroit</p><h3>Lequel tu cherches ?</h3><div class=\\"si-pick\\"></div>";var pk=box.querySelector(".si-pick");'
             'near.forEach(function(x){var q=D[+x.dataset.i],b=document.createElement("button");b.type="button";b.innerHTML="<i style=\\"background:"+C[q.cat][1]+"\\"></i>"+esc(q.title);b.addEventListener("click",function(){show(x)});pk.appendChild(b);});}else show(a);'
-            'if(window.innerWidth<900)box.scrollIntoView({block:"nearest",behavior:"smooth"});});});'
+            '});});'
 'document.querySelectorAll(".cchip").forEach(function(b){b.addEventListener("click",function(){var on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",String(on));'
-            'document.querySelectorAll(\'.spot[data-cat="\'+b.dataset.cat+\'"]\').forEach(function(x){x.style.display=on?"":"none"});});});})();</script>')
+            'document.querySelectorAll(\'.spot[data-cat="\'+b.dataset.cat+\'"]\').forEach(function(x){x.style.display=on?"":"none"});});});'
+            'addEventListener("DOMContentLoaded",function(){var f=document.querySelector(".map-big"),r=f.querySelector("svg").getBoundingClientRect();f.gtvVue(740,r.width>r.height?1000:960,1150*r.width/r.height)})})();</script>')
 
 
 # ---------- Chasse aux secrets (page des secrets ; elle était sur l'accueil jusqu'au 31/12/2026) ----------
@@ -1329,7 +1322,7 @@ CHASSE_BAS = r"""<p class="hint">Coche ce que tu as trouvé en jeu : ta progress
 (function(){
  const KEY='gtv_secrets';let found={};
  try{found=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(_){found={}}
- const RANKS=[[0,'Touriste à Vice City'],[0.34,'Explorateur de Leonida'],[0.67,'Chasseur de secrets'],[1,'Légende de Vice City 🌴']];
+ const RANKS=[[0,'Touriste à Vice City'],[0.34,'Explorateur de Leonida'],[0.67,'Chasseur de secrets'],[1,'Légende de Vice City']];
  const eggs=[...document.querySelectorAll('#eggs .egg')];
  function paint(){
   const n=eggs.filter(e=>found[e.id.slice(4)]).length,t=eggs.length,r=t?n/t:0;
@@ -1374,7 +1367,7 @@ def hunt_html(secrets, check=True, link_prefix="", short=False):
     name = lambda z: ZONES[z][0] if z in ZONES else LOOSE[1]
     loose = sum(zone_of(s) == LOOSE[0] for s in secrets)
     bar = ('<div class="h2bar"><div class="seg" role="group" aria-label="Affichage">'
-           '<button type="button" data-v="map" aria-pressed="true">🗺️ Carte</button><button type="button" data-v="list" aria-pressed="false">📋 Liste</button></div>'
+           '<button type="button" data-v="map" aria-pressed="true">Carte</button><button type="button" data-v="list" aria-pressed="false">Liste</button></div>'
            + (f'<span class="h2n"><b id="h2n">0/{len(secrets)}</b> trouvés<i class="h2bar-fill"><i id="h2fill"></i></i></span>' if check else f'<span class="h2n"><b>{len(secrets)}</b> secrets</span>')
            + '</div>')
     sheet = ('<div class="h2sheet" id="h2sheet" hidden role="dialog" aria-label="Le secret"><button type="button" class="h2x" aria-label="Fermer">×</button><div id="h2body"></div></div>')
@@ -1386,7 +1379,7 @@ def hunt_html(secrets, check=True, link_prefix="", short=False):
         items = [s for s in secrets if zone_of(s) == z]
         groups.append(f'<section class="egg-group" data-zone="{z}" aria-labelledby="zg-{z}"><h3 class="zg" id="zg-{z}">{e(name(z))} '
                       f'<span class="zgn" data-zone-count="{z}">{"0/" if check else ""}{len(items)}</span></h3><div class="eggs">'
-                      + "".join(egg_card(x, check, short=short).replace("</article>", (f'<button type="button" class="tomap" data-id="{e(x["id"])}">📍 Voir sur la carte</button>' if z in ZONES else "") + "</article>") for x in items)
+                      + "".join(egg_card(x, check, short=short).replace("</article>", (f'<button type="button" class="tomap" data-id="{e(x["id"])}">Voir sur la carte</button>' if z in ZONES else "") + "</article>") for x in items)
                       + "</div></section>")
     listv = ('<div class="h2list" data-pane="list" hidden>'
              + ('<label class="hide-found"><input type="checkbox" id="egg-hide"> Masquer ceux que j\'ai trouvés</label>' if check else "")
@@ -1507,8 +1500,8 @@ def chips_html(cats, label, current="all"):
 
 def shared_chrome(t, prefix="", current=""):
     """Remplace la navigation et le pied de page d'une page écrite à la main par les modèles communs."""
-    t = fill(t, "nav", nav_html(prefix, current))
-    t = fill(t, "footer", footer_inner(prefix))
+    t = fill(t, "barre", header_html(prefix, current))
+    t = fill(t, "footer", hab.pied(prefix))
     return t
 
 
@@ -1632,11 +1625,11 @@ def build_static_pages(arts, secrets):
     t = shared_chrome(t, "", "actus.html")
     t = fill(t, "css", SEARCH_CSS + MOBILE_CSS)
     cats = ["all"] + [c for c in CATS if any(a["cat"] == c for a in arts)]
-    t = fill(t, "actuslist", '<div class="kicker">Le fil GTA 6</div><h1 class="ptitle">Les actus</h1>'
+    t = fill(t, "actuslist", hab.affiche("Les actus de GTA 6", "actus") + '<div class="wrap" id="app">'
              '<p class="plead">News, tests, astuces, guides, secrets et dramas de GTA 6. Chaque info est sourcée : si c\'est une rumeur ou à tester en jeu, on te le dit.</p>'
              + chips_html(cats, "Filtrer par catégorie") + '<p class="scount" id="fcount" role="status" aria-live="polite"></p>'
              '<div class="feed">' + "".join(post_card(a, h="h2", attrs=f' data-cat="{e(a["cat"])}"') for a in arts) + "</div>"
-             '<p class="note">Images : Rockstar Games (captures officielles), sauf mention contraire. Site de fans non officiel, non affilié à Rockstar Games ni à Take-Two.</p>')
+             '<p class="note">Images : Rockstar Games (captures officielles), sauf mention contraire. Site de fans non officiel, non affilié à Rockstar Games ni à Take-Two.</p></div>')
     open(p, "w", encoding="utf-8").write(t)
     # ---------- Matos ----------
     p = os.path.join(ROOT, "matos.html"); t = open(p, encoding="utf-8").read()
@@ -1704,13 +1697,20 @@ def build_static_pages(arts, secrets):
                 body += f'<div class="quickans"><p><strong>{e(top["direct"])}</strong></p></div>'
             toc = [("en-bref", top["h2"])] + ([("captures", "Vu dans notre partie")] if top.get("figs") else []) + [("guides", "Nos guides complets " + h["sujet"])]
             body += '<nav class="toc" aria-label="Sommaire"><h2>Sommaire</h2><ol>' + "".join(f'<li><a href="#{i}">{e(t)}</a></li>' for i, t in toc) + '</ol></nav>'
-            body += (f'<h2 id="en-bref">{e(top["h2"])}</h2><div class="hubtop"><table><thead><tr>' + "".join(f"<th>{e(c)}</th>" for c in top["cols"])
+            if h["slug"] == "gta-6-carte":
+                body += f'<h2 id="en-bref">{e(top["h2"])}</h2><div class="rgs">' + "".join(
+                    f'<a class="rg" href="actus/{e(r[3])}.html"><img src="assets/regions/{REGIONS[r[0]]}.webp" alt="{e(r[0])}, GTA 6" width="1280" height="720" loading="lazy" decoding="async"><b>{e(r[0])}</b><span>{e(r[1][0].upper() + r[1][1:])}.</span><span class="qd">{e(r[2][0].upper() + r[2][1:])}</span></a>'
+                    for r in top["rows"]) + f'</div><p class="hubnote">{e(top["note"])}</p>'
+            else:
+                body += (f'<h2 id="en-bref">{e(top["h2"])}</h2><div class="hubtop"><table><thead><tr>' + "".join(f"<th>{e(c)}</th>" for c in top["cols"])
                      + f'</tr></thead><tbody>{rows}</tbody></table></div><p class="hubnote">{e(top["note"])}</p>')
             if top.get("figs"):
                 body += '<h2 id="captures">Vu dans notre partie</h2><div class="feed">' + "".join(
                     f'<figure class="capt">{img_html("assets/captures/" + f, "", "hero", alt)}<figcaption>{e(alt)} · capture de notre partie</figcaption></figure>' for f, alt in top["figs"]) + '</div>'
+        plan = ""
         if h["slug"] == "gta-6-carte":
-            body += carte_html(secrets)
+            plan, suite = carte_html(secrets)
+            body += suite
         if h.get("eggs"):
             body += CHASSE_CSS + '<h2 id="chasse">La carte et la liste des secrets</h2>' + CHASSE_SCORE.replace("__N__", str(len(secrets))) + legend_html() + hunt_html(secrets, check=True) + CHASSE_BAS
         vids = hub_videos(h, arts)
@@ -1726,7 +1726,7 @@ def build_static_pages(arts, secrets):
         ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": h["title"], "description": h["desc"], "url": f"{BASE}/{h['slug']}.html", "inLanguage": "fr-FR", **({"dateModified": hub_dates[h["slug"]]} if hub_dates[h["slug"]] else {}),
               "hasPart": [{"@type": "Article", "headline": a["title"][:110], "url": f"{BASE}/actus/{a['slug']}.html"} for a in lst[:20]]}
         open(os.path.join(ROOT, h["slug"] + ".html"), "w", encoding="utf-8").write(
-            simple_page(h["slug"] + ".html", h["title"], h["desc"], h["h1"], "Le sujet", body, ld))
+            simple_page(h["slug"] + ".html", h["title"], h["desc"], h["h1"], "Le sujet", body, ld, avant=plan))
     return hub_dates
 
 
@@ -1734,8 +1734,7 @@ def build_static_pages(arts, secrets):
 CHEAT_SLUG = "gta-6-codes-triche"
 CHEAT_TITLE = "Tous les codes de triche GTA 6 : les 61 combinaisons PS5 et Xbox"
 CHEAT_DESC = "Tous les codes de triche de GTA 6 sur PS5 et Xbox Series : les 61 combinaisons de flèches (argent, tank, munitions, météo, filtres), comment les taper et comment débloquer chacun."
-CHEAT_ICO = {'argent': '💵', 'ivre': '🍺', 'chaleur': '🌡️', 'recherche': '⭐', 'concentration': '🎯', 'chute': '🦘', 'parachute': '🪂', 'armure': '🛡️', 'reparer': '🔧', 'nitro': '⚡', 'munitions-max': '📦', 'munitions-infinies': '♾️', 'sans-recharge': '🔁', 'explosifs': '💥', 'incendiaire': '🔥', 'bouteilles': '🍾', 'fusil-explosif': '💣', 'lance-roquettes': '🚀', 'force-attaque': '💪', 'ballons': '🎈', 'force-vehicule': '💨', 'ambulance': '🚑', 'hydroglisseur': '🚤', 'banshee': '🏎️', 'bmx': '🚲', 'boomazoom': '🚗', 'carbon-rs': '🏍️', 'dominator': '🏎️', 'emerus': '🏎️', 'flamant': '🦩', 'pompiers': '🚒', 'taxi': '🚕', 'lazer': '✈️', 'bulldozer': '🚜', 'mallard': '🛩️', 'golfette': '⛳', 'tank': '🪖', 'sanchez': '🏍️', 'sea-sparrow': '🚁', 'speeder': '🚤', 'thrax': '🏎️', 'zombie-bobber': '🧟', 'avancer-heure': '⏩', 'figer-heure': '⏸️', 'meteo': '🌦️', 'golden-hour': '🌅', 'powdered-sugar': '❄️', 'pinhole': '📷', 'neon-jungle': '🌴', 'yesteryear': '🎞️', 'cataclysm': '🌋', 'videotape': '📼', 'dark-mirror': '🪞', 'migraine': '🌀', 'dollhouse': '🏠', 'bubblegum': '🍬', 'fast-forward': '⏭️', 'fisheye': '🐟', 'faded-glory': '🖼️', 'pixel-art': '👾', 'hellscape': '😈'}
-CHEAT_CAT_ICO = {"joueur": ("🧍", "#FF3D7F"), "combat": ("💥", "#FF9A3D"), "vehicule": ("🚗", "#2EE6D6"), "monde": ("🌦️", "#FFE45C"), "filtre": ("🎨", "#B98CFF")}
+CHEAT_IMG = {"joueur": "duo", "combat": "force", "vehicule": "meeting", "monde": "semer", "filtre": "f-golden-hour"}  # photo de chaque catégorie (assets/accueil/tel/)
 CHEAT_CATS = {"joueur": "Joueur", "combat": "Armes et combat", "vehicule": "Véhicules", "monde": "Heure et météo", "filtre": "Filtres d'écran"}
 ARROW = {"haut": "↑", "bas": "↓", "gauche": "←", "droite": "→"}
 CHEAT_CSS = """.cstat{display:grid;gap:6px;margin:0 0 18px;font-size:15px;color:var(--soft)}.cstat p{margin:0}.cs{display:inline-block;font:800 12px Inter,sans-serif;letter-spacing:.03em;padding:3px 9px;border-radius:99px;margin:6px 6px 6px 0;vertical-align:1px}.cs-r{background:#3A2A10;color:#FFE45C;border:1px solid #FFE45C}.cs-v{background:#0F3A35;color:#2EE6D6;border:1px solid #2EE6D6}
@@ -1782,6 +1781,13 @@ groups.forEach(g=>g.hidden=!g.querySelector('.code:not([hidden])'));cnt.textCont
 chips.forEach(b=>b.addEventListener('click',()=>{cat=b.dataset.c;chips.forEach(x=>x.setAttribute('aria-pressed',x===b));run()}));
 q.addEventListener('input',run);
 document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.seq;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent='Copié !';setTimeout(()=>b.textContent='Copier le code',1500)}).catch(()=>{})}));
+const fe=document.getElementById('fe'),$f=s=>fe.querySelector(s);let fl=[],ti=0,de=null;
+const etape=()=>{const fin=ti>=fl.length;$f('.grand').innerHTML='';$f('.grand').append(fl[Math.min(ti,fl.length-1)].cloneNode(true));[...fe.querySelectorAll('.sq svg')].forEach((s,i)=>{s.classList.toggle('fa',i<ti);s.classList.toggle('ici',i===ti)});
+$f('.su').textContent=fin?'Recommencer':'Flèche suivante';$f('p').textContent=fin?'C\'est tapé. Relâche les deux gâchettes.':'Garde L1 + R1 maintenus (LB + RB sur Xbox). Flèche '+(ti+1)+' sur '+fl.length+' : '+noms[ti]+'.'};
+let noms=[];document.querySelectorAll('.suivre').forEach(b=>b.addEventListener('click',()=>{const c=b.closest('.code'),s=c.querySelector('.seq');de=b;ti=0;fl=[...s.children];noms=s.getAttribute('aria-label').split(', ');$f('h2').textContent=c.querySelector('h3').textContent;$f('.sq').innerHTML=s.innerHTML;fe.hidden=false;document.documentElement.classList.add('feu');etape();$f('.su').focus()}));
+const clo=()=>{fe.hidden=true;document.documentElement.classList.remove('feu');if(de)de.focus({preventScroll:true})};
+$f('.su').addEventListener('click',()=>{ti=ti>=fl.length?0:ti+1;etape()});$f('.pr').addEventListener('click',()=>{ti=Math.max(0,ti-1);etape()});$f('.fx').addEventListener('click',clo);
+addEventListener('keydown',ev=>{if(fe.hidden)return;if(ev.key==='Escape')clo();if(ev.key==='Tab'){const B=[...fe.querySelectorAll('button')],k=B.indexOf(document.activeElement);ev.preventDefault();B[(k+(ev.shiftKey?-1:1)+B.length)%B.length].focus()}});
 try{const h=new URLSearchParams(location.search).get('q');if(h){q.value=h}}catch(e){}run()})();
 </script>"""
 
@@ -1808,15 +1814,45 @@ def cheat_page():
     known = [c for c in codes if c["code"]]
     verified = [c for c in known if c.get("teste")]
     known_by_cat = ", ".join(f'{c["name"]}' for c in known[:3])
-    body = ['<div class="cheat-alert" role="note"><p class="ca-t">⚠️ Avant de chercher un code : les 3 choses à savoir</p><ol>'
+    body = [f'<p class="updated">Mis à jour le {fr_date(data["updated"] + "T12:00:00")}</p>',
+            '<div class="mode" id="taper"><img src="/assets/scenes/videos.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async"><ol class="steps"><li><strong>Finis l\'histoire.</strong> Avant la fin, aucun code ne marche.</li>'
+            '<li><strong>Sauvegarde, puis sors le téléphone du jeu</strong> avec la flèche du haut.</li><li><strong>Maintiens <kbd>L1</kbd> <kbd>R1</kbd></strong> (LB et RB sur Xbox) et tape les flèches.</li></ol></div>',
+            '<h2 id="liste">La liste des 61 codes</h2>'
+            '<div class="ctools"><label class="sr" for="cq">Chercher un code</label><input id="cq" type="search" placeholder="Cherche : argent, tank, munitions, parachute…" autocomplete="off">'
+            '<div class="chips" role="group" aria-label="Filtrer les codes">'
+            '<button class="chip" type="button" data-c="all" aria-pressed="true">Tout</button>'
+            + "".join(f'<button class="chip" type="button" data-c="{k}" aria-pressed="false">{e(v)}</button>' for k, v in CHEAT_CATS.items())
+            + '</div><p class="ccount" id="ccount" role="status" aria-live="polite"></p></div>']
+    for k, label in CHEAT_CATS.items():
+        grp = [c for c in codes if c["cat"] == k]
+        body.append(f'<section class="cgroup"><div class="gh"><img src="/assets/accueil/tel/{CHEAT_IMG[k]}.webp" alt="" width="1120" height="700" loading="lazy" decoding="async"><h2 id="cat-{k}">{e(label)} ({len(grp)})</h2></div>' + ("<p class='hubnote'>Aperçus fabriqués par nous sur une image du jeu. Les vraies captures viendront avec notre vidéo.</p>" if k == "filtre" else "") + '<div class="codes">')
+        photo = {c["id"]: f"f-{c['id']}" if k == "filtre" else accueil_tel.TRICHE_IMG.get(c["id"]) for c in grp}
+        grp.sort(key=lambda c: not photo[c["id"]])  # ceux qui ont une vraie image d'abord
+        for c in grp:
+            words = " ".join(c["code"] or [])
+            t = (c["name"] + " " + c["en"] + " " + c["effect"] + " " + c["unlock"] + " " + label).lower()
+            import unicodedata
+            t = "".join(ch for ch in unicodedata.normalize("NFD", t) if unicodedata.category(ch) != "Mn")
+            if c["code"]:
+                seq = ('<div class="seq" role="img" aria-label="' + e(", ".join(c["code"])) + '">'
+                       + "".join(accueil_tel.FLECHE % accueil_tel.ANGLE[x] for x in c["code"]) + "</div>"
+                       + f'<p class="cact"><button class="suivre" type="button">Suivre en grand</button><button class="copy" type="button" data-seq="{e(" ".join(ARROW[x] for x in c["code"]))}">Copier le code</button></p>')
+            else:
+                seq = '<span class="nocode">Combinaison pas encore trouvée</span>'
+            body.append(f'<article class="code{" known" if c["code"] else ""}{" ph" if photo[c["id"]] else ""}" id="code-{e(c["id"])}" data-cat="{k}" data-t="{e(t)}">'
+                        + (f'<img src="/assets/accueil/tel/{photo[c["id"]]}.webp" alt="" width="1120" height="700" loading="lazy" decoding="async">' if photo[c["id"]] else "")
+                        + f'<h3>{e(c["name"])}</h3>{seq}<p class="ef">{e(c["effect"])}</p><p class="unl"><strong>Déblocage :</strong> {e(c["unlock"])}</p><p class="en">En anglais : {e(c["en"])}</p>'
+                        + (f'<span class="cs cs-v">Vérifié par nous le {fr_date(c["teste"])}</span>' if c.get("teste") else ('<span class="cs cs-r">Recoupé sur plusieurs sites</span>' if c["code"] else ""))
+                        + "</article>")
+        body.append("</div></section>")
+    body += ['<nav class="toc" aria-label="Sommaire"><h2>Sommaire</h2><ol>'
+            '<li><a href="#reponse">Les codes de triche en 5 réponses</a></li><li><a href="#activer">Comment taper un code</a></li><li><a href="#liste">La liste des 61 codes</a></li>'
+            '<li><a href="#guides">Les guides pour aller plus loin</a></li><li><a href="#faq">Questions fréquentes</a></li></ol></nav>',
+            '<div class="cheat-alert" role="note"><p class="ca-t">Avant de chercher un code : les 3 choses à savoir</p><ol>'
             '<li><strong>Il faut finir les 91 missions de l\'histoire.</strong> Avant le générique de fin, aucun code ne marche : le menu « Triches » n\'apparaît même pas dans Progression (<a href="https://pcgamer.com/games/grand-theft-auto/gta-6-cheats-list" target="_blank" rel="noopener">PC Gamer</a> et <a href="https://www.tweaktown.com/news/114769/gta-6-has-61-cheats-but-youll-have-to-beat-the-story-before-using-any-of-them/index.html" target="_blank" rel="noopener">TweakTown</a> le confirment : les 61 codes se débloquent après l\'histoire).</li>'
             '<li><strong>Chaque code se gagne ensuite avec un défi</strong> (stand de tir, survies, cascades…) : finir l\'histoire ne débloque pas tout d\'un coup.</li>'
             '<li><strong>Méfie-toi des « numéros de téléphone de triche »</strong> qui circulent : ce sont les codes de GTA 5 recyclés, ils ne font rien dans GTA 6. Et un seul code tapé bloque la sauvegarde et les trophées jusqu\'à ce que tu relances le jeu.</li>'
             '</ol></div>',
-            f'<p class="updated">Mis à jour le {fr_date(data["updated"] + "T12:00:00")}</p>',
-            '<nav class="toc" aria-label="Sommaire"><h2>Sommaire</h2><ol>'
-            '<li><a href="#reponse">Les codes de triche en 5 réponses</a></li><li><a href="#activer">Comment taper un code</a></li><li><a href="#liste">La liste des 61 codes</a></li>'
-            '<li><a href="#guides">Les guides pour aller plus loin</a></li><li><a href="#faq">Questions fréquentes</a></li></ol></nav>',
             '<h2 id="reponse">Les codes de triche de GTA 6 en 5 réponses</h2>'
             '<div class="hubtop"><table><thead><tr><th>Ta question</th><th>La réponse</th></tr></thead><tbody>'
             '<tr><td>Quand peut-on tricher ?</td><td>Après les 91 missions de l\'histoire ; chaque code se gagne ensuite avec un défi.</td></tr>'
@@ -1838,35 +1874,9 @@ def cheat_page():
             '<li><strong>Maintiens les deux gâchettes hautes</strong> et tape la suite de flèches du code.</li></ol>'
             '<div class="pads"><div><strong>PS5</strong>Flèche haut, puis maintiens L1 + R1 et tape les flèches</div><div><strong>Xbox Series X|S</strong>Flèche haut, puis maintiens LB + RB et tape les flèches</div></div>'
             '<p>Pour arrêter un code qui reste actif (force d\'attaque, filtre…), tape-le une deuxième fois. Pas de numéro de téléphone à composer comme dans GTA 5 : tout se fait avec les flèches.</p>',
-            '<div class="cats" aria-label="Aller à une catégorie">' + "".join(f'<a href="#cat-{k}" style="--cc:{CHEAT_CAT_ICO[k][1]}"><span aria-hidden="true">{CHEAT_CAT_ICO[k][0]}</span>{e(v)}<small>{sum(c["cat"] == k for c in codes)} codes</small></a>' for k, v in CHEAT_CATS.items()) + '</div>',
-            '<h2 id="liste">La liste des 61 codes</h2>'
+            '<h2 id="methode">Comment on vérifie les codes</h2>'
             '<p>Chaque combinaison a été comparée entre plusieurs sites spécialisés, et elles concordent. Quand nous l\'avons tapée nous-mêmes en jeu, la fiche le dit. Astuce : les codes de véhicules commencent tous par gauche, haut, droite, bas, gauche : seules les 3 dernières flèches changent. Même principe pour les filtres et pour la météo.</p>'
-            '<p>Un 62e code, le <strong>super saut</strong>, circule aussi, mais un seul site le donne et les autres listes s\'arrêtent à 61 : on ne l\'ajoute pas tant qu\'il n\'est pas confirmé.</p>'
-            '<div class="ctools"><label class="sr" for="cq">Chercher un code</label><input id="cq" type="search" placeholder="Cherche : argent, tank, munitions, parachute…" autocomplete="off">'
-            '<div class="chips" role="group" aria-label="Filtrer les codes">'
-            '<button class="chip" type="button" data-c="all" aria-pressed="true">Tout</button>'
-            + "".join(f'<button class="chip" type="button" data-c="{k}" aria-pressed="false">{e(v)}</button>' for k, v in CHEAT_CATS.items())
-            + '</div><p class="ccount" id="ccount" role="status" aria-live="polite"></p></div>']
-    for k, label in CHEAT_CATS.items():
-        grp = [c for c in codes if c["cat"] == k]
-        body.append(f'<section class="cgroup" style="--cc:{CHEAT_CAT_ICO[k][1]}"><h2 id="cat-{k}"><span class="gico" aria-hidden="true">{CHEAT_CAT_ICO[k][0]}</span>{e(label)} ({len(grp)})</h2><div class="codes">')
-        for c in grp:
-            words = " ".join(c["code"] or [])
-            t = (c["name"] + " " + c["en"] + " " + c["effect"] + " " + c["unlock"] + " " + label).lower()
-            import unicodedata
-            t = "".join(ch for ch in unicodedata.normalize("NFD", t) if unicodedata.category(ch) != "Mn")
-            if c["code"]:
-                seq = ('<div class="seq" role="img" aria-label="' + e(", ".join(c["code"])) + '">'
-                       + "".join(f"<kbd>{ARROW[x]}</kbd>" for x in c["code"]) + "</div>"
-                       + f'<button class="copy" type="button" data-seq="{e(" ".join(ARROW[x] for x in c["code"]))}">Copier le code</button>')
-            else:
-                seq = '<span class="nocode">Combinaison pas encore trouvée</span>'
-            body.append(f'<article class="code{" known" if c["code"] else ""}" id="code-{e(c["id"])}" data-cat="{k}" data-t="{e(t)}">'
-                        f'<div class="chead"><span class="cico" aria-hidden="true">{CHEAT_ICO.get(c["id"], CHEAT_CAT_ICO[k][0])}</span><div><h3>{e(c["name"])}</h3><span class="en">En anglais : {e(c["en"])}</span></div></div>'
-                        + (f'<span class="cs cs-v">Vérifié par nous le {fr_date(c["teste"])}</span>' if c.get("teste") else ('<span class="cs cs-r">Recoupé sur plusieurs sites</span>' if c["code"] else ""))
-                        + f'{seq}'
-                        f'<p>{e(c["effect"])}</p><p class="unl"><strong>Déblocage :</strong> {e(c["unlock"])}</p></article>')
-        body.append("</div></section>")
+            '<p>Un 62e code, le <strong>super saut</strong>, circule aussi, mais un seul site le donne et les autres listes s\'arrêtent à 61 : on ne l\'ajoute pas tant qu\'il n\'est pas confirmé.</p>']
     body.append('<h2 id="guides">Les guides pour aller plus loin</h2>'
                 '<figure class="capt"><img src="assets/captures/telephone-contacts-jason-gta-6.jpg" alt="Le téléphone de Jason en jeu, avec la liste des contacts" loading="lazy" width="1280" height="720">'
                 '<figcaption>Capture de notre partie : le téléphone de Jason, d\'où l\'on tape les codes une fois l\'histoire terminée. Nous n\'avons pas encore refait les combinaisons nous-mêmes.</figcaption></figure>'
@@ -1884,9 +1894,9 @@ def cheat_page():
            "dateModified": data["updated"], "url": f"{BASE}/{CHEAT_SLUG}.html", "image": SHARE_IMG,
            "author": {"@type": "Organization", "name": "GTASTUCE VICE"}, "publisher": {"@type": "Organization", "name": "GTASTUCE VICE", "logo": {"@type": "ImageObject", "url": f"{BASE}/favicon-512.png"}}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in CHEAT_FAQ]}]
-    html_ = simple_page(CHEAT_SLUG + ".html", CHEAT_TITLE, CHEAT_DESC, "Codes de triche GTA 6", "Le guide", "\n".join(body), None)
+    html_ = simple_page(CHEAT_SLUG + ".html", CHEAT_TITLE, CHEAT_DESC, "Codes de triche GTA 6", "", "\n".join(body), None, texte="Les 61 combinaisons, avec les flèches à suivre en grand. Finis l'histoire et sauvegarde avant.")
     html_ = html_.replace("</head>", f'<style>{CHEAT_CSS}</style>\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>', 1)
-    html_ = html_.replace("</body>", CHEAT_JS + "\n</body>", 1)
+    html_ = html_.replace("</body>", '<div class="feuille" id="fe" hidden role="dialog" aria-modal="true" aria-label="Le code en grand"><button type="button" class="fx">Fermer</button><h2></h2><div class="grand"></div><div class="sq"></div><p aria-live="polite"></p><div class="fb"><button type="button" class="pr">Revenir</button><button type="button" class="su">Flèche suivante</button></div></div>\n' + CHEAT_JS + "\n</body>", 1)
     open(os.path.join(ROOT, CHEAT_SLUG + ".html"), "w", encoding="utf-8").write(html_)
     return data["updated"]
 
@@ -1894,13 +1904,13 @@ def cheat_page():
 # ---------- Tous les codes à taper (coffres, portes, garages) : codes-lieux.json ----------
 LIEUX_SLUG = "gta-6-codes-coffres"
 LIEUX_TITLE = "Codes GTA 6 : coffres, portes et garages sur la carte"
-LIEUX_CATS = {  # nom long, nom court (filtre), couleur, icône
-    "gang": ("Repaires de gangs", "Gangs", "#FF7FA8", "🔒"),
-    "garage": ("Garages avec une voiture", "Garages", "#2EE6D6", "🚗"),
-    "coffre": ("Coffres cachés", "Coffres cachés", "#FFE45C", "💰"),
-    "porte": ("Portes, bunkers et ordinateurs", "Portes et bunkers", "#B9A7FF", "🚪"),
-    "mission": ("Codes de missions", "Missions", "#FF9A3D", "🎯"),
-    "change": ("Codes qui changent : où lire le bon", "Codes qui changent", "#FFFFFF", "🎲"),
+LIEUX_CATS = {  # nom long, nom court (filtre), couleur
+    "gang": ("Repaires de gangs", "Gangs", "#FF7FA8"),
+    "garage": ("Garages avec une voiture", "Garages", "#2EE6D6"),
+    "coffre": ("Coffres cachés", "Coffres cachés", "#FFE45C"),
+    "porte": ("Portes, bunkers et ordinateurs", "Portes et bunkers", "#B9A7FF"),
+    "mission": ("Codes de missions", "Missions", "#FF9A3D"),
+    "change": ("Codes qui changent : où lire le bon", "Codes qui changent", "#FFFFFF"),
 }
 LIEUX_VUES = [("Toute la carte", 0, 0, 0), ("Vice City", 945, 965, 400), ("Port Gellhorn", 395, 640, 270), ("Ambrosia et Belville", 830, 640, 340),
               ("Key Lento", 755, 1590, 270), ("Hamlet et Grassrivers", 700, 1370, 420), ("Capri", 330, 1040, 330)]  # nom, centre x, centre y, largeur (repère 1354x1891)
@@ -1947,7 +1957,7 @@ addEventListener('DOMContentLoaded',function(){
 var R=document.querySelector('.cl'),q=document.getElementById('clq'),fig=R.querySelector('[data-map]'),box=document.getElementById('spot-info'),cache=document.getElementById('clh'),cnt=document.getElementById('cln'),cat='all',faits={};
 var all=function(s){return [].slice.call(R.querySelectorAll(s))},cards=all('.cl-liste .lieu'),spots=all('a.spot'),norm=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,' ')};
 try{faits=JSON.parse(localStorage.getItem('gtv_codes')||'{}')||{}}catch(e){}
-function marque(){cards.concat(all('.spot-info .lieu')).forEach(function(c){var f=!!faits[c.dataset.id],b=c.querySelector('.fini');c.classList.toggle('fait',f);b.setAttribute('aria-pressed',f);b.textContent=f?'✓ Fait':'Marquer fait'});spots.forEach(function(s){s.classList.toggle('fait',!!faits[s.dataset.id])})}
+function marque(){cards.concat(all('.spot-info .lieu')).forEach(function(c){var f=!!faits[c.dataset.id],b=c.querySelector('.fini');c.classList.toggle('fait',f);b.setAttribute('aria-pressed',f);b.textContent=f?'Fait':'Marquer fait'});spots.forEach(function(s){s.classList.toggle('fait',!!faits[s.dataset.id])})}
 function filtre(){var w=norm(q.value).split(/\s+/).filter(Boolean),ok={},n=0,f=0;
 cards.forEach(function(c){var o=(cat==='all'||c.dataset.cat===cat)&&w.every(function(x){return c.dataset.t.indexOf(x)>=0})&&!(cache.checked&&faits[c.dataset.id]);c.hidden=!o;if(o){ok[c.dataset.id]=1;n++}if(faits[c.dataset.id])f++});
 spots.forEach(function(s){s.toggleAttribute('hidden',!ok[s.dataset.id])});all('.cl-g').forEach(function(g){g.hidden=!g.querySelector('.lieu:not([hidden])')});
@@ -1975,14 +1985,14 @@ P.forEach(function(o){o.e.style.display='none'});
 if(p>1.1)seuls.forEach(function(o){var d=[22,-22-o.w].filter(function(d){return !choc([o.x+d*k,o.y-24*k,o.x+(d+o.w)*k,o.y+24*k],occ)});if(!d.length)return;occ.push([o.x+d[0]*k,o.y-24*k,o.x+(d[0]+o.w)*k,o.y+24*k]);o.e.style.display='';o.e.setAttribute('transform','translate('+d[0]+' 0)')});
 RP.forEach(function(o){var b=[o.x-8*k,o.y-10*k,o.x+(o.w+4)*k,o.y+10*k],v=p>4&&!choc(b,occ);o.g.toggleAttribute('hidden',!v);if(v){occ.push(b);o.g.firstChild.setAttribute('transform','scale('+k+')')}})}
 fig.addEventListener('gtvmap',pose);
-function mini(b){var x=+b.dataset.x,y=+b.dataset.y,w=64,h=32,x0=Math.min(1354-w,Math.max(0,x-w/2)),y0=Math.min(1891-h,Math.max(0,y-h/2)),s=el('svg',{viewBox:[x0,y0,w,h].join(' '),'aria-hidden':'true'});
+function mini(b){var x=+b.dataset.x,y=+b.dataset.y,w=60,h=40,x0=Math.min(1354-w,Math.max(0,x-w/2)),y0=Math.min(1891-h,Math.max(0,y-h/2)),s=el('svg',{viewBox:[x0,y0,w,h].join(' '),'aria-hidden':'true',preserveAspectRatio:'xMidYMid slice'});
 for(var j=Math.floor(y0/64);j<=Math.floor((y0+h)/64);j++)for(var i=Math.floor(x0/64);i<=Math.floor((x0+w)/64);i++)el('image',{x:i*64,y:j*64,width:Math.min(64,1354-i*64)+.1,height:Math.min(64,1891-j*64)+.1,preserveAspectRatio:'none',href:fig.dataset.deep+i+'-'+j+'.webp'},s);
 el('circle',{cx:x,cy:y,r:2.4,fill:b.dataset.f,stroke:'#170A33','stroke-width':.8},s);el('circle',{cx:x,cy:y,r:4.4,fill:'none',stroke:'#fff','stroke-width':.7},s);b.insertBefore(s,b.firstChild)}
 var minis=all('.mini');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(l){l.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);mini(e.target)}})},{rootMargin:'300px'});minis.forEach(function(m){io.observe(m)})}else minis.forEach(mini);
 var bar=document.createElement('div');bar.className='cl-bar';var rows=all('.cl-row'),pl=rows.map(function(r){var c=document.createComment('');r.before(c);return c}),plein=false;
 new MutationObserver(function(){var f=fig.classList.contains('map-full');if(f===plein)return;plein=f;if(f){fig.appendChild(bar);rows.forEach(function(r){bar.appendChild(r)});var c=box.querySelector('.lieu');if(c)setTimeout(function(){va(c.dataset.id)},60)}else{rows.forEach(function(r,i){pl[i].after(r)});bar.remove()}}).observe(fig,{attributes:true,attributeFilter:['class']});
 function va(id){var s=spots.filter(function(x){return x.dataset.id===id})[0];if(s.hasAttribute('hidden')){q.value='';cache.checked=false;all('[data-c=all]')[0].click()}var r=msvg.getBoundingClientRect(),f=fig.classList.contains('map-full'),L=innerWidth>=900;fig.gtvVue(+s.dataset.x-(f&&L?200/7:0),+s.dataset.y+(f&&!L?r.height*.14/7:0),r.width/7);montre(id)}
-function montre(id){var c=document.getElementById(id),k=c.cloneNode(true);k.removeAttribute('id');k.hidden=false;[].forEach.call(k.querySelectorAll('.voir'),function(v){v.remove()});box.innerHTML='';box.appendChild(k);
+function montre(id){var c=document.getElementById(id),k=c.cloneNode(true);k.removeAttribute('id');k.hidden=false;k.classList.add('ouv');[].forEach.call(k.querySelectorAll('.voir'),function(v){v.remove()});box.innerHTML='';box.appendChild(k);
 var o=P.filter(function(a){return a.s.dataset.id===id})[0],l=P.filter(function(a){return a!==o}).map(function(a){return[Math.hypot(a.x-o.x,a.y-o.y),a]}).sort(function(a,b){return a[0]-b[0]}).slice(0,3).filter(function(a){return a[0]<130});
 if(l.length){var z=document.createElement('div');z.className='pres';z.innerHTML='<p>Autres codes tout près</p>';l.forEach(function(a){var b=document.createElement('button'),c=document.createElement('b');b.type='button';b.dataset.va=a[1].s.dataset.id;b.textContent=a[1].s.getAttribute('aria-label');c.textContent=a[1].s.dataset.c;b.appendChild(c);z.appendChild(b)});box.appendChild(z)}
 spots.forEach(function(s){s.classList.toggle('on',s.dataset.id===id);if(s.dataset.id===id)s.parentNode.appendChild(s)});marque();if(!document.documentElement.classList.contains('map-open')&&innerWidth<900)fig.scrollIntoView({block:'start',behavior:'smooth'})}
@@ -1996,10 +2006,16 @@ if(b.classList.contains('fini')){var id=b.closest('.lieu').dataset.id;if(faits[i
 else if(b.dataset.c){cat=b.dataset.c;all('[data-c]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});filtre()}
 else if(b.dataset.va)va(b.dataset.va);
 else if(b.dataset.vue){var v=b.dataset.vue.split(',').map(Number),t=msvg.getBoundingClientRect();v[2]?fig.gtvVue(v[0],v[1],Math.max(v[2],v[2]*1.25*t.width/t.height)):fig.gtvReset()}
-else if(b.classList.contains('voir')){va(b.dataset.id);fig.scrollIntoView({block:'start',behavior:'smooth'})}});
+else if(b.classList.contains('lg')){var li=b.closest('.lieu');if(!box.contains(li))ouvre(li,!li.classList.contains('ouv'))}
+else if(b.dataset.v)plan(b.dataset.v==='plan');
+else if(b.classList.contains('voir')){ev.preventDefault();plan(true);va(b.dataset.id);if(innerWidth<960)R.querySelector('.cl-b').scrollIntoView({block:'start',behavior:'smooth'})}});
+function ouvre(li,o){cards.forEach(function(c){var y=c===li&&o;c.classList.toggle('ouv',y);c.querySelector('.lg').setAttribute('aria-expanded',y)})}
+function plan(o){if(R.classList.contains('plan')===o)return;R.classList.toggle('plan',o);all('.seg button').forEach(function(x){x.setAttribute('aria-pressed',(x.dataset.v==='plan')===o)});if(o){fig.gtvReset();if(innerWidth<960)document.getElementById('carte').scrollIntoView({block:'start'})}}
+function ancre(){var c=document.getElementById(location.hash.slice(1));if(c&&c.classList.contains('lieu')){ouvre(c,true);c.scrollIntoView({block:'start'})}}
+addEventListener('hashchange',ancre);
 q.addEventListener('input',filtre);cache.addEventListener('change',filtre);
 try{var h=new URLSearchParams(location.search).get('q');if(h)q.value=h}catch(e){}
-marque();filtre();fig.gtvReset()});
+marque();filtre();fig.gtvReset();ancre()});
 </script>"""
 
 
@@ -2028,25 +2044,34 @@ def lieux_page():
     nb = sum(len(x["codes"]) for x in fixes)
     plat = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("’", " ").replace("'", " ")) if unicodedata.category(c) != "Mn")
 
+    PHOTOS = {"brooks": "brooks", "cascara": "cascara", "noflushers": "noflush"}  # lieux filmés par Roméo (assets/accueil/tel/)
+
     def fiche(x):
-        cd = "".join(f'<p><small>{e(n)}</small><span class="nb{" long" if not c.isdigit() else ""}" role="img" aria-label="{e(c)}">'
-                     + ("".join(f"<b>{k}</b>" for k in c) if c.isdigit() else "".join(f"<b>{e(k)}</b>" for k in c.split(", "))) + "</span></p>" for n, c in x["codes"])
-        cd = f'<div class="cd">{cd}</div>' if cd else '<p class="varie">Le code change : lis-le sur place.</p>'
+        """Une tuile : photo (ou morceau de carte), nom, code en grand. Elle s'ouvre sur place avec le chemin."""
+        cs = [c for _, c in x["codes"]]
+        grand = "<br>".join(e(c) for c in cs) if cs else "<small>Change à chaque partie</small>"
+        long_ = " lo" if any(len(c) > 7 for c in cs) else ""
+        if x["id"] in PHOTOS:
+            vg = f'<span class="vg"><img src="/assets/accueil/tel/{PHOTOS[x["id"]]}.webp" alt="" width="1120" height="700" loading="lazy" decoding="async"></span>'
+        elif "x" in x:
+            vg = f'<span class="vg mini" data-x="{x["x"]}" data-y="{x["y"]}" data-f="{LIEUX_CATS[x["cat"]][2]}"></span>'
+        else:
+            vg = '<span class="vg vide">?</span>'
+        cd = '<div class="cd">' + "".join(f"<p><small>{e(n)}</small><b>{e(c)}</b></p>" for n, c in x["codes"]) + "</div>" if cs else '<p class="varie">Le code change : lis-le sur place.</p>'
         dl = "".join(f"<dt>{n}</dt><dd>{e(x[k])}</dd>" for n, k in (("Où", "ou"), ("Indice", "indice"), ("Dedans", "gain")) if x.get(k) and not (k == "ou" and x.get("acces")))
         if x.get("repere"):
             dl += f'<dt>À côté</dt><dd>{e(x["repere"]["nom"])}</dd>'
         pas = '<ol class="pas">' + "".join(f"<li><span>{e(p)}</span></li>" for p in x["acces"]) + "</ol>" if x.get("acces") else ""
-        mini = (f'<button type="button" class="mini voir" data-id="{x["id"]}" data-x="{x["x"]}" data-y="{x["y"]}" data-f="{LIEUX_CATS[x["cat"]][2]}" aria-label="Voir {e(x["nom"])} sur la carte">'
-                f'<span>{"Agrandir" if x.get("exact") else "Position approximative"}</span></button>') if "x" in x else ""
         voir = f'<a class="voir" href="#carte" data-id="{x["id"]}">Voir sur la carte</a>' if "x" in x else ""
-        lien = f'<a href="{e(x["lien"])}">Le guide</a>' if x.get("lien") else ""
+        lien = f'<a class="gd" href="{e(x["lien"])}">Le guide</a>' if x.get("lien") else ""
         if any(v["id"] == x.get("video") for v in VIDEOS):  # seulement une fois la vidéo sortie
-            lien += f'<a href="https://www.youtube.com/shorts/{e(x["video"])}" target="_blank" rel="noopener">▶ La vidéo</a>'
+            lien += f'<a href="https://www.youtube.com/shorts/{e(x["video"])}" target="_blank" rel="noopener">La vidéo</a>'
         t = plat(" ".join([x["nom"], x["zone"], x.get("ou", ""), " ".join(x.get("acces", [])), x.get("repere", {}).get("nom", ""), x.get("gain", ""), x.get("note", ""), LIEUX_CATS[x["cat"]][0]] + [f"{a} {b}" for a, b in x["codes"]]))
-        return (f'<li class="lieu" id="{x["id"]}" data-id="{x["id"]}" data-cat="{x["cat"]}" data-t="{e(t)}"><div><h3>{e(x["nom"])}</h3><p class="z">{e(x["zone"])}</p></div>{cd}{mini}{pas}<dl>{dl}</dl>'
-                + (f'<p class="vu">✓ {e(x["vu"])}</p>' if x.get("vu") else "")
+        return (f'<li class="lieu{" vu" if x["id"] in PHOTOS else ""}" id="{x["id"]}" data-id="{x["id"]}" data-cat="{x["cat"]}" data-t="{e(t)}"><h3><button type="button" class="lg" aria-expanded="false">{vg}<span class="ln"><span class="nom">{e(x["nom"])}</span><small>{e(x["zone"])}</small></span><strong class="num{long_}">{grand}</strong></button></h3>'
+                f'<div class="dt">{cd}{pas}<dl>{dl}</dl>' + ("" if x.get("exact") or "x" not in x else '<p class="nt">Position approximative sur la carte.</p>')
+                + (f'<p class="vu">{e(x["vu"])}</p>' if x.get("vu") else "")
                 + (f'<div class="caps">' + "".join(f'<figure><img src="{e(s)}" alt="{e(x["nom"])}, GTA 6. {e(l)}" width="1240" height="930" loading="lazy" decoding="async"><figcaption>{e(l)}</figcaption></figure>' for s, l in x["captures"]) + "</div>" if x.get("captures") else "")
-                + (f'<p class="nt">{e(x["note"])}</p>' if x.get("note") else "") + f'<div class="ac"><button type="button" class="fini" aria-pressed="false">Marquer fait</button>{voir}{lien}</div></li>')
+                + (f'<p class="nt">{e(x["note"])}</p>' if x.get("note") else "") + f'<div class="ac"><button type="button" class="fini" aria-pressed="false">Marquer fait</button>{voir}{lien}</div></div></li>')
 
     def sur_carte(x):  # code écrit à côté du repère
         c = [k for _, k in x["codes"]]
@@ -2054,7 +2079,7 @@ def lieux_page():
         return "Code sur place" if not c else t if len(t) <= 15 else c[0] if len(c[0]) <= 15 else "Mot de passe"
 
     spots = "".join(f'<a class="spot{"" if x.get("exact") else " appr"}" data-c="{e(sur_carte(x))}" data-n="{e(x["nom"])}" href="#{x["id"]}" data-id="{x["id"]}" data-x="{x["x"]}" data-y="{x["y"]}" transform="translate({x["x"]} {x["y"]})" aria-label="{e(x["nom"])}">'
-                    f'<g class="pg"><circle class="dot" r="17" fill="{LIEUX_CATS[x["cat"]][2]}"/><text class="ico" y="6.5" text-anchor="middle">{LIEUX_CATS[x["cat"]][3]}</text></g></a>' for x in L if "x" in x)
+                    f'<g class="pg"><circle class="dot" r="17" fill="{LIEUX_CATS[x["cat"]][2]}"/></g></a>' for x in L if "x" in x)
     reps = "".join(f'<g class="rep" data-x="{r["x"]}" data-y="{r["y"]}" transform="translate({r["x"]} {r["y"]})" hidden><g><rect x="-6" y="-6" width="12" height="12" rx="3"/><text x="11" y="6">{e(r["nom"])}</text></g></g>'
                    for r in {x["repere"]["nom"] + str(x["repere"]["x"]): x["repere"] for x in L if x.get("repere")}.values())
     hors = [x["nom"] for x in L if "x" not in x and x["zone"] != "Partout"]
@@ -2068,25 +2093,25 @@ def lieux_page():
              "porte": "Certaines énigmes demandent une étape avant d'accepter le code : c'est noté dans la fiche.",
              "mission": "Pas de spoiler ici, juste le code. Ceux des bijouteries ne marchent que pendant le contrat.",
              "change": "Inutile de chercher un numéro sur Internet pour ceux-là. Voici où regarder."}
-    groupes = "".join(f'<section class="cl-g" style="--cc:{c}"><h2 id="cat-{k}"><i></i>{e(n)}</h2><p>{intro[k]}</p><ul class="cl-liste">' + "".join(fiche(x) for x in L if x["cat"] == k) + "</ul></section>"
-                      for k, (n, _, c, _i) in LIEUX_CATS.items())
+    groupes = "".join(f'<section class="cl-g" style="--cc:{c}"><h2 id="cat-{k}"><i></i>{e(n)}</h2><p>{intro[k]}</p><ul class="cl-liste">' + "".join(fiche(x) for x in sorted(L, key=lambda x: not x.get("vu")) if x["cat"] == k) + "</ul></section>"
+                      for k, (n, _, c) in LIEUX_CATS.items())
     faq = [("Les codes des coffres sont-ils les mêmes pour tout le monde ?", "Oui dans les repaires de gangs, les garages et les coffres cachés. Non dans les magasins et les banques : le code change à chaque braquage."),
            ("Peut-on taper un code sans avoir trouvé l'indice ?", "Oui pour presque tous. Quelques énigmes font exception : le chalet Evergreen, par exemple, refuse le code tant que tu n'as pas photographié les deux e-mails."),
            ("Comment ouvrir un coffre de magasin ou de banque ?", "Vise un employé et demande-lui le code, ou cherche un post-it, un tableau ou un ordinateur près du coffre. Une bombe collante marche aussi, mais elle attire la police."),
            ("Quel code faire en premier ?", "Va à Brooks Boatworks, à Port Gellhorn. Avec 6823, 0300 et 6969, tu ouvres trois coffres du même gang dans la même ville."),
            ("Est-ce que ce sont des codes de triche ?", "Non. Ces codes s'entrent sur les claviers du jeu et ne bloquent ni la sauvegarde ni les trophées. Les codes de triche ont leur propre page.")]
-    body = (f'<p class="lead">Les {nb} codes connus à taper dans le jeu, au même endroit : le numéro, où il se tape et ce qu\'il y a derrière. Cherche un lieu ou touche la carte.</p>'
-            '<div class="cl"><div class="cl-tools"><label class="sr" for="clq">Chercher un lieu ou un code</label><input id="clq" type="search" placeholder="Un lieu, une ville, une voiture, un code…" autocomplete="off">'
-            '<div class="cl-row" role="group" aria-label="Filtrer par type"><button type="button" data-c="all" aria-pressed="true">Tout</button>'
-            + "".join(f'<button type="button" data-c="{k}" aria-pressed="false" style="--cc:{c}"><i></i>{e(s)}</button>' for k, (_, s, c, _i) in LIEUX_CATS.items())
-            + '</div><div class="cl-etat"><p id="cln" role="status" aria-live="polite"></p><label><input type="checkbox" id="clh">Cacher ceux que j\'ai faits</label></div></div>'
-            '<div class="cl-row cl-vues" id="carte" role="group" aria-label="Aller à une région">' + "".join(f'<button type="button" data-vue="{x},{y},{w}">{e(n)}</button>' for n, x, y, w in LIEUX_VUES) + '</div>'
+    filtres = ('<div class="cl-row" role="group" aria-label="Filtrer par type"><button type="button" data-c="all" aria-pressed="true">Tout</button>'
+               + "".join(f'<button type="button" data-c="{k}" aria-pressed="false" style="--cc:{c}"><i></i>{e(s)}</button>' for k, (_, s, c) in LIEUX_CATS.items()) + '</div>')
+    body = ('<div class="cl"><div class="cl-a"><div class="cl-tools"><label class="sr" for="clq">Chercher un lieu ou un code</label><input id="clq" type="search" placeholder="Lieu, ville, voiture ou code" autocomplete="off">'
+            f'{filtres}<div class="seg" role="group" aria-label="Affichage"><button type="button" data-v="liste" aria-pressed="true">Liste</button><button type="button" data-v="plan" aria-pressed="false">Carte</button></div>'
+            '<div class="cl-etat"><p id="cln" role="status" aria-live="polite"></p><label><input type="checkbox" id="clh">Cacher ceux que j\'ai faits</label></div></div>'
+            f'<div class="cl-l"><p class="cl-vide" hidden>Aucun code ne correspond. Essaie un nom de ville, comme Hamlet ou La Perle.</p>{groupes}</div></div>'
+            '<div class="cl-b"><div class="cl-row cl-vues" id="carte" role="group" aria-label="Aller à une région">' + "".join(f'<button type="button" data-vue="{x},{y},{w}">{e(n)}</button>' for n, x, y, w in LIEUX_VUES) + '</div>'
             f'<div class="carte-grid"><figure class="map" data-map data-deep="/assets/carte-tuiles/">{ctrl}<svg viewBox="0 0 1354 1891" role="group" aria-label="Carte de Leonida avec les codes">'
             f'<image data-hd="/assets/carte-leonida-hd.webp" href="/assets/carte-leonida-officielle.jpg" width="1354" height="1891" preserveAspectRatio="none"/><g class="tuiles"></g><g class="reps">{reps}</g>{spots}</svg>'
             f'<figcaption>Carte officielle : Rockstar Games. Repères : GTASTUCE VICE.</figcaption></figure>'
-            '<aside class="spot-info" id="spot-info" aria-live="polite"><p class="si-hint">Touche un repère pour voir son code.</p></aside></div>'
+            '<aside class="spot-info" id="spot-info" aria-live="polite"><p class="si-hint">Touche un repère pour voir son code.</p></aside></div></div></div>'
             f'<p class="cl-note">Un rond avec un nombre regroupe plusieurs codes : touche-le pour zoomer. Sur ordinateur, clique sur la carte puis sers-toi de la molette. Position approximative : {e(", ".join(appr))}. Pas encore placé : {e(", ".join(hors))}.</p>'
-            f'<p class="cl-vide" hidden>Aucun code ne correspond. Essaie un nom de ville, comme Hamlet ou La Perle.</p>{groupes}</div>'
             '<h2 id="faq">Questions fréquentes</h2><div class="faq">' + "".join(f"<details><summary>{e(a)}</summary><p>{e(b)}</p></details>" for a, b in faq) + '</div>'
             '<h2>À lire aussi</h2><ul><li><a href="actus/guide-coffres-codes-braquage-gta-6.html">Ouvrir un coffre sans code : crochetage, explosifs</a></li>'
             '<li><a href="actus/guide-operations-illegales-gangs-gta-6.html">Les 39 repaires de gangs et ce qu\'il faut y prendre</a></li><li><a href="gta-6-codes-triche.html">Les 61 codes de triche</a></li></ul>'
@@ -2097,34 +2122,17 @@ def lieux_page():
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": LIEUX_TITLE, "description": desc, "inLanguage": "fr-FR", "dateModified": d["updated"], "url": url, "image": SHARE_IMG,
            "author": {"@type": "Organization", "name": "GTASTUCE VICE"}, "publisher": {"@type": "Organization", "name": "GTASTUCE VICE", "logo": {"@type": "ImageObject", "url": f"{BASE}/favicon-512.png"}}},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faq]}]
-    h = simple_page(LIEUX_SLUG + ".html", LIEUX_TITLE, desc, "Tous les codes de coffres de GTA 6", "Avec les portes et les garages", body, ld)
+    h = simple_page(LIEUX_SLUG + ".html", LIEUX_TITLE, desc, "Tous les codes de coffres de GTA 6", "", body, ld, texte=f"Les {nb} codes connus, avec les portes et les garages. Touche un lieu : tu vois comment y entrer et ce qu'il y a dedans.")
     h = h.replace("</head>", f"<style>{LIEUX_CSS}.faq details{{background:var(--night2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 10px}}.faq summary{{cursor:pointer;font-weight:700}}.srcs a{{margin-right:10px}}</style>\n</head>", 1).replace("</body>", LIEUX_JS + "\n</body>", 1)
     open(os.path.join(ROOT, LIEUX_SLUG + ".html"), "w", encoding="utf-8").write(h)
     return d["updated"]
 
 
 # ---------- Ressources communes injectées dans toutes les pages ----------
-HEAD_ASSETS = ('<link rel="manifest" href="/manifest.webmanifest">\n<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="mobile-web-app-capable" content="yes">\n<meta name="apple-mobile-web-app-title" content="GTASTUCE">\n<meta name="apple-mobile-web-app-status-bar-style" content="black">\n'
-               '<link rel="stylesheet" href="/assets/motion.css">\n<link rel="stylesheet" href="/assets/base.css">\n'
+HEAD_ASSETS = ('<link rel="manifest" href="/manifest.webmanifest">\n<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="mobile-web-app-capable" content="yes">\n<meta name="apple-mobile-web-app-title" content="GTASTUCE">\n<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">\n'
+               '<link rel="stylesheet" href="/assets/motion.css">\n<link rel="stylesheet" href="/assets/base.css">\n<link rel="stylesheet" href="/assets/tel.css?v=__V__">\n'
                "<script>try{if(localStorage.getItem('gtv_motion')==='off')document.documentElement.classList.add('no-motion')}catch(e){}</script>\n"
                '<script src="/assets/motion.js" defer></script>\n<script src="/assets/site.js" defer></script>')
-
-ICO = {
-    "home": '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
-    "actus": '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/>',
-    "carte": '<path d="M9 4l6 2 6-2v16l-6 2-6-2-6 2V6z"/><path d="M9 4v16M15 6v16"/>',
-    "secrets": '<circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/>',
-    "search": '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>'}
-TABS = [("home", "Accueil", "/index.html"), ("actus", "Actus", "/actus.html"), ("carte", "Carte", "/gta-6-carte.html"),
-        ("secrets", "Secrets", "/gta-6-easter-eggs.html"), ("search", "Chercher", "/recherche.html")]
-
-
-def tabbar_html(page):
-    cur = {"index.html": "home", "actus.html": "actus", "gta-6-carte.html": "carte", "gta-6-easter-eggs.html": "secrets", "recherche.html": "search"}.get(page, "actus" if "/actus/" in page else "")
-    return ('<nav class="tabbar" aria-label="Navigation rapide">' + "".join(
-        f'<a href="{h}"{" aria-current=\"page\"" if k == cur else ""}><svg viewBox="0 0 24 24" aria-hidden="true">{ICO[k]}</svg><span>{n}</span></a>'
-        for k, n, h in TABS) + '</nav>')
-
 
 def build_faq():
     faq = json.load(open(os.path.join(ROOT, "faq.json"), encoding="utf-8"))
@@ -2153,6 +2161,7 @@ def all_pages():
 
 def inject_assets():
     """Motion design + base.css + site.js + lien d'évitement, sur toutes les pages (idempotent)."""
+    v = hashlib.sha1(open(os.path.join(ROOT, "assets/tel.css"), "rb").read()).hexdigest()[:8]  # le navigateur recharge le style dès qu'il change
     for f in all_pages():
         if os.path.relpath(f, ROOT) == "index.html":  # l'accueil a son propre style et sa propre barre (assets/accueil/)
             t = open(f, encoding="utf-8").read()
@@ -2162,13 +2171,15 @@ def inject_assets():
         t = open(f, encoding="utf-8").read()
         o = t
         t = re.sub(r'<link rel="manifest" href="/manifest\.webmanifest">\n(?:<meta name="[^"]*" content="[^"]*">\n)*', "", t)
-        t = re.sub(r'<link rel="stylesheet" href="/assets/motion\.css">\n(?:<link rel="stylesheet" href="/assets/base\.css">\n<script>try\{.*?</script>\n)?<script src="/assets/motion\.js" defer></script>\n(?:<script src="/assets/site\.js" defer></script>\n)?', "", t, flags=re.S)
-        t = t.replace("</head>", HEAD_ASSETS + "\n</head>", 1)
+        t = re.sub(r'<link rel="stylesheet" href="/assets/motion\.css">\n(?:<link rel="stylesheet" href="/assets/base\.css">\n(?:<link rel="stylesheet" href="/assets/tel\.css[^>]*>\n)?<script>try\{.*?</script>\n)?<script src="/assets/motion\.js" defer></script>\n(?:<script src="/assets/site\.js" defer></script>\n)?', "", t, flags=re.S)
+        t = t.replace("</head>", HEAD_ASSETS.replace("__V__", v) + "\n</head>", 1)
+        t = t.replace('content="width=device-width, initial-scale=1">', 'content="width=device-width, initial-scale=1, viewport-fit=cover">', 1)
         if 'class="skip"' not in t:
             t = re.sub(r"<body>\n?", '<body>\n<a class="skip" href="#contenu">Aller au contenu</a>\n', t, count=1)
-        t = re.sub(r'<nav class="tabbar".*?</nav>\n?', "", t, flags=re.S)
+        t = re.sub(r'<nav class="(?:tabbar|dock)".*?</nav>\n?', "", t, flags=re.S)
+        t = re.sub(r"<(h[123]|summary|td|th)\b[^>]*>.*?</\1>", lambda m: re.sub(r" ([:?!»%$])(?=[\s<,.)]|$)", "\u00a0\\1", m[0]).replace("GTA 6", "GTA\u00a06"), t, flags=re.S)  # jamais un « : » seul en début de ligne
         rel = os.path.relpath(f, ROOT).replace(os.sep, "/")
-        t = t.replace("</body>", tabbar_html(rel if not rel.startswith("actus/") else "/actus/" + rel) + "\n</body>", 1)
+        t = t.replace("</body>", hab.dock(rel) + "\n</body>", 1)
         if t != o:
             open(f, "w", encoding="utf-8").write(t)
 

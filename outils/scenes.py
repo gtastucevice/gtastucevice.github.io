@@ -18,6 +18,13 @@ C["force"] = C.pop("bagarre")
 # volets de l'arrivée : bandes hautes (ordinateur) et larges (mobile) d'une scène : (scène source, centre)
 V = dict(v1=("Lucia_Caminos_14", .27), v2=("Mount_Kalaga_National_Park_02", .5), v3=("Jason_and_Lucia_15", .36), v4=("Leonida_Keys_07", .44), v5=("Vice_City_22", .78))
 
+# photos des 6 régions (page Carte) : assets/regions/
+G = {"keys": "Leonida_Keys_01", "vice-city": "Vice_City_10", "grassrivers": "Grassrivers_03", "gellhorn": "Port_Gellhorn_01", "kalaga": "Mount_Kalaga_National_Park_06", "ambrosia": "Ambrosia_02"}
+
+
+def region(k):
+    Image.open(os.path.join(sys.argv[1], G[k] + ".jpg")).convert("RGB").resize((1280, 720), 3).save(R + f"regions/{k}.webp", quality=76, method=5)
+
 
 def volet(k):
     f, x = V[k]
@@ -55,4 +62,4 @@ def carte(k):
 if __name__ == "__main__":
     os.makedirs(R + "scenes", exist_ok=True)
     with ThreadPoolExecutor(6) as p:
-        list(p.map(scene, S)); list(p.map(carte, C)); list(p.map(volet, V))
+        list(p.map(scene, S)); list(p.map(carte, C)); list(p.map(volet, V)); list(p.map(region, G))
