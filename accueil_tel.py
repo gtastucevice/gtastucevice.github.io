@@ -42,7 +42,7 @@ ACTUS = {TH: ("thraxrue", "Thrax d'Andrew Node : les 10 tags et le code du box")
 VIDEOS = {"Q6RmkSW3Xdg": ("thrax", "Les 10 tags pour avoir cette Thrax"), "c5YPqBr2_n8": ("police", "Semer la police : 9 astuces, dont 1 piège"), "_PA4SFiz_q0": ("scooter", "Après un crash, le jeu te livre ta voiture"),
           "F_IPymUy13s": ("caisse", "1 925 $ en 20 s dans une supérette"), "NlnG4OaCvYs": ("epave", "33 trésors cachés dans des épaves"), "KE9PViIg3NM": ("cle", "Le prix de chaque voiture avant de la voler"), "d_yVwWGP76Y": ("mur3", "Une carte au mur donne 3 codes de coffres")}
 # Codes de triche qui ont une vraie image du jeu (id de codes.json : image). Les filtres ont un aperçu fabriqué (f-<id>.webp).
-TRICHE_IMG = {"argent": "buckme", "chaleur": "semer", "recherche": "police", "chute": "chute", "thrax": "thrax", "hydroglisseur": "hydro", "force-attaque": "bagarre"}
+TRICHE_IMG = {"argent": "buckme", "chaleur": "semer", "recherche": "police", "chute": "chute", "thrax": "thrax", "hydroglisseur": "hydro", "force-attaque": "force"}
 CATS = [("joueur", "Joueur"), ("combat", "Combat"), ("vehicule", "Véhicules"), ("monde", "Monde"), ("filtre", "Filtres")]
 
 DPAD = '<svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M98 34a12 12 0 0 1 12-12h36a12 12 0 0 1 12 12v64h64a12 12 0 0 1 12 12v36a12 12 0 0 1-12 12h-64v64a12 12 0 0 1-12 12h-36a12 12 0 0 1-12-12v-64H34a12 12 0 0 1-12-12v-36a12 12 0 0 1 12-12h64z"/><path fill="#FF3D7F" d="m128 42 17 24h-34zM128 214l-17-24h34zM42 128l24-17v34zM214 128l-24 17v-34z"/></svg>'
@@ -60,7 +60,7 @@ def im(n):
         assert os.path.exists(os.path.join(ROOT, n)), ("accueil : image introuvable", n)
         return f'<img src="{e(n)}" alt="" loading="lazy" decoding="async">'
     assert os.path.exists(os.path.join(ROOT, f"assets/accueil/tel/{n}.webp")), ("accueil : image introuvable", n)
-    return f'<img src="/assets/accueil/tel/{n}.webp" alt="" loading="lazy" decoding="async" width="720" height="450">'
+    return f'<img src="/assets/accueil/tel/{n}.webp" alt="" loading="lazy" decoding="async" width="1120" height="700">'
 
 
 def blocs(arts, secrets, vids):
@@ -79,7 +79,7 @@ def blocs(arts, secrets, vids):
     ext = lambda h: ' target="_blank" rel="noopener"' if h.startswith("http") else ""
     ct = lambda i, t, h, x="": f'<a class="ct" href="{e(h)}"{ext(h)}{x}>{im(i)}<b>{e(t)}</b></a>'
     bt = lambda h, t: f'<a class="bt" href="{e(h)}"{ext(h)}>{e(t)}</a>'
-    ecr = lambda k, corps, brut=False: (f'<section class="ecran" id="e-{k}" hidden aria-label="{pages[k][0]}"><header><button class="ret" type="button" aria-label="Retour à l\'écran d\'accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button><h2 tabindex="-1">{pages[k][0]}</h2></header>'
+    ecr = lambda k, corps, brut=False: (f'<section class="ecran" id="e-{k}" hidden aria-label="{pages[k][0]}"><header{"" if brut else f' class="ph" style="background-image:url(/assets/scenes/{k}-v.webp)"'}><button class="ret" type="button" aria-label="Retour à l\'écran d\'accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button><h2 tabindex="-1">{pages[k][0]}</h2></header>'
                                         + (corps if brut else f'<div class="cont">{corps}</div>') + "</section>\n")
     out = ""
     for k, (_, page, bouton, cartes, lignes) in RUBRIQUES.items():

@@ -1622,7 +1622,7 @@ def build_static_pages(arts, secrets):
         {"@context": "https://schema.org", "@type": "Organization", "name": "GTASTUCE VICE", "alternateName": "GTAstuce", "url": BASE + "/", "logo": BASE + "/favicon-512.png", "email": "gtastucevice@gmail.com",
          "sameAs": ["https://www.tiktok.com/@gtastucevice", "https://www.instagram.com/gtastucevice/", "https://www.youtube.com/@gtastucevice"]}], ensure_ascii=False) + "</script>")
     # Version des fichiers de l'accueil : change dès qu'un fichier change (sinon le navigateur garde l'ancien)
-    v = hashlib.sha1(b"".join(open(os.path.join(ROOT, "assets/accueil", f), "rb").read() for f in ("style.css", "app.js", "scene.js", "ile.js", "data.js"))).hexdigest()[:8]
+    v = hashlib.sha1(b"".join(open(os.path.join(ROOT, "assets/accueil", f), "rb").read() for f in ("style.css", "app.js", "data.js"))).hexdigest()[:8]
     t = re.sub(r"(/assets/accueil/(?:style\.css|app\.js|data\.js))\?v=\w+", rf"\1?v={v}", t)
     open(p, "w", encoding="utf-8").write(t)
     # ---------- Liste des actus (statique + filtre) ----------
